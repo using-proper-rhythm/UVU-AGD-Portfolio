@@ -1,31 +1,29 @@
-//Maya ASCII 2027 scene
+//Maya ASCII 2026 scene
 //Name: PunchingBagFight.ma
-//Last modified: Mon, Nov 30, 2026 11:37:51 PM
+//Last modified: Tue, Dec 01, 2026 05:39:02 PM
 //Codeset: 1252
 file -rdi 1 -ns "Squirtle" -rfn "SquirtleRN" -op "v=0;" -typ "mayaAscii" "C:/GitHub/UVU-AGD-Portfolio/Maya//scenes/Squirtle.ma";
 file -r -ns "Squirtle" -dr 1 -rfn "SquirtleRN" -op "v=0;" -typ "mayaAscii" "C:/GitHub/UVU-AGD-Portfolio/Maya//scenes/Squirtle.ma";
-requires maya "2027";
+requires maya "2026";
 requires "stereoCamera" "10.0";
-requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" "mtoa" "5.6.2";
-requires -nodeType "UsdDefaultSettings" -dataType "pxrUsdStageData" "mayaUsdPlugin" "0.37.0";
-requires "stereoCamera" "10.0";
+requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" "mtoa" "5.5.3";
 currentUnit -l centimeter -a degree -t film;
 fileInfo "application" "maya";
-fileInfo "product" "Maya 2027";
-fileInfo "version" "2027";
-fileInfo "cutIdentifier" "202607171511-52c21617ee";
-fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "894D1470-4AE0-93A7-F547-A8AD9CBCE8D2";
+fileInfo "product" "Maya 2026";
+fileInfo "version" "2026";
+fileInfo "cutIdentifier" "202507081222-4d6919b75c";
+fileInfo "osv" "Windows 11 Home v2009 (Build: 26200)";
+fileInfo "UUID" "7B0C242B-4AAE-AACF-481A-7FA47D488322";
 createNode transform -s -n "persp";
 	rename -uid "776F5B23-4B3A-608E-F7E0-57A18A5482A7";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -1.529937881926374 3.251555840475354 7.3001724238668722 ;
-	setAttr ".r" -type "double3" 0.26164727463177212 -416.59999999965356 -2.2569439436581642e-17 ;
+	setAttr ".t" -type "double3" -9.142377321750466 1.9713331062706043 -1.0158611349903144 ;
+	setAttr ".r" -type "double3" 3.2616472750251835 -842.19999999956917 0 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "E2690579-456E-A110-6526-38BDF5C24743";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999993;
-	setAttr ".coi" 5.2860926099787964;
+	setAttr ".coi" 17.211170092607418;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -515,6 +513,7 @@ createNode mesh -n "PunchingBagShape" -p "PunchingBag";
 	setAttr ".gtag[8].gtagcmp" -type "componentList" 22 "f[40:59]" "f[260:279]" "f[340]" "f[342]" "f[344]" "f[346]" "f[348]" "f[350]" "f[352]" "f[354]" "f[356]" "f[358]" "f[360]" "f[362]" "f[364]" "f[366]" "f[368]" "f[370]" "f[372]" "f[374]" "f[376]" "f[379]";
 	setAttr ".gtag[9].gtagnm" -type "string" "topRing";
 	setAttr ".gtag[9].gtagcmp" -type "componentList" 1 "e[20:39]";
+	setAttr ".pv" -type "double2" 0.53436526656150818 0.056599553674459457 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr -s 460 ".uvst[0].uvsp";
 	setAttr ".uvst[0].uvsp[0:249]" -type "float2" 0.46939567 0.082615614 0.47493598
@@ -640,6 +639,28 @@ createNode mesh -n "PunchingBagShape" -p "PunchingBag";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 21 ".pt";
+	setAttr ".pt[20]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[21]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[22]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[23]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[24]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[25]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[26]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[27]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[28]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[29]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[30]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[31]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[32]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[33]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[34]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[35]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[36]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[37]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[38]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[39]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
+	setAttr ".pt[41]" -type "float3" 0 6.3356438 -7.4505806e-09 ;
 	setAttr -s 364 ".vt";
 	setAttr ".vt[0:165]"  0.35809541 11.82010746 8.32007408 0.30461419 11.82010746 8.21511173
 		 0.22131512 11.82010746 8.13181305 0.11635223 11.82010746 8.078330994 0 11.82010746 8.059902191
@@ -1655,8 +1676,6 @@ createNode mesh -n "PunchingBagShape" -p "PunchingBag";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode transform -n "ShotCam2";
 	rename -uid "64CE1003-4887-E453-D19A-C0A7229DBB6E";
-	setAttr ".t" -type "double3" 0.10752676576250408 0.69369867118630757 -7.5127091946064413 ;
-	setAttr ".r" -type "double3" 14.999999999999881 -173.99999999999864 0 ;
 createNode camera -n "ShotCamShape2" -p "ShotCam2";
 	rename -uid "E1E13087-494E-B8E9-5BFB-D8B4ED257B77";
 	setAttr -k off ".v";
@@ -1665,38 +1684,60 @@ createNode camera -n "ShotCamShape2" -p "ShotCam2";
 	setAttr ".ff" 0;
 	setAttr ".ovr" 1.3;
 	setAttr ".fl" 15;
-	setAttr ".coi" 3.5413251918773674;
+	setAttr ".coi" 54.045002666081452;
 	setAttr ".ow" 30;
 	setAttr ".imn" -type "string" "camera1";
 	setAttr ".den" -type "string" "camera1_depth";
 	setAttr ".man" -type "string" "camera1_mask";
 	setAttr ".dr" yes;
 	setAttr ".dsa" yes;
+createNode transform -n "ShotCam2_motionTrail";
+	rename -uid "6EC91B7A-4D7A-1C98-A261-AD98A8E83550";
+	setAttr -l on ".t";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -l on ".r";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -l on ".s";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+createNode motionTrailShape -n "ShotCam2_motionTrailShape" -p "ShotCam2_motionTrail";
+	rename -uid "863FF96F-4F79-6F40-CD12-7D87784C3F9E";
+	setAttr -k off ".v";
+	setAttr ".sf" yes;
+	setAttr ".tt" 2;
+	setAttr ".stc" -type "float3" 0.565 0.2 0.78799999 ;
+	setAttr ".ftc" -type "float3" 0.68599999 0.22 0.071000002 ;
+instanceable -a 0;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "63EF4257-4265-E9B0-8CEE-F890774DD168";
+	rename -uid "321E4D32-47D4-2495-379E-AA9A4C6F9462";
 	setAttr -s 6 ".lnk";
 	setAttr -s 6 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "15D1C93C-4201-E920-1BA0-2480869ADED9";
+	rename -uid "39E06BF8-48D6-D73A-5714-D4A62ED5F870";
 	setAttr ".bsdt[0].bscd" -type "Int32Array" 1 0 ;
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "49FC5F8F-4671-6E4B-C46E-85B4F60E7FA0";
+	rename -uid "E1544ABD-4715-CDC6-170D-90829BCC031A";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "EAEB2920-4CF2-708D-986F-6C88897D64BE";
-	setAttr ".cdl" 1;
+	rename -uid "FFF214EC-422C-4AE8-C511-B480936B405F";
+	setAttr ".cdl" 2;
 	setAttr -s 3 ".dli[1:2]"  1 2;
 	setAttr -s 2 ".dli";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "7BD46BD9-4A5A-BCA9-D3B7-778B3872AA55";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "D1C1776F-4575-8ED9-3231-D4ACC2C6896E";
+	rename -uid "F119CDE6-43C8-D7B3-3BA4-EBA9DCADE51F";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "1C1DC466-47D8-660C-89C9-6795EAA421C2";
 	setAttr ".g" yes;
 createNode reference -n "SquirtleRN";
 	rename -uid "BAF570E2-47BF-84CB-8C5E-F2A28F7735B8";
-	setAttr -s 302 ".phl";
+	setAttr -s 437 ".phl";
 	setAttr ".phl[1]" 0;
 	setAttr ".phl[2]" 0;
 	setAttr ".phl[3]" 0;
@@ -1999,10 +2040,145 @@ createNode reference -n "SquirtleRN";
 	setAttr ".phl[300]" 0;
 	setAttr ".phl[301]" 0;
 	setAttr ".phl[302]" 0;
+	setAttr ".phl[303]" 0;
+	setAttr ".phl[304]" 0;
+	setAttr ".phl[305]" 0;
+	setAttr ".phl[306]" 0;
+	setAttr ".phl[307]" 0;
+	setAttr ".phl[308]" 0;
+	setAttr ".phl[309]" 0;
+	setAttr ".phl[310]" 0;
+	setAttr ".phl[311]" 0;
+	setAttr ".phl[312]" 0;
+	setAttr ".phl[313]" 0;
+	setAttr ".phl[314]" 0;
+	setAttr ".phl[315]" 0;
+	setAttr ".phl[316]" 0;
+	setAttr ".phl[317]" 0;
+	setAttr ".phl[318]" 0;
+	setAttr ".phl[319]" 0;
+	setAttr ".phl[320]" 0;
+	setAttr ".phl[321]" 0;
+	setAttr ".phl[322]" 0;
+	setAttr ".phl[323]" 0;
+	setAttr ".phl[324]" 0;
+	setAttr ".phl[325]" 0;
+	setAttr ".phl[326]" 0;
+	setAttr ".phl[327]" 0;
+	setAttr ".phl[328]" 0;
+	setAttr ".phl[329]" 0;
+	setAttr ".phl[330]" 0;
+	setAttr ".phl[331]" 0;
+	setAttr ".phl[332]" 0;
+	setAttr ".phl[333]" 0;
+	setAttr ".phl[334]" 0;
+	setAttr ".phl[335]" 0;
+	setAttr ".phl[336]" 0;
+	setAttr ".phl[337]" 0;
+	setAttr ".phl[338]" 0;
+	setAttr ".phl[339]" 0;
+	setAttr ".phl[340]" 0;
+	setAttr ".phl[341]" 0;
+	setAttr ".phl[342]" 0;
+	setAttr ".phl[343]" 0;
+	setAttr ".phl[344]" 0;
+	setAttr ".phl[345]" 0;
+	setAttr ".phl[346]" 0;
+	setAttr ".phl[347]" 0;
+	setAttr ".phl[348]" 0;
+	setAttr ".phl[349]" 0;
+	setAttr ".phl[350]" 0;
+	setAttr ".phl[351]" 0;
+	setAttr ".phl[352]" 0;
+	setAttr ".phl[353]" 0;
+	setAttr ".phl[354]" 0;
+	setAttr ".phl[355]" 0;
+	setAttr ".phl[356]" 0;
+	setAttr ".phl[357]" 0;
+	setAttr ".phl[358]" 0;
+	setAttr ".phl[359]" 0;
+	setAttr ".phl[360]" 0;
+	setAttr ".phl[361]" 0;
+	setAttr ".phl[362]" 0;
+	setAttr ".phl[363]" 0;
+	setAttr ".phl[364]" 0;
+	setAttr ".phl[365]" 0;
+	setAttr ".phl[366]" 0;
+	setAttr ".phl[367]" 0;
+	setAttr ".phl[368]" 0;
+	setAttr ".phl[369]" 0;
+	setAttr ".phl[370]" 0;
+	setAttr ".phl[371]" 0;
+	setAttr ".phl[372]" 0;
+	setAttr ".phl[373]" 0;
+	setAttr ".phl[374]" 0;
+	setAttr ".phl[375]" 0;
+	setAttr ".phl[376]" 0;
+	setAttr ".phl[377]" 0;
+	setAttr ".phl[378]" 0;
+	setAttr ".phl[379]" 0;
+	setAttr ".phl[380]" 0;
+	setAttr ".phl[381]" 0;
+	setAttr ".phl[382]" 0;
+	setAttr ".phl[383]" 0;
+	setAttr ".phl[384]" 0;
+	setAttr ".phl[385]" 0;
+	setAttr ".phl[386]" 0;
+	setAttr ".phl[387]" 0;
+	setAttr ".phl[388]" 0;
+	setAttr ".phl[389]" 0;
+	setAttr ".phl[390]" 0;
+	setAttr ".phl[391]" 0;
+	setAttr ".phl[392]" 0;
+	setAttr ".phl[393]" 0;
+	setAttr ".phl[394]" 0;
+	setAttr ".phl[395]" 0;
+	setAttr ".phl[396]" 0;
+	setAttr ".phl[397]" 0;
+	setAttr ".phl[398]" 0;
+	setAttr ".phl[399]" 0;
+	setAttr ".phl[400]" 0;
+	setAttr ".phl[401]" 0;
+	setAttr ".phl[402]" 0;
+	setAttr ".phl[403]" 0;
+	setAttr ".phl[404]" 0;
+	setAttr ".phl[405]" 0;
+	setAttr ".phl[406]" 0;
+	setAttr ".phl[407]" 0;
+	setAttr ".phl[408]" 0;
+	setAttr ".phl[409]" 0;
+	setAttr ".phl[410]" 0;
+	setAttr ".phl[411]" 0;
+	setAttr ".phl[412]" 0;
+	setAttr ".phl[413]" 0;
+	setAttr ".phl[414]" 0;
+	setAttr ".phl[415]" 0;
+	setAttr ".phl[416]" 0;
+	setAttr ".phl[417]" 0;
+	setAttr ".phl[418]" 0;
+	setAttr ".phl[419]" 0;
+	setAttr ".phl[420]" 0;
+	setAttr ".phl[421]" 0;
+	setAttr ".phl[422]" 0;
+	setAttr ".phl[423]" 0;
+	setAttr ".phl[424]" 0;
+	setAttr ".phl[425]" 0;
+	setAttr ".phl[426]" 0;
+	setAttr ".phl[427]" 0;
+	setAttr ".phl[428]" 0;
+	setAttr ".phl[429]" 0;
+	setAttr ".phl[430]" 0;
+	setAttr ".phl[431]" 0;
+	setAttr ".phl[432]" 0;
+	setAttr ".phl[433]" 0;
+	setAttr ".phl[434]" 0;
+	setAttr ".phl[435]" 0;
+	setAttr ".phl[436]" 0;
+	setAttr ".phl[437]" 0;
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"SquirtleRN"
 		"SquirtleRN" 0
-		"SquirtleRN" 345
+		"SquirtleRN" 491
 		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl" 
 		"translate" " -type \"double3\" 3.73286803035013026 0 2.12214658364194175"
 		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl" 
@@ -2043,6 +2219,13 @@ createNode reference -n "SquirtleRN";
 		"translate" " -type \"double3\" 0 0 0"
 		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_IKFK_switch_ctrl_zero|Squirtle:l_arm_IKFK_switch_ctrl_grp|Squirtle:l_arm_IKFK_switch_ctrl" 
 		"IKFKSwitch" " -k 1 0"
+		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl" 
+		"gimballVisibility" " -k 1"
+		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl" 
+		"follow" " -k 1"
+		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl" 
+		"translate" " -type \"double3\" -0.0017604874080820246 -0.023123155416769823 0.00054299396949271557"
+		
 		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_BaseEyebrowShape_ctrl_zero|Squirtle:l_BaseEyebrowShape_ctrl_grp|Squirtle:l_BaseEyebrowShape_ctrl" 
 		"translate" " -type \"double3\" -0.026856033575573084 -0.034004764745635692 0.01236528072175592"
 		
@@ -2061,7 +2244,15 @@ createNode reference -n "SquirtleRN";
 		"translate" " -type \"double3\" 0 0 0"
 		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl|Squirtle:r_upperEyelidTweaker_02_ctrl_zero|Squirtle:r_upperEyelidTweaker_02_ctrl_grp|Squirtle:r_upperEyelidTweaker_02_ctrl" 
 		"translate" " -type \"double3\" 0 0 0"
+		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl|Squirtle:r_lowerEyelidTweaker_02_ctrl_zero|Squirtle:r_lowerEyelidTweaker_02_ctrl_grp|Squirtle:r_lowerEyelidTweaker_02_ctrl" 
+		"translate" " -type \"double3\" 0 0 0"
+		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl" 
+		"translate" " -type \"double3\" 0 0 0"
 		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl|Squirtle:tongue_01_ctrl_zero|Squirtle:tongue_01_ctrl_grp|Squirtle:tongue_01_ctrl" 
+		"rotate" " -type \"double3\" 0 0 0"
+		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl|Squirtle:tongue_01_ctrl_zero|Squirtle:tongue_01_ctrl_grp|Squirtle:tongue_01_ctrl|Squirtle:tongue_02_ctrl_zero|Squirtle:tongue_02_ctrl_grp|Squirtle:tongue_02_ctrl|Squirtle:tongue_03_ctrl_zero|Squirtle:tongue_03_ctrl_grp|Squirtle:tongue_03_ctrl|Squirtle:tongue_04_ctrl_zero|Squirtle:tongue_04_ctrl_grp|Squirtle:tongue_04_ctrl" 
+		"translate" " -type \"double3\" 0 0 0"
+		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl|Squirtle:tongue_01_ctrl_zero|Squirtle:tongue_01_ctrl_grp|Squirtle:tongue_01_ctrl|Squirtle:tongue_02_ctrl_zero|Squirtle:tongue_02_ctrl_grp|Squirtle:tongue_02_ctrl|Squirtle:tongue_03_ctrl_zero|Squirtle:tongue_03_ctrl_grp|Squirtle:tongue_03_ctrl|Squirtle:tongue_04_ctrl_zero|Squirtle:tongue_04_ctrl_grp|Squirtle:tongue_04_ctrl" 
 		"rotate" " -type \"double3\" 0 0 0"
 		2 "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl" 
 		"translate" " -type \"double3\" 0 0 0"
@@ -2081,6 +2272,14 @@ createNode reference -n "SquirtleRN";
 		"translate" " -type \"double3\" 0 0 0"
 		2 "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl" 
 		"scale" " -type \"double3\" 1 1 1"
+		2 "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl|Squirtle:waterSettings_ctrl_zero|Squirtle:waterSettings_ctrl_grp|Squirtle:waterSettings_ctrl" 
+		"length" " -k 1 0"
+		2 "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl|Squirtle:waterSettings_ctrl_zero|Squirtle:waterSettings_ctrl_grp|Squirtle:waterSettings_ctrl" 
+		"waterOffset" " -k 1 0"
+		2 "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl|Squirtle:waterSettings_ctrl_zero|Squirtle:waterSettings_ctrl_grp|Squirtle:waterSettings_ctrl" 
+		"foam" " -k 1 5"
+		2 "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_follicle_grp|Squirtle:waterGun_01_follicle|Squirtle:waterGun_01_ctrl_zero|Squirtle:waterGun_01_ctrl_grp|Squirtle:waterGun_01_ctrl" 
+		"translate" " -type \"double3\" 0 0 0"
 		2 "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_follicle_grp|Squirtle:waterGun_012_follicle|Squirtle:waterGun_012_ctrl_zero|Squirtle:waterGun_012_ctrl_grp|Squirtle:waterGun_012_ctrl" 
 		"translate" " -type \"double3\" 0 0 0"
 		2 "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_follicle_grp|Squirtle:waterGun_015_follicle|Squirtle:waterGun_015_ctrl_zero|Squirtle:waterGun_015_ctrl_grp|Squirtle:waterGun_015_ctrl" 
@@ -2647,54 +2846,324 @@ createNode reference -n "SquirtleRN";
 		"SquirtleRN.placeHolderList[277]" ""
 		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[278]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.follow" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[279]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.toe" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[280]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.foot" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[281]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.tipFoot" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[282]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.heel" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[283]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.outerFoot" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[284]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.innerFoot" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[285]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[286]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[287]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[288]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[289]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[290]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[291]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[292]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[293]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[294]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.Stretchy" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[295]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.follow" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[296]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[297]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[298]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[299]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[300]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[301]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.rotateZ" 
+		"SquirtleRN.placeHolderList[302]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.scaleX" 
+		"SquirtleRN.placeHolderList[303]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.scaleY" 
+		"SquirtleRN.placeHolderList[304]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.scaleZ" 
+		"SquirtleRN.placeHolderList[305]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.translateX" 
+		"SquirtleRN.placeHolderList[306]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.translateY" 
+		"SquirtleRN.placeHolderList[307]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.translateZ" 
+		"SquirtleRN.placeHolderList[308]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.rotateX" 
+		"SquirtleRN.placeHolderList[309]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.rotateY" 
+		"SquirtleRN.placeHolderList[310]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.rotateZ" 
+		"SquirtleRN.placeHolderList[311]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.scaleX" 
+		"SquirtleRN.placeHolderList[312]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.scaleY" 
+		"SquirtleRN.placeHolderList[313]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.scaleZ" 
+		"SquirtleRN.placeHolderList[314]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.translateX" 
+		"SquirtleRN.placeHolderList[315]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.translateY" 
+		"SquirtleRN.placeHolderList[316]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.translateZ" 
+		"SquirtleRN.placeHolderList[317]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.rotateX" 
+		"SquirtleRN.placeHolderList[318]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.rotateY" 
+		"SquirtleRN.placeHolderList[319]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.rotateZ" 
+		"SquirtleRN.placeHolderList[320]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.scaleX" 
+		"SquirtleRN.placeHolderList[321]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.scaleY" 
+		"SquirtleRN.placeHolderList[322]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.scaleZ" 
+		"SquirtleRN.placeHolderList[323]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.translateX" 
+		"SquirtleRN.placeHolderList[324]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.translateY" 
+		"SquirtleRN.placeHolderList[325]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.translateZ" 
+		"SquirtleRN.placeHolderList[326]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.rotateX" 
+		"SquirtleRN.placeHolderList[327]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.rotateY" 
+		"SquirtleRN.placeHolderList[328]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.rotateZ" 
+		"SquirtleRN.placeHolderList[329]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.scaleX" 
+		"SquirtleRN.placeHolderList[330]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.scaleY" 
+		"SquirtleRN.placeHolderList[331]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.scaleZ" 
+		"SquirtleRN.placeHolderList[332]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.translateX" 
+		"SquirtleRN.placeHolderList[333]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.translateY" 
+		"SquirtleRN.placeHolderList[334]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.translateZ" 
+		"SquirtleRN.placeHolderList[335]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.rotateX" 
+		"SquirtleRN.placeHolderList[336]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.rotateY" 
+		"SquirtleRN.placeHolderList[337]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.rotateZ" 
+		"SquirtleRN.placeHolderList[338]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.scaleX" 
+		"SquirtleRN.placeHolderList[339]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.scaleY" 
+		"SquirtleRN.placeHolderList[340]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.scaleZ" 
+		"SquirtleRN.placeHolderList[341]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.translateX" 
+		"SquirtleRN.placeHolderList[342]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.translateY" 
+		"SquirtleRN.placeHolderList[343]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.translateZ" 
+		"SquirtleRN.placeHolderList[344]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.rotateX" 
+		"SquirtleRN.placeHolderList[345]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.rotateY" 
+		"SquirtleRN.placeHolderList[346]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.rotateZ" 
+		"SquirtleRN.placeHolderList[347]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.scaleX" 
+		"SquirtleRN.placeHolderList[348]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.scaleY" 
+		"SquirtleRN.placeHolderList[349]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.scaleZ" 
+		"SquirtleRN.placeHolderList[350]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.translateX" 
+		"SquirtleRN.placeHolderList[351]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.translateY" 
+		"SquirtleRN.placeHolderList[352]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.translateZ" 
+		"SquirtleRN.placeHolderList[353]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.rotateX" 
+		"SquirtleRN.placeHolderList[354]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.rotateY" 
+		"SquirtleRN.placeHolderList[355]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.rotateZ" 
+		"SquirtleRN.placeHolderList[356]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.scaleX" 
+		"SquirtleRN.placeHolderList[357]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.scaleY" 
+		"SquirtleRN.placeHolderList[358]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.scaleZ" 
+		"SquirtleRN.placeHolderList[359]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.translateX" 
+		"SquirtleRN.placeHolderList[360]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.translateY" 
+		"SquirtleRN.placeHolderList[361]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.translateZ" 
+		"SquirtleRN.placeHolderList[362]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.rotateX" 
+		"SquirtleRN.placeHolderList[363]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.rotateY" 
+		"SquirtleRN.placeHolderList[364]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.rotateZ" 
+		"SquirtleRN.placeHolderList[365]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.scaleX" 
+		"SquirtleRN.placeHolderList[366]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.scaleY" 
+		"SquirtleRN.placeHolderList[367]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.scaleZ" 
+		"SquirtleRN.placeHolderList[368]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.translateX" 
+		"SquirtleRN.placeHolderList[369]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.translateY" 
+		"SquirtleRN.placeHolderList[370]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.translateZ" 
+		"SquirtleRN.placeHolderList[371]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.rotateX" 
+		"SquirtleRN.placeHolderList[372]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.rotateY" 
+		"SquirtleRN.placeHolderList[373]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.rotateZ" 
+		"SquirtleRN.placeHolderList[374]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.scaleX" 
+		"SquirtleRN.placeHolderList[375]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.scaleY" 
+		"SquirtleRN.placeHolderList[376]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.scaleZ" 
+		"SquirtleRN.placeHolderList[377]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.translateX" 
+		"SquirtleRN.placeHolderList[378]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.translateY" 
+		"SquirtleRN.placeHolderList[379]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.translateZ" 
+		"SquirtleRN.placeHolderList[380]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.rotateX" 
+		"SquirtleRN.placeHolderList[381]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.rotateY" 
+		"SquirtleRN.placeHolderList[382]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.rotateZ" 
+		"SquirtleRN.placeHolderList[383]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.scaleX" 
+		"SquirtleRN.placeHolderList[384]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.scaleY" 
+		"SquirtleRN.placeHolderList[385]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.scaleZ" 
+		"SquirtleRN.placeHolderList[386]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.translateX" 
+		"SquirtleRN.placeHolderList[387]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.translateY" 
+		"SquirtleRN.placeHolderList[388]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.translateZ" 
+		"SquirtleRN.placeHolderList[389]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.rotateX" 
+		"SquirtleRN.placeHolderList[390]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.rotateY" 
+		"SquirtleRN.placeHolderList[391]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.rotateZ" 
+		"SquirtleRN.placeHolderList[392]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.scaleX" 
+		"SquirtleRN.placeHolderList[393]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.scaleY" 
+		"SquirtleRN.placeHolderList[394]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.scaleZ" 
+		"SquirtleRN.placeHolderList[395]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.translateX" 
+		"SquirtleRN.placeHolderList[396]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.translateY" 
+		"SquirtleRN.placeHolderList[397]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.translateZ" 
+		"SquirtleRN.placeHolderList[398]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.rotateX" 
+		"SquirtleRN.placeHolderList[399]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.rotateY" 
+		"SquirtleRN.placeHolderList[400]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.rotateZ" 
+		"SquirtleRN.placeHolderList[401]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.scaleX" 
+		"SquirtleRN.placeHolderList[402]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.scaleY" 
+		"SquirtleRN.placeHolderList[403]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.scaleZ" 
+		"SquirtleRN.placeHolderList[404]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.translateX" 
+		"SquirtleRN.placeHolderList[405]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.translateY" 
+		"SquirtleRN.placeHolderList[406]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.translateZ" 
+		"SquirtleRN.placeHolderList[407]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.rotateX" 
+		"SquirtleRN.placeHolderList[408]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.rotateY" 
+		"SquirtleRN.placeHolderList[409]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.rotateZ" 
+		"SquirtleRN.placeHolderList[410]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.scaleX" 
+		"SquirtleRN.placeHolderList[411]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.scaleY" 
+		"SquirtleRN.placeHolderList[412]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.scaleZ" 
+		"SquirtleRN.placeHolderList[413]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.follow" 
+		"SquirtleRN.placeHolderList[414]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.toe" 
+		"SquirtleRN.placeHolderList[415]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.foot" 
+		"SquirtleRN.placeHolderList[416]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.tipFoot" 
+		"SquirtleRN.placeHolderList[417]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.heel" 
+		"SquirtleRN.placeHolderList[418]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.outerFoot" 
+		"SquirtleRN.placeHolderList[419]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.innerFoot" 
+		"SquirtleRN.placeHolderList[420]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.scaleX" 
+		"SquirtleRN.placeHolderList[421]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.scaleY" 
+		"SquirtleRN.placeHolderList[422]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.scaleZ" 
+		"SquirtleRN.placeHolderList[423]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.rotateX" 
+		"SquirtleRN.placeHolderList[424]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.rotateY" 
+		"SquirtleRN.placeHolderList[425]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.rotateZ" 
+		"SquirtleRN.placeHolderList[426]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.translateX" 
+		"SquirtleRN.placeHolderList[427]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.translateY" 
+		"SquirtleRN.placeHolderList[428]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.translateZ" 
+		"SquirtleRN.placeHolderList[429]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.Stretchy" 
+		"SquirtleRN.placeHolderList[430]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.follow" 
+		"SquirtleRN.placeHolderList[431]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.translateX" 
+		"SquirtleRN.placeHolderList[432]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.translateY" 
+		"SquirtleRN.placeHolderList[433]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.translateZ" 
+		"SquirtleRN.placeHolderList[434]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.rotateX" 
+		"SquirtleRN.placeHolderList[435]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.rotateY" 
+		"SquirtleRN.placeHolderList[436]" ""
 		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.rotateZ" 
-		"SquirtleRN.placeHolderList[302]" "";
+		"SquirtleRN.placeHolderList[437]" "";
 	setAttr ".ptag" -type "string" "";
 lockNode -l 1 ;
 createNode aiOptions -s -n "defaultArnoldRenderOptions";
@@ -2725,274 +3194,303 @@ createNode animCurveTL -n "head_ctrl_translateX";
 	rename -uid "2B18D101-4F8A-2FF6-178C-F4B82E9241FA";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 9 ".ktv[0:8]"  1 -0.08312212921214622 5 -0.08312212921214622
+	setAttr -s 14 ".ktv[0:13]"  1 -0.08312212921214622 5 -0.08312212921214622
 		 9 -0.08312212921214622 12 0.196926796448682 14 0.196926796448682 17 -0.21193943602868182
-		 20 -0.21193943602868182 23 -0.086515665462823688 29 0.21651120526421389;
-	setAttr -s 9 ".kit[6:8]"  1 18 18;
-	setAttr -s 9 ".kot[6:8]"  1 18 18;
-	setAttr -s 9 ".kix[6:8]"  1 0.65860973168332815 1;
-	setAttr -s 9 ".kiy[6:8]"  0 0.75248469840390397 0;
-	setAttr -s 9 ".kox[6:8]"  1 0.65860973168332815 1;
-	setAttr -s 9 ".koy[6:8]"  0 0.75248469840390408 0;
+		 20 -0.21193943602868182 23 -0.086515665462823688 29 0.21651120526421389 34 0.21651120526421389
+		 41 0.21651120526421389 43 0.21651120526421389 45 0.25256150575079095 49 0.22343324181126104;
+	setAttr -s 14 ".kit[6:13]"  1 18 18 18 18 18 18 18;
+	setAttr -s 14 ".kot[6:13]"  1 18 18 18 18 18 18 18;
+	setAttr -s 14 ".kix[6:13]"  1 0.65860973168332815 1 1 1 1 1 1;
+	setAttr -s 14 ".kiy[6:13]"  0 0.75248469840390397 0 0 0 0 0 0;
+	setAttr -s 14 ".kox[6:13]"  1 0.65860973168332815 1 1 1 1 1 1;
+	setAttr -s 14 ".koy[6:13]"  0 0.75248469840390408 0 0 0 0 0 0;
 createNode animCurveTL -n "head_ctrl_translateY";
 	rename -uid "7FD7DA4E-4F22-29A3-FE49-1AAAE1F6CB13";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 9 ".ktv[0:8]"  1 4.4408920985006281e-16 5 0 9 0 12 0.39240260979986652
+	setAttr -s 14 ".ktv[0:13]"  1 4.4408920985006281e-16 5 0 9 0 12 0.39240260979986652
 		 14 0.39240260979986652 17 0.018530639592339915 20 0.018530639592339915 23 0.099910353366269911
-		 29 -0.15404569868447016;
-	setAttr -s 9 ".kit[6:8]"  1 18 18;
-	setAttr -s 9 ".kot[6:8]"  1 18 18;
-	setAttr -s 9 ".kix[6:8]"  1 1 1;
-	setAttr -s 9 ".kiy[6:8]"  0 0 0;
-	setAttr -s 9 ".kox[6:8]"  1 1 1;
-	setAttr -s 9 ".koy[6:8]"  0 0 0;
+		 29 -0.15404569868447016 34 -0.15404569868447016 41 -0.15404569868447016 43 -0.15404569868447016
+		 45 0.10418935996913978 49 0.16099155585826941;
+	setAttr -s 14 ".kit[6:13]"  1 18 18 18 18 18 18 18;
+	setAttr -s 14 ".kot[6:13]"  1 18 18 18 18 18 18 18;
+	setAttr -s 14 ".kix[6:13]"  1 1 1 1 1 1 0.69921819848296141 1;
+	setAttr -s 14 ".kiy[6:13]"  0 0 0 0 0 0 0.71490832343052357 0;
+	setAttr -s 14 ".kox[6:13]"  1 1 1 1 1 1 0.69921819848296141 1;
+	setAttr -s 14 ".koy[6:13]"  0 0 0 0 0 0 0.71490832343052357 0;
 createNode animCurveTL -n "head_ctrl_translateZ";
 	rename -uid "BF10A992-41AF-E225-4C58-6787C6413922";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 9 ".ktv[0:8]"  1 0.093197843788162843 5 0.093197843788162843
+	setAttr -s 14 ".ktv[0:13]"  1 0.093197843788162843 5 0.093197843788162843
 		 9 0.093197843788162843 12 -0.23158285679341864 14 -0.23158285679341864 17 -0.18974759035778022
-		 20 -0.18974759035778022 23 -0.32189274701018905 29 -0.032925071398431746;
-	setAttr -s 9 ".kit[6:8]"  1 18 18;
-	setAttr -s 9 ".kot[6:8]"  1 18 18;
-	setAttr -s 9 ".kix[6:8]"  1 1 1;
-	setAttr -s 9 ".kiy[6:8]"  0 0 0;
-	setAttr -s 9 ".kox[6:8]"  1 1 1;
-	setAttr -s 9 ".koy[6:8]"  0 0 0;
+		 20 -0.18974759035778022 23 -0.32189274701018905 29 -0.032925071398431746 34 -0.032925071398431746
+		 41 -0.032925071398431746 43 -0.032925071398431746 45 -0.34600932315463861 49 -0.34705219114095331;
+	setAttr -s 14 ".kit[6:13]"  1 18 18 18 18 18 18 18;
+	setAttr -s 14 ".kot[6:13]"  1 18 18 18 18 18 18 18;
+	setAttr -s 14 ".kix[6:13]"  1 1 1 1 1 1 0.99982385961990772 1;
+	setAttr -s 14 ".kiy[6:13]"  0 0 0 0 0 0 -0.018768317312721688 0;
+	setAttr -s 14 ".kox[6:13]"  1 1 1 1 1 1 0.99982385961990772 1;
+	setAttr -s 14 ".koy[6:13]"  0 0 0 0 0 0 -0.018768317312721688 0;
 createNode animCurveTA -n "head_ctrl_rotateX";
 	rename -uid "0892035C-4473-A67D-A8DA-1FA16CC073C7";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 0 5 6.4781634948569833 9 6.4781634948569833
+	setAttr -s 15 ".ktv[0:14]"  1 0 5 6.4781634948569833 9 6.4781634948569833
 		 12 -10.75779444074521 14 -18.416940426924061 17 -164.28639355460146 20 -163.15644332098231
-		 23 -176.71158447078386;
-	setAttr -s 8 ".kit[6:7]"  1 18;
-	setAttr -s 8 ".kot[6:7]"  1 18;
-	setAttr -s 8 ".kix[6:7]"  0.45599363551899119 1;
-	setAttr -s 8 ".kiy[6:7]"  -0.889983035999099 0;
-	setAttr -s 8 ".kox[6:7]"  0.45599363551899119 1;
-	setAttr -s 8 ".koy[6:7]"  -0.88998303599909889 0;
+		 23 -176.71158447078386 32 -176.69700464216658 34 -176.69700464216658 36 -178.11134058049305
+		 41 -178.11134058049305 43 -178.11134058049305 45 -178.11134058049305 49 -185.01260579513726;
+	setAttr -s 15 ".kit[6:14]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 15 ".kot[6:14]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 15 ".kix[6:14]"  0.45599363551899119 1 1 1 1 1 1 1 1;
+	setAttr -s 15 ".kiy[6:14]"  -0.889983035999099 0 0 0 0 0 0 0 0;
+	setAttr -s 15 ".kox[6:14]"  0.45599363551899119 1 1 1 1 1 1 1 1;
+	setAttr -s 15 ".koy[6:14]"  -0.88998303599909889 0 0 0 0 0 0 0 0;
 createNode animCurveTA -n "head_ctrl_rotateY";
 	rename -uid "12826A63-48D3-098E-89DD-0FABE77B637B";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 -10.536607344657934 5 -16.7265682668396
+	setAttr -s 15 ".ktv[0:14]"  1 -10.536607344657934 5 -16.7265682668396
 		 9 -16.7265682668396 12 234.62878374244482 14 250.0006647771001 17 216.4176556801778
-		 20 223.10993092413739 23 177.97905526655032;
-	setAttr -s 8 ".kit[6:7]"  1 18;
-	setAttr -s 8 ".kot[6:7]"  1 18;
-	setAttr -s 8 ".kix[6:7]"  0.34255966383518843 1;
-	setAttr -s 8 ".kiy[6:7]"  -0.93949607594344042 0;
-	setAttr -s 8 ".kox[6:7]"  0.34255966383518843 1;
-	setAttr -s 8 ".koy[6:7]"  -0.93949607594344042 0;
+		 20 223.10993092413739 23 177.97905526655032 32 185.74830571741106 34 185.74830571741106
+		 36 172.89683443348983 41 172.89683443348983 43 172.89683443348983 45 172.89683443348983
+		 49 178.84474265237097;
+	setAttr -s 15 ".kit[6:14]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 15 ".kot[6:14]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 15 ".kix[6:14]"  0.34255966383518843 1 1 1 1 1 1 1 1;
+	setAttr -s 15 ".kiy[6:14]"  -0.93949607594344042 0 0 0 0 0 0 0 0;
+	setAttr -s 15 ".kox[6:14]"  0.34255966383518843 1 1 1 1 1 1 1 1;
+	setAttr -s 15 ".koy[6:14]"  -0.93949607594344042 0 0 0 0 0 0 0 0;
 createNode animCurveTA -n "head_ctrl_rotateZ";
 	rename -uid "BE5E51AB-4034-C5AE-C853-99B5D26DAAB1";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 0 5 0.35022920279915004 9 0.35022920279915004
+	setAttr -s 15 ".ktv[0:14]"  1 0 5 0.35022920279915004 9 0.35022920279915004
 		 12 11.028643197496216 14 19.597107781346324 17 177.05446017930564 20 177.29160746751222
-		 23 179.09560842536814;
-	setAttr -s 8 ".kit[6:7]"  1 18;
-	setAttr -s 8 ".kot[6:7]"  1 18;
-	setAttr -s 8 ".kix[6:7]"  0.95225183897540067 1;
-	setAttr -s 8 ".kiy[6:7]"  0.30531366685421707 0;
-	setAttr -s 8 ".kox[6:7]"  0.95225183897540056 1;
-	setAttr -s 8 ".koy[6:7]"  0.30531366685421707 0;
+		 23 179.09560842536814 32 178.64832888575728 34 178.64832888575728 36 179.38949202297445
+		 41 179.38949202297445 43 179.38949202297445 45 179.38949202297445 49 179.19367141243478;
+	setAttr -s 15 ".kit[6:14]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 15 ".kot[6:14]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 15 ".kix[6:14]"  0.95225183897540067 1 1 1 1 1 1 1 1;
+	setAttr -s 15 ".kiy[6:14]"  0.30531366685421707 0 0 0 0 0 0 0 0;
+	setAttr -s 15 ".kox[6:14]"  0.95225183897540056 1 1 1 1 1 1 1 1;
+	setAttr -s 15 ".koy[6:14]"  0.30531366685421707 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "head_ctrl_scaleX";
 	rename -uid "8C578C56-46BA-9F3A-5C0D-17972554F66C";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 7 ".ktv[0:6]"  1 1 5 1 9 1 12 1 14 1 17 1 20 1;
-	setAttr -s 7 ".kit[6]"  1;
-	setAttr -s 7 ".kot[6]"  1;
-	setAttr -s 7 ".kix[6]"  1;
-	setAttr -s 7 ".kiy[6]"  0;
-	setAttr -s 7 ".kox[6]"  1;
-	setAttr -s 7 ".koy[6]"  0;
+	setAttr -s 11 ".ktv[0:10]"  1 1 5 1 9 1 12 1 14 1 17 1 20 1 34 1 41 1
+		 43 1 45 1;
+	setAttr -s 11 ".kit[6:10]"  1 18 18 18 18;
+	setAttr -s 11 ".kot[6:10]"  1 18 18 18 18;
+	setAttr -s 11 ".kix[6:10]"  1 1 1 1 1;
+	setAttr -s 11 ".kiy[6:10]"  0 0 0 0 0;
+	setAttr -s 11 ".kox[6:10]"  1 1 1 1 1;
+	setAttr -s 11 ".koy[6:10]"  0 0 0 0 0;
 createNode animCurveTU -n "head_ctrl_scaleY";
 	rename -uid "3287F686-454E-C050-4EF1-7493D821EA8E";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 7 ".ktv[0:6]"  1 1 5 1 9 1 12 1 14 1 17 1 20 1;
-	setAttr -s 7 ".kit[6]"  1;
-	setAttr -s 7 ".kot[6]"  1;
-	setAttr -s 7 ".kix[6]"  1;
-	setAttr -s 7 ".kiy[6]"  0;
-	setAttr -s 7 ".kox[6]"  1;
-	setAttr -s 7 ".koy[6]"  0;
+	setAttr -s 11 ".ktv[0:10]"  1 1 5 1 9 1 12 1 14 1 17 1 20 1 34 1 41 1
+		 43 1 45 1;
+	setAttr -s 11 ".kit[6:10]"  1 18 18 18 18;
+	setAttr -s 11 ".kot[6:10]"  1 18 18 18 18;
+	setAttr -s 11 ".kix[6:10]"  1 1 1 1 1;
+	setAttr -s 11 ".kiy[6:10]"  0 0 0 0 0;
+	setAttr -s 11 ".kox[6:10]"  1 1 1 1 1;
+	setAttr -s 11 ".koy[6:10]"  0 0 0 0 0;
 createNode animCurveTU -n "head_ctrl_scaleZ";
 	rename -uid "AA986A86-48D6-F654-C501-D5B837843ABA";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 7 ".ktv[0:6]"  1 1 5 1 9 1 12 1 14 1 17 1 20 1;
-	setAttr -s 7 ".kit[6]"  1;
-	setAttr -s 7 ".kot[6]"  1;
-	setAttr -s 7 ".kix[6]"  1;
-	setAttr -s 7 ".kiy[6]"  0;
-	setAttr -s 7 ".kox[6]"  1;
-	setAttr -s 7 ".koy[6]"  0;
+	setAttr -s 11 ".ktv[0:10]"  1 1 5 1 9 1 12 1 14 1 17 1 20 1 34 1 41 1
+		 43 1 45 1;
+	setAttr -s 11 ".kit[6:10]"  1 18 18 18 18;
+	setAttr -s 11 ".kot[6:10]"  1 18 18 18 18;
+	setAttr -s 11 ".kix[6:10]"  1 1 1 1 1;
+	setAttr -s 11 ".kiy[6:10]"  0 0 0 0 0;
+	setAttr -s 11 ".kox[6:10]"  1 1 1 1 1;
+	setAttr -s 11 ".koy[6:10]"  0 0 0 0 0;
 createNode animCurveTU -n "head_ctrl_gimballVisibility";
 	rename -uid "E8D50754-47EC-A9EC-06E7-4DAA4E25EEF1";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 7 ".ktv[0:6]"  1 0 5 0 9 0 12 0 14 0 17 0 20 0;
-	setAttr -s 7 ".kit[0:6]"  9 9 9 9 9 9 1;
-	setAttr -s 7 ".kix[6]"  1;
-	setAttr -s 7 ".kiy[6]"  0;
-	setAttr -s 7 ".kox[0:6]"  1 1 1 1 1 1 1;
-	setAttr -s 7 ".koy[0:6]"  0 0 0 0 0 0 0;
-	setAttr -s 7 ".ots[0:6]"  9 9 9 9 9 9 9;
+	setAttr -s 11 ".ktv[0:10]"  1 0 5 0 9 0 12 0 14 0 17 0 20 0 34 0 41 0
+		 43 0 45 0;
+	setAttr -s 11 ".kit[0:10]"  9 9 9 9 9 9 1 9 
+		9 9 9;
+	setAttr -s 11 ".kix[6:10]"  1 1 1 1 1;
+	setAttr -s 11 ".kiy[6:10]"  0 0 0 0 0;
 createNode animCurveTU -n "head_ctrl_follow";
 	rename -uid "E6C4F8BC-46E2-4DAE-F42F-F2911FF1E28E";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 7 ".ktv[0:6]"  1 0 5 0 9 0 12 0 14 0 17 0 20 0;
-	setAttr -s 7 ".kit[0:6]"  9 9 9 9 9 9 1;
-	setAttr -s 7 ".kix[6]"  1;
-	setAttr -s 7 ".kiy[6]"  0;
-	setAttr -s 7 ".kox[0:6]"  1 1 1 1 1 1 1;
-	setAttr -s 7 ".koy[0:6]"  0 0 0 0 0 0 0;
-	setAttr -s 7 ".ots[0:6]"  9 9 9 9 9 9 9;
+	setAttr -s 11 ".ktv[0:10]"  1 0 5 0 9 0 12 0 14 0 17 0 20 0 34 0 41 0
+		 43 0 45 0;
+	setAttr -s 11 ".kit[0:10]"  9 9 9 9 9 9 1 9 
+		9 9 9;
+	setAttr -s 11 ".kix[6:10]"  1 1 1 1 1;
+	setAttr -s 11 ".kiy[6:10]"  0 0 0 0 0;
 createNode animCurveTL -n "neck_ctrl_translateX";
 	rename -uid "391929C8-4142-F650-65DC-3DBEEACFD8F0";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 0 5 0 9 0 12 0 17 0;
+	setAttr -s 6 ".ktv[0:5]"  1 0 5 0 9 0 12 0 17 0 29 0;
 createNode animCurveTL -n "neck_ctrl_translateY";
 	rename -uid "EFC94D27-4365-D546-2EA0-F3B72B738716";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 0 5 0 9 0 12 0 17 0;
+	setAttr -s 6 ".ktv[0:5]"  1 0 5 0 9 0 12 0 17 0 29 0;
 createNode animCurveTL -n "neck_ctrl_translateZ";
 	rename -uid "582048FA-4816-A140-4F93-A39F899353C7";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 0 5 0 9 0 12 0 17 0;
+	setAttr -s 6 ".ktv[0:5]"  1 0 5 0 9 0 12 0 17 0 29 0;
 createNode animCurveTU -n "neck_ctrl_visibility";
 	rename -uid "5736E3BB-4BB6-A139-7208-53AF45E9ACD2";
 	setAttr ".tan" 9;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 1 5 1 9 1 12 1 17 1;
-	setAttr -s 5 ".kot[0:4]"  5 5 5 5 5;
-	setAttr -s 5 ".kox[0:4]"  1 1 1 1 1;
-	setAttr -s 5 ".koy[0:4]"  0 0 0 0 0;
-	setAttr -s 5 ".ots[0:4]"  9 9 9 9 9;
+	setAttr -s 6 ".ktv[0:5]"  1 1 5 1 9 1 12 1 17 1 29 1;
+	setAttr -s 6 ".kot[0:5]"  5 5 5 5 5 5;
 createNode animCurveTA -n "neck_ctrl_rotateX";
 	rename -uid "8397060A-4D9A-391E-A9CC-82A68FDE3178";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 6 ".ktv[0:5]"  1 0 5 0 9 0 12 -14.315126085353564 14 -16.029481337153911
-		 17 0;
+	setAttr -s 7 ".ktv[0:6]"  1 0 5 0 9 0 12 -14.315126085353564 14 -16.029481337153911
+		 17 0 29 0;
 createNode animCurveTA -n "neck_ctrl_rotateY";
 	rename -uid "9E52ECAD-4131-5639-683A-B1928EF960CD";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 6 ".ktv[0:5]"  1 0 5 0 9 0 12 -3.6390163576164167 14 1.788448455589317
-		 17 0;
+	setAttr -s 7 ".ktv[0:6]"  1 0 5 0 9 0 12 -3.6390163576164167 14 1.788448455589317
+		 17 0 29 0;
 createNode animCurveTA -n "neck_ctrl_rotateZ";
 	rename -uid "52D04E5C-4820-93F6-27DE-4BACAD97D805";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 6 ".ktv[0:5]"  1 0 5 0 9 0 12 -9.427629711070697 14 -12.961039715468244
-		 17 4.996872186379548;
+	setAttr -s 7 ".ktv[0:6]"  1 0 5 0 9 0 12 -9.427629711070697 14 -12.961039715468244
+		 17 4.996872186379548 29 4.996872186379548;
 createNode animCurveTU -n "neck_ctrl_scaleX";
 	rename -uid "BC0C0FDA-42E0-BDDB-29BA-EEB887DA0B8D";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 1 5 1 9 1 12 1 17 1;
+	setAttr -s 6 ".ktv[0:5]"  1 1 5 1 9 1 12 1 17 1 29 1;
 createNode animCurveTU -n "neck_ctrl_scaleY";
 	rename -uid "C3A9E94F-4657-E9EC-8190-518548E3D9F4";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 1 5 1 9 1 12 1 17 1;
+	setAttr -s 6 ".ktv[0:5]"  1 1 5 1 9 1 12 1 17 1 29 1;
 createNode animCurveTU -n "neck_ctrl_scaleZ";
 	rename -uid "2D3549F5-46B9-1B77-B819-F9AA4F587DE1";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 1 5 1 9 1 12 1 17 1;
+	setAttr -s 6 ".ktv[0:5]"  1 1 5 1 9 1 12 1 17 1 29 1;
 createNode animCurveTL -n "r_arm_FK_ctrl_translateX";
 	rename -uid "F6CAB71D-4977-2AC9-5516-3289D8C5EC6B";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 9 ".ktv[0:8]"  1 0 9 0 12 -0.97202030941745465 17 -0.26506268014029821
+	setAttr -s 10 ".ktv[0:9]"  1 0 9 0 12 -0.97202030941745465 17 -0.26506268014029821
 		 20 -0.22535123835166818 23 -0.18002016737084531 25 -0.18002016737084531 27 -0.095646587425894422
-		 29 0.076117152424150819;
-	setAttr -s 9 ".kit[6:8]"  1 18 18;
-	setAttr -s 9 ".kot[6:8]"  1 18 18;
-	setAttr -s 9 ".kix[6:8]"  0.91372430199721855 0.54539640464757178 
-		1;
-	setAttr -s 9 ".kiy[6:8]"  0.40633471417009898 0.8381782398735379 
-		0;
-	setAttr -s 9 ".kox[6:8]"  0.91372430199721832 0.54539640464757178 
-		1;
-	setAttr -s 9 ".koy[6:8]"  0.40633471417009887 0.8381782398735379 
-		0;
+		 29 0.076117152424150819 32 0.076117152424150819;
+	setAttr -s 10 ".kit[6:9]"  1 18 18 18;
+	setAttr -s 10 ".kot[6:9]"  1 18 18 18;
+	setAttr -s 10 ".kix[6:9]"  0.91372430199721855 0.54539640464757178 
+		1 1;
+	setAttr -s 10 ".kiy[6:9]"  0.40633471417009898 0.8381782398735379 
+		0 0;
+	setAttr -s 10 ".kox[6:9]"  0.91372430199721832 0.54539640464757178 
+		1 1;
+	setAttr -s 10 ".koy[6:9]"  0.40633471417009887 0.8381782398735379 
+		0 0;
 createNode animCurveTL -n "r_arm_FK_ctrl_translateY";
 	rename -uid "2204F4FE-4AC4-B8B2-3CE5-72BF980E6375";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 9 ".ktv[0:8]"  1 0 9 0 12 -0.039864353387264705 17 -0.065940124228627814
+	setAttr -s 10 ".ktv[0:9]"  1 0 9 0 12 -0.039864353387264705 17 -0.065940124228627814
 		 20 0.10250034151648478 23 0.14213171262726662 25 0.14213171262726662 27 0.16100024037615585
-		 29 -0.14077472335351188;
-	setAttr -s 9 ".kit[6:8]"  1 18 18;
-	setAttr -s 9 ".kot[6:8]"  1 18 18;
-	setAttr -s 9 ".kix[6:8]"  0.98047284900098919 1 1;
-	setAttr -s 9 ".kiy[6:8]"  0.19665450000415341 0 0;
-	setAttr -s 9 ".kox[6:8]"  0.98047284900098919 1 1;
-	setAttr -s 9 ".koy[6:8]"  0.19665450000415341 0 0;
+		 29 -0.14077472335351188 32 -0.14077472335351188;
+	setAttr -s 10 ".kit[6:9]"  1 18 18 18;
+	setAttr -s 10 ".kot[6:9]"  1 18 18 18;
+	setAttr -s 10 ".kix[6:9]"  0.98047284900098919 1 1 1;
+	setAttr -s 10 ".kiy[6:9]"  0.19665450000415341 0 0 0;
+	setAttr -s 10 ".kox[6:9]"  0.98047284900098919 1 1 1;
+	setAttr -s 10 ".koy[6:9]"  0.19665450000415341 0 0 0;
 createNode animCurveTL -n "r_arm_FK_ctrl_translateZ";
 	rename -uid "5633FF9A-4E32-2D65-701B-67BC5909BFEF";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 9 ".ktv[0:8]"  1 0 9 0 12 0.12403409110913105 17 -0.25056437488504413
+	setAttr -s 10 ".ktv[0:9]"  1 0 9 0 12 0.12403409110913105 17 -0.25056437488504413
 		 20 -0.23365562986341143 23 0.17304749588159976 25 0.17304749588159976 27 0.076387692641994534
-		 29 -0.10480386784841168;
-	setAttr -s 9 ".kit[6:8]"  1 18 18;
-	setAttr -s 9 ".kot[6:8]"  1 18 18;
-	setAttr -s 9 ".kix[6:8]"  1 0.51439555468559783 1;
-	setAttr -s 9 ".kiy[6:8]"  0 -0.85755303819629491 0;
-	setAttr -s 9 ".kox[6:8]"  1 0.51439555468559783 1;
-	setAttr -s 9 ".koy[6:8]"  0 -0.85755303819629491 0;
+		 29 -0.10480386784841168 32 -0.10480386784841168;
+	setAttr -s 10 ".kit[6:9]"  1 18 18 18;
+	setAttr -s 10 ".kot[6:9]"  1 18 18 18;
+	setAttr -s 10 ".kix[6:9]"  1 0.51439555468559783 1 1;
+	setAttr -s 10 ".kiy[6:9]"  0 -0.85755303819629491 0 0;
+	setAttr -s 10 ".kox[6:9]"  1 0.51439555468559783 1 1;
+	setAttr -s 10 ".koy[6:9]"  0 -0.85755303819629491 0 0;
 createNode animCurveTA -n "r_arm_FK_ctrl_rotateX";
 	rename -uid "CEFAC473-49F9-5F1A-3C51-0FBF25BEA7EB";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  1 -1.6640955894309475 5 5.9727876758840592
+	setAttr -s 16 ".ktv[0:15]"  1 -1.6640955894309475 5 5.9727876758840592
 		 9 5.9727876758840592 12 -109.35250039108199 14 -127.27083127011311 17 -23.019979344538942
-		 20 -67.335203843453698 23 -0.36908950915851235 25 1.311181985405719 27 17.008328295101979;
-	setAttr -s 10 ".kit[8:9]"  1 18;
-	setAttr -s 10 ".kot[8:9]"  1 18;
-	setAttr -s 10 ".kix[8:9]"  0.19435521638696163 1;
-	setAttr -s 10 ".kiy[8:9]"  0.98093121566355379 0;
-	setAttr -s 10 ".kox[8:9]"  0.19435521638696163 1;
-	setAttr -s 10 ".koy[8:9]"  0.98093121566355368 0;
+		 20 -67.335203843453698 23 -0.36908950915851235 25 1.311181985405719 27 17.008328295101979
+		 32 17.008328295101979 34 24.321775445489639 36 29.587379476943909 37 45.686254056757619
+		 39 37.241157123763344 41 11.884719946816714;
+	setAttr -s 16 ".kit[8:15]"  1 18 18 18 18 18 18 18;
+	setAttr -s 16 ".kot[8:15]"  1 18 18 18 18 18 18 18;
+	setAttr -s 16 ".kix[8:15]"  0.19435521638696163 1 1 0.60465041726158386 
+		0.31784412025292075 1 0.27186971452929531 1;
+	setAttr -s 16 ".kiy[8:15]"  0.98093121566355379 0 0 0.79649097477962194 
+		0.94814298247714035 0 -0.96233406794198006 0;
+	setAttr -s 16 ".kox[8:15]"  0.19435521638696163 1 1 0.60465041726158397 
+		0.31784412025292075 1 0.27186971452929531 1;
+	setAttr -s 16 ".koy[8:15]"  0.98093121566355368 0 0 0.79649097477962205 
+		0.94814298247714024 0 -0.96233406794198006 0;
 createNode animCurveTA -n "r_arm_FK_ctrl_rotateY";
 	rename -uid "4262974E-4FC5-7C2F-338D-FEB82668AB49";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  1 39.560538305922137 5 9.9251212220883467
+	setAttr -s 16 ".ktv[0:15]"  1 39.560538305922137 5 9.9251212220883467
 		 9 9.9251212220883467 12 -46.192481102927594 14 -39.083751088636468 17 61.121533434151956
-		 20 68.952195471464762 23 -79.435860608325655 25 -92.958470723813605 27 46.892621804460852;
-	setAttr -s 10 ".kit[8:9]"  1 18;
-	setAttr -s 10 ".kot[8:9]"  1 18;
-	setAttr -s 10 ".kix[8:9]"  1 1;
-	setAttr -s 10 ".kiy[8:9]"  0 0;
-	setAttr -s 10 ".kox[8:9]"  1 1;
-	setAttr -s 10 ".koy[8:9]"  0 0;
+		 20 68.952195471464762 23 -79.435860608325655 25 -92.958470723813605 27 46.892621804460852
+		 32 46.892621804460852 34 44.273905957341469 36 41.383744167372626 37 20.382056363252229
+		 39 34.957400626713024 41 36.432563333378432;
+	setAttr -s 16 ".kit[8:15]"  1 18 18 18 18 18 18 18;
+	setAttr -s 16 ".kot[8:15]"  1 18 18 18 18 18 18 18;
+	setAttr -s 16 ".kix[8:15]"  1 1 1 0.8661986184528675 0.48237487028929049 
+		1 0.73341464796928302 1;
+	setAttr -s 16 ".kiy[8:15]"  0 0 0 -0.49969986330830996 -0.87596488771719039 
+		0 0.67978154884057618 0;
+	setAttr -s 16 ".kox[8:15]"  1 1 1 0.8661986184528675 0.48237487028929055 
+		1 0.73341464796928302 1;
+	setAttr -s 16 ".koy[8:15]"  0 0 0 -0.4996998633083099 -0.87596488771719039 
+		0 0.67978154884057618 0;
 createNode animCurveTA -n "r_arm_FK_ctrl_rotateZ";
 	rename -uid "DAFD98AC-4D16-5D0E-29C1-DDB04D4549DB";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  1 20.442907786051311 5 7.6868872714991623
+	setAttr -s 16 ".ktv[0:15]"  1 20.442907786051311 5 7.6868872714991623
 		 9 7.6868872714991623 12 -213.23014478311097 14 -187.76191360892005 17 -348.87394133734722
-		 20 -405.108553363873 23 -337.77963829844623 25 -339.45190707552757 27 -342.11214711061081;
-	setAttr -s 10 ".kit[8:9]"  1 18;
-	setAttr -s 10 ".kot[8:9]"  1 18;
-	setAttr -s 10 ".kix[8:9]"  1 1;
-	setAttr -s 10 ".kiy[8:9]"  0 0;
-	setAttr -s 10 ".kox[8:9]"  1 1;
-	setAttr -s 10 ".koy[8:9]"  0 0;
+		 20 -405.108553363873 23 -337.77963829844623 25 -339.45190707552757 27 -342.11214711061081
+		 32 -342.11214711061081 34 -348.82694849106502 36 -341.09003975425196 37 -310.54875252437751
+		 39 -328.75430221148605 41 -366.30631732566809;
+	setAttr -s 16 ".kit[8:15]"  1 18 18 18 18 18 18 18;
+	setAttr -s 16 ".kot[8:15]"  1 18 18 18 18 18 18 18;
+	setAttr -s 16 ".kix[8:15]"  1 1 1 1 0.20148974213249818 1 0.16880680099128953 
+		1;
+	setAttr -s 16 ".kiy[8:15]"  0 0 0 0 0.97949062466946535 0 -0.98564915864575631 
+		0;
+	setAttr -s 16 ".kox[8:15]"  1 1 1 1 0.20148974213249818 1 0.16880680099128953 
+		1;
+	setAttr -s 16 ".koy[8:15]"  0 0 0 0 0.97949062466946535 0 -0.98564915864575631 
+		0;
 createNode animCurveTL -n "r_elbow_FK_ctrl_translateX";
 	rename -uid "4D9A27B7-4B74-0B89-C905-A38F0DCB222F";
 	setAttr ".tan" 18;
@@ -3017,22 +3515,22 @@ createNode animCurveTA -n "r_elbow_FK_ctrl_rotateY";
 	rename -uid "722A2D3B-4AA5-E483-D6CE-0CA5E2D6AECB";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  1 -54.745224630028432 5 -40.423186135246517
+	setAttr -s 14 ".ktv[0:13]"  1 -54.745224630028432 5 -40.423186135246517
 		 9 -40.423186135246517 12 -35.541893684975257 14 -29.864553724514938 17 -79.17689161614382
 		 20 -102.68174802005146 23 -5.2550309891331066 25 -5.2550309891331066 27 -77.610684993078522
-		 32 -30.259480952076277;
-	setAttr -s 11 ".kit[2:10]"  1 18 18 18 18 18 1 18 
-		18;
-	setAttr -s 11 ".kot[2:10]"  1 18 18 18 18 18 1 18 
-		18;
-	setAttr -s 11 ".kix[2:10]"  1 0.74901792224280561 1 0.19301214263420174 
-		1 1 1 1 1;
-	setAttr -s 11 ".kiy[2:10]"  0 0.66254973561165242 0 -0.98119636811178346 
-		0 0 0 0 0;
-	setAttr -s 11 ".kox[2:10]"  1 0.7490179222428055 1 0.19301214263420174 
-		1 1 1 1 1;
-	setAttr -s 11 ".koy[2:10]"  0 0.66254973561165231 0 -0.98119636811178346 
-		0 0 0 0 0;
+		 32 -30.259480952076277 36 -20.096105749956649 37 -39.015469009638899 39 -7.6902349783052895;
+	setAttr -s 14 ".kit[2:13]"  1 18 18 18 18 18 1 18 
+		18 18 18 18;
+	setAttr -s 14 ".kot[2:13]"  1 18 18 18 18 18 1 18 
+		18 18 18 18;
+	setAttr -s 14 ".kix[2:13]"  1 0.74901792224280561 1 0.19301214263420174 
+		1 1 1 1 0.34995154023959879 1 1 1;
+	setAttr -s 14 ".kiy[2:13]"  0 0.66254973561165242 0 -0.98119636811178346 
+		0 0 0 0 0.93676780446593733 0 0 0;
+	setAttr -s 14 ".kox[2:13]"  1 0.7490179222428055 1 0.19301214263420174 
+		1 1 1 1 0.34995154023959879 1 1 1;
+	setAttr -s 14 ".koy[2:13]"  0 0.66254973561165231 0 -0.98119636811178346 
+		0 0 0 0 0.93676780446593733 0 0 0;
 createNode animCurveTA -n "r_elbow_FK_ctrl_rotateZ";
 	rename -uid "E30637A4-484F-23F7-6059-FCA15EA671E0";
 	setAttr ".tan" 18;
@@ -3108,562 +3606,640 @@ createNode animCurveTA -n "spine_03_FK_ctrl_rotateX";
 	rename -uid "14081517-422B-1D06-5912-BA82D95D708B";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  1 3.1935774129666026 5 6.1550092790290911
+	setAttr -s 19 ".ktv[0:18]"  1 3.1935774129666026 5 6.1550092790290911
 		 9 7.3037897744874947 12 4.5520341469396417 14 5.1468473805235568 17 2.4673761625779633
 		 20 2.0932442448757009 23 2.3634530243797767 25 2.4693765795866214 27 5.5348953213948784
-		 29 7.0506810820188734 32 6.157145624343249 34 1.4974017590440658;
-	setAttr -s 13 ".kit[8:12]"  1 18 18 18 18;
-	setAttr -s 13 ".kot[8:12]"  1 18 18 18 18;
-	setAttr -s 13 ".kix[8:12]"  1 0.90160988733915526 1 0.93654968254316406 
-		1;
-	setAttr -s 13 ".kiy[8:12]"  0 0.43255012547943611 0 -0.35053486578127796 
-		0;
-	setAttr -s 13 ".kox[8:12]"  1 0.90160988733915526 1 0.93654968254316417 
-		1;
-	setAttr -s 13 ".koy[8:12]"  0 0.43255012547943611 0 -0.35053486578127796 
-		0;
+		 29 7.0506810820188734 32 6.157145624343249 34 1.4974017590440658 36 2.2145055014453119
+		 39 2.2015853065885396 41 2.2086797736813129 45 -0.56012035372911817 49 -1.4656673686879962
+		 51 2.0430840407642692;
+	setAttr -s 19 ".kit[8:18]"  1 18 18 18 18 18 18 18 
+		18 18 18;
+	setAttr -s 19 ".kot[8:18]"  1 18 18 18 18 18 18 18 
+		18 18 18;
+	setAttr -s 19 ".kix[8:18]"  1 0.90160988733915526 1 0.93654968254316406 
+		1 1 1 1 0.98199175245521086 1 1;
+	setAttr -s 19 ".kiy[8:18]"  0 0.43255012547943611 0 -0.35053486578127796 
+		0 0 0 0 -0.18892378915833655 0 0;
+	setAttr -s 19 ".kox[8:18]"  1 0.90160988733915526 1 0.93654968254316417 
+		1 1 1 1 0.98199175245521109 1 1;
+	setAttr -s 19 ".koy[8:18]"  0 0.43255012547943611 0 -0.35053486578127796 
+		0 0 0 0 -0.1889237891583366 0 0;
 createNode animCurveTA -n "spine_03_FK_ctrl_rotateY";
 	rename -uid "61CB2A10-411F-830C-8A39-A0BEB2B707AC";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 -1.5499507494298952 9 -1.2803937421351275
+	setAttr -s 17 ".ktv[0:16]"  1 0 5 -1.5499507494298952 9 -1.2803937421351275
 		 12 0.70740074137897035 14 0.62692711744514118 17 -3.0939501955922375 20 -0.27242927637684516
 		 23 -6.6857730749020954 25 -3.3548969538891882 27 -0.65647475520805654 29 -4.3523631117775139
-		 32 0;
-	setAttr -s 12 ".kit[8:11]"  1 18 18 18;
-	setAttr -s 12 ".kot[8:11]"  1 18 18 18;
-	setAttr -s 12 ".kix[8:11]"  1 1 1 1;
-	setAttr -s 12 ".kiy[8:11]"  0 0 0 0;
-	setAttr -s 12 ".kox[8:11]"  1 1 1 1;
-	setAttr -s 12 ".koy[8:11]"  0 0 0 0;
+		 32 0 36 -0.049000333060075466 39 0.17937699002743818 41 0.029533351602225102 45 0.035494487673365403
+		 51 1.4087599705262941;
+	setAttr -s 17 ".kit[8:16]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 17 ".kot[8:16]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 17 ".kix[8:16]"  1 1 1 1 1 1 1 0.99999824641558099 1;
+	setAttr -s 17 ".kiy[8:16]"  0 0 0 0 0 0 0 0.0018727428447959157 0;
+	setAttr -s 17 ".kox[8:16]"  1 1 1 1 1 1 1 0.99999824641558099 1;
+	setAttr -s 17 ".koy[8:16]"  0 0 0 0 0 0 0 0.0018727428447959155 0;
 createNode animCurveTA -n "spine_03_FK_ctrl_rotateZ";
 	rename -uid "3B3C4403-4A52-A646-5E68-9C80825E3C49";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 -0.010010963994147016 9 -0.069790042252515602
+	setAttr -s 17 ".ktv[0:16]"  1 0 5 -0.010010963994147016 9 -0.069790042252515602
 		 12 -2.3269362367072577 14 -1.317425383837477 17 0.99435760577125776 20 6.9543045713879073
 		 23 3.4356580745687779 25 1.5823265962343902 27 0.66791071963038895 29 -0.54830840283529958
-		 32 0;
-	setAttr -s 12 ".kit[8:11]"  1 18 18 18;
-	setAttr -s 12 ".kot[8:11]"  1 18 18 18;
-	setAttr -s 12 ".kix[8:11]"  0.95837624524315213 0.97600123611588852 
-		1 1;
-	setAttr -s 12 ".kiy[8:11]"  -0.28550827055207589 -0.21776498134515984 
-		0 0;
-	setAttr -s 12 ".kox[8:11]"  0.95837624524315224 0.97600123611588852 
-		1 1;
-	setAttr -s 12 ".koy[8:11]"  -0.28550827055207595 -0.21776498134515984 
-		0 0;
+		 32 0 36 2.7201720460390395 39 -4.6556681207592687 41 -0.7657051060974267 45 -0.15614244072039671
+		 51 -2.0039918217035915;
+	setAttr -s 17 ".kit[8:16]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 17 ".kot[8:16]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 17 ".kix[8:16]"  0.95837624524315213 0.97600123611588852 
+		1 0.98140499930075265 1 1 0.98215330554296243 1 1;
+	setAttr -s 17 ".kiy[8:16]"  -0.28550827055207589 -0.21776498134515984 
+		0 0.1919485018110057 0 0 0.18808212145504993 0 0;
+	setAttr -s 17 ".kox[8:16]"  0.95837624524315224 0.97600123611588852 
+		1 0.98140499930075265 1 1 0.98215330554296243 1 1;
+	setAttr -s 17 ".koy[8:16]"  -0.28550827055207595 -0.21776498134515984 
+		0 0.19194850181100567 0 0 0.18808212145504993 0 0;
 createNode animCurveTA -n "spine_02_FK_ctrl_rotateX";
 	rename -uid "7003B54B-4635-9C47-3C54-9C8F4670E6A1";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  1 3.1935774129666026 5 6.1550092790290911
+	setAttr -s 19 ".ktv[0:18]"  1 3.1935774129666026 5 6.1550092790290911
 		 9 7.3037897744874947 12 4.5520341469396417 14 5.1468473805235568 17 3.101793869272444
 		 20 3.3831869223559035 23 3.9750755510425511 25 3.4488300518791983 27 7.0479095775417173
-		 29 8.5597296603028088 32 6.157145624343249 34 1.4974017590440658;
-	setAttr -s 13 ".kit[8:12]"  1 18 18 18 18;
-	setAttr -s 13 ".kot[8:12]"  1 18 18 18 18;
-	setAttr -s 13 ".kix[8:12]"  1 0.88166418270986913 1 0.86064628721983483 
-		1;
-	setAttr -s 13 ".kiy[8:12]"  0 0.47187738759823888 0 -0.50920326815007144 
-		0;
-	setAttr -s 13 ".kox[8:12]"  1 0.88166418270986913 1 0.86064628721983483 
-		1;
-	setAttr -s 13 ".koy[8:12]"  0 0.47187738759823888 0 -0.50920326815007133 
-		0;
+		 29 8.5597296603028088 32 6.157145624343249 34 1.4974017590440658 36 2.2145055014453119
+		 39 2.2015853065885396 41 2.2086797736813129 45 -0.56012035372911817 49 -1.4656673686879962
+		 51 2.0430840407642692;
+	setAttr -s 19 ".kit[8:18]"  1 18 18 18 18 18 18 18 
+		18 18 18;
+	setAttr -s 19 ".kot[8:18]"  1 18 18 18 18 18 18 18 
+		18 18 18;
+	setAttr -s 19 ".kix[8:18]"  1 0.88166418270986913 1 0.86064628721983483 
+		1 1 1 1 0.98199175245521086 1 1;
+	setAttr -s 19 ".kiy[8:18]"  0 0.47187738759823888 0 -0.50920326815007144 
+		0 0 0 0 -0.18892378915833655 0 0;
+	setAttr -s 19 ".kox[8:18]"  1 0.88166418270986913 1 0.86064628721983483 
+		1 1 1 1 0.98199175245521109 1 1;
+	setAttr -s 19 ".koy[8:18]"  0 0.47187738759823888 0 -0.50920326815007133 
+		0 0 0 0 -0.1889237891583366 0 0;
 createNode animCurveTA -n "spine_02_FK_ctrl_rotateY";
 	rename -uid "23D18A78-49AC-7934-F9ED-7C84B77C2D96";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 -1.5499507494298952 9 -1.2803937421351275
+	setAttr -s 17 ".ktv[0:16]"  1 0 5 -1.5499507494298952 9 -1.2803937421351275
 		 12 0.70740074137897035 14 0.62692711744514118 17 1.6523730696270069 20 0.25572938632750647
 		 23 13.171191018706594 25 16.542968795224365 27 -0.31534747595072427 29 -3.9779262761220178
-		 32 0;
-	setAttr -s 12 ".kit[8:11]"  1 18 18 18;
-	setAttr -s 12 ".kot[8:11]"  1 18 18 18;
-	setAttr -s 12 ".kix[8:11]"  1 0.42190125268971862 1 1;
-	setAttr -s 12 ".kiy[8:11]"  0 -0.90664178867888401 0 0;
-	setAttr -s 12 ".kox[8:11]"  1 0.42190125268971862 1 1;
-	setAttr -s 12 ".koy[8:11]"  0 -0.90664178867888401 0 0;
+		 32 0 36 -0.049000333060075466 39 0.17937699002743818 41 0.029533351602225102 45 0.035494487673365403
+		 51 1.4087599705262941;
+	setAttr -s 17 ".kit[8:16]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 17 ".kot[8:16]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 17 ".kix[8:16]"  1 0.42190125268971862 1 1 1 1 1 0.99999824641558099 
+		1;
+	setAttr -s 17 ".kiy[8:16]"  0 -0.90664178867888401 0 0 0 0 0 0.0018727428447959157 
+		0;
+	setAttr -s 17 ".kox[8:16]"  1 0.42190125268971862 1 1 1 1 1 0.99999824641558099 
+		1;
+	setAttr -s 17 ".koy[8:16]"  0 -0.90664178867888401 0 0 0 0 0 0.0018727428447959155 
+		0;
 createNode animCurveTA -n "spine_02_FK_ctrl_rotateZ";
 	rename -uid "7E1327CC-4034-FE86-0BE2-0A8764694123";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 -0.010010963994147016 9 -0.069790042252515602
+	setAttr -s 17 ".ktv[0:16]"  1 0 5 -0.010010963994147016 9 -0.069790042252515602
 		 12 -2.3269362367072577 14 -1.317425383837477 17 -1.4376423714183355 20 3.8932738359532597
 		 23 1.8509178231284558 25 0.019225861837794674 27 -1.9969266245108652 29 -3.309924920277465
-		 32 0;
-	setAttr -s 12 ".kit[8:11]"  1 18 18 18;
-	setAttr -s 12 ".kot[8:11]"  1 18 18 18;
-	setAttr -s 12 ".kix[8:11]"  0.96373091970196323 0.94426164387228473 
-		1 1;
-	setAttr -s 12 ".kiy[8:11]"  -0.26687584081442789 -0.32919591114047964 
-		0 0;
-	setAttr -s 12 ".kox[8:11]"  0.96373091970196334 0.94426164387228473 
-		1 1;
-	setAttr -s 12 ".koy[8:11]"  -0.26687584081442789 -0.32919591114047964 
-		0 0;
+		 32 0 36 2.7201720460390395 39 -4.6556681207592687 41 -0.7657051060974267 45 -0.15614244072039671
+		 51 -2.0039918217035915;
+	setAttr -s 17 ".kit[8:16]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 17 ".kot[8:16]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 17 ".kix[8:16]"  0.96373091970196323 0.94426164387228473 
+		1 0.94063529107005961 1 1 0.98215330554296243 1 1;
+	setAttr -s 17 ".kiy[8:16]"  -0.26687584081442789 -0.32919591114047964 
+		0 0.33941898767385442 0 0 0.18808212145504993 0 0;
+	setAttr -s 17 ".kox[8:16]"  0.96373091970196334 0.94426164387228473 
+		1 0.94063529107005961 1 1 0.98215330554296243 1 1;
+	setAttr -s 17 ".koy[8:16]"  -0.26687584081442789 -0.32919591114047964 
+		0 0.33941898767385442 0 0 0.18808212145504993 0 0;
 createNode animCurveTA -n "spine_01_FK_ctrl_rotateX";
 	rename -uid "54C77297-4DC2-936A-6433-8188BC1BD2F3";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  1 3.1935774129666026 5 6.1550092790290911
+	setAttr -s 19 ".ktv[0:18]"  1 3.1935774129666026 5 6.1550092790290911
 		 9 7.3037897744874947 12 4.5520341469396417 14 5.1468473805235568 17 2.4638794670039479
 		 20 2.7306027296287794 23 2.8985329809972638 25 2.6192166396919703 27 8.0351494174057354
-		 29 7.0614680593918457 32 6.157145624343249 34 1.4974017590440658;
-	setAttr -s 13 ".kit[8:12]"  1 18 18 18 18;
-	setAttr -s 13 ".kot[8:12]"  1 18 18 18 18;
-	setAttr -s 13 ".kix[8:12]"  1 1 0.98784856439599533 0.93515516501329765 
-		1;
-	setAttr -s 13 ".kiy[8:12]"  0 0 -0.15541947696724176 -0.35423836233382749 
-		0;
-	setAttr -s 13 ".kox[8:12]"  1 1 0.98784856439599522 0.93515516501329765 
-		1;
-	setAttr -s 13 ".koy[8:12]"  0 0 -0.15541947696724176 -0.35423836233382749 
-		0;
+		 29 7.0614680593918457 32 6.157145624343249 34 1.4974017590440658 36 2.2090494866667743
+		 39 2.2015853065885396 41 2.2086797736813129 45 -0.56012035372911817 49 -1.4656673686879962
+		 51 2.0430840407642692;
+	setAttr -s 19 ".kit[8:18]"  1 18 18 18 18 18 18 18 
+		18 18 18;
+	setAttr -s 19 ".kot[8:18]"  1 18 18 18 18 18 18 18 
+		18 18 18;
+	setAttr -s 19 ".kix[8:18]"  1 1 0.98784856439599533 0.93515516501329765 
+		1 1 1 1 0.98199175245521086 1 1;
+	setAttr -s 19 ".kiy[8:18]"  0 0 -0.15541947696724176 -0.35423836233382749 
+		0 0 0 0 -0.18892378915833655 0 0;
+	setAttr -s 19 ".kox[8:18]"  1 1 0.98784856439599522 0.93515516501329765 
+		1 1 1 1 0.98199175245521109 1 1;
+	setAttr -s 19 ".koy[8:18]"  0 0 -0.15541947696724176 -0.35423836233382749 
+		0 0 0 0 -0.1889237891583366 0 0;
 createNode animCurveTA -n "spine_01_FK_ctrl_rotateY";
 	rename -uid "CD2DFBCA-43BC-B468-8FE6-ADB150F9CC98";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 -1.5499507494298952 9 -1.2803937421351275
+	setAttr -s 17 ".ktv[0:16]"  1 0 5 -1.5499507494298952 9 -1.2803937421351275
 		 12 0.70740074137897035 14 0.62692711744514118 17 0.52127601092995124 20 2.6332702793496594
 		 23 5.2864348730155886 25 8.6282856752083621 27 9.3819658032390745 29 6.6357576730725025
-		 32 0;
-	setAttr -s 12 ".kit[8:11]"  1 18 18 18;
-	setAttr -s 12 ".kot[8:11]"  1 18 18 18;
-	setAttr -s 12 ".kix[8:11]"  1 1 0.78621617877305683 1;
-	setAttr -s 12 ".kiy[8:11]"  0 0 -0.61795155168952587 0;
-	setAttr -s 12 ".kox[8:11]"  1 1 0.78621617877305683 1;
-	setAttr -s 12 ".koy[8:11]"  0 0 -0.61795155168952598 0;
+		 32 0 36 -0.10521640757106446 39 0.17937699002743818 41 0.029533351602225102 45 0.035494487673365403
+		 51 1.4087599705262941;
+	setAttr -s 17 ".kit[8:16]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 17 ".kot[8:16]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 17 ".kix[8:16]"  1 1 0.78621617877305672 0.99945414036596403 
+		1 1 1 0.99999824641558099 1;
+	setAttr -s 17 ".kiy[8:16]"  0 0 -0.61795155168952609 -0.033036666074711479 
+		0 0 0 0.0018727428447959157 0;
+	setAttr -s 17 ".kox[8:16]"  1 1 0.78621617877305672 0.99945414036596392 
+		1 1 1 0.99999824641558099 1;
+	setAttr -s 17 ".koy[8:16]"  0 0 -0.61795155168952609 -0.033036666074711472 
+		0 0 0 0.0018727428447959155 0;
 createNode animCurveTA -n "spine_01_FK_ctrl_rotateZ";
 	rename -uid "3924B6AD-484B-8AF3-6E57-6F9A55C4CE19";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 -0.010010963994147016 9 -0.069790042252515602
+	setAttr -s 17 ".ktv[0:16]"  1 0 5 -0.010010963994147016 9 -0.069790042252515602
 		 12 -2.3269362367072577 14 -1.317425383837477 17 1.1500422261565872 20 7.1347423636882663
 		 23 3.9466252441377203 25 2.1067945413857654 27 -0.4116745054163794 29 -0.44454068440063926
-		 32 0;
-	setAttr -s 12 ".kit[8:11]"  1 18 18 18;
-	setAttr -s 12 ".kot[8:11]"  1 18 18 18;
-	setAttr -s 12 ".kix[8:11]"  1 0.99978684805507667 1 1;
-	setAttr -s 12 ".kiy[8:11]"  0 -0.020646027610537 0 0;
-	setAttr -s 12 ".kox[8:11]"  1 0.99978684805507667 1 1;
-	setAttr -s 12 ".koy[8:11]"  0 -0.020646027610537 0 0;
+		 32 0 36 2.7201793887148087 39 -4.6556681207592687 41 -0.7657051060974267 45 -0.15614244072039671
+		 51 -2.0039918217035915;
+	setAttr -s 17 ".kit[8:16]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 17 ".kot[8:16]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 17 ".kix[8:16]"  1 0.99978684805507667 1 0.98310135341751859 
+		1 1 0.98215330554296243 1 1;
+	setAttr -s 17 ".kiy[8:16]"  0 -0.020646027610537 0 0.18306209030993575 
+		0 0 0.18808212145504993 0 0;
+	setAttr -s 17 ".kox[8:16]"  1 0.99978684805507667 1 0.9831013534175187 
+		1 1 0.98215330554296243 1 1;
+	setAttr -s 17 ".koy[8:16]"  0 -0.020646027610537 0 0.18306209030993578 
+		0 0 0.18808212145504993 0 0;
 createNode animCurveTL -n "COG_ctrl_translateX";
 	rename -uid "62ACC75C-4218-D669-9739-46B3D1AB73AB";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 -0.16450931556474876 5 -0.26705738439249588
+	setAttr -s 18 ".ktv[0:17]"  1 -0.16450931556474876 5 -0.26705738439249588
 		 9 -0.35103580661874778 12 -0.060554290738876144 14 0.30766073687154516 17 0.90826780277819441
 		 20 0.59054764921877367 23 1.0544556594872978 27 -0.19761969605636967 29 0.46797568046493399
-		 32 0.29937997312665443 34 0.23851552933323941;
+		 32 0.29937997312665443 34 0.23851552933323941 36 0.63231820298675068 39 -1.4464064994425843
+		 41 -1.035070484749284 43 -0.59895744621668157 49 -0.55390877426385843 51 -0.39769602291093492;
 createNode animCurveTL -n "COG_ctrl_translateY";
 	rename -uid "AD302C48-47D5-EFD8-18C0-A6AB6ACAEA95";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 -0.14078317476419122 5 -0.4204751250347134
+	setAttr -s 18 ".ktv[0:17]"  1 -0.14078317476419122 5 -0.4204751250347134
 		 9 -0.45147917811398974 12 0.75919726119002595 14 0.85103073456313849 17 -0.18572394676682569
 		 20 -0.27376552300048385 23 0.074683011647756814 25 0.078707045050506269 27 -0.010969662226414822
-		 32 -0.54770980316241835 34 -0.56206680346008242;
+		 32 -0.54770980316241835 34 -0.56206680346008242 36 -0.093444547972585168 37 0.02398068109442103
+		 39 -0.2983190117867387 43 -0.3636520079545511 49 -0.45716104324364903 51 -0.1402809210464202;
 createNode animCurveTL -n "COG_ctrl_translateZ";
 	rename -uid "2DFBAC63-4F5E-919D-0AB3-0F99FD90F6C8";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 -0.19587975292097126 5 -0.60400075872278802
+	setAttr -s 18 ".ktv[0:17]"  1 -0.19587975292097126 5 -0.60400075872278802
 		 9 -0.66050045616293618 12 1.683380654259397 14 1.6967995225823824 17 1.0233893965788274
 		 20 0.68338494644370607 23 2.8124080999370942 27 2.911972535728871 29 2.8958044112910488
-		 32 2.4865285332568208 34 2.2406466927487956;
+		 32 2.4865285332568208 34 2.2406466927487956 36 2.452022968627833 39 1.1362124516940588
+		 41 1.503078507529658 43 1.0141016824123865 49 1.4967932383220834 51 1.7539521762875254;
 createNode animCurveTA -n "COG_ctrl_rotateX";
 	rename -uid "53970893-4F89-7E59-2782-26873875C6DB";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 24.915679434077276 5 24.955256322166854
+	setAttr -s 17 ".ktv[0:16]"  1 24.915679434077276 5 24.955256322166854
 		 9 24.955256322166854 12 228.65500591032378 14 233.75654868737772 17 367.19813425688153
 		 23 368.13349502291732 25 364.08182839306249 27 359.76587271791414 29 363.73750883752768
-		 32 371.32000523815844 34 378.434445721271;
+		 32 371.32000523815844 34 378.434445721271 36 361.17879140044272 39 358.91288052649566
+		 43 360.04117417901045 45 351.38438266249233 51 390.35950230189434;
 createNode animCurveTA -n "COG_ctrl_rotateY";
 	rename -uid "E65EFC2A-4413-5277-599F-0090C082FF39";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 16.682166201301527 5 -7.6758174083932067
+	setAttr -s 15 ".ktv[0:14]"  1 16.682166201301527 5 -7.6758174083932067
 		 9 -7.6758174083932067 12 8.4591877110600979 14 -7.2567361224732529 17 -45.418514306443008
 		 23 8.5947117457281426 25 14.565951763477278 27 -10.35458298939262 29 -9.6662015421455454
-		 32 -8.5999873950810883 34 -8.5999873950810883;
+		 32 -8.5999873950810883 34 -8.5999873950810883 36 -5.2350086707971109 39 -5.2547581019496725
+		 43 -5.3655666631507763;
 createNode animCurveTA -n "COG_ctrl_rotateZ";
 	rename -uid "28A46D23-4B02-0A4C-E5E5-F5849C90D1FD";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 1.9456798125196546 5 0.31060979400941985
+	setAttr -s 15 ".ktv[0:14]"  1 1.9456798125196546 5 0.31060979400941985
 		 9 0.31060979400941985 12 182.33918166520883 14 176.71518783106112 17 -0.28108161663486764
 		 23 -12.24301548554444 25 1.5238172708659552 27 13.305275315476742 29 -9.2556098274214857
-		 32 -1.9175057878589583 34 -1.9175057878589583;
+		 32 -1.9175057878589583 34 -1.9175057878589583 36 -11.050347086494479 39 13.364330734321276
+		 43 1.2180871448037001;
 createNode animCurveTL -n "l_leg_IK_ctrl_translateX";
 	rename -uid "2375D840-4F12-6899-CCED-CBB0B6C71DAA";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 -0.21750877709213412 5 -0.21750877709213412
+	setAttr -s 13 ".ktv[0:12]"  1 -0.21750877709213412 5 -0.21750877709213412
 		 9 -0.21750877709213412 12 -2.2752778991211375 14 -1.9261724893856216 17 0.60660484056743824
-		 20 0.60660484056743824 23 0.60660484056743824;
-	setAttr -s 8 ".kit[1:7]"  1 18 18 18 18 1 18;
-	setAttr -s 8 ".kot[1:7]"  1 18 18 18 18 1 18;
-	setAttr -s 8 ".kix[1:7]"  1 1 1 0.079317764390932521 1 1 1;
-	setAttr -s 8 ".kiy[1:7]"  0 0 0 0.99684938293205783 0 0 0;
-	setAttr -s 8 ".kox[1:7]"  1 1 1 0.079317764390932535 1 1 1;
-	setAttr -s 8 ".koy[1:7]"  0 0 0 0.99684938293205783 0 0 0;
+		 20 0.60660484056743824 23 0.60660484056743824 32 0.60660484056743824 34 0.60660484056743824
+		 36 0.60660484056743824 39 -0.90163456530870556 41 -0.3974646193289692;
+	setAttr -s 13 ".kit[1:12]"  1 18 18 18 18 1 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kot[1:12]"  1 18 18 18 18 1 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kix[1:12]"  1 1 1 0.079317764390932521 1 1 1 1 1 1 
+		1 1;
+	setAttr -s 13 ".kiy[1:12]"  0 0 0 0.99684938293205783 0 0 0 0 0 0 0 
+		0;
+	setAttr -s 13 ".kox[1:12]"  1 1 1 0.079317764390932535 1 1 1 1 1 1 
+		1 1;
+	setAttr -s 13 ".koy[1:12]"  0 0 0 0.99684938293205783 0 0 0 0 0 0 0 
+		0;
 createNode animCurveTL -n "l_leg_IK_ctrl_translateY";
 	rename -uid "EE888EE7-43C9-E42C-A9ED-7D9ED09666E8";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 -8.8817841970012563e-16 5 0 9 0 12 1.0802016648879138
-		 14 1.208867213193469 17 0.032301622788345363 20 0.032301622788345363 23 0;
-	setAttr -s 8 ".kit[1:7]"  1 18 18 18 18 1 18;
-	setAttr -s 8 ".kot[1:7]"  1 18 18 18 18 1 18;
-	setAttr -s 8 ".kix[1:7]"  1 1 0.21102940618704616 1 1 1 1;
-	setAttr -s 8 ".kiy[1:7]"  0 0 0.97747971320347238 0 0 0 0;
-	setAttr -s 8 ".kox[1:7]"  1 1 0.21102940618704621 1 1 1 1;
-	setAttr -s 8 ".koy[1:7]"  0 0 0.97747971320347249 0 0 0 0;
+	setAttr -s 13 ".ktv[0:12]"  1 -8.8817841970012563e-16 5 0 9 0 12 1.0802016648879138
+		 14 1.208867213193469 17 0.032301622788345363 20 0.032301622788345363 23 0 32 0 34 0
+		 36 0 39 0.24195327854179727 41 0;
+	setAttr -s 13 ".kit[1:12]"  1 18 18 18 18 1 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kot[1:12]"  1 18 18 18 18 1 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kix[1:12]"  1 1 0.21102940618704616 1 1 1 1 1 1 1 1 
+		1;
+	setAttr -s 13 ".kiy[1:12]"  0 0 0.97747971320347238 0 0 0 0 0 0 0 0 
+		0;
+	setAttr -s 13 ".kox[1:12]"  1 1 0.21102940618704621 1 1 1 1 1 1 1 1 
+		1;
+	setAttr -s 13 ".koy[1:12]"  0 0 0.97747971320347249 0 0 0 0 0 0 0 0 
+		0;
 createNode animCurveTL -n "l_leg_IK_ctrl_translateZ";
 	rename -uid "E31EC6BF-4E5A-03C2-7DCD-58BCAEE34440";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 -0.047579266334626218 5 -0.047579266334626218
+	setAttr -s 13 ".ktv[0:12]"  1 -0.047579266334626218 5 -0.047579266334626218
 		 9 -0.047579266334626218 12 1.3436484201592644 14 2.1453727886756546 17 2.3849474200236833
-		 20 2.3849474200236833 23 2.3849474200236833;
-	setAttr -s 8 ".kit[1:7]"  1 18 18 18 18 1 18;
-	setAttr -s 8 ".kot[1:7]"  1 18 18 18 18 1 18;
-	setAttr -s 8 ".kix[1:7]"  1 1 0.094575491891603289 0.19618271610629973 
-		1 1 1;
-	setAttr -s 8 ".kiy[1:7]"  0 0 0.99551769262703771 0.9805673571464405 
-		0 0 0;
-	setAttr -s 8 ".kox[1:7]"  1 1 0.094575491891603289 0.19618271610629978 
-		1 1 1;
-	setAttr -s 8 ".koy[1:7]"  0 0 0.99551769262703782 0.98056735714644061 
-		0 0 0;
+		 20 2.3849474200236833 23 2.3849474200236833 32 2.3849474200236833 34 2.3849474200236833
+		 36 2.3849474200236833 39 1.6753177133160886 41 1.4343151444451809;
+	setAttr -s 13 ".kit[1:12]"  1 18 18 18 18 1 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kot[1:12]"  1 18 18 18 18 1 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kix[1:12]"  1 1 0.094575491891603289 0.19618271610629973 
+		1 1 1 1 1 1 0.21407197326995686 1;
+	setAttr -s 13 ".kiy[1:12]"  0 0 0.99551769262703771 0.9805673571464405 
+		0 0 0 0 0 0 -0.97681789001855768 0;
+	setAttr -s 13 ".kox[1:12]"  1 1 0.094575491891603289 0.19618271610629978 
+		1 1 1 1 1 1 0.21407197326995686 1;
+	setAttr -s 13 ".koy[1:12]"  0 0 0.99551769262703782 0.98056735714644061 
+		0 0 0 0 0 0 -0.97681789001855768 0;
 createNode animCurveTA -n "l_leg_IK_ctrl_rotateX";
 	rename -uid "83045584-4958-4CA0-3D26-C3AA562DFF3F";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 12 34.222911971448539 14 49.815911207031562
-		 17 -3.2746457290040238 20 -3.2746457290040238 23 0.58559686084450691;
-	setAttr -s 8 ".kit[1:7]"  1 18 18 18 18 1 18;
-	setAttr -s 8 ".kot[1:7]"  1 18 18 18 18 1 18;
-	setAttr -s 8 ".kix[1:7]"  1 1 0.23301857856922908 1 1 0.72555660595226268 
-		1;
-	setAttr -s 8 ".kiy[1:7]"  0 0 0.97247228343103753 0 0 -0.6881624892124194 
-		0;
-	setAttr -s 8 ".kox[1:7]"  1 1 0.23301857856922903 1 1 0.72555660595226268 
-		1;
-	setAttr -s 8 ".koy[1:7]"  0 0 0.97247228343103731 0 0 -0.6881624892124194 
-		0;
+	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 9 0 12 34.222911971448539 14 49.815911207031562
+		 17 -3.2746457290040238 20 -3.2746457290040238 23 0.58559686084450691 32 0.58559686084450691
+		 34 0.58559686084450691 36 0.58559686084450691 39 0.66052328203925903;
+	setAttr -s 12 ".kit[1:11]"  1 18 18 18 18 1 18 18 
+		18 18 18;
+	setAttr -s 12 ".kot[1:11]"  1 18 18 18 18 1 18 18 
+		18 18 18;
+	setAttr -s 12 ".kix[1:11]"  1 1 0.23301857856922908 1 1 0.72555660595226268 
+		1 1 1 1 1;
+	setAttr -s 12 ".kiy[1:11]"  0 0 0.97247228343103753 0 0 -0.6881624892124194 
+		0 0 0 0 0;
+	setAttr -s 12 ".kox[1:11]"  1 1 0.23301857856922903 1 1 0.72555660595226268 
+		1 1 1 1 1;
+	setAttr -s 12 ".koy[1:11]"  0 0 0.97247228343103731 0 0 -0.6881624892124194 
+		0 0 0 0 0;
 createNode animCurveTA -n "l_leg_IK_ctrl_rotateY";
 	rename -uid "31EABAD3-49F2-6E37-870E-7CB3D712D48B";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 12.703109323275813 5 12.703109323275813
+	setAttr -s 12 ".ktv[0:11]"  1 12.703109323275813 5 12.703109323275813
 		 9 12.703109323275813 12 188.2444059482649 14 193.39271013259994 17 356.01160466015449
-		 20 356.01160466015449 23 366.57495160915124;
-	setAttr -s 8 ".kit[1:7]"  1 18 18 18 18 1 18;
-	setAttr -s 8 ".kot[1:7]"  1 18 18 18 18 1 18;
-	setAttr -s 8 ".kix[1:7]"  1 1 0.29534953462439761 0.29534953462439761 
-		1 1 1;
-	setAttr -s 8 ".kiy[1:7]"  0 0 0.95538926747015107 0.95538926747015107 
-		0 0 0;
-	setAttr -s 8 ".kox[1:7]"  1 1 0.29534953462439761 0.29534953462439761 
-		1 1 1;
-	setAttr -s 8 ".koy[1:7]"  0 0 0.95538926747015107 0.95538926747015107 
-		0 0 0;
+		 20 356.01160466015449 23 366.57495160915124 32 366.57495160915124 34 366.57495160915124
+		 36 366.57495160915124 39 388.26845684045389;
+	setAttr -s 12 ".kit[1:11]"  1 18 18 18 18 1 18 18 
+		18 18 18;
+	setAttr -s 12 ".kot[1:11]"  1 18 18 18 18 1 18 18 
+		18 18 18;
+	setAttr -s 12 ".kix[1:11]"  1 1 0.29534953462439761 0.29534953462439761 
+		1 1 1 1 1 1 1;
+	setAttr -s 12 ".kiy[1:11]"  0 0 0.95538926747015107 0.95538926747015107 
+		0 0 0 0 0 0 0;
+	setAttr -s 12 ".kox[1:11]"  1 1 0.29534953462439761 0.29534953462439761 
+		1 1 1 1 1 1 1;
+	setAttr -s 12 ".koy[1:11]"  0 0 0.95538926747015107 0.95538926747015107 
+		0 0 0 0 0 0 0;
 createNode animCurveTA -n "l_leg_IK_ctrl_rotateZ";
 	rename -uid "92FAB072-4D70-7D2D-D93C-0DB4420746D8";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 12 -16.28743440520606 14 -11.55587157475613
-		 17 -6.0374307458303136 20 -6.0374307458303136 23 -0.23547612064843501;
-	setAttr -s 8 ".kit[1:7]"  1 18 18 18 18 1 18;
-	setAttr -s 8 ".kot[1:7]"  1 18 18 18 18 1 18;
-	setAttr -s 8 ".kix[1:7]"  1 1 1 0.75867170344273405 1 0.82623804138927992 
-		1;
-	setAttr -s 8 ".kiy[1:7]"  0 0 0 0.65147313558987219 0 0.56332113306816978 
-		0;
-	setAttr -s 8 ".kox[1:7]"  1 1 1 0.75867170344273416 1 0.82623804138927992 
-		1;
-	setAttr -s 8 ".koy[1:7]"  0 0 0 0.65147313558987219 0 0.56332113306816978 
-		0;
+	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 9 0 12 -16.28743440520606 14 -11.55587157475613
+		 17 -6.0374307458303136 20 -6.0374307458303136 23 -0.23547612064843501 32 -0.23547612064843501
+		 34 -0.23547612064843501 36 -0.23547612064843501 39 0.010305886396770523;
+	setAttr -s 12 ".kit[1:11]"  1 18 18 18 18 1 18 18 
+		18 18 18;
+	setAttr -s 12 ".kot[1:11]"  1 18 18 18 18 1 18 18 
+		18 18 18;
+	setAttr -s 12 ".kix[1:11]"  1 1 1 0.75867170344273405 1 0.82623804138927992 
+		1 1 1 1 1;
+	setAttr -s 12 ".kiy[1:11]"  0 0 0 0.65147313558987219 0 0.56332113306816978 
+		0 0 0 0 0;
+	setAttr -s 12 ".kox[1:11]"  1 1 1 0.75867170344273416 1 0.82623804138927992 
+		1 1 1 1 1;
+	setAttr -s 12 ".koy[1:11]"  0 0 0 0.65147313558987219 0 0.56332113306816978 
+		0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_scaleX";
 	rename -uid "CD5EC4C8-4EEA-E28F-C4A8-98891D11EF33";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 1 5 1 9 1 20 1 23 1;
-	setAttr -s 5 ".kit[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kot[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kix[1:4]"  1 1 1 1;
-	setAttr -s 5 ".kiy[1:4]"  0 0 0 0;
-	setAttr -s 5 ".kox[1:4]"  1 1 1 1;
-	setAttr -s 5 ".koy[1:4]"  0 0 0 0;
+	setAttr -s 8 ".ktv[0:7]"  1 1 5 1 9 1 20 1 23 1 32 1 34 1 36 1;
+	setAttr -s 8 ".kit[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kot[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kix[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".kiy[1:7]"  0 0 0 0 0 0 0;
+	setAttr -s 8 ".kox[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".koy[1:7]"  0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_scaleY";
 	rename -uid "857B2DC3-4692-77DA-D54D-DDA41340B95B";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 1 5 1 9 1 20 1 23 1;
-	setAttr -s 5 ".kit[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kot[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kix[1:4]"  1 1 1 1;
-	setAttr -s 5 ".kiy[1:4]"  0 0 0 0;
-	setAttr -s 5 ".kox[1:4]"  1 1 1 1;
-	setAttr -s 5 ".koy[1:4]"  0 0 0 0;
+	setAttr -s 8 ".ktv[0:7]"  1 1 5 1 9 1 20 1 23 1 32 1 34 1 36 1;
+	setAttr -s 8 ".kit[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kot[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kix[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".kiy[1:7]"  0 0 0 0 0 0 0;
+	setAttr -s 8 ".kox[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".koy[1:7]"  0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_scaleZ";
 	rename -uid "DC52500C-4D5D-0958-0223-22ACC088106D";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 1 5 1 9 1 20 1 23 1;
-	setAttr -s 5 ".kit[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kot[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kix[1:4]"  1 1 1 1;
-	setAttr -s 5 ".kiy[1:4]"  0 0 0 0;
-	setAttr -s 5 ".kox[1:4]"  1 1 1 1;
-	setAttr -s 5 ".koy[1:4]"  0 0 0 0;
+	setAttr -s 8 ".ktv[0:7]"  1 1 5 1 9 1 20 1 23 1 32 1 34 1 36 1;
+	setAttr -s 8 ".kit[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kot[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kix[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".kiy[1:7]"  0 0 0 0 0 0 0;
+	setAttr -s 8 ".kox[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".koy[1:7]"  0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_Stretchy";
 	rename -uid "5471276C-454F-E7E4-34F3-09A89BE3A91C";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 1 5 1 9 1 20 1 23 1;
-	setAttr -s 5 ".kit[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kot[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kix[1:4]"  1 1 1 1;
-	setAttr -s 5 ".kiy[1:4]"  0 0 0 0;
-	setAttr -s 5 ".kox[1:4]"  1 1 1 1;
-	setAttr -s 5 ".koy[1:4]"  0 0 0 0;
+	setAttr -s 8 ".ktv[0:7]"  1 1 5 1 9 1 20 1 23 1 32 1 34 1 36 1;
+	setAttr -s 8 ".kit[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kot[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kix[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".kiy[1:7]"  0 0 0 0 0 0 0;
+	setAttr -s 8 ".kox[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".koy[1:7]"  0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_follow";
 	rename -uid "F5A7C6DE-4F65-8BE8-F1C0-B29A30C8152E";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 0 5 0 9 0 20 0 23 0;
-	setAttr -s 5 ".kit[0:4]"  9 1 9 9 9;
-	setAttr -s 5 ".kix[1:4]"  1 1 1 1;
-	setAttr -s 5 ".kiy[1:4]"  0 0 0 0;
-	setAttr -s 5 ".kox[0:4]"  0 0 0 0 0;
-	setAttr -s 5 ".koy[0:4]"  0 0 0 0 0;
+	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 20 0 23 0 32 0 34 0 36 0;
+	setAttr -s 8 ".kit[0:7]"  9 1 9 9 9 9 9 9;
+	setAttr -s 8 ".kix[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".kiy[1:7]"  0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_toe";
 	rename -uid "A81FCEFC-41E4-4BA0-A546-5786D0664DFF";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 0 5 0 9 0 20 0 23 0;
-	setAttr -s 5 ".kit[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kot[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kix[1:4]"  1 1 1 1;
-	setAttr -s 5 ".kiy[1:4]"  0 0 0 0;
-	setAttr -s 5 ".kox[1:4]"  1 1 1 1;
-	setAttr -s 5 ".koy[1:4]"  0 0 0 0;
+	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 20 0 23 0 32 0 34 0 36 0;
+	setAttr -s 8 ".kit[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kot[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kix[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".kiy[1:7]"  0 0 0 0 0 0 0;
+	setAttr -s 8 ".kox[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".koy[1:7]"  0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_foot";
 	rename -uid "0DA84D99-46B0-59AE-4E89-6F9F1B4D05E5";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 0 5 0 9 0 20 0 23 0;
-	setAttr -s 5 ".kit[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kot[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kix[1:4]"  1 1 1 1;
-	setAttr -s 5 ".kiy[1:4]"  0 0 0 0;
-	setAttr -s 5 ".kox[1:4]"  1 1 1 1;
-	setAttr -s 5 ".koy[1:4]"  0 0 0 0;
+	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 20 0 23 0 32 0 34 0 36 0;
+	setAttr -s 8 ".kit[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kot[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kix[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".kiy[1:7]"  0 0 0 0 0 0 0;
+	setAttr -s 8 ".kox[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".koy[1:7]"  0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_tipFoot";
 	rename -uid "847701EC-47B5-215B-9775-C99B130BB7C2";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 0 5 0 9 0 20 0 23 0;
-	setAttr -s 5 ".kit[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kot[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kix[1:4]"  1 1 1 1;
-	setAttr -s 5 ".kiy[1:4]"  0 0 0 0;
-	setAttr -s 5 ".kox[1:4]"  1 1 1 1;
-	setAttr -s 5 ".koy[1:4]"  0 0 0 0;
+	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 20 0 23 0 32 0 34 0 36 0;
+	setAttr -s 8 ".kit[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kot[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kix[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".kiy[1:7]"  0 0 0 0 0 0 0;
+	setAttr -s 8 ".kox[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".koy[1:7]"  0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_heel";
 	rename -uid "D22576B4-42F8-3543-FD9F-3EB865095FF9";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 0 5 0 9 0 20 0 23 0;
-	setAttr -s 5 ".kit[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kot[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kix[1:4]"  1 1 1 1;
-	setAttr -s 5 ".kiy[1:4]"  0 0 0 0;
-	setAttr -s 5 ".kox[1:4]"  1 1 1 1;
-	setAttr -s 5 ".koy[1:4]"  0 0 0 0;
+	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 20 0 23 0 32 0 34 0 36 0;
+	setAttr -s 8 ".kit[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kot[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kix[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".kiy[1:7]"  0 0 0 0 0 0 0;
+	setAttr -s 8 ".kox[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".koy[1:7]"  0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_outerFoot";
 	rename -uid "6D2A01BF-4207-3505-A57A-A8892DC77CC1";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 0 5 0 9 0 20 0 23 0;
-	setAttr -s 5 ".kit[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kot[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kix[1:4]"  1 1 1 1;
-	setAttr -s 5 ".kiy[1:4]"  0 0 0 0;
-	setAttr -s 5 ".kox[1:4]"  1 1 1 1;
-	setAttr -s 5 ".koy[1:4]"  0 0 0 0;
+	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 20 0 23 0 32 0 34 0 36 0;
+	setAttr -s 8 ".kit[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kot[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kix[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".kiy[1:7]"  0 0 0 0 0 0 0;
+	setAttr -s 8 ".kox[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".koy[1:7]"  0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_innerFoot";
 	rename -uid "0294D861-4CBD-00D9-B65E-75982C8E27B7";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 0 5 0 9 0 20 0 23 0;
-	setAttr -s 5 ".kit[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kot[1:4]"  1 18 18 18;
-	setAttr -s 5 ".kix[1:4]"  1 1 1 1;
-	setAttr -s 5 ".kiy[1:4]"  0 0 0 0;
-	setAttr -s 5 ".kox[1:4]"  1 1 1 1;
-	setAttr -s 5 ".koy[1:4]"  0 0 0 0;
+	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 20 0 23 0 32 0 34 0 36 0;
+	setAttr -s 8 ".kit[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kot[1:7]"  1 18 18 18 18 18 18;
+	setAttr -s 8 ".kix[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".kiy[1:7]"  0 0 0 0 0 0 0;
+	setAttr -s 8 ".kox[1:7]"  1 1 1 1 1 1 1;
+	setAttr -s 8 ".koy[1:7]"  0 0 0 0 0 0 0;
 createNode animCurveTL -n "r_leg_IK_ctrl_translateX";
 	rename -uid "9B8B9155-486C-4D8B-14D8-F194D59D24E8";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  1 0.31960853916418769 5 0.31960853916418769
+	setAttr -s 15 ".ktv[0:14]"  1 0.31960853916418769 5 0.31960853916418769
 		 9 0.31960853916418769 12 -2.0132930273477392 14 -1.9858229087600714 17 -1.1844787928316838
-		 20 -1.1844787928316838 23 -0.60185985425448973 25 -0.83427333958612104 27 0.12894130772163523;
-	setAttr -s 10 ".kit[8:9]"  1 18;
-	setAttr -s 10 ".kot[8:9]"  1 18;
-	setAttr -s 10 ".kix[8:9]"  1 1;
-	setAttr -s 10 ".kiy[8:9]"  0 0;
-	setAttr -s 10 ".kox[8:9]"  1 1;
-	setAttr -s 10 ".koy[8:9]"  0 0;
+		 20 -1.1844787928316838 23 -0.60185985425448973 25 -0.83427333958612104 27 0.12894130772163523
+		 29 0.12894130772163523 32 0.12894130772163523 34 0.12894130772163523 36 0.12894130772163523
+		 39 1.2644492515148822;
+	setAttr -s 15 ".kit[8:14]"  1 18 18 18 18 18 18;
+	setAttr -s 15 ".kot[8:14]"  1 18 18 18 18 18 18;
+	setAttr -s 15 ".kix[8:14]"  1 1 1 1 1 1 1;
+	setAttr -s 15 ".kiy[8:14]"  0 0 0 0 0 0 0;
+	setAttr -s 15 ".kox[8:14]"  1 1 1 1 1 1 1;
+	setAttr -s 15 ".koy[8:14]"  0 0 0 0 0 0 0;
 createNode animCurveTL -n "r_leg_IK_ctrl_translateY";
 	rename -uid "D744ADE1-4734-0D53-81F8-F5BD8FD83CB8";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  1 -0.073251994295938941 5 -0.073251994295938941
+	setAttr -s 15 ".ktv[0:14]"  1 -0.073251994295938941 5 -0.073251994295938941
 		 9 -0.073251994295938941 12 1.1682698452581486 14 1.0102089709938251 17 0 20 0 23 0.76046519736667795
-		 25 0.48124506651514137 27 0;
-	setAttr -s 10 ".kit[8:9]"  1 18;
-	setAttr -s 10 ".kot[8:9]"  1 18;
-	setAttr -s 10 ".kix[8:9]"  1 1;
-	setAttr -s 10 ".kiy[8:9]"  0 0;
-	setAttr -s 10 ".kox[8:9]"  1 1;
-	setAttr -s 10 ".koy[8:9]"  0 0;
+		 25 0.48124506651514137 27 0 29 0 32 0 34 0 36 0.4538098045393929 39 0;
+	setAttr -s 15 ".kit[8:14]"  1 18 18 18 18 18 18;
+	setAttr -s 15 ".kot[8:14]"  1 18 18 18 18 18 18;
+	setAttr -s 15 ".kix[8:14]"  1 1 1 1 1 1 1;
+	setAttr -s 15 ".kiy[8:14]"  0 0 0 0 0 0 0;
+	setAttr -s 15 ".kox[8:14]"  1 1 1 1 1 1 1;
+	setAttr -s 15 ".koy[8:14]"  0 0 0 0 0 0 0;
 createNode animCurveTL -n "r_leg_IK_ctrl_translateZ";
 	rename -uid "4028091A-4A7D-8764-43FF-97B0BF1EBFB5";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  1 -0.36684836457129755 5 -0.36684836457129755
+	setAttr -s 15 ".ktv[0:14]"  1 -0.36684836457129755 5 -0.36684836457129755
 		 9 -0.36684836457129755 12 2.3528395259160382 14 1.9352968604457415 17 0.068987892098662226
-		 20 0.068987892098662226 23 2.887058978881071 25 3.0943460036999317 27 2.2352654808229038;
-	setAttr -s 10 ".kit[8:9]"  1 18;
-	setAttr -s 10 ".kot[8:9]"  1 18;
-	setAttr -s 10 ".kix[8:9]"  1 1;
-	setAttr -s 10 ".kiy[8:9]"  0 0;
-	setAttr -s 10 ".kox[8:9]"  1 1;
-	setAttr -s 10 ".koy[8:9]"  0 0;
+		 20 0.068987892098662226 23 2.887058978881071 25 3.0943460036999317 27 2.2352654808229038
+		 29 2.2352654808229038 32 2.2352654808229038 34 2.2352654808229038 36 2.2352654808229038
+		 39 1.2225184666329894;
+	setAttr -s 15 ".kit[8:14]"  1 18 18 18 18 18 18;
+	setAttr -s 15 ".kot[8:14]"  1 18 18 18 18 18 18;
+	setAttr -s 15 ".kix[8:14]"  1 1 1 1 1 1 1;
+	setAttr -s 15 ".kiy[8:14]"  0 0 0 0 0 0 0;
+	setAttr -s 15 ".kox[8:14]"  1 1 1 1 1 1 1;
+	setAttr -s 15 ".koy[8:14]"  0 0 0 0 0 0 0;
 createNode animCurveTA -n "r_leg_IK_ctrl_rotateX";
 	rename -uid "C51EA2E5-43B7-AB3D-114E-6ABA0ED30F79";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 9 ".ktv[0:8]"  1 0 5 0 9 0 12 77.210740040192803 17 11.370058289624801
-		 20 11.370058289624801 23 68.632908683637993 25 68.632908683637993 27 1.3919633320265274;
-	setAttr -s 9 ".kit[7:8]"  1 18;
-	setAttr -s 9 ".kot[7:8]"  1 18;
-	setAttr -s 9 ".kix[7:8]"  1 1;
-	setAttr -s 9 ".kiy[7:8]"  0 0;
-	setAttr -s 9 ".kox[7:8]"  1 1;
-	setAttr -s 9 ".koy[7:8]"  0 0;
+	setAttr -s 14 ".ktv[0:13]"  1 0 5 0 9 0 12 77.210740040192803 17 11.370058289624801
+		 20 11.370058289624801 23 68.632908683637993 25 68.632908683637993 27 1.3919633320265274
+		 29 1.3919633320265274 32 1.3919633320265274 34 1.3919633320265274 36 16.821781252506025
+		 39 0.83109752519061841;
+	setAttr -s 14 ".kit[7:13]"  1 18 18 18 18 18 18;
+	setAttr -s 14 ".kot[7:13]"  1 18 18 18 18 18 18;
+	setAttr -s 14 ".kix[7:13]"  1 1 1 1 1 1 1;
+	setAttr -s 14 ".kiy[7:13]"  0 0 0 0 0 0 0;
+	setAttr -s 14 ".kox[7:13]"  1 1 1 1 1 1 1;
+	setAttr -s 14 ".koy[7:13]"  0 0 0 0 0 0 0;
 createNode animCurveTA -n "r_leg_IK_ctrl_rotateY";
 	rename -uid "8B8C2F3E-45FF-6D4C-8C97-0BB3A03E49E2";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 9 ".ktv[0:8]"  1 0 5 0 9 0 12 -162.93709747152749 17 -262.30622397323629
-		 20 -262.30622397323629 23 -369.11351391486897 25 -369.11351391486897 27 -308.31039683001956;
-	setAttr -s 9 ".kit[7:8]"  1 18;
-	setAttr -s 9 ".kot[7:8]"  1 18;
-	setAttr -s 9 ".kix[7:8]"  0.93429677252379417 1;
-	setAttr -s 9 ".kiy[7:8]"  -0.35649620033265672 0;
-	setAttr -s 9 ".kox[7:8]"  0.93429677252379417 1;
-	setAttr -s 9 ".koy[7:8]"  -0.35649620033265672 0;
+	setAttr -s 14 ".ktv[0:13]"  1 0 5 0 9 0 12 -162.93709747152749 17 -262.30622397323629
+		 20 -262.30622397323629 23 -369.11351391486897 25 -369.11351391486897 27 -308.31039683001956
+		 29 -308.31039683001956 32 -308.31039683001956 34 -308.31039683001956 36 -328.34715332687199
+		 39 -314.49944934361287;
+	setAttr -s 14 ".kit[7:13]"  1 18 18 18 18 18 18;
+	setAttr -s 14 ".kot[7:13]"  1 18 18 18 18 18 18;
+	setAttr -s 14 ".kix[7:13]"  0.93429677252379417 1 1 1 1 1 1;
+	setAttr -s 14 ".kiy[7:13]"  -0.35649620033265672 0 0 0 0 0 0;
+	setAttr -s 14 ".kox[7:13]"  0.93429677252379417 1 1 1 1 1 1;
+	setAttr -s 14 ".koy[7:13]"  -0.35649620033265672 0 0 0 0 0 0;
 createNode animCurveTA -n "r_leg_IK_ctrl_rotateZ";
 	rename -uid "DC4EF6D0-425D-0D97-1558-E9B04DB7D132";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 17 12.202921322665086 20 12.202921322665086
-		 23 12.888078153186409 25 12.888078153186409 27 1.2264063820378983;
-	setAttr -s 8 ".kit[6:7]"  1 18;
-	setAttr -s 8 ".kot[6:7]"  1 18;
-	setAttr -s 8 ".kix[6:7]"  1 1;
-	setAttr -s 8 ".kiy[6:7]"  0 0;
-	setAttr -s 8 ".kox[6:7]"  1 1;
-	setAttr -s 8 ".koy[6:7]"  0 0;
+	setAttr -s 13 ".ktv[0:12]"  1 0 5 0 9 0 17 12.202921322665086 20 12.202921322665086
+		 23 12.888078153186409 25 12.888078153186409 27 1.2264063820378983 29 1.2264063820378983
+		 32 1.2264063820378983 34 1.2264063820378983 36 14.153750512501093 39 -0.19611408899610255;
+	setAttr -s 13 ".kit[6:12]"  1 18 18 18 18 18 18;
+	setAttr -s 13 ".kot[6:12]"  1 18 18 18 18 18 18;
+	setAttr -s 13 ".kix[6:12]"  1 1 1 1 1 1 1;
+	setAttr -s 13 ".kiy[6:12]"  0 0 0 0 0 0 0;
+	setAttr -s 13 ".kox[6:12]"  1 1 1 1 1 1 1;
+	setAttr -s 13 ".koy[6:12]"  0 0 0 0 0 0 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_scaleX";
 	rename -uid "59E8A3B8-46A9-2851-22A8-72AC3EBCBA6F";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  1 1 5 1 9 1 20 1;
+	setAttr -s 8 ".ktv[0:7]"  1 1 5 1 9 1 20 1 29 1 32 1 34 1 36 1;
 createNode animCurveTU -n "r_leg_IK_ctrl_scaleY";
 	rename -uid "F130DFE7-4D44-85F8-7949-148FD65D7E99";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  1 1 5 1 9 1 20 1;
+	setAttr -s 8 ".ktv[0:7]"  1 1 5 1 9 1 20 1 29 1 32 1 34 1 36 1;
 createNode animCurveTU -n "r_leg_IK_ctrl_scaleZ";
 	rename -uid "BA53BD9A-4374-91CF-A2F1-BDBAEE0A00E8";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  1 1 5 1 9 1 20 1;
+	setAttr -s 8 ".ktv[0:7]"  1 1 5 1 9 1 20 1 29 1 32 1 34 1 36 1;
 createNode animCurveTU -n "r_leg_IK_ctrl_Stretchy";
 	rename -uid "A09BB4B3-40D5-85FE-1E20-97A78466B359";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  1 1 5 1 9 1 20 1;
+	setAttr -s 8 ".ktv[0:7]"  1 1 5 1 9 1 20 1 29 1 32 1 34 1 36 1;
 createNode animCurveTU -n "r_leg_IK_ctrl_follow";
 	rename -uid "BD69C61A-44E8-EF13-F94D-9BA6C7F1E6C9";
 	setAttr ".tan" 9;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  1 0 5 0 9 0 20 0;
-	setAttr -s 4 ".kot[0:3]"  5 5 5 5;
-	setAttr -s 4 ".kox[0:3]"  1 1 1 1;
-	setAttr -s 4 ".koy[0:3]"  0 0 0 0;
-	setAttr -s 4 ".ots[0:3]"  9 9 9 9;
+	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 20 0 29 0 32 0 34 0 36 0;
+	setAttr -s 8 ".kot[0:7]"  5 5 5 5 5 5 5 5;
 createNode animCurveTU -n "r_leg_IK_ctrl_toe";
 	rename -uid "497B4633-4B49-273C-186C-D5B7A4DE1C0B";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  1 0 5 0 9 0 20 0;
+	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 20 0 29 0 32 0 34 0 36 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_foot";
 	rename -uid "4EE8AE2E-4299-8E09-CF41-FAAF2B5BBDB9";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  1 0 5 0 9 0 20 0;
+	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 20 0 29 0 32 0 34 0 36 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_tipFoot";
 	rename -uid "F1B38543-4535-C8A6-8BDE-56AFA81AAA91";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  1 0 5 0 9 0 20 0;
+	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 20 0 29 0 32 0 34 0 36 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_heel";
 	rename -uid "2D32333A-49F2-12DE-2D50-22A01F0B2E4A";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  1 0 5 0 9 0 20 0;
+	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 20 0 29 0 32 0 34 0 36 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_outerFoot";
 	rename -uid "A45FCD8F-4D23-A043-5084-65AF07A9D36A";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  1 0 5 0 9 0 20 0;
+	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 20 0 29 0 32 0 34 0 36 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_innerFoot";
 	rename -uid "3D783FF4-47C8-782F-A4B1-1BAB28C41E2B";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  1 0 5 0 9 0 20 0;
+	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 20 0 29 0 32 0 34 0 36 0;
 createNode animCurveTL -n "r_leg_PV_ctrl_translateX";
 	rename -uid "735942F0-4DC2-80B3-A3BF-94977AF1EFC0";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 -0.25233772086820716 5 -0.020831410459330173
+	setAttr -s 9 ".ktv[0:8]"  1 -0.25233772086820716 5 -0.020831410459330173
 		 9 -0.020831410459330173 12 -0.20420496284794515 14 -0.39825899196706721 17 -0.25985214127227962
-		 23 0.090662075030340669 25 -0.33735316707867646;
+		 23 0.090662075030340669 25 -0.33735316707867646 39 0.086575990912524631;
 createNode animCurveTL -n "r_leg_PV_ctrl_translateY";
 	rename -uid "CC3AA28A-4D61-C4BA-DA39-028E16C4DDF3";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 -8.8817841970012523e-16 5 0.031105331370238624
+	setAttr -s 9 ".ktv[0:8]"  1 -8.8817841970012523e-16 5 0.031105331370238624
 		 9 0.031105331370238624 12 0.71383398672579967 14 0.76371342571286505 17 -0.10246233889918974
-		 23 -0.081765722149850492 25 0.03409535081358557;
+		 23 -0.081765722149850492 25 0.03409535081358557 39 0.035585783157149192;
 createNode animCurveTL -n "r_leg_PV_ctrl_translateZ";
 	rename -uid "18FD7AEA-4C3E-D681-331F-9A8BFDCD5EC0";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 -0.83827615127460897 5 -0.86708935347795801
+	setAttr -s 9 ".ktv[0:8]"  1 -0.83827615127460897 5 -0.86708935347795801
 		 9 -0.86708935347795801 12 -2.126925490961372 14 -2.1156029925113358 17 -1.1591021420955159
-		 23 -1.0581056831175732 25 -1.119934989406572;
+		 23 -1.0581056831175732 25 -1.119934989406572 39 -1.0920120961768627;
 createNode animCurveTA -n "r_leg_PV_ctrl_rotateX";
 	rename -uid "D428A709-461A-3D33-09C0-F2860DD30A08";
 	setAttr ".tan" 18;
@@ -3685,9 +4261,6 @@ createNode animCurveTU -n "r_leg_PV_ctrl_follow";
 	setAttr ".wgt" no;
 	setAttr -s 5 ".ktv[0:4]"  1 1 5 1 9 1 12 1 17 1;
 	setAttr -s 5 ".kot[0:4]"  5 5 5 5 5;
-	setAttr -s 5 ".kox[0:4]"  1 1 1 1 1;
-	setAttr -s 5 ".koy[0:4]"  0 0 0 0 0;
-	setAttr -s 5 ".ots[0:4]"  9 9 9 9 9;
 createNode animCurveTL -n "l_leg_PV_ctrl_translateX";
 	rename -uid "2C285D26-4BF2-CB19-24F1-9785E82E18B8";
 	setAttr ".tan" 18;
@@ -3730,9 +4303,6 @@ createNode animCurveTU -n "l_leg_PV_ctrl_follow";
 	setAttr ".wgt" no;
 	setAttr -s 7 ".ktv[0:6]"  1 1 5 1 9 1 14 1 17 1 20 1 23 1;
 	setAttr -s 7 ".kot[0:6]"  5 5 5 5 5 5 5;
-	setAttr -s 7 ".kox[0:6]"  1 1 1 1 1 0 0;
-	setAttr -s 7 ".koy[0:6]"  0 0 0 0 0 0 0;
-	setAttr -s 7 ".ots[0:6]"  9 9 9 9 9 0 0;
 createNode animCurveTL -n "l_baseArm_ctrl_translateX";
 	rename -uid "605F4B3E-46F0-7920-842F-15A2D5398DD4";
 	setAttr ".tan" 18;
@@ -3769,9 +4339,6 @@ createNode animCurveTU -n "l_baseArm_ctrl_follow";
 	setAttr ".wgt" no;
 	setAttr -s 2 ".ktv[0:1]"  1 0 5 0;
 	setAttr -s 2 ".kot[0:1]"  5 5;
-	setAttr -s 2 ".kox[0:1]"  1 1;
-	setAttr -s 2 ".koy[0:1]"  0 0;
-	setAttr -s 2 ".ots[0:1]"  9 9;
 createNode animCurveTL -n "r_baseArm_ctrl_translateX";
 	rename -uid "CC227295-4F0A-C1D5-B05A-798C47EAF576";
 	setAttr ".tan" 18;
@@ -3808,193 +4375,223 @@ createNode animCurveTU -n "r_baseArm_ctrl_follow";
 	setAttr ".wgt" no;
 	setAttr ".ktv[0]"  1 0;
 	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  9;
 createNode animCurveTL -n "l_arm_FK_ctrl_translateX";
 	rename -uid "04270837-4BC8-AF15-C529-E394C42DE8BE";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 0 12 -0.19037763346967418 17 -0.109162271239701
-		 27 0.020479990059986072 29 -0.17367457874817452;
+	setAttr -s 8 ".ktv[0:7]"  1 0 12 -0.19037763346967418 17 -0.109162271239701
+		 27 0.020479990059986072 29 -0.17367457874817452 34 0.070075566054354624 36 0.27388500109778802
+		 39 0.12499292775099807;
 createNode animCurveTL -n "l_arm_FK_ctrl_translateY";
 	rename -uid "73D90D0A-4A1C-BD99-85C7-C69E8656F0FD";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  1 0 12 -0.070163468984102667 17 -0.037964699733124087
-		 27 0.15109163179338062 29 0.28422992522539192;
+	setAttr -s 8 ".ktv[0:7]"  1 0 12 -0.070163468984102667 17 -0.037964699733124087
+		 27 0.15109163179338062 29 0.28422992522539192 34 0.11708228351895238 36 -0.022676675199328214
+		 39 0.079423608469671003;
 createNode animCurveTL -n "l_arm_FK_ctrl_translateZ";
 	rename -uid "FC9EDE16-475B-2749-A71B-099218705465";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  1 0 12 -0.17384250833918388 17 -0.12922570646326581
-		 27 0.011875698678204195;
+	setAttr -s 5 ".ktv[0:4]"  1 0 12 -0.17384250833918388 17 -0.12922570646326581
+		 27 0.011875698678204195 34 0.011875698678204195;
 createNode animCurveTA -n "l_arm_FK_ctrl_rotateX";
 	rename -uid "29591A20-406E-1A6A-DC3B-79997BA39B44";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  1 -24.357874729226804 5 -5.7785624392570814
+	setAttr -s 16 ".ktv[0:15]"  1 -24.357874729226804 5 -5.7785624392570814
 		 9 -5.7785624392570814 12 -158.92602403529628 14 -155.62006877211368 17 24.024310857561193
 		 20 -19.441635268301209 23 -17.093913801996642 27 -19.350239947640258 29 -24.930357315332156
-		 32 66.549279995330025;
-	setAttr -s 11 ".kit[2:10]"  1 18 18 18 18 18 18 18 
-		18;
-	setAttr -s 11 ".kot[2:10]"  1 18 18 18 18 18 18 18 
-		18;
-	setAttr -s 11 ".kix[2:10]"  1 1 0.4337698614309452 1 1 1 0.87729284602564639 
-		1 1;
-	setAttr -s 11 ".kiy[2:10]"  0 0 0.90102369964068019 0 0 0 -0.47995547951057033 
-		0 0;
-	setAttr -s 11 ".kox[2:10]"  1 1 0.4337698614309452 1 1 1 0.87729284602564639 
-		1 1;
-	setAttr -s 11 ".koy[2:10]"  0 0 0.90102369964068008 0 0 0 -0.47995547951057022 
-		0 0;
+		 32 66.549279995330025 34 66.549279995330025 36 45.174075381876321 37 46.546838035732769
+		 39 44.996562493170323 41 43.280241014159586;
+	setAttr -s 16 ".kit[2:15]"  1 18 18 18 18 18 18 18 
+		18 18 18 18 18 18;
+	setAttr -s 16 ".kot[2:15]"  1 18 18 18 18 18 18 18 
+		18 18 18 18 18 18;
+	setAttr -s 16 ".kix[2:15]"  1 1 0.4337698614309452 1 1 1 0.87729284602564639 
+		1 1 1 1 1 0.94617210504963367 1;
+	setAttr -s 16 ".kiy[2:15]"  0 0 0.90102369964068019 0 0 0 -0.4799554795105701 
+		0 0 0 0 0 -0.32366394242477015 0;
+	setAttr -s 16 ".kox[2:15]"  1 1 0.4337698614309452 1 1 1 0.87729284602564661 
+		1 1 1 1 1 0.94617210504963367 1;
+	setAttr -s 16 ".koy[2:15]"  0 0 0.90102369964068008 0 0 0 -0.47995547951057016 
+		0 0 0 0 0 -0.32366394242477015 0;
 createNode animCurveTA -n "l_arm_FK_ctrl_rotateY";
 	rename -uid "6177696A-4743-B791-4EE5-CA8D39B563A3";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  1 -18.241694483409315 5 2.3351731201683057
+	setAttr -s 16 ".ktv[0:15]"  1 -18.241694483409315 5 2.3351731201683057
 		 9 2.3351731201683057 12 19.692378059382733 14 12.003552674109079 17 -70.45691896668805
 		 20 -71.094257526960291 23 15.466831557603596 27 -33.527136898759522 29 -49.05850581690639
-		 32 28.755471688141807;
-	setAttr -s 11 ".kit[2:10]"  1 18 18 18 18 18 18 18 
-		18;
-	setAttr -s 11 ".kot[2:10]"  1 18 18 18 18 18 18 18 
-		18;
-	setAttr -s 11 ".kix[2:10]"  1 1 0.20269817503824608 0.9661624788946277 
-		1 1 0.21671391615258553 1 1;
-	setAttr -s 11 ".kiy[2:10]"  0 0 -0.97924126232311326 -0.2579342249027608 
-		0 0 -0.97623515535234129 0 0;
-	setAttr -s 11 ".kox[2:10]"  1 1 0.20269817503824611 0.9661624788946277 
-		1 1 0.21671391615258559 1 1;
-	setAttr -s 11 ".koy[2:10]"  0 0 -0.97924126232311348 -0.2579342249027608 
-		0 0 -0.9762351553523414 0 0;
+		 32 28.755471688141807 34 28.755471688141807 36 1.5102329103999605 37 13.183136255727595
+		 39 -4.7599516606604784 41 14.534565523538104;
+	setAttr -s 16 ".kit[2:15]"  1 18 18 18 18 18 18 18 
+		18 18 18 18 18 18;
+	setAttr -s 16 ".kot[2:15]"  1 18 18 18 18 18 18 18 
+		18 18 18 18 18 18;
+	setAttr -s 16 ".kix[2:15]"  1 1 0.20269817503824608 0.9661624788946277 
+		1 1 0.21671391615258553 1 1 1 1 1 1 1;
+	setAttr -s 16 ".kiy[2:15]"  0 0 -0.97924126232311326 -0.2579342249027608 
+		0 0 -0.97623515535234129 0 0 0 0 0 0 0;
+	setAttr -s 16 ".kox[2:15]"  1 1 0.20269817503824611 0.9661624788946277 
+		1 1 0.21671391615258559 1 1 1 1 1 1 1;
+	setAttr -s 16 ".koy[2:15]"  0 0 -0.97924126232311348 -0.2579342249027608 
+		0 0 -0.9762351553523414 0 0 0 0 0 0 0;
 createNode animCurveTA -n "l_arm_FK_ctrl_rotateZ";
 	rename -uid "F0C01952-4F5A-EE2E-FF2A-789F97342BD5";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  1 12.889672466869508 5 24.269741783996921
+	setAttr -s 16 ".ktv[0:15]"  1 12.889672466869508 5 24.269741783996921
 		 9 24.269741783996921 12 -112.66835472794227 14 -101.85069693286709 17 -322.19710650839323
 		 20 -276.42306365396001 23 -358.67474799626308 27 -287.50762717114276 29 -279.1375573348264
-		 32 -352.00007842887891;
-	setAttr -s 11 ".kit[2:10]"  1 18 18 18 18 18 18 18 
-		18;
-	setAttr -s 11 ".kot[2:10]"  1 18 18 18 18 18 18 18 
-		18;
-	setAttr -s 11 ".kix[2:10]"  1 1 1 1 1 1 0.18680067745723086 1 1;
-	setAttr -s 11 ".kiy[2:10]"  0 0 0 0 0 0 0.98239783535058722 0 0;
-	setAttr -s 11 ".kox[2:10]"  1 1 1 1 1 1 0.18680067745723089 1 1;
-	setAttr -s 11 ".koy[2:10]"  0 0 0 0 0 0 0.98239783535058733 0 0;
+		 32 -352.00007842887891 34 -352.00007842887891 36 -314.2122012391207 37 -293.37945953548581
+		 39 -307.96745753696018 41 -327.6341694140587;
+	setAttr -s 16 ".kit[2:15]"  1 18 18 18 18 18 18 18 
+		18 18 18 18 18 18;
+	setAttr -s 16 ".kot[2:15]"  1 18 18 18 18 18 18 18 
+		18 18 18 18 18 18;
+	setAttr -s 16 ".kix[2:15]"  1 1 1 1 1 1 0.18680067745723086 1 1 1 0.12127321812551138 
+		1 0.26853396294064258 1;
+	setAttr -s 16 ".kiy[2:15]"  0 0 0 0 0 0 0.98239783535058722 0 0 0 0.99261916491949842 
+		0 -0.96327021689004466 0;
+	setAttr -s 16 ".kox[2:15]"  1 1 1 1 1 1 0.18680067745723089 1 1 1 0.12127321812551137 
+		1 0.26853396294064258 1;
+	setAttr -s 16 ".koy[2:15]"  0 0 0 0 0 0 0.98239783535058733 0 0 0 0.9926191649194982 
+		0 -0.96327021689004466 0;
 createNode animCurveTL -n "l_elbow_FK_ctrl_translateX";
 	rename -uid "1232FD0E-4FA2-A70C-4B21-5EA909AB436A";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  1 0 20 0;
+	setAttr -s 3 ".ktv[0:2]"  1 0 20 0 32 0;
 createNode animCurveTL -n "l_elbow_FK_ctrl_translateY";
 	rename -uid "CA55155B-4560-98B5-3DB4-2E9BF4311F8B";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  1 0 20 0;
+	setAttr -s 3 ".ktv[0:2]"  1 0 20 0 32 0;
 createNode animCurveTL -n "l_elbow_FK_ctrl_translateZ";
 	rename -uid "9F5D941A-4B62-7390-0394-71809F263FB7";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  1 0 20 0;
+	setAttr -s 3 ".ktv[0:2]"  1 0 20 0 32 0;
 createNode animCurveTA -n "l_elbow_FK_ctrl_rotateX";
 	rename -uid "A9BD5CF0-4431-0AD7-16E3-D788893FC84F";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  1 0 20 0;
+	setAttr -s 3 ".ktv[0:2]"  1 0 20 0 32 0;
 createNode animCurveTA -n "l_elbow_FK_ctrl_rotateY";
 	rename -uid "DED7A888-4C6B-ADA6-7B94-2B8F75F1EF70";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  1 -53.588288410027346 5 -47.548961805421804
+	setAttr -s 14 ".ktv[0:13]"  1 -53.588288410027346 5 -47.548961805421804
 		 9 -47.548961805421804 12 -23.234967346160534 14 -42.922964190383738 17 -7.0627163322322453
-		 20 -7.0627163322322453 23 -85.187194218328628 27 -22.711225868828411 29 -9.5213862338912332;
-	setAttr -s 10 ".kit[2:9]"  1 18 18 18 18 18 18 18;
-	setAttr -s 10 ".kot[2:9]"  1 18 18 18 18 18 18 18;
-	setAttr -s 10 ".kix[2:9]"  1 1 1 1 1 1 0.18600188947635232 1;
-	setAttr -s 10 ".kiy[2:9]"  0 0 0 0 0 0 0.9825493866016235 0;
-	setAttr -s 10 ".kox[2:9]"  1 1 1 1 1 1 0.18600188947635235 1;
-	setAttr -s 10 ".koy[2:9]"  0 0 0 0 0 0 0.98254938660162361 0;
+		 20 -7.0627163322322453 23 -85.187194218328628 27 -22.711225868828411 29 -18.886847043810388
+		 32 -9.5213862338912332 36 -24.96178812390654 37 -41.52790025558339 39 -13.135554745452234;
+	setAttr -s 14 ".kit[2:13]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 14 ".kot[2:13]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 14 ".kix[2:13]"  1 1 1 1 1 1 0.38421593442394614 0.67100470009088331 
+		1 0.34943355149700012 1 1;
+	setAttr -s 14 ".kiy[2:13]"  0 0 0 0 0 0 0.92324325924142758 0.74145309525009317 
+		0 -0.93696114812098441 0 0;
+	setAttr -s 14 ".kox[2:13]"  1 1 1 1 1 1 0.38421593442394608 0.67100470009088331 
+		1 0.34943355149700012 1 1;
+	setAttr -s 14 ".koy[2:13]"  0 0 0 0 0 0 0.92324325924142758 0.74145309525009329 
+		0 -0.93696114812098452 0 0;
 createNode animCurveTA -n "l_elbow_FK_ctrl_rotateZ";
 	rename -uid "E1EB8AD6-4919-30C1-B22C-E0B8E84CC6E1";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  1 0 20 0;
+	setAttr -s 3 ".ktv[0:2]"  1 0 20 0 32 0;
 createNode animCurveTL -n "l_wrist_FK_ctrl_translateX";
 	rename -uid "127F1EFA-477E-E1C5-87A3-AD8F1A11CB3A";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  1 0 5 0 9 0 20 0;
-	setAttr -s 4 ".kit[2:3]"  1 18;
-	setAttr -s 4 ".kot[2:3]"  1 18;
-	setAttr -s 4 ".kix[2:3]"  1 1;
-	setAttr -s 4 ".kiy[2:3]"  0 0;
-	setAttr -s 4 ".kox[2:3]"  1 1;
-	setAttr -s 4 ".koy[2:3]"  0 0;
+	setAttr -s 6 ".ktv[0:5]"  1 0 5 0 9 0 20 0 29 0 32 0;
+	setAttr -s 6 ".kit[2:5]"  1 18 18 18;
+	setAttr -s 6 ".kot[2:5]"  1 18 18 18;
+	setAttr -s 6 ".kix[2:5]"  1 1 1 1;
+	setAttr -s 6 ".kiy[2:5]"  0 0 0 0;
+	setAttr -s 6 ".kox[2:5]"  1 1 1 1;
+	setAttr -s 6 ".koy[2:5]"  0 0 0 0;
 createNode animCurveTL -n "l_wrist_FK_ctrl_translateY";
 	rename -uid "E2F635AF-4668-B40B-D16F-1484AD7A3BFE";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  1 0 5 0 9 0 20 0;
-	setAttr -s 4 ".kit[2:3]"  1 18;
-	setAttr -s 4 ".kot[2:3]"  1 18;
-	setAttr -s 4 ".kix[2:3]"  1 1;
-	setAttr -s 4 ".kiy[2:3]"  0 0;
-	setAttr -s 4 ".kox[2:3]"  1 1;
-	setAttr -s 4 ".koy[2:3]"  0 0;
+	setAttr -s 6 ".ktv[0:5]"  1 0 5 0 9 0 20 0 29 0 32 0;
+	setAttr -s 6 ".kit[2:5]"  1 18 18 18;
+	setAttr -s 6 ".kot[2:5]"  1 18 18 18;
+	setAttr -s 6 ".kix[2:5]"  1 1 1 1;
+	setAttr -s 6 ".kiy[2:5]"  0 0 0 0;
+	setAttr -s 6 ".kox[2:5]"  1 1 1 1;
+	setAttr -s 6 ".koy[2:5]"  0 0 0 0;
 createNode animCurveTL -n "l_wrist_FK_ctrl_translateZ";
 	rename -uid "909762AE-4592-E075-48AE-9598CAD5F0B1";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  1 0 5 0 9 0 20 0;
-	setAttr -s 4 ".kit[2:3]"  1 18;
-	setAttr -s 4 ".kot[2:3]"  1 18;
-	setAttr -s 4 ".kix[2:3]"  1 1;
-	setAttr -s 4 ".kiy[2:3]"  0 0;
-	setAttr -s 4 ".kox[2:3]"  1 1;
-	setAttr -s 4 ".koy[2:3]"  0 0;
+	setAttr -s 6 ".ktv[0:5]"  1 0 5 0 9 0 20 0 29 0 32 0;
+	setAttr -s 6 ".kit[2:5]"  1 18 18 18;
+	setAttr -s 6 ".kot[2:5]"  1 18 18 18;
+	setAttr -s 6 ".kix[2:5]"  1 1 1 1;
+	setAttr -s 6 ".kiy[2:5]"  0 0 0 0;
+	setAttr -s 6 ".kox[2:5]"  1 1 1 1;
+	setAttr -s 6 ".koy[2:5]"  0 0 0 0;
 createNode animCurveTA -n "l_wrist_FK_ctrl_rotateX";
 	rename -uid "CC5FE042-402C-22D2-D50F-618A4CB221DC";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 9 ".ktv[0:8]"  1 -3.414361789674778 5 8.0308020461818099
+	setAttr -s 11 ".ktv[0:10]"  1 -3.414361789674778 5 8.0308020461818099
 		 9 8.0308020461818099 12 -28.100538416638351 14 -36.468941153831182 17 -16.349910201394682
-		 20 -16.349910201394682 23 -18.643016377268367 27 5.5182943148658206;
-	setAttr -s 9 ".kit[2:8]"  1 18 18 18 18 18 18;
-	setAttr -s 9 ".kot[2:8]"  1 18 18 18 18 18 18;
-	setAttr -s 9 ".kix[2:8]"  1 0.25908129312357825 1 1 1 1 1;
-	setAttr -s 9 ".kiy[2:8]"  0 -0.96585551898480893 0 0 0 0 0;
-	setAttr -s 9 ".kox[2:8]"  1 0.2590812931235783 1 1 1 1 1;
-	setAttr -s 9 ".koy[2:8]"  0 -0.96585551898480893 0 0 0 0 0;
+		 20 -16.349910201394682 23 -18.643016377268367 27 5.5182943148658206 29 6.4435786460435036
+		 32 5.5182943148658206;
+	setAttr -s 11 ".kit[2:10]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 11 ".kot[2:10]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 11 ".kix[2:10]"  1 0.25908129312357825 1 1 1 1 0.86451547238438275 
+		1 1;
+	setAttr -s 11 ".kiy[2:10]"  0 -0.96585551898480893 0 0 0 0 0.5026062056998577 
+		0 0;
+	setAttr -s 11 ".kox[2:10]"  1 0.2590812931235783 1 1 1 1 0.86451547238438264 
+		1 1;
+	setAttr -s 11 ".koy[2:10]"  0 -0.96585551898480893 0 0 0 0 0.50260620569985759 
+		0 0;
 createNode animCurveTA -n "l_wrist_FK_ctrl_rotateY";
 	rename -uid "B7255329-4DC3-088E-011E-66B2118F351E";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 9 ".ktv[0:8]"  1 -23.249814022755853 5 -14.375246378812928
+	setAttr -s 11 ".ktv[0:10]"  1 -23.249814022755853 5 -14.375246378812928
 		 9 -14.375246378812928 12 -12.595385627177864 14 -32.743398680668243 17 0.26978990768103234
-		 20 0.26978990768103234 23 -28.286129307893649 27 -10.309826748131133;
-	setAttr -s 9 ".kit[2:8]"  1 18 18 18 18 18 18;
-	setAttr -s 9 ".kot[2:8]"  1 18 18 18 18 18 18;
-	setAttr -s 9 ".kix[2:8]"  1 1 1 1 1 1 1;
-	setAttr -s 9 ".kiy[2:8]"  0 0 0 0 0 0 0;
-	setAttr -s 9 ".kox[2:8]"  1 1 1 1 1 1 1;
-	setAttr -s 9 ".koy[2:8]"  0 0 0 0 0 0 0;
+		 20 0.26978990768103234 23 -28.286129307893649 27 -10.309826748131133 29 -32.53651120668944
+		 32 -10.309826748131133;
+	setAttr -s 11 ".kit[2:10]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 11 ".kot[2:10]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 11 ".kix[2:10]"  1 1 1 1 1 1 1 1 1;
+	setAttr -s 11 ".kiy[2:10]"  0 0 0 0 0 0 0 0 0;
+	setAttr -s 11 ".kox[2:10]"  1 1 1 1 1 1 1 1 1;
+	setAttr -s 11 ".koy[2:10]"  0 0 0 0 0 0 0 0 0;
 createNode animCurveTA -n "l_wrist_FK_ctrl_rotateZ";
 	rename -uid "BCF6A9AB-4223-14DD-8DDE-2D91B62A8E1A";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 9 ".ktv[0:8]"  1 4.5721997410097961 5 0.65062057929143524
+	setAttr -s 11 ".ktv[0:10]"  1 4.5721997410097961 5 0.65062057929143524
 		 9 0.65062057929143524 12 7.7504217238594384 14 9.6256255308787306 17 -1.1836563919625183
-		 20 -1.1836563919625183 23 7.9786578259341532 27 1.9545344246865157;
-	setAttr -s 9 ".kit[2:8]"  1 18 18 18 18 18 18;
-	setAttr -s 9 ".kot[2:8]"  1 18 18 18 18 18 18;
-	setAttr -s 9 ".kix[2:8]"  1 0.79927498348514081 1 1 1 1 1;
-	setAttr -s 9 ".kiy[2:8]"  0 0.60096547386254051 0 0 0 0 0;
-	setAttr -s 9 ".kox[2:8]"  1 0.79927498348514081 1 1 1 1 1;
-	setAttr -s 9 ".koy[2:8]"  0 0.60096547386254051 0 0 0 0 0;
+		 20 -1.1836563919625183 23 7.9786578259341532 27 1.9545344246865157 29 -0.53089334570136271
+		 32 1.9545344246865157;
+	setAttr -s 11 ".kit[2:10]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 11 ".kot[2:10]"  1 18 18 18 18 18 18 18 
+		18;
+	setAttr -s 11 ".kix[2:10]"  1 0.79927498348514081 1 1 1 1 0.85973064665727517 
+		1 1;
+	setAttr -s 11 ".kiy[2:10]"  0 0.60096547386254051 0 0 0 0 -0.51074770209787868 
+		0 0;
+	setAttr -s 11 ".kox[2:10]"  1 0.79927498348514081 1 1 1 1 0.85973064665727517 
+		1 1;
+	setAttr -s 11 ".koy[2:10]"  0 0.60096547386254051 0 0 0 0 -0.51074770209787879 
+		0 0;
 createNode animCurveTL -n "tail_01_ctrl_translateX";
 	rename -uid "3761A09E-4DB2-F7A9-02C7-139533A1B858";
 	setAttr ".tan" 18;
@@ -4096,9 +4693,6 @@ createNode animCurveTU -n "tail_01_ctrl_follow";
 	setAttr ".wgt" no;
 	setAttr -s 5 ".ktv[0:4]"  1 0 5 0 9 0 12 0 14 0;
 	setAttr -s 5 ".kot[0:4]"  5 5 5 5 5;
-	setAttr -s 5 ".kox[0:4]"  1 1 1 1 1;
-	setAttr -s 5 ".koy[0:4]"  0 0 0 0 0;
-	setAttr -s 5 ".ots[0:4]"  9 9 9 9 9;
 createNode animCurveTL -n "tail_02_ctrl_translateX";
 	rename -uid "BA11A658-49A6-2011-7C6D-E29DAF107A31";
 	setAttr ".tan" 18;
@@ -4268,56 +4862,56 @@ createNode script -n "uiConfigurationScriptNode";
 	rename -uid "9D47F8B8-468A-C358-0BF2-489123317696";
 	setAttr ".b" -type "string" (
 		"// Maya Mel UI Configuration File.\n//\n//  This script is machine generated.  Edit at your own risk.\n//\n//\n\nglobal string $gMainPane;\nif (`paneLayout -exists $gMainPane`) {\n\n\tglobal int $gUseScenePanelConfig;\n\tint    $useSceneConfig = $gUseScenePanelConfig;\n\tint    $nodeEditorPanelVisible = stringArrayContains(\"nodeEditorPanel1\", `getPanel -vis`);\n\tint    $nodeEditorWorkspaceControlOpen = (`workspaceControl -exists nodeEditorPanel1Window` && `workspaceControl -q -visible nodeEditorPanel1Window`);\n\tint    $menusOkayInPanels = `optionVar -q allowMenusInPanels`;\n\tint    $nVisPanes = `paneLayout -q -nvp $gMainPane`;\n\tint    $nPanes = 0;\n\tstring $editorName;\n\tstring $panelName;\n\tstring $itemFilterName;\n\tstring $panelConfig;\n\n\t//\n\t//  get current state of the UI\n\t//\n\tsceneUIReplacement -update $gMainPane;\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Top View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Top View\")) -mbv $menusOkayInPanels  $panelName;\n"
-		+ "\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|top\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n"
+		+ "\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|top\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n"
 		+ "            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n"
-		+ "            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n"
-		+ "            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Side View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Side View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|ShotCam\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n"
-		+ "            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n"
-		+ "            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 0\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 0\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n"
-		+ "            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 589\n            -height 686\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Front View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Front View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|front\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n"
-		+ "            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n"
-		+ "            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n"
-		+ "            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n"
-		+ "\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n"
-		+ "            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n"
-		+ "            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 590\n            -height 686\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n"
-		+ "        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"ToggledOutliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"ToggledOutliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 1\n            -showReferenceMembers 1\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n"
-		+ "            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -isSet 0\n            -isSetMember 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n"
-		+ "            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n            -longNames 0\n            -niceNames 1\n            -selectCommand \"print(\\\"\\\")\" \n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            -renderFilterIndex 0\n            -selectionOrder \"chronological\" \n            -expandAttribute 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"Outliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"Outliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n"
-		+ "            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 0\n            -showReferenceMembers 0\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n"
-		+ "            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n            -longNames 0\n            -niceNames 1\n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"graphEditor\" (localizedPanelLabel(\"Graph Editor\")) `;\n"
-		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Graph Editor\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"OutlineEd\");\n            outlinerEditor -e \n                -showShapes 1\n                -showAssignedMaterials 0\n                -showTimeEditor 1\n                -showReferenceNodes 0\n                -showReferenceMembers 0\n                -showAttributes 1\n                -showConnected 1\n                -showAnimCurvesOnly 1\n                -showMuteInfo 0\n                -organizeByLayer 1\n                -organizeByClip 1\n                -showAnimLayerWeight 1\n                -autoExpandLayers 1\n                -autoExpand 1\n                -showDagOnly 0\n                -showAssets 1\n                -showContainedOnly 0\n                -showPublishedAsConnected 0\n                -showParentContainers 0\n                -showContainerContents 0\n                -ignoreDagHierarchy 0\n                -expandConnections 1\n"
-		+ "                -showUpstreamCurves 1\n                -showUnitlessCurves 1\n                -showCompounds 0\n                -showLeafs 1\n                -showNumericAttrsOnly 1\n                -highlightActive 0\n                -autoSelectNewObjects 1\n                -doNotSelectNewObjects 0\n                -dropIsParent 1\n                -transmitFilters 1\n                -setFilter \"0\" \n                -showSetMembers 0\n                -allowMultiSelection 1\n                -alwaysToggleSelect 0\n                -directSelect 0\n                -showUfeItems 1\n                -displayMode \"DAG\" \n                -expandObjects 0\n                -setsIgnoreFilters 1\n                -containersIgnoreFilters 0\n                -editAttrName 0\n                -showAttrValues 0\n                -highlightSecondary 0\n                -showUVAttrsOnly 0\n                -showTextureNodesOnly 0\n                -attrAlphaOrder \"default\" \n                -animLayerFilterOptions \"allAffecting\" \n                -sortOrder \"none\" \n"
-		+ "                -longNames 0\n                -niceNames 1\n                -showNamespace 1\n                -showPinIcons 1\n                -mapMotionTrails 1\n                -ignoreHiddenAttribute 0\n                -ignoreOutlinerColor 0\n                -renderFilterVisible 0\n                $editorName;\n\n\t\t\t$editorName = ($panelName+\"GraphEd\");\n            animCurveEditor -e \n                -displayValues 0\n                -snapTime \"integer\" \n                -snapValue \"none\" \n                -showPlayRangeShades \"on\" \n                -lockPlayRangeShades \"off\" \n                -smoothness \"fine\" \n                -resultSamples 1\n                -resultScreenSamples 0\n                -resultUpdate \"delayed\" \n                -showUpstreamCurves 1\n                -showRowButtons 1\n                -tangentScale 1\n                -tangentLineThickness 1\n                -keyMinScale 1\n                -stackedCurvesMin -1\n                -stackedCurvesMax 1\n                -stackedCurvesSpace 0.2\n                -preSelectionHighlight 0\n"
-		+ "                -limitToSelectedCurves 0\n                -constrainDrag 0\n                -valueLinesToggle 0\n                -outliner \"graphEditor1OutlineEd\" \n                -highlightAffectedCurves 0\n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dopeSheetPanel\" (localizedPanelLabel(\"Dope Sheet\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Dope Sheet\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"OutlineEd\");\n            outlinerEditor -e \n                -showShapes 1\n                -showAssignedMaterials 0\n                -showTimeEditor 1\n                -showReferenceNodes 0\n                -showReferenceMembers 0\n                -showAttributes 1\n                -showConnected 1\n                -showAnimCurvesOnly 1\n                -showMuteInfo 0\n                -organizeByLayer 1\n                -organizeByClip 1\n"
-		+ "                -showAnimLayerWeight 1\n                -autoExpandLayers 1\n                -autoExpand 0\n                -showDagOnly 0\n                -showAssets 1\n                -showContainedOnly 0\n                -showPublishedAsConnected 0\n                -showParentContainers 0\n                -showContainerContents 0\n                -ignoreDagHierarchy 0\n                -expandConnections 1\n                -showUpstreamCurves 1\n                -showUnitlessCurves 0\n                -showCompounds 0\n                -showLeafs 1\n                -showNumericAttrsOnly 1\n                -highlightActive 0\n                -autoSelectNewObjects 0\n                -doNotSelectNewObjects 1\n                -dropIsParent 1\n                -transmitFilters 0\n                -setFilter \"0\" \n                -showSetMembers 1\n                -allowMultiSelection 1\n                -alwaysToggleSelect 0\n                -directSelect 0\n                -showUfeItems 1\n                -displayMode \"DAG\" \n                -expandObjects 0\n"
-		+ "                -setsIgnoreFilters 1\n                -containersIgnoreFilters 0\n                -editAttrName 0\n                -showAttrValues 0\n                -highlightSecondary 0\n                -showUVAttrsOnly 0\n                -showTextureNodesOnly 0\n                -attrAlphaOrder \"default\" \n                -animLayerFilterOptions \"allAffecting\" \n                -sortOrder \"none\" \n                -longNames 0\n                -niceNames 1\n                -showNamespace 1\n                -showPinIcons 0\n                -mapMotionTrails 1\n                -ignoreHiddenAttribute 0\n                -ignoreOutlinerColor 0\n                -renderFilterVisible 0\n                $editorName;\n\n\t\t\t$editorName = ($panelName+\"DopeSheetEd\");\n            dopeSheetEditor -e \n                -displayValues 0\n                -snapTime \"integer\" \n                -snapValue \"none\" \n                -outliner \"dopeSheetPanel1OutlineEd\" \n                -hierarchyBelow 0\n                -selectionWindow 0 0 0 0 \n                $editorName;\n"
-		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"timeEditorPanel\" (localizedPanelLabel(\"Time Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Time Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"clipEditorPanel\" (localizedPanelLabel(\"Trax Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Trax Editor\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = clipEditorNameFromPanel($panelName);\n            clipEditor -e \n                -displayValues 0\n                -snapTime \"none\" \n                -snapValue \"none\" \n                -initialized 0\n                -manageSequencer 0 \n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n"
-		+ "\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"sequenceEditorPanel\" (localizedPanelLabel(\"Sequencer\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Sequencer\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = sequenceEditorNameFromPanel($panelName);\n            cameraSequencer -e \n                -displayValues 0\n                -snapTime \"none\" \n                -snapValue \"none\" \n                -initialized 0\n                -showThumbnail 1\n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"hyperGraphPanel\" (localizedPanelLabel(\"Hypergraph Hierarchy\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Hypergraph Hierarchy\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"HyperGraphEd\");\n            hyperGraph -e \n                -graphLayoutStyle \"hierarchicalLayout\" \n"
-		+ "                -orientation \"horiz\" \n                -mergeConnections 0\n                -zoom 1\n                -animateTransition 0\n                -showRelationships 1\n                -showShapes 0\n                -showDeformers 0\n                -showExpressions 0\n                -showConstraints 0\n                -showConnectionFromSelected 0\n                -showConnectionToSelected 0\n                -showConstraintLabels 0\n                -showUnderworld 0\n                -showInvisible 0\n                -showNamespace 1\n                -transitionFrames 1\n                -opaqueContainers 0\n                -freeform 0\n                -imagePosition 0 0 \n                -imageScale 1\n                -imageEnabled 0\n                -graphType \"DAG\" \n                -heatMapDisplay 0\n                -updateSelection 1\n                -updateNodeAdded 1\n                -useDrawOverrideColor 0\n                -limitGraphTraversal -1\n                -range 0 0 \n                -iconSize \"smallIcons\" \n                -showCachedConnections 0\n"
-		+ "                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"hyperShadePanel\" (localizedPanelLabel(\"Hypershade\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Hypershade\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"visorPanel\" (localizedPanelLabel(\"Visor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Visor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"nodeEditorPanel\" (localizedPanelLabel(\"Node Editor\")) `;\n\tif ($nodeEditorPanelVisible || $nodeEditorWorkspaceControlOpen) {\n\t\tif (\"\" == $panelName) {\n\t\t\tif ($useSceneConfig) {\n\t\t\t\t$panelName = `scriptedPanel -unParent  -type \"nodeEditorPanel\" -l (localizedPanelLabel(\"Node Editor\")) -mbv $menusOkayInPanels `;\n"
+		+ "            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 655\n            -height 309\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n"
+		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Side View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Side View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|ShotCam2\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n"
+		+ "            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n"
+		+ "            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 0\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 0\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n"
+		+ "            -shadows 0\n            -captureSequenceNumber -1\n            -width 654\n            -height 665\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Front View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Front View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|front\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n"
+		+ "            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n"
+		+ "            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n"
+		+ "            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 655\n            -height 309\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n"
+		+ "        modelEditor -e \n            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n"
+		+ "            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n"
+		+ "            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 655\n            -height 665\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n"
+		+ "\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"ToggledOutliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"ToggledOutliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 1\n            -showReferenceMembers 1\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n"
+		+ "            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -isSet 0\n            -isSetMember 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n"
+		+ "            -longNames 0\n            -niceNames 1\n            -selectCommand \"print(\\\"\\\")\" \n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            -renderFilterIndex 0\n            -selectionOrder \"chronological\" \n            -expandAttribute 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"Outliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"Outliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 0\n            -showReferenceMembers 0\n            -showAttributes 0\n"
+		+ "            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -showUfeItems 1\n"
+		+ "            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n            -longNames 0\n            -niceNames 1\n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"graphEditor\" (localizedPanelLabel(\"Graph Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Graph Editor\")) -mbv $menusOkayInPanels  $panelName;\n"
+		+ "\n\t\t\t$editorName = ($panelName+\"OutlineEd\");\n            outlinerEditor -e \n                -showShapes 1\n                -showAssignedMaterials 0\n                -showTimeEditor 1\n                -showReferenceNodes 0\n                -showReferenceMembers 0\n                -showAttributes 1\n                -showConnected 1\n                -showAnimCurvesOnly 1\n                -showMuteInfo 0\n                -organizeByLayer 1\n                -organizeByClip 1\n                -showAnimLayerWeight 1\n                -autoExpandLayers 1\n                -autoExpand 1\n                -showDagOnly 0\n                -showAssets 1\n                -showContainedOnly 0\n                -showPublishedAsConnected 0\n                -showParentContainers 0\n                -showContainerContents 0\n                -ignoreDagHierarchy 0\n                -expandConnections 1\n                -showUpstreamCurves 1\n                -showUnitlessCurves 1\n                -showCompounds 0\n                -showLeafs 1\n                -showNumericAttrsOnly 1\n"
+		+ "                -highlightActive 0\n                -autoSelectNewObjects 1\n                -doNotSelectNewObjects 0\n                -dropIsParent 1\n                -transmitFilters 1\n                -setFilter \"0\" \n                -showSetMembers 0\n                -allowMultiSelection 1\n                -alwaysToggleSelect 0\n                -directSelect 0\n                -isSet 0\n                -isSetMember 0\n                -showUfeItems 1\n                -displayMode \"DAG\" \n                -expandObjects 0\n                -setsIgnoreFilters 1\n                -containersIgnoreFilters 0\n                -editAttrName 0\n                -showAttrValues 0\n                -highlightSecondary 0\n                -showUVAttrsOnly 0\n                -showTextureNodesOnly 0\n                -attrAlphaOrder \"default\" \n                -animLayerFilterOptions \"allAffecting\" \n                -sortOrder \"none\" \n                -longNames 0\n                -niceNames 1\n                -showNamespace 1\n                -showPinIcons 1\n"
+		+ "                -mapMotionTrails 1\n                -ignoreHiddenAttribute 0\n                -ignoreOutlinerColor 0\n                -renderFilterVisible 0\n                -selectionOrder \"display\" \n                -expandAttribute 1\n                $editorName;\n\n\t\t\t$editorName = ($panelName+\"GraphEd\");\n            animCurveEditor -e \n                -displayValues 0\n                -snapTime \"integer\" \n                -snapValue \"none\" \n                -showPlayRangeShades \"on\" \n                -lockPlayRangeShades \"off\" \n                -smoothness \"fine\" \n                -resultSamples 1\n                -resultScreenSamples 0\n                -resultUpdate \"delayed\" \n                -showUpstreamCurves 1\n                -tangentScale 1\n                -tangentLineThickness 1\n                -keyMinScale 1\n                -stackedCurvesMin -1\n                -stackedCurvesMax 1\n                -stackedCurvesSpace 0.2\n                -preSelectionHighlight 0\n                -limitToSelectedCurves 0\n                -constrainDrag 0\n"
+		+ "                -valueLinesToggle 0\n                -outliner \"graphEditor1OutlineEd\" \n                -highlightAffectedCurves 0\n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dopeSheetPanel\" (localizedPanelLabel(\"Dope Sheet\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Dope Sheet\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"OutlineEd\");\n            outlinerEditor -e \n                -showShapes 1\n                -showAssignedMaterials 0\n                -showTimeEditor 1\n                -showReferenceNodes 0\n                -showReferenceMembers 0\n                -showAttributes 1\n                -showConnected 1\n                -showAnimCurvesOnly 1\n                -showMuteInfo 0\n                -organizeByLayer 1\n                -organizeByClip 1\n                -showAnimLayerWeight 1\n                -autoExpandLayers 1\n"
+		+ "                -autoExpand 1\n                -showDagOnly 0\n                -showAssets 1\n                -showContainedOnly 0\n                -showPublishedAsConnected 0\n                -showParentContainers 0\n                -showContainerContents 0\n                -ignoreDagHierarchy 0\n                -expandConnections 1\n                -showUpstreamCurves 1\n                -showUnitlessCurves 0\n                -showCompounds 0\n                -showLeafs 1\n                -showNumericAttrsOnly 1\n                -highlightActive 0\n                -autoSelectNewObjects 0\n                -doNotSelectNewObjects 1\n                -dropIsParent 1\n                -transmitFilters 0\n                -setFilter \"0\" \n                -showSetMembers 1\n                -allowMultiSelection 1\n                -alwaysToggleSelect 0\n                -directSelect 0\n                -showUfeItems 1\n                -displayMode \"DAG\" \n                -expandObjects 0\n                -setsIgnoreFilters 1\n                -containersIgnoreFilters 0\n"
+		+ "                -editAttrName 0\n                -showAttrValues 0\n                -highlightSecondary 0\n                -showUVAttrsOnly 0\n                -showTextureNodesOnly 0\n                -attrAlphaOrder \"default\" \n                -animLayerFilterOptions \"allAffecting\" \n                -sortOrder \"none\" \n                -longNames 0\n                -niceNames 1\n                -showNamespace 1\n                -showPinIcons 0\n                -mapMotionTrails 1\n                -ignoreHiddenAttribute 0\n                -ignoreOutlinerColor 0\n                -renderFilterVisible 0\n                $editorName;\n\n\t\t\t$editorName = ($panelName+\"DopeSheetEd\");\n            dopeSheetEditor -e \n                -displayValues 0\n                -snapTime \"integer\" \n                -snapValue \"none\" \n                -outliner \"dopeSheetPanel1OutlineEd\" \n                -hierarchyBelow 0\n                -selectionWindow 0 0 0 0 \n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n"
+		+ "\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"timeEditorPanel\" (localizedPanelLabel(\"Time Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Time Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"clipEditorPanel\" (localizedPanelLabel(\"Trax Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Trax Editor\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = clipEditorNameFromPanel($panelName);\n            clipEditor -e \n                -displayValues 0\n                -snapTime \"none\" \n                -snapValue \"none\" \n                -initialized 0\n                -manageSequencer 0 \n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"sequenceEditorPanel\" (localizedPanelLabel(\"Camera Sequencer\")) `;\n"
+		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Camera Sequencer\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = sequenceEditorNameFromPanel($panelName);\n            clipEditor -e \n                -displayValues 0\n                -snapTime \"none\" \n                -snapValue \"none\" \n                -frameRange -16.113275 72.991651 \n                -initialized 1\n                -manageSequencer 1 \n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"hyperGraphPanel\" (localizedPanelLabel(\"Hypergraph Hierarchy\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Hypergraph Hierarchy\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"HyperGraphEd\");\n            hyperGraph -e \n                -graphLayoutStyle \"hierarchicalLayout\" \n                -orientation \"horiz\" \n"
+		+ "                -mergeConnections 0\n                -zoom 1\n                -animateTransition 0\n                -showRelationships 1\n                -showShapes 0\n                -showDeformers 0\n                -showExpressions 0\n                -showConstraints 0\n                -showConnectionFromSelected 0\n                -showConnectionToSelected 0\n                -showConstraintLabels 0\n                -showUnderworld 0\n                -showInvisible 0\n                -transitionFrames 1\n                -opaqueContainers 0\n                -freeform 0\n                -imagePosition 0 0 \n                -imageScale 1\n                -imageEnabled 0\n                -graphType \"DAG\" \n                -heatMapDisplay 0\n                -updateSelection 1\n                -updateNodeAdded 1\n                -useDrawOverrideColor 0\n                -limitGraphTraversal -1\n                -range 0 0 \n                -iconSize \"smallIcons\" \n                -showCachedConnections 0\n                $editorName;\n\t\tif (!$useSceneConfig) {\n"
+		+ "\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"hyperShadePanel\" (localizedPanelLabel(\"Hypershade\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Hypershade\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"visorPanel\" (localizedPanelLabel(\"Visor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Visor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"nodeEditorPanel\" (localizedPanelLabel(\"Node Editor\")) `;\n\tif ($nodeEditorPanelVisible || $nodeEditorWorkspaceControlOpen) {\n\t\tif (\"\" == $panelName) {\n\t\t\tif ($useSceneConfig) {\n\t\t\t\t$panelName = `scriptedPanel -unParent  -type \"nodeEditorPanel\" -l (localizedPanelLabel(\"Node Editor\")) -mbv $menusOkayInPanels `;\n"
 		+ "\n\t\t\t$editorName = ($panelName+\"NodeEditorEd\");\n            nodeEditor -e \n                -allAttributes 0\n                -allNodes 0\n                -autoSizeNodes 1\n                -consistentNameSize 1\n                -createNodeCommand \"nodeEdCreateNodeCommand\" \n                -connectNodeOnCreation 0\n                -connectOnDrop 0\n                -copyConnectionsOnPaste 0\n                -connectionStyle \"bezier\" \n                -defaultPinnedState 0\n                -additiveGraphingMode 0\n                -connectedGraphingMode 1\n                -settingsChangedCallback \"nodeEdSyncControls\" \n                -traversalDepthLimit -1\n                -keyPressCommand \"nodeEdKeyPressCommand\" \n                -nodeTitleMode \"name\" \n                -gridSnap 0\n                -gridVisibility 1\n                -crosshairOnEdgeDragging 0\n                -popupMenuScript \"nodeEdBuildPanelMenus\" \n                -showNamespace 1\n                -showShapes 1\n                -showSGShapes 0\n                -showTransforms 1\n"
 		+ "                -useAssets 1\n                -syncedSelection 1\n                -extendToShapes 1\n                -showUnitConversions 0\n                -editorMode \"default\" \n                -hasWatchpoint 0\n                $editorName;\n\t\t\t}\n\t\t} else {\n\t\t\t$label = `panel -q -label $panelName`;\n\t\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Node Editor\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"NodeEditorEd\");\n            nodeEditor -e \n                -allAttributes 0\n                -allNodes 0\n                -autoSizeNodes 1\n                -consistentNameSize 1\n                -createNodeCommand \"nodeEdCreateNodeCommand\" \n                -connectNodeOnCreation 0\n                -connectOnDrop 0\n                -copyConnectionsOnPaste 0\n                -connectionStyle \"bezier\" \n                -defaultPinnedState 0\n                -additiveGraphingMode 0\n                -connectedGraphingMode 1\n                -settingsChangedCallback \"nodeEdSyncControls\" \n                -traversalDepthLimit -1\n"
 		+ "                -keyPressCommand \"nodeEdKeyPressCommand\" \n                -nodeTitleMode \"name\" \n                -gridSnap 0\n                -gridVisibility 1\n                -crosshairOnEdgeDragging 0\n                -popupMenuScript \"nodeEdBuildPanelMenus\" \n                -showNamespace 1\n                -showShapes 1\n                -showSGShapes 0\n                -showTransforms 1\n                -useAssets 1\n                -syncedSelection 1\n                -extendToShapes 1\n                -showUnitConversions 0\n                -editorMode \"default\" \n                -hasWatchpoint 0\n                $editorName;\n\t\t\tif (!$useSceneConfig) {\n\t\t\t\tpanel -e -l $label $panelName;\n\t\t\t}\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"createNodePanel\" (localizedPanelLabel(\"Create Node\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Create Node\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n"
 		+ "\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"polyTexturePlacementPanel\" (localizedPanelLabel(\"UV Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"UV Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"renderWindowPanel\" (localizedPanelLabel(\"Render View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Render View\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"shapePanel\" (localizedPanelLabel(\"Shape Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tshapePanel -edit -l (localizedPanelLabel(\"Shape Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n"
 		+ "\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"posePanel\" (localizedPanelLabel(\"Pose Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tposePanel -edit -l (localizedPanelLabel(\"Pose Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynRelEdPanel\" (localizedPanelLabel(\"Dynamic Relationships\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Dynamic Relationships\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"relationshipPanel\" (localizedPanelLabel(\"Relationship Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Relationship Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n"
 		+ "\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"referenceEditorPanel\" (localizedPanelLabel(\"Reference Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Reference Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynPaintScriptedPanelType\" (localizedPanelLabel(\"Paint Effects\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Paint Effects\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"scriptEditorPanel\" (localizedPanelLabel(\"Script Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Script Editor\")) -mbv $menusOkayInPanels  $panelName;\n"
-		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"profilerPanel\" (localizedPanelLabel(\"Profiler Tool\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Profiler Tool\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"motionMakerEditorPanel\" (localizedPanelLabel(\"MotionMaker Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"MotionMaker Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"contentBrowserPanel\" (localizedPanelLabel(\"Content Browser\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Content Browser\")) -mbv $menusOkayInPanels  $panelName;\n"
-		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"Stereo\" (localizedPanelLabel(\"Stereo\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Stereo\")) -mbv $menusOkayInPanels  $panelName;\n{ string $editorName = ($panelName+\"Editor\");\n            stereoCameraView -e \n                -camera \"|persp\" \n                -useInteractiveMode 0\n                -displayLights \"default\" \n                -displayAppearance \"wireframe\" \n                -activeOnly 0\n                -ignorePanZoom 0\n                -wireframeOnShaded 0\n                -headsUpDisplay 1\n                -holdOuts 1\n                -selectionHiliteDisplay 1\n                -useDefaultMaterial 0\n                -bufferMode \"double\" \n                -twoSidedLighting 1\n                -backfaceCulling 0\n                -xray 0\n                -jointXray 0\n                -activeComponentsXray 0\n                -displayTextures 0\n"
-		+ "                -smoothWireframe 0\n                -lineWidth 1\n                -textureAnisotropic 0\n                -textureHilight 1\n                -textureSampling 2\n                -textureDisplay \"modulate\" \n                -textureMaxSize 32768\n                -fogging 0\n                -fogSource \"fragment\" \n                -fogMode \"linear\" \n                -fogStart 0\n                -fogEnd 100\n                -fogDensity 0.1\n                -fogColor 0.5 0.5 0.5 1 \n                -depthOfFieldPreview 1\n                -maxConstantTransparency 1\n                -objectFilterShowInHUD 1\n                -isFiltered 0\n                -colorResolution 4 4 \n                -bumpResolution 4 4 \n                -textureCompression 0\n                -transparencyAlgorithm \"frontAndBackCull\" \n                -transpInShadows 0\n                -cullingOverride \"none\" \n                -lowQualityLighting 0\n                -maximumNumHardwareLights 0\n                -occlusionCulling 0\n                -shadingModel 0\n"
-		+ "                -useBaseRenderer 0\n                -useReducedRenderer 0\n                -smallObjectCulling 0\n                -smallObjectThreshold -1 \n                -interactiveDisableShadows 0\n                -interactiveBackFaceCull 0\n                -sortTransparent 1\n                -controllers 1\n                -nurbsCurves 1\n                -nurbsSurfaces 1\n                -polymeshes 1\n                -subdivSurfaces 1\n                -planes 1\n                -lights 1\n                -cameras 1\n                -controlVertices 1\n                -hulls 1\n                -grid 1\n                -imagePlane 1\n                -joints 1\n                -ikHandles 1\n                -deformers 1\n                -dynamics 1\n                -particleInstancers 1\n                -fluids 1\n                -hairSystems 1\n                -follicles 1\n                -nCloths 1\n                -nParticles 1\n                -nRigids 1\n                -dynamicConstraints 1\n                -locators 1\n                -manipulators 1\n"
-		+ "                -pluginShapes 1\n                -dimensions 1\n                -handles 1\n                -pivots 1\n                -textures 1\n                -strokes 1\n                -motionTrails 1\n                -clipGhosts 1\n                -bluePencil 1\n                -greasePencils 0\n                -excludeObjectPreset \"All\" \n                -shadows 0\n                -captureSequenceNumber -1\n                -width 0\n                -height 0\n                -sceneRenderFilter 0\n                -displayMode \"centerEye\" \n                -viewColor 0 0 0 1 \n                -useCustomBackground 1\n                $editorName;\n            stereoCameraView -e -viewSelected 0 $editorName;\n            stereoCameraView -e \n                -pluginObjects \"gpuCacheDisplayFilter\" 1 \n                -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n                $editorName; };\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n"
-		+ "        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.png\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"vertical2\\\" -ps 1 50 100 -ps 2 50 100 $gMainPane;\"\n\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 590\\n    -height 686\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 590\\n    -height 686\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"profilerPanel\" (localizedPanelLabel(\"Profiler Tool\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Profiler Tool\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"contentBrowserPanel\" (localizedPanelLabel(\"Content Browser\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Content Browser\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"Stereo\" (localizedPanelLabel(\"Stereo\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Stereo\")) -mbv $menusOkayInPanels  $panelName;\n"
+		+ "{ string $editorName = ($panelName+\"Editor\");\n            stereoCameraView -e \n                -camera \"|ShotCam\" \n                -useInteractiveMode 0\n                -displayLights \"default\" \n                -displayAppearance \"wireframe\" \n                -activeOnly 0\n                -ignorePanZoom 0\n                -wireframeOnShaded 0\n                -headsUpDisplay 1\n                -holdOuts 1\n                -selectionHiliteDisplay 1\n                -useDefaultMaterial 0\n                -bufferMode \"double\" \n                -twoSidedLighting 1\n                -backfaceCulling 0\n                -xray 0\n                -jointXray 0\n                -activeComponentsXray 0\n                -displayTextures 0\n                -smoothWireframe 0\n                -lineWidth 1\n                -textureAnisotropic 0\n                -textureHilight 1\n                -textureSampling 2\n                -textureDisplay \"modulate\" \n                -textureMaxSize 32768\n                -fogging 0\n                -fogSource \"fragment\" \n"
+		+ "                -fogMode \"linear\" \n                -fogStart 0\n                -fogEnd 100\n                -fogDensity 0.1\n                -fogColor 0.5 0.5 0.5 1 \n                -depthOfFieldPreview 1\n                -maxConstantTransparency 1\n                -objectFilterShowInHUD 1\n                -isFiltered 0\n                -colorResolution 4 4 \n                -bumpResolution 4 4 \n                -textureCompression 0\n                -transparencyAlgorithm \"frontAndBackCull\" \n                -transpInShadows 0\n                -cullingOverride \"none\" \n                -lowQualityLighting 0\n                -maximumNumHardwareLights 0\n                -occlusionCulling 0\n                -shadingModel 0\n                -useBaseRenderer 0\n                -useReducedRenderer 0\n                -smallObjectCulling 0\n                -smallObjectThreshold -1 \n                -interactiveDisableShadows 0\n                -interactiveBackFaceCull 0\n                -sortTransparent 1\n                -controllers 1\n                -nurbsCurves 1\n"
+		+ "                -nurbsSurfaces 1\n                -polymeshes 1\n                -subdivSurfaces 1\n                -planes 1\n                -lights 1\n                -cameras 1\n                -controlVertices 1\n                -hulls 1\n                -grid 1\n                -imagePlane 1\n                -joints 1\n                -ikHandles 1\n                -deformers 1\n                -dynamics 1\n                -particleInstancers 1\n                -fluids 1\n                -hairSystems 1\n                -follicles 1\n                -nCloths 1\n                -nParticles 1\n                -nRigids 1\n                -dynamicConstraints 1\n                -locators 1\n                -manipulators 1\n                -pluginShapes 1\n                -dimensions 1\n                -handles 1\n                -pivots 1\n                -textures 1\n                -strokes 1\n                -motionTrails 1\n                -clipGhosts 1\n                -bluePencil 1\n                -greasePencils 0\n                -excludeObjectPreset \"All\" \n"
+		+ "                -shadows 0\n                -captureSequenceNumber -1\n                -width 0\n                -height 0\n                -sceneRenderFilter 0\n                -displayMode \"centerEye\" \n                -viewColor 0 0 0 1 \n                -useCustomBackground 1\n                $editorName;\n            stereoCameraView -e -viewSelected 0 $editorName;\n            stereoCameraView -e \n                -pluginObjects \"gpuCacheDisplayFilter\" 1 \n                $editorName; };\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.xP:/\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"vertical2\\\" -ps 1 50 100 -ps 2 50 100 $gMainPane;\"\n\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n"
+		+ "\t\t\t\t\t\"modelPanel\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 655\\n    -height 665\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 655\\n    -height 665\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Side View\")) \n\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Side View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|ShotCam\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 0\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 0\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 589\\n    -height 686\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Side View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|ShotCam\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 0\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 0\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 589\\n    -height 686\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Side View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|ShotCam2\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 0\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 0\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 654\\n    -height 665\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Side View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|ShotCam2\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 0\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 0\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 654\\n    -height 665\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t$configName;\n\n            setNamedPanelLayout (localizedPanelLabel(\"Current Layout\"));\n        }\n\n        panelHistory -e -clear mainPanelHistory;\n        sceneUIReplacement -clear;\n\t}\n\n\ngrid -spacing 5 -size 12 -divisions 5 -displayAxes yes -displayGridLines yes -displayDivisionLines yes -displayPerspectiveLabels no -displayOrthographicLabels no -displayAxesBold yes -perspectiveLabelPosition axis -orthographicLabelPosition edge;\nviewManip -drawCompass 0 -compassAngle 0 -frontParameters \"\" -homeParameters \"\" -selectionLockParameters \"\";\n}\n");
 	setAttr ".st" 3;
 createNode script -n "sceneConfigurationScriptNode";
 	rename -uid "EDE487C8-4435-A2AB-09D2-EEB51D79BA06";
-	setAttr ".b" -type "string" "playbackOptions -min 11 -max 45 -ast 1 -aet 48 ";
+	setAttr ".b" -type "string" "playbackOptions -min 35 -max 62 -ast 1 -aet 70 ";
 	setAttr ".st" 6;
 createNode groupId -n "groupId6";
 	rename -uid "3FF38BB4-472A-BD7F-27A2-BFB24885ACE2";
@@ -4330,64 +4924,65 @@ createNode animCurveTL -n "eyes_ctrl_translateX";
 	rename -uid "F04C14FC-4435-31CF-C126-DAA43200D319";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  1 -0.21487447111205643 5 -1.2340143558813033
+	setAttr -s 15 ".ktv[0:14]"  1 -0.21487447111205643 5 -1.2340143558813033
 		 9 -1.2340143558813026 12 0.88576561730264192 14 -0.085083590147850663 17 -1.73311141676873
 		 20 -1.73311141676873 23 1.3695483242515338 25 1.0350395214664203 27 0.095948046744471285
-		 29 1.3564421739204169;
+		 29 1.052497629953363 32 0.48883375416563302 34 0.022412992000054172 36 1.4131917275899846
+		 39 -0.097841113076515662;
 createNode animCurveTL -n "eyes_ctrl_translateY";
 	rename -uid "9DD40C1D-4E5D-157D-3122-D7B86BD1EE87";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  1 -0.15259050072763714 5 -0.94439553797525022
+	setAttr -s 13 ".ktv[0:12]"  1 -0.15259050072763714 5 -0.94439553797525022
 		 9 -1.175629696172364 12 0 14 0 17 -1.4874683309375083 20 -1.4874683309375083 23 -0.31630585319445759
-		 27 -0.89113133650913179 29 -0.86630603115613125;
+		 27 -0.89113133650913179 29 -0.86630603115613125 32 -1.0723400412794004 34 -1.2070630026381424
+		 36 -0.781729121758588;
 createNode animCurveTL -n "eyes_ctrl_translateZ";
 	rename -uid "19149CF6-44D4-104F-FD97-CC87EF100EDD";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  1 0.43895087878918038 5 0.43093587142905404
+	setAttr -s 15 ".ktv[0:14]"  1 0.43895087878918038 5 0.43093587142905404
 		 9 0.43093587142905465 12 -0.99313439654088087 14 0.095397064761144304 17 -0.86286298022765529
 		 20 -0.86286298022765529 23 1.4100854394121491 25 1.5892703469107059 27 1.9879442796143734
-		 29 2.1692459363810679;
+		 29 2.685643581840198 32 2.974414699623587 34 2.8555830121856087 36 2.5650029050245173
+		 39 2.4769724474803936;
 createNode animCurveTA -n "eyes_ctrl_rotateX";
 	rename -uid "9AAAC69C-4B57-1E2E-020D-51B2A3C4AF2B";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 12 0 14 0 17 0 20 0 23 0;
+	setAttr -s 9 ".ktv[0:8]"  1 0 5 0 9 0 12 0 14 0 17 0 20 0 23 0 32 0;
 createNode animCurveTA -n "eyes_ctrl_rotateY";
 	rename -uid "FCB26D43-4F32-7BC8-CAF1-8DAB9E5D27C2";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 12 0 14 0 17 0 20 0 23 0;
+	setAttr -s 9 ".ktv[0:8]"  1 0 5 0 9 0 12 0 14 0 17 0 20 0 23 0 32 0;
 createNode animCurveTA -n "eyes_ctrl_rotateZ";
 	rename -uid "ECC9D46F-4541-2F4D-7BEB-28901BE42A6D";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 0 5 0 9 0 12 0 14 0 17 0 20 0 23 0;
+	setAttr -s 9 ".ktv[0:8]"  1 0 5 0 9 0 12 0 14 0 17 0 20 0 23 0 32 0;
 createNode animCurveTU -n "eyes_ctrl_scaleX";
 	rename -uid "C74508CC-48CB-A17E-D031-FAAC2B4A731E";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 1 5 1 9 1 12 1 14 1 17 1 20 1 23 1;
+	setAttr -s 9 ".ktv[0:8]"  1 1 5 1 9 1 12 1 14 1 17 1 20 1 23 1 32 1;
 createNode animCurveTU -n "eyes_ctrl_scaleY";
 	rename -uid "AAF1BBC6-48D2-203D-DE99-288E1EE3A515";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 1 5 1 9 1 12 1 14 1 17 1 20 1 23 1;
+	setAttr -s 9 ".ktv[0:8]"  1 1 5 1 9 1 12 1 14 1 17 1 20 1 23 1 32 1;
 createNode animCurveTU -n "eyes_ctrl_scaleZ";
 	rename -uid "DE9E67A2-4664-0244-E7EA-F0B60B697BC6";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 1 5 1 9 1 12 1 14 1 17 1 20 1 23 1;
+	setAttr -s 9 ".ktv[0:8]"  1 1 5 1 9 1 12 1 14 1 17 1 20 1 23 1 32 1;
 createNode animCurveTU -n "eyes_ctrl_follow";
 	rename -uid "78A45F71-4414-571E-BF28-CAB36B52D2A6";
 	setAttr ".tan" 9;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 1 5 1 9 1 12 1 14 1 17 1 20 1 23 1;
-	setAttr -s 8 ".kot[0:7]"  5 5 5 5 5 5 5 5;
-	setAttr -s 8 ".kox[0:7]"  1 1 1 1 1 1 1 0;
-	setAttr -s 8 ".koy[0:7]"  0 0 0 0 0 0 0 0;
-	setAttr -s 8 ".ots[0:7]"  9 9 9 9 9 9 9 0;
+	setAttr -s 9 ".ktv[0:8]"  1 1 5 1 9 1 12 1 14 1 17 1 20 1 23 1 32 1;
+	setAttr -s 9 ".kot[0:8]"  5 5 5 5 5 5 5 5 
+		5;
 createNode animCurveTL -n "r_eye_ctrl_translateX";
 	rename -uid "90605579-4FA7-C948-9268-508711DF01DB";
 	setAttr ".tan" 18;
@@ -4443,6 +5038,7 @@ createNode UsdDefaultSettings -n "UsdDefaultRenderSettings";
 lockNode -l 1 ;
 createNode trackInfoManager -n "trackInfoManager1";
 	rename -uid "F826103A-4E48-9438-6183-54B083B03FA9";
+	setAttr ".ti[0].t" -type "string" "";
 createNode animCurveTA -n "r_arm_firstFinguer_01_ctrl_rotateX";
 	rename -uid "7351AA4E-49C0-F83D-EDFE-F4A01FCB9EB2";
 	setAttr ".tan" 18;
@@ -5009,9 +5605,6 @@ createNode animCurveTU -n "PunchingBagCtrl_visibility";
 	setAttr ".wgt" no;
 	setAttr -s 3 ".ktv[0:2]"  1 1 12 1 23 1;
 	setAttr -s 3 ".kot[0:2]"  5 5 5;
-	setAttr -s 3 ".kox[0:2]"  0 0 0;
-	setAttr -s 3 ".koy[0:2]"  0 0 0;
-	setAttr -s 3 ".ots[0:2]"  9 9 9;
 createNode animCurveTL -n "PunchingBagCtrl_translateX";
 	rename -uid "7331C212-43DF-CEAE-263A-1AB12F763FF1";
 	setAttr ".tan" 18;
@@ -5042,9 +5635,841 @@ createNode animCurveTU -n "PunchingBagCtrl_scaleZ";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
 	setAttr -s 3 ".ktv[0:2]"  1 1 12 1 23 1;
+createNode sequencer -n "sequencer1";
+	rename -uid "0DF7E265-402B-3E3C-1118-7099D0A877EF";
+	setAttr ".mnf" 1;
+	setAttr ".mxf" 70;
+	setAttr -s 2 ".shts";
+createNode shot -n "shot1";
+	rename -uid "0D5104C2-4A98-8C17-0D77-E9B3A27F2995";
+	setAttr ".sf" 1;
+	setAttr ".ef" 43;
+	setAttr ".ssf" 1;
+	setAttr ".cv" no;
+	setAttr ".sn" -type "string" "shot1";
+	setAttr ".wres" 1024;
+	setAttr ".ca" 1;
+createNode animCurveTL -n "ShotCam2_translateX";
+	rename -uid "89F63608-4684-4F63-4C3F-51B704A91CF9";
+	setAttr ".tan" 1;
+	setAttr ".wgt" no;
+	setAttr -s 5 ".ktv[0:4]"  43 -0.86749546451849424 46 -0.86749546451849424
+		 50 -0.86749546451849424 55 -1.1191495509295442 59 -1.5838528435933232;
+	setAttr -s 5 ".kit[0:4]"  18 1 1 1 18;
+	setAttr -s 5 ".kot[0:4]"  18 1 1 1 18;
+	setAttr -s 5 ".kix[1:4]"  1 1 0.33017805477740414 1;
+	setAttr -s 5 ".kiy[1:4]"  0 0 -0.94391866818249204 0;
+	setAttr -s 5 ".kox[1:4]"  1 1 0.3301779794281422 1;
+	setAttr -s 5 ".koy[1:4]"  0 0 -0.94391869453928567 0;
+createNode animCurveTL -n "ShotCam2_translateY";
+	rename -uid "3476E5F3-4358-0C02-847C-66A47CDF7145";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 5 ".ktv[0:4]"  43 3.5696422184728847 46 3.5696422184728847
+		 50 3.5696422184728847 55 1.1939591336389948 59 1.0817896825634112;
+	setAttr -s 5 ".kit[1:4]"  1 1 18 18;
+	setAttr -s 5 ".kot[1:4]"  1 1 18 18;
+	setAttr -s 5 ".kix[1:4]"  1 1 0.44382840486828717 1;
+	setAttr -s 5 ".kiy[1:4]"  0 0 -0.89611179382489536 0;
+	setAttr -s 5 ".kox[1:4]"  1 1 0.44382840486828717 1;
+	setAttr -s 5 ".koy[1:4]"  0 0 -0.89611179382489536 0;
+createNode animCurveTL -n "ShotCam2_translateZ";
+	rename -uid "4E23C662-4952-B255-FD05-AAB964113EF5";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 5 ".ktv[0:4]"  43 -0.049690667782474794 46 -0.049690667782474794
+		 50 -0.049690667782474794 55 -3.7085123961050583 59 -4.6188958911444384;
+	setAttr -s 5 ".kit[1:4]"  1 1 18 18;
+	setAttr -s 5 ".kot[1:4]"  1 1 18 18;
+	setAttr -s 5 ".kix[1:4]"  1 1 0.081796152041563999 1;
+	setAttr -s 5 ".kiy[1:4]"  0 0 -0.99664908042459632 0;
+	setAttr -s 5 ".kox[1:4]"  1 1 0.081796152041563999 1;
+	setAttr -s 5 ".koy[1:4]"  0 0 -0.99664908042459621 0;
+createNode animCurveTU -n "ShotCam2_visibility";
+	rename -uid "D577B359-4FCC-ED5D-F006-34AB2E79F19B";
+	setAttr ".tan" 5;
+	setAttr ".wgt" no;
+	setAttr -s 3 ".ktv[0:2]"  43 1 46 1 50 1;
+	setAttr -s 3 ".kit[0:2]"  9 1 1;
+	setAttr -s 3 ".kix[1:2]"  1 1;
+	setAttr -s 3 ".kiy[1:2]"  0 0;
+createNode animCurveTA -n "ShotCam2_rotateX";
+	rename -uid "D82E4094-44AA-AFAA-DE4B-169B44D9593C";
+	setAttr ".tan" 1;
+	setAttr ".wgt" no;
+	setAttr -s 5 ".ktv[0:4]"  43 10.825545008067522 46 10.825545008067522
+		 50 10.825545008067522 55 20.629039292506306 59 20.808434233900936;
+	setAttr -s 5 ".kit[0:4]"  18 1 1 1 18;
+	setAttr -s 5 ".kot[0:4]"  18 1 1 1 18;
+	setAttr -s 5 ".kix[1:4]"  1 1 0.99735521582618269 1;
+	setAttr -s 5 ".kiy[1:4]"  0 0 0.072681314409610148 0;
+	setAttr -s 5 ".kox[1:4]"  1 1 0.99735521541889938 1;
+	setAttr -s 5 ".koy[1:4]"  0 0 0.072681319998477406 0;
+createNode animCurveTA -n "ShotCam2_rotateY";
+	rename -uid "5B0B40AA-45ED-8255-CB7C-51ABF083DC88";
+	setAttr ".tan" 1;
+	setAttr ".wgt" no;
+	setAttr -s 5 ".ktv[0:4]"  43 -152.602437469135 46 -152.602437469135
+		 50 -152.602437469135 55 -169.97914109620888 59 -172.57081583021477;
+	setAttr -s 5 ".kit[0:4]"  18 1 1 1 18;
+	setAttr -s 5 ".kot[0:4]"  18 1 1 1 18;
+	setAttr -s 5 ".kix[1:4]"  1 1 0.7408834171272134 1;
+	setAttr -s 5 ".kiy[1:4]"  0 0 -0.6716336517967989 0;
+	setAttr -s 5 ".kox[1:4]"  1 1 0.74088340802983843 1;
+	setAttr -s 5 ".koy[1:4]"  0 0 -0.67163366183217188 0;
+createNode animCurveTA -n "ShotCam2_rotateZ";
+	rename -uid "B6A8ACE5-49AB-B227-B5E5-9B866ADB5154";
+	setAttr ".tan" 1;
+	setAttr ".wgt" no;
+	setAttr -s 5 ".ktv[0:4]"  43 -4.8933842154957574 46 -4.8933842154957574
+		 50 -4.8933842154957574 55 -1.8477857594806899 59 -1.2935316286985363;
+	setAttr -s 5 ".kit[0:4]"  18 1 1 1 18;
+	setAttr -s 5 ".kot[0:4]"  18 1 1 1 18;
+	setAttr -s 5 ".kix[1:4]"  1 1 0.98699513735504896 1;
+	setAttr -s 5 ".kiy[1:4]"  0 0 0.16075011302480691 0;
+	setAttr -s 5 ".kox[1:4]"  1 1 0.98699513983545784 1;
+	setAttr -s 5 ".koy[1:4]"  0 0 0.16075009779525781 0;
+createNode animCurveTU -n "ShotCam2_scaleX";
+	rename -uid "F45AFE27-4A2A-66DB-AC7A-4C9F0F0B09D4";
+	setAttr ".tan" 1;
+	setAttr ".wgt" no;
+	setAttr -s 3 ".ktv[0:2]"  43 1 46 1 50 1;
+	setAttr -s 3 ".kit[0:2]"  18 1 1;
+	setAttr -s 3 ".kot[0:2]"  18 1 1;
+	setAttr -s 3 ".kix[1:2]"  1 1;
+	setAttr -s 3 ".kiy[1:2]"  0 0;
+	setAttr -s 3 ".kox[1:2]"  1 1;
+	setAttr -s 3 ".koy[1:2]"  0 0;
+createNode animCurveTU -n "ShotCam2_scaleY";
+	rename -uid "C3E2334D-46DB-14FF-CAE3-DF82516E7775";
+	setAttr ".tan" 1;
+	setAttr ".wgt" no;
+	setAttr -s 3 ".ktv[0:2]"  43 1 46 1 50 1;
+	setAttr -s 3 ".kit[0:2]"  18 1 1;
+	setAttr -s 3 ".kot[0:2]"  18 1 1;
+	setAttr -s 3 ".kix[1:2]"  1 1;
+	setAttr -s 3 ".kiy[1:2]"  0 0;
+	setAttr -s 3 ".kox[1:2]"  1 1;
+	setAttr -s 3 ".koy[1:2]"  0 0;
+createNode animCurveTU -n "ShotCam2_scaleZ";
+	rename -uid "FBDAEF7D-498D-39B6-ECF1-EDBA9F75D7E6";
+	setAttr ".tan" 1;
+	setAttr ".wgt" no;
+	setAttr -s 3 ".ktv[0:2]"  43 1 46 1 50 1;
+	setAttr -s 3 ".kit[0:2]"  18 1 1;
+	setAttr -s 3 ".kot[0:2]"  18 1 1;
+	setAttr -s 3 ".kix[1:2]"  1 1;
+	setAttr -s 3 ".kiy[1:2]"  0 0;
+	setAttr -s 3 ".kox[1:2]"  1 1;
+	setAttr -s 3 ".koy[1:2]"  0 0;
+createNode animCurveTL -n "r_cheeck_ctrl_translateX";
+	rename -uid "6B1810FD-4A68-8A06-ECC0-C086C2C9F378";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  41 0 43 -0.056884879342501665 49 -0.056884879342501665
+		 51 0;
+createNode animCurveTL -n "r_cheeck_ctrl_translateY";
+	rename -uid "D31BE142-4CE2-5364-512F-79835ADA2609";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  41 0 43 0.00061637836603757514 49 0.00061637836603757514
+		 51 0;
+createNode animCurveTL -n "r_cheeck_ctrl_translateZ";
+	rename -uid "6991B4F6-4856-A8CF-E392-AC80DE8C83B1";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  41 0 43 0.14645191510339362 49 0.14645191510339362
+		 51 0;
+createNode animCurveTA -n "r_cheeck_ctrl_rotateX";
+	rename -uid "794C7646-4999-215A-AFC1-9B97733DDB4E";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 0 49 0;
+createNode animCurveTA -n "r_cheeck_ctrl_rotateY";
+	rename -uid "169F5F3F-42F6-AB58-E994-86B15566B9E3";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 0 49 0;
+createNode animCurveTA -n "r_cheeck_ctrl_rotateZ";
+	rename -uid "E273FA43-4651-B725-CF58-BABF73BE5B2E";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 0 49 0;
+createNode animCurveTU -n "r_cheeck_ctrl_scaleX";
+	rename -uid "C17F3AD0-4176-0822-91C0-DD818BE532B6";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 1 49 1;
+createNode animCurveTU -n "r_cheeck_ctrl_scaleY";
+	rename -uid "C5AF19B9-4D07-4DAC-055E-37A878052BD2";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 1 49 1;
+createNode animCurveTU -n "r_cheeck_ctrl_scaleZ";
+	rename -uid "F9CDB68B-4D44-DC85-56F1-BF8D6C7A4CB2";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 1 49 1;
+createNode animCurveTL -n "r_corner_ctrl_translateX";
+	rename -uid "50FD3019-4D4F-DC70-F63D-80AB37710D92";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 5 ".ktv[0:4]"  41 0 43 0.20744172211519551 46 0.45299678240510194
+		 49 0.45299678240510194 51 -0.4970861796615359;
+createNode animCurveTL -n "r_corner_ctrl_translateY";
+	rename -uid "CD3D3F01-42BE-9FE7-9901-F89F2A46CB31";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 5 ".ktv[0:4]"  41 0 43 0.085207674862943658 46 0.074404304662103335
+		 49 0.074404304662103335 51 0.059009281912313083;
+createNode animCurveTL -n "r_corner_ctrl_translateZ";
+	rename -uid "C7412B10-4E79-CF69-B4F1-B78807E3206B";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 5 ".ktv[0:4]"  41 0 43 0.11325703233349246 46 0.089499523622623936
+		 49 0.089499523622623936 51 -0.081369398353726724;
+createNode animCurveTA -n "r_corner_ctrl_rotateX";
+	rename -uid "E2E84308-4F01-32E5-835C-7C93687A9E96";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 0 49 0;
+createNode animCurveTA -n "r_corner_ctrl_rotateY";
+	rename -uid "8CE97896-4DEE-295E-8146-798355C952AD";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 0 49 0;
+createNode animCurveTA -n "r_corner_ctrl_rotateZ";
+	rename -uid "349481FC-4204-1CCB-9DE3-8EA2101DF665";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 0 49 0;
+createNode animCurveTU -n "r_corner_ctrl_scaleX";
+	rename -uid "0399EC21-49E6-28C5-4FCB-89BDAD26325E";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 1 49 1;
+createNode animCurveTU -n "r_corner_ctrl_scaleY";
+	rename -uid "FCA7CBA2-47F7-BFBA-5A01-608CD4B2906A";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 1 49 1;
+createNode animCurveTU -n "r_corner_ctrl_scaleZ";
+	rename -uid "2EB1244D-46EB-BCA8-30CD-9F9278066773";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 1 49 1;
+createNode animCurveTL -n "upper_ctrl_translateX";
+	rename -uid "FC1F0F5C-4FF7-C3BA-AE89-89B921D21013";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 0 51 0.0039800364643142478;
+createNode animCurveTL -n "upper_ctrl_translateY";
+	rename -uid "F38AE763-4FA8-379B-EB6B-5E8561F1719C";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 0 51 0.054116765590574767;
+createNode animCurveTL -n "upper_ctrl_translateZ";
+	rename -uid "30D96E3B-4218-7197-F04F-29A13AF57718";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 0 51 0.0048271698973590274;
+createNode animCurveTA -n "upper_ctrl_rotateX";
+	rename -uid "24A6266E-4294-4B45-90E4-ACA9249B448E";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTA -n "upper_ctrl_rotateY";
+	rename -uid "EF8D7DEE-4C89-C8FD-F489-5585ECA2257D";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTA -n "upper_ctrl_rotateZ";
+	rename -uid "F4FC77FC-48CE-0B62-2381-B78E59A62EFE";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTU -n "upper_ctrl_scaleX";
+	rename -uid "E2F1CFDB-4245-87FE-9D8D-14B3F10B5F77";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 1;
+createNode animCurveTU -n "upper_ctrl_scaleY";
+	rename -uid "05B6C10F-42C9-26F0-18A0-FE908BE88123";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 1;
+createNode animCurveTU -n "upper_ctrl_scaleZ";
+	rename -uid "D4205933-47BE-E40A-CC6C-1C8E3BEB7E14";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 1;
+createNode animCurveTL -n "lower_ctrl_translateX";
+	rename -uid "0139F007-4219-860C-3FC1-45902D368246";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTL -n "lower_ctrl_translateY";
+	rename -uid "4D67E24A-4B7A-BE6A-633D-30A696C1072C";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTL -n "lower_ctrl_translateZ";
+	rename -uid "E544C583-48CF-939C-756C-5DBBCDA8089F";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTA -n "lower_ctrl_rotateX";
+	rename -uid "71B75C21-4E7F-F0D8-BE7A-DE969FD4EE4B";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTA -n "lower_ctrl_rotateY";
+	rename -uid "AFEBE420-4CA9-242C-E2BA-D4981B6079C8";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTA -n "lower_ctrl_rotateZ";
+	rename -uid "51FEEE58-47F6-7829-7D1A-AE9874521180";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTU -n "lower_ctrl_scaleX";
+	rename -uid "164B78BC-4E84-72A6-1875-0C878F8B28FA";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 1;
+createNode animCurveTU -n "lower_ctrl_scaleY";
+	rename -uid "6E741EF0-4173-2E23-AF79-8CB250997F91";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 1;
+createNode animCurveTU -n "lower_ctrl_scaleZ";
+	rename -uid "068271BC-440D-E3CD-AD57-E4B3A56400C4";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 1;
+createNode shot -n "shot2";
+	rename -uid "91297CC6-4BD6-9559-7119-67807B3DEDD9";
+	setAttr ".sf" 44;
+	setAttr ".ef" 70;
+	setAttr ".ssf" 44;
+	setAttr ".cv" no;
+	setAttr ".sn" -type "string" "shot2";
+	setAttr ".wres" 1024;
+createNode motionTrail -n "motionTrail2";
+	rename -uid "0388C5B2-4E96-3A82-90AC-6B8CC482A46C";
+	setAttr ".s" 30;
+	setAttr ".e" 70;
+createNode animCurveTL -n "l_corner_ctrl_translateX";
+	rename -uid "BA394BE9-4B51-8FA3-16E3-46A3AA4C30B2";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 5 ".ktv[0:4]"  41 0 43 0.50722678035614732 46 0.50722678035614732
+		 49 0.50722678035614732 51 -0.49284785110876939;
+createNode animCurveTL -n "l_corner_ctrl_translateY";
+	rename -uid "CA94B32F-4E03-E545-BB4D-15B52753AAB4";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 5 ".ktv[0:4]"  41 0 43 -0.10320439991674514 46 -0.10320439991674514
+		 49 -0.10320439991674514 51 -0.072078403422012105;
+createNode animCurveTL -n "l_corner_ctrl_translateZ";
+	rename -uid "970C03D5-4933-E7EC-83A5-578016472750";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 5 ".ktv[0:4]"  41 0 43 0.041213223904668486 46 0.041213223904668486
+		 49 0.041213223904668486 51 -0.1605164395761686;
+createNode animCurveTA -n "l_corner_ctrl_rotateX";
+	rename -uid "51FF41B5-4D20-0EE3-91D6-678E63EDD703";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 3 ".ktv[0:2]"  43 0 46 0 49 0;
+createNode animCurveTA -n "l_corner_ctrl_rotateY";
+	rename -uid "974806D9-40FC-9228-C7DD-918C391166A9";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 3 ".ktv[0:2]"  43 0 46 0 49 0;
+createNode animCurveTA -n "l_corner_ctrl_rotateZ";
+	rename -uid "DBB4B784-43D0-0CF8-DB2D-E2B9C205CCBC";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 3 ".ktv[0:2]"  43 0 46 0 49 0;
+createNode animCurveTU -n "l_corner_ctrl_scaleX";
+	rename -uid "23C950AE-4A50-FF33-F314-FCA1D0A28792";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 3 ".ktv[0:2]"  43 1 46 1 49 1;
+createNode animCurveTU -n "l_corner_ctrl_scaleY";
+	rename -uid "7A5DD614-46D4-7C6B-444E-45857723BB31";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 3 ".ktv[0:2]"  43 1 46 1 49 1;
+createNode animCurveTU -n "l_corner_ctrl_scaleZ";
+	rename -uid "FAB6963D-4C10-73AE-39B0-5E8FA0935A8D";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 3 ".ktv[0:2]"  43 1 46 1 49 1;
+createNode animCurveTL -n "l_cheeck_ctrl_translateX";
+	rename -uid "38C54344-40A4-CF9C-44A2-FBA8403B3114";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 5 ".ktv[0:4]"  41 0 43 0.15989873601575677 46 0.15989873601575677
+		 49 0.15989873601575677 51 0;
+createNode animCurveTL -n "l_cheeck_ctrl_translateY";
+	rename -uid "2962A64C-4576-0EE3-0B04-EA8A290D7304";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 5 ".ktv[0:4]"  41 0 43 0.12464576661886846 46 0.12464576661886846
+		 49 0.12464576661886846 51 0;
+createNode animCurveTL -n "l_cheeck_ctrl_translateZ";
+	rename -uid "B8FB1DC0-4891-BB20-C2D0-B7B98DACF1DF";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 5 ".ktv[0:4]"  41 0 43 0.22893141505308767 46 0.22893141505308767
+		 49 0.22893141505308767 51 0;
+createNode animCurveTA -n "l_cheeck_ctrl_rotateX";
+	rename -uid "5DEB34E7-470B-7C03-BC6A-F4824FBF9084";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 3 ".ktv[0:2]"  43 0 46 0 49 0;
+createNode animCurveTA -n "l_cheeck_ctrl_rotateY";
+	rename -uid "14BF2BC5-4E13-6C41-BFB8-D0806C96CCF8";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 3 ".ktv[0:2]"  43 0 46 0 49 0;
+createNode animCurveTA -n "l_cheeck_ctrl_rotateZ";
+	rename -uid "6E38905A-445C-DBCD-0860-91875B63E150";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 3 ".ktv[0:2]"  43 0 46 0 49 0;
+createNode animCurveTU -n "l_cheeck_ctrl_scaleX";
+	rename -uid "6B04436E-4480-3786-D72B-A1A56017F893";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 3 ".ktv[0:2]"  43 1 46 1 49 1;
+createNode animCurveTU -n "l_cheeck_ctrl_scaleY";
+	rename -uid "8B363AC0-4D52-D19F-878E-AA852EFEA156";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 3 ".ktv[0:2]"  43 1 46 1 49 1;
+createNode animCurveTU -n "l_cheeck_ctrl_scaleZ";
+	rename -uid "9FD20A52-4540-6ED0-E56B-9080EB9440E3";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 3 ".ktv[0:2]"  43 1 46 1 49 1;
+createNode animCurveTL -n "r_baseEye_ctrl_translateX";
+	rename -uid "D9149128-44F3-80CA-04F9-8AB67DFD3704";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTL -n "r_baseEye_ctrl_translateY";
+	rename -uid "32D96FFF-43ED-46B5-746C-CB98F848F124";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTL -n "r_baseEye_ctrl_translateZ";
+	rename -uid "A235912C-41A7-E3BE-3B97-7D85557BEFBE";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTA -n "r_baseEye_ctrl_rotateX";
+	rename -uid "0AAE46F5-4051-F796-F481-C5A56044E911";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTA -n "r_baseEye_ctrl_rotateY";
+	rename -uid "2EC33F04-4FD4-79E5-334F-569BD3212981";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTA -n "r_baseEye_ctrl_rotateZ";
+	rename -uid "A3B30A8B-4FA5-D0E7-3D32-87AF48197116";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTU -n "r_baseEye_ctrl_scaleX";
+	rename -uid "7EE80E78-40C5-972B-ACA4-939BBE2E8260";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 1;
+createNode animCurveTU -n "r_baseEye_ctrl_scaleY";
+	rename -uid "B0DF57BE-44CE-7235-A35F-738DE22B65BC";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 1 43 0.70710794688288769;
+createNode animCurveTU -n "r_baseEye_ctrl_scaleZ";
+	rename -uid "C030E8C9-425D-F2F2-446D-B59AB6E64C9F";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 1;
+createNode animCurveTL -n "l_baseEye_ctrl_translateX";
+	rename -uid "77121344-4047-BBE2-DE6B-1485A9BEFCE0";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTL -n "l_baseEye_ctrl_translateY";
+	rename -uid "8E9A8944-488C-249A-A12D-C99F96420411";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTL -n "l_baseEye_ctrl_translateZ";
+	rename -uid "8D67CFE6-4A69-60B7-77AC-EEA3CB6881BE";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTA -n "l_baseEye_ctrl_rotateX";
+	rename -uid "F98C50C3-4628-3A49-93EA-3C8B7BCF4D4C";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTA -n "l_baseEye_ctrl_rotateY";
+	rename -uid "29C2530E-4B04-A7A2-91C8-2D86A2ED4E98";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTA -n "l_baseEye_ctrl_rotateZ";
+	rename -uid "05DD5A84-4E00-CA25-73E2-33B0BE9B6653";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 0;
+createNode animCurveTU -n "l_baseEye_ctrl_scaleX";
+	rename -uid "3FA4E1B9-40B3-383D-0A74-BBAD3D50B4DF";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 1;
+createNode animCurveTU -n "l_baseEye_ctrl_scaleY";
+	rename -uid "DD2B6DC1-492C-7834-F54C-289B637A105A";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  41 1 43 0.77108669057782531;
+createNode animCurveTU -n "l_baseEye_ctrl_scaleZ";
+	rename -uid "BB2EA743-4786-273C-AFB9-B29482E505DE";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  41 1;
+createNode animCurveTL -n "jaw_ctrl_translateX";
+	rename -uid "35D07733-4E32-B1ED-48CD-2E923163D5E0";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTL -n "jaw_ctrl_translateY";
+	rename -uid "A0F65FA3-47EA-E6BC-263E-499D4D401E82";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTL -n "jaw_ctrl_translateZ";
+	rename -uid "2332E50C-4CD8-FE1F-8FF8-499569F1E294";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTA -n "jaw_ctrl_rotateX";
+	rename -uid "4E2CC9C1-45DF-767E-97AE-E689012A7A40";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 28.353741371520808;
+createNode animCurveTA -n "jaw_ctrl_rotateY";
+	rename -uid "7539BCC0-4CBD-32C1-A125-3998A25DE431";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTA -n "jaw_ctrl_rotateZ";
+	rename -uid "1EC660C3-47AF-16C6-8726-2D997FEDA0B7";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTU -n "jaw_ctrl_scaleX";
+	rename -uid "A5A53284-45D2-D34D-2F5D-CCAF86F43970";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTU -n "jaw_ctrl_scaleY";
+	rename -uid "74D0A22F-478B-508B-DD9E-9183436D6DEF";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTU -n "jaw_ctrl_scaleZ";
+	rename -uid "1764ED23-4F51-AD1D-A2BD-A0A1A4037D79";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTL -n "r_cornerLip_ctrl_translateX";
+	rename -uid "B84308C9-4606-8EC7-02BC-92AD4C6DF052";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 -0.16190679971444383;
+createNode animCurveTL -n "r_cornerLip_ctrl_translateY";
+	rename -uid "E660837E-4530-74E9-12D2-FCBA9ED26534";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 0.028800292973965125;
+createNode animCurveTL -n "r_cornerLip_ctrl_translateZ";
+	rename -uid "7BEF5731-402D-2850-ADB0-E59FA042C849";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 -0.089774572697658497;
+createNode animCurveTA -n "r_cornerLip_ctrl_rotateX";
+	rename -uid "60CC6541-487E-DB6E-5E4F-26843F59302A";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTA -n "r_cornerLip_ctrl_rotateY";
+	rename -uid "376C86CF-434A-E0D9-000D-9D9B8411F944";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTA -n "r_cornerLip_ctrl_rotateZ";
+	rename -uid "72757830-47A2-70B1-034F-4383B70ECFDF";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTU -n "r_cornerLip_ctrl_scaleX";
+	rename -uid "EA3B14A1-427C-DF13-A06E-B2A47756A08A";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTU -n "r_cornerLip_ctrl_scaleY";
+	rename -uid "FD92E02D-4052-3B63-BE93-55AC4328AD23";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTU -n "r_cornerLip_ctrl_scaleZ";
+	rename -uid "4893FEB8-4645-7A46-F260-80B05325E3E8";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTL -n "r_upperLip_03_ctrl_translateX";
+	rename -uid "31DA6A6B-4D9D-8E8B-5F3B-00AABE6F774F";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 -0.17229380942701816;
+createNode animCurveTL -n "r_upperLip_03_ctrl_translateY";
+	rename -uid "ECA6D47F-48D9-6D90-77B1-089418DA1068";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 0.024645234269645207;
+createNode animCurveTL -n "r_upperLip_03_ctrl_translateZ";
+	rename -uid "31170F2E-43C0-0A28-BB8C-37B1F29A412F";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 -0.069355592659331389;
+createNode animCurveTA -n "r_upperLip_03_ctrl_rotateX";
+	rename -uid "82C53B2D-4E5B-0C42-9A05-DF8544D325DB";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTA -n "r_upperLip_03_ctrl_rotateY";
+	rename -uid "376C0BCE-4153-422E-A134-D28BB6E2279F";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTA -n "r_upperLip_03_ctrl_rotateZ";
+	rename -uid "22DAF62A-4C3F-CA93-869D-B0B6BC9EC298";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTU -n "r_upperLip_03_ctrl_scaleX";
+	rename -uid "089C3958-4D90-B008-F17F-4899E9032DB3";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTU -n "r_upperLip_03_ctrl_scaleY";
+	rename -uid "25AF3700-41FC-5210-0906-7CB143602DEE";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTU -n "r_upperLip_03_ctrl_scaleZ";
+	rename -uid "FAA03E80-4E4F-4AC3-1634-6B91A6E2DF87";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTL -n "r_lowerLip_03_ctrl_translateX";
+	rename -uid "7DC2C4E3-465A-115A-B4C0-498DC52CBFAE";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 -0.17128154539213794;
+createNode animCurveTL -n "r_lowerLip_03_ctrl_translateY";
+	rename -uid "8452EED0-4521-FC56-14BF-14B8891DBA3E";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 0.026664128828402068;
+createNode animCurveTL -n "r_lowerLip_03_ctrl_translateZ";
+	rename -uid "3CA25588-41A0-E828-CF68-16A71C936CBA";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 -0.071094296635593524;
+createNode animCurveTA -n "r_lowerLip_03_ctrl_rotateX";
+	rename -uid "D63D23A6-4813-AAF2-C2CB-29BDF1127D02";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTA -n "r_lowerLip_03_ctrl_rotateY";
+	rename -uid "DAEE9515-433B-9749-9865-CE82FE9462BE";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTA -n "r_lowerLip_03_ctrl_rotateZ";
+	rename -uid "7CE86DF4-4B7B-4411-D785-A99A89C580FC";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTU -n "r_lowerLip_03_ctrl_scaleX";
+	rename -uid "4396F058-401D-6327-B87B-62AD07BB445B";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTU -n "r_lowerLip_03_ctrl_scaleY";
+	rename -uid "3C9523FB-42FD-60D6-FA3B-DBAA83A78289";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTU -n "r_lowerLip_03_ctrl_scaleZ";
+	rename -uid "FA84A5AC-4EEF-096B-7A68-35B6C854408F";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTL -n "l_upperLip_03_ctrl_translateX";
+	rename -uid "FA155DC3-4D1B-5601-24BF-3BB00B3FD112";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 -0.12427212899634452;
+createNode animCurveTL -n "l_upperLip_03_ctrl_translateY";
+	rename -uid "3F4A59FA-4D70-50AE-75E9-EBA4E8677ED5";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 0.047531951771526963;
+createNode animCurveTL -n "l_upperLip_03_ctrl_translateZ";
+	rename -uid "4113F2B1-407C-70BC-6AC7-15ABDF2395D4";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 0.01216625251496199;
+createNode animCurveTA -n "l_upperLip_03_ctrl_rotateX";
+	rename -uid "CB95D7B3-490D-EBC6-5B6A-5DA2BB73669F";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTA -n "l_upperLip_03_ctrl_rotateY";
+	rename -uid "E8656E1D-47EF-CA0A-AC38-759D7519CB52";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTA -n "l_upperLip_03_ctrl_rotateZ";
+	rename -uid "F61B58FE-48C8-B628-FE5C-778F71372FC4";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTU -n "l_upperLip_03_ctrl_scaleX";
+	rename -uid "E4433C69-4C82-7D6F-CD55-08AC9830895D";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTU -n "l_upperLip_03_ctrl_scaleY";
+	rename -uid "C9946318-496E-48C2-022A-BBA8F909CBA1";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTU -n "l_upperLip_03_ctrl_scaleZ";
+	rename -uid "2E78A8C8-4567-F450-5FCA-D5A1F61F1313";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTL -n "l_lowerLip_03_ctrl_translateX";
+	rename -uid "ABC6BA24-4E1B-3DC2-2ABB-21B61AEF9EB8";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 -0.12189420880307267;
+createNode animCurveTL -n "l_lowerLip_03_ctrl_translateY";
+	rename -uid "364F6BCE-4E89-293A-7884-8BA84F72E59E";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 0.054215679631984565;
+createNode animCurveTL -n "l_lowerLip_03_ctrl_translateZ";
+	rename -uid "31541083-4F38-6454-8E44-DDA46336EBC1";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 0.007302610976058198;
+createNode animCurveTA -n "l_lowerLip_03_ctrl_rotateX";
+	rename -uid "4C830034-4230-1811-4A3D-838F5E1C89BC";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTA -n "l_lowerLip_03_ctrl_rotateY";
+	rename -uid "755A56D0-4C14-8CC6-6237-2E972BE25579";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTA -n "l_lowerLip_03_ctrl_rotateZ";
+	rename -uid "B27E4CED-489C-FBC6-4111-5A98139F64DB";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTU -n "l_lowerLip_03_ctrl_scaleX";
+	rename -uid "AA4F8C81-4259-0342-8F70-FAAC78391EEF";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTU -n "l_lowerLip_03_ctrl_scaleY";
+	rename -uid "1D26BAF4-43E9-6328-8512-958A7399131A";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTU -n "l_lowerLip_03_ctrl_scaleZ";
+	rename -uid "25E43052-4C89-23FD-F945-859E02D9E463";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTL -n "l_cornerLip_ctrl_translateX";
+	rename -uid "94AC6894-4418-C93C-9D14-C199D06683A6";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 -0.12466243065866583;
+createNode animCurveTL -n "l_cornerLip_ctrl_translateY";
+	rename -uid "04794CC3-4FD5-CA86-59D1-6FBB5BCC1267";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 0.047853518447486754;
+createNode animCurveTL -n "l_cornerLip_ctrl_translateZ";
+	rename -uid "479FC757-4017-F5D1-2289-FC8EEAF70F57";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  49 0 51 -0.0044928097246701064;
+createNode animCurveTA -n "l_cornerLip_ctrl_rotateX";
+	rename -uid "BFA69F11-4313-A8CB-9E2A-B99B42696E22";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTA -n "l_cornerLip_ctrl_rotateY";
+	rename -uid "229F1580-4683-7673-0FF6-B99F1DCD7647";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTA -n "l_cornerLip_ctrl_rotateZ";
+	rename -uid "A9B0AB09-4299-2C12-0EC9-CC95DC7F9E49";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 0;
+createNode animCurveTU -n "l_cornerLip_ctrl_scaleX";
+	rename -uid "4998E501-42A3-B4B7-F684-5EABD0E0D365";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTU -n "l_cornerLip_ctrl_scaleY";
+	rename -uid "4E5FBDF9-430E-6A1E-67DE-7A9C411AFCBB";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
+createNode animCurveTU -n "l_cornerLip_ctrl_scaleZ";
+	rename -uid "C47835DD-46A2-9B2B-399F-A78B95DC5FE8";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  49 1;
 select -ne :time1;
-	setAttr ".o" 32;
-	setAttr ".unw" 32;
+	setAttr -av -k on ".cch";
+	setAttr -cb on ".ihi";
+	setAttr -k on ".nds";
+	setAttr -cb on ".bnm";
+	setAttr -k on ".o" 58;
+	setAttr ".unw" 58;
+select -ne :sequenceManager1;
+	setAttr ".o" 30;
 select -ne :hardwareRenderingGlobals;
 	setAttr ".otfna" -type "stringArray" 22 "NURBS Curves" "NURBS Surfaces" "Polygons" "Subdiv Surface" "Particles" "Particle Instance" "Fluids" "Strokes" "Image Planes" "UI" "Lights" "Cameras" "Locators" "Joints" "IK Handles" "Deformers" "Motion Trails" "Components" "Hair Systems" "Follicles" "Misc. UI" "Ornaments"  ;
 	setAttr ".otfva" -type "Int32Array" 22 0 1 1 1 1 1
@@ -5053,11 +6478,29 @@ select -ne :hardwareRenderingGlobals;
 	setAttr ".fprt" yes;
 	setAttr ".rtfm" 1;
 select -ne :renderPartition;
+	setAttr -k on ".cch";
+	setAttr -cb on ".ihi";
+	setAttr -k on ".nds";
+	setAttr -cb on ".bnm";
 	setAttr -s 6 ".st";
+	setAttr -cb on ".an";
+	setAttr -cb on ".pt";
 select -ne :renderGlobalsList1;
+	setAttr -k on ".cch";
+	setAttr -cb on ".ihi";
+	setAttr -k on ".nds";
+	setAttr -cb on ".bnm";
 select -ne :defaultShaderList1;
+	setAttr -k on ".cch";
+	setAttr -cb on ".ihi";
+	setAttr -k on ".nds";
+	setAttr -cb on ".bnm";
 	setAttr -s 10 ".s";
 select -ne :postProcessList1;
+	setAttr -k on ".cch";
+	setAttr -cb on ".ihi";
+	setAttr -k on ".nds";
+	setAttr -cb on ".bnm";
 	setAttr -s 2 ".p";
 select -ne :defaultRenderUtilityList1;
 	setAttr -s 405 ".u";
@@ -5072,9 +6515,31 @@ select -ne :openPBR_shader1;
 	setAttr ".bc" -type "float3" 0.40000001 0.40000001 0.40000001 ;
 	setAttr ".sr" 0.5;
 select -ne :initialShadingGroup;
+	setAttr -k on ".cch";
+	setAttr -cb on ".ihi";
+	setAttr -av -k on ".nds";
+	setAttr -cb on ".bnm";
 	setAttr -s 15 ".dsm";
+	setAttr -k on ".mwc";
+	setAttr -cb on ".an";
+	setAttr -cb on ".il";
+	setAttr -cb on ".vo";
+	setAttr -cb on ".eo";
+	setAttr -cb on ".fo";
+	setAttr -cb on ".epo";
 	setAttr ".ro" yes;
 select -ne :initialParticleSE;
+	setAttr -k on ".cch";
+	setAttr -cb on ".ihi";
+	setAttr -k on ".nds";
+	setAttr -cb on ".bnm";
+	setAttr -k on ".mwc";
+	setAttr -cb on ".an";
+	setAttr -cb on ".il";
+	setAttr -cb on ".vo";
+	setAttr -cb on ".eo";
+	setAttr -cb on ".fo";
+	setAttr -cb on ".epo";
 	setAttr ".ro" yes;
 select -ne :defaultRenderGlobals;
 	addAttr -ci true -h true -sn "dss" -ln "defaultSurfaceShader" -dt "string";
@@ -5092,8 +6557,33 @@ select -ne :defaultColorMgtGlobals;
 	setAttr ".otn" -type "string" "ACES 1.0 SDR-video (sRGB)";
 	setAttr ".potn" -type "string" "ACES 1.0 SDR-video (sRGB)";
 select -ne :hardwareRenderGlobals;
+	setAttr -k on ".cch";
+	setAttr -cb on ".ihi";
+	setAttr -k on ".nds";
+	setAttr -cb on ".bnm";
 	setAttr ".ctrs" 256;
 	setAttr ".btrs" 512;
+	setAttr -k off -cb on ".ehql";
+	setAttr -k off -cb on ".eams";
+	setAttr -k off ".eeaa";
+	setAttr -k off ".engm";
+	setAttr -k off ".mes";
+	setAttr -k off ".emb";
+	setAttr -k off ".mbbf";
+	setAttr -k off ".mbs";
+	setAttr -k off ".trm";
+	setAttr -k off -cb on ".tshc";
+	setAttr -k off ".clmt";
+	setAttr -k off -cb on ".tcov";
+	setAttr -k off -cb on ".lith";
+	setAttr -k off -cb on ".sobc";
+	setAttr -k off -cb on ".cuth";
+	setAttr -k off -cb on ".mgcs";
+	setAttr -k off ".twa";
+	setAttr -k off ".twz";
+	setAttr -k on ".hwcc";
+	setAttr -k on ".hwdp";
+	setAttr -k on ".hwql";
 select -ne :ikSystem;
 	setAttr -s 5 ".sol";
 connectAttr "l_leg_IK_ctrl_follow.o" "SquirtleRN.phl[1]";
@@ -5374,30 +6864,165 @@ connectAttr "head_ctrl_rotateZ.o" "SquirtleRN.phl[275]";
 connectAttr "head_ctrl_scaleX.o" "SquirtleRN.phl[276]";
 connectAttr "head_ctrl_scaleY.o" "SquirtleRN.phl[277]";
 connectAttr "head_ctrl_scaleZ.o" "SquirtleRN.phl[278]";
-connectAttr "r_leg_IK_ctrl_follow.o" "SquirtleRN.phl[279]";
-connectAttr "r_leg_IK_ctrl_toe.o" "SquirtleRN.phl[280]";
-connectAttr "r_leg_IK_ctrl_foot.o" "SquirtleRN.phl[281]";
-connectAttr "r_leg_IK_ctrl_tipFoot.o" "SquirtleRN.phl[282]";
-connectAttr "r_leg_IK_ctrl_heel.o" "SquirtleRN.phl[283]";
-connectAttr "r_leg_IK_ctrl_outerFoot.o" "SquirtleRN.phl[284]";
-connectAttr "r_leg_IK_ctrl_innerFoot.o" "SquirtleRN.phl[285]";
-connectAttr "r_leg_IK_ctrl_scaleX.o" "SquirtleRN.phl[286]";
-connectAttr "r_leg_IK_ctrl_scaleY.o" "SquirtleRN.phl[287]";
-connectAttr "r_leg_IK_ctrl_scaleZ.o" "SquirtleRN.phl[288]";
-connectAttr "r_leg_IK_ctrl_rotateX.o" "SquirtleRN.phl[289]";
-connectAttr "r_leg_IK_ctrl_rotateY.o" "SquirtleRN.phl[290]";
-connectAttr "r_leg_IK_ctrl_rotateZ.o" "SquirtleRN.phl[291]";
-connectAttr "r_leg_IK_ctrl_translateX.o" "SquirtleRN.phl[292]";
-connectAttr "r_leg_IK_ctrl_translateY.o" "SquirtleRN.phl[293]";
-connectAttr "r_leg_IK_ctrl_translateZ.o" "SquirtleRN.phl[294]";
-connectAttr "r_leg_IK_ctrl_Stretchy.o" "SquirtleRN.phl[295]";
-connectAttr "r_leg_PV_ctrl_follow.o" "SquirtleRN.phl[296]";
-connectAttr "r_leg_PV_ctrl_translateX.o" "SquirtleRN.phl[297]";
-connectAttr "r_leg_PV_ctrl_translateY.o" "SquirtleRN.phl[298]";
-connectAttr "r_leg_PV_ctrl_translateZ.o" "SquirtleRN.phl[299]";
-connectAttr "r_leg_PV_ctrl_rotateX.o" "SquirtleRN.phl[300]";
-connectAttr "r_leg_PV_ctrl_rotateY.o" "SquirtleRN.phl[301]";
-connectAttr "r_leg_PV_ctrl_rotateZ.o" "SquirtleRN.phl[302]";
+connectAttr "l_baseEye_ctrl_scaleX.o" "SquirtleRN.phl[279]";
+connectAttr "l_baseEye_ctrl_scaleY.o" "SquirtleRN.phl[280]";
+connectAttr "l_baseEye_ctrl_scaleZ.o" "SquirtleRN.phl[281]";
+connectAttr "l_baseEye_ctrl_translateX.o" "SquirtleRN.phl[282]";
+connectAttr "l_baseEye_ctrl_translateY.o" "SquirtleRN.phl[283]";
+connectAttr "l_baseEye_ctrl_translateZ.o" "SquirtleRN.phl[284]";
+connectAttr "l_baseEye_ctrl_rotateX.o" "SquirtleRN.phl[285]";
+connectAttr "l_baseEye_ctrl_rotateY.o" "SquirtleRN.phl[286]";
+connectAttr "l_baseEye_ctrl_rotateZ.o" "SquirtleRN.phl[287]";
+connectAttr "r_baseEye_ctrl_scaleX.o" "SquirtleRN.phl[288]";
+connectAttr "r_baseEye_ctrl_scaleY.o" "SquirtleRN.phl[289]";
+connectAttr "r_baseEye_ctrl_scaleZ.o" "SquirtleRN.phl[290]";
+connectAttr "r_baseEye_ctrl_translateX.o" "SquirtleRN.phl[291]";
+connectAttr "r_baseEye_ctrl_translateY.o" "SquirtleRN.phl[292]";
+connectAttr "r_baseEye_ctrl_translateZ.o" "SquirtleRN.phl[293]";
+connectAttr "r_baseEye_ctrl_rotateX.o" "SquirtleRN.phl[294]";
+connectAttr "r_baseEye_ctrl_rotateY.o" "SquirtleRN.phl[295]";
+connectAttr "r_baseEye_ctrl_rotateZ.o" "SquirtleRN.phl[296]";
+connectAttr "l_cornerLip_ctrl_translateX.o" "SquirtleRN.phl[297]";
+connectAttr "l_cornerLip_ctrl_translateY.o" "SquirtleRN.phl[298]";
+connectAttr "l_cornerLip_ctrl_translateZ.o" "SquirtleRN.phl[299]";
+connectAttr "l_cornerLip_ctrl_rotateX.o" "SquirtleRN.phl[300]";
+connectAttr "l_cornerLip_ctrl_rotateY.o" "SquirtleRN.phl[301]";
+connectAttr "l_cornerLip_ctrl_rotateZ.o" "SquirtleRN.phl[302]";
+connectAttr "l_cornerLip_ctrl_scaleX.o" "SquirtleRN.phl[303]";
+connectAttr "l_cornerLip_ctrl_scaleY.o" "SquirtleRN.phl[304]";
+connectAttr "l_cornerLip_ctrl_scaleZ.o" "SquirtleRN.phl[305]";
+connectAttr "l_upperLip_03_ctrl_translateX.o" "SquirtleRN.phl[306]";
+connectAttr "l_upperLip_03_ctrl_translateY.o" "SquirtleRN.phl[307]";
+connectAttr "l_upperLip_03_ctrl_translateZ.o" "SquirtleRN.phl[308]";
+connectAttr "l_upperLip_03_ctrl_rotateX.o" "SquirtleRN.phl[309]";
+connectAttr "l_upperLip_03_ctrl_rotateY.o" "SquirtleRN.phl[310]";
+connectAttr "l_upperLip_03_ctrl_rotateZ.o" "SquirtleRN.phl[311]";
+connectAttr "l_upperLip_03_ctrl_scaleX.o" "SquirtleRN.phl[312]";
+connectAttr "l_upperLip_03_ctrl_scaleY.o" "SquirtleRN.phl[313]";
+connectAttr "l_upperLip_03_ctrl_scaleZ.o" "SquirtleRN.phl[314]";
+connectAttr "l_lowerLip_03_ctrl_translateX.o" "SquirtleRN.phl[315]";
+connectAttr "l_lowerLip_03_ctrl_translateY.o" "SquirtleRN.phl[316]";
+connectAttr "l_lowerLip_03_ctrl_translateZ.o" "SquirtleRN.phl[317]";
+connectAttr "l_lowerLip_03_ctrl_rotateX.o" "SquirtleRN.phl[318]";
+connectAttr "l_lowerLip_03_ctrl_rotateY.o" "SquirtleRN.phl[319]";
+connectAttr "l_lowerLip_03_ctrl_rotateZ.o" "SquirtleRN.phl[320]";
+connectAttr "l_lowerLip_03_ctrl_scaleX.o" "SquirtleRN.phl[321]";
+connectAttr "l_lowerLip_03_ctrl_scaleY.o" "SquirtleRN.phl[322]";
+connectAttr "l_lowerLip_03_ctrl_scaleZ.o" "SquirtleRN.phl[323]";
+connectAttr "r_lowerLip_03_ctrl_translateX.o" "SquirtleRN.phl[324]";
+connectAttr "r_lowerLip_03_ctrl_translateY.o" "SquirtleRN.phl[325]";
+connectAttr "r_lowerLip_03_ctrl_translateZ.o" "SquirtleRN.phl[326]";
+connectAttr "r_lowerLip_03_ctrl_rotateX.o" "SquirtleRN.phl[327]";
+connectAttr "r_lowerLip_03_ctrl_rotateY.o" "SquirtleRN.phl[328]";
+connectAttr "r_lowerLip_03_ctrl_rotateZ.o" "SquirtleRN.phl[329]";
+connectAttr "r_lowerLip_03_ctrl_scaleX.o" "SquirtleRN.phl[330]";
+connectAttr "r_lowerLip_03_ctrl_scaleY.o" "SquirtleRN.phl[331]";
+connectAttr "r_lowerLip_03_ctrl_scaleZ.o" "SquirtleRN.phl[332]";
+connectAttr "r_upperLip_03_ctrl_translateX.o" "SquirtleRN.phl[333]";
+connectAttr "r_upperLip_03_ctrl_translateY.o" "SquirtleRN.phl[334]";
+connectAttr "r_upperLip_03_ctrl_translateZ.o" "SquirtleRN.phl[335]";
+connectAttr "r_upperLip_03_ctrl_rotateX.o" "SquirtleRN.phl[336]";
+connectAttr "r_upperLip_03_ctrl_rotateY.o" "SquirtleRN.phl[337]";
+connectAttr "r_upperLip_03_ctrl_rotateZ.o" "SquirtleRN.phl[338]";
+connectAttr "r_upperLip_03_ctrl_scaleX.o" "SquirtleRN.phl[339]";
+connectAttr "r_upperLip_03_ctrl_scaleY.o" "SquirtleRN.phl[340]";
+connectAttr "r_upperLip_03_ctrl_scaleZ.o" "SquirtleRN.phl[341]";
+connectAttr "r_cornerLip_ctrl_translateX.o" "SquirtleRN.phl[342]";
+connectAttr "r_cornerLip_ctrl_translateY.o" "SquirtleRN.phl[343]";
+connectAttr "r_cornerLip_ctrl_translateZ.o" "SquirtleRN.phl[344]";
+connectAttr "r_cornerLip_ctrl_rotateX.o" "SquirtleRN.phl[345]";
+connectAttr "r_cornerLip_ctrl_rotateY.o" "SquirtleRN.phl[346]";
+connectAttr "r_cornerLip_ctrl_rotateZ.o" "SquirtleRN.phl[347]";
+connectAttr "r_cornerLip_ctrl_scaleX.o" "SquirtleRN.phl[348]";
+connectAttr "r_cornerLip_ctrl_scaleY.o" "SquirtleRN.phl[349]";
+connectAttr "r_cornerLip_ctrl_scaleZ.o" "SquirtleRN.phl[350]";
+connectAttr "jaw_ctrl_translateX.o" "SquirtleRN.phl[351]";
+connectAttr "jaw_ctrl_translateY.o" "SquirtleRN.phl[352]";
+connectAttr "jaw_ctrl_translateZ.o" "SquirtleRN.phl[353]";
+connectAttr "jaw_ctrl_rotateX.o" "SquirtleRN.phl[354]";
+connectAttr "jaw_ctrl_rotateY.o" "SquirtleRN.phl[355]";
+connectAttr "jaw_ctrl_rotateZ.o" "SquirtleRN.phl[356]";
+connectAttr "jaw_ctrl_scaleX.o" "SquirtleRN.phl[357]";
+connectAttr "jaw_ctrl_scaleY.o" "SquirtleRN.phl[358]";
+connectAttr "jaw_ctrl_scaleZ.o" "SquirtleRN.phl[359]";
+connectAttr "l_cheeck_ctrl_translateX.o" "SquirtleRN.phl[360]";
+connectAttr "l_cheeck_ctrl_translateY.o" "SquirtleRN.phl[361]";
+connectAttr "l_cheeck_ctrl_translateZ.o" "SquirtleRN.phl[362]";
+connectAttr "l_cheeck_ctrl_rotateX.o" "SquirtleRN.phl[363]";
+connectAttr "l_cheeck_ctrl_rotateY.o" "SquirtleRN.phl[364]";
+connectAttr "l_cheeck_ctrl_rotateZ.o" "SquirtleRN.phl[365]";
+connectAttr "l_cheeck_ctrl_scaleX.o" "SquirtleRN.phl[366]";
+connectAttr "l_cheeck_ctrl_scaleY.o" "SquirtleRN.phl[367]";
+connectAttr "l_cheeck_ctrl_scaleZ.o" "SquirtleRN.phl[368]";
+connectAttr "r_cheeck_ctrl_translateX.o" "SquirtleRN.phl[369]";
+connectAttr "r_cheeck_ctrl_translateY.o" "SquirtleRN.phl[370]";
+connectAttr "r_cheeck_ctrl_translateZ.o" "SquirtleRN.phl[371]";
+connectAttr "r_cheeck_ctrl_rotateX.o" "SquirtleRN.phl[372]";
+connectAttr "r_cheeck_ctrl_rotateY.o" "SquirtleRN.phl[373]";
+connectAttr "r_cheeck_ctrl_rotateZ.o" "SquirtleRN.phl[374]";
+connectAttr "r_cheeck_ctrl_scaleX.o" "SquirtleRN.phl[375]";
+connectAttr "r_cheeck_ctrl_scaleY.o" "SquirtleRN.phl[376]";
+connectAttr "r_cheeck_ctrl_scaleZ.o" "SquirtleRN.phl[377]";
+connectAttr "r_corner_ctrl_translateX.o" "SquirtleRN.phl[378]";
+connectAttr "r_corner_ctrl_translateY.o" "SquirtleRN.phl[379]";
+connectAttr "r_corner_ctrl_translateZ.o" "SquirtleRN.phl[380]";
+connectAttr "r_corner_ctrl_rotateX.o" "SquirtleRN.phl[381]";
+connectAttr "r_corner_ctrl_rotateY.o" "SquirtleRN.phl[382]";
+connectAttr "r_corner_ctrl_rotateZ.o" "SquirtleRN.phl[383]";
+connectAttr "r_corner_ctrl_scaleX.o" "SquirtleRN.phl[384]";
+connectAttr "r_corner_ctrl_scaleY.o" "SquirtleRN.phl[385]";
+connectAttr "r_corner_ctrl_scaleZ.o" "SquirtleRN.phl[386]";
+connectAttr "l_corner_ctrl_translateX.o" "SquirtleRN.phl[387]";
+connectAttr "l_corner_ctrl_translateY.o" "SquirtleRN.phl[388]";
+connectAttr "l_corner_ctrl_translateZ.o" "SquirtleRN.phl[389]";
+connectAttr "l_corner_ctrl_rotateX.o" "SquirtleRN.phl[390]";
+connectAttr "l_corner_ctrl_rotateY.o" "SquirtleRN.phl[391]";
+connectAttr "l_corner_ctrl_rotateZ.o" "SquirtleRN.phl[392]";
+connectAttr "l_corner_ctrl_scaleX.o" "SquirtleRN.phl[393]";
+connectAttr "l_corner_ctrl_scaleY.o" "SquirtleRN.phl[394]";
+connectAttr "l_corner_ctrl_scaleZ.o" "SquirtleRN.phl[395]";
+connectAttr "upper_ctrl_translateX.o" "SquirtleRN.phl[396]";
+connectAttr "upper_ctrl_translateY.o" "SquirtleRN.phl[397]";
+connectAttr "upper_ctrl_translateZ.o" "SquirtleRN.phl[398]";
+connectAttr "upper_ctrl_rotateX.o" "SquirtleRN.phl[399]";
+connectAttr "upper_ctrl_rotateY.o" "SquirtleRN.phl[400]";
+connectAttr "upper_ctrl_rotateZ.o" "SquirtleRN.phl[401]";
+connectAttr "upper_ctrl_scaleX.o" "SquirtleRN.phl[402]";
+connectAttr "upper_ctrl_scaleY.o" "SquirtleRN.phl[403]";
+connectAttr "upper_ctrl_scaleZ.o" "SquirtleRN.phl[404]";
+connectAttr "lower_ctrl_translateX.o" "SquirtleRN.phl[405]";
+connectAttr "lower_ctrl_translateY.o" "SquirtleRN.phl[406]";
+connectAttr "lower_ctrl_translateZ.o" "SquirtleRN.phl[407]";
+connectAttr "lower_ctrl_rotateX.o" "SquirtleRN.phl[408]";
+connectAttr "lower_ctrl_rotateY.o" "SquirtleRN.phl[409]";
+connectAttr "lower_ctrl_rotateZ.o" "SquirtleRN.phl[410]";
+connectAttr "lower_ctrl_scaleX.o" "SquirtleRN.phl[411]";
+connectAttr "lower_ctrl_scaleY.o" "SquirtleRN.phl[412]";
+connectAttr "lower_ctrl_scaleZ.o" "SquirtleRN.phl[413]";
+connectAttr "r_leg_IK_ctrl_follow.o" "SquirtleRN.phl[414]";
+connectAttr "r_leg_IK_ctrl_toe.o" "SquirtleRN.phl[415]";
+connectAttr "r_leg_IK_ctrl_foot.o" "SquirtleRN.phl[416]";
+connectAttr "r_leg_IK_ctrl_tipFoot.o" "SquirtleRN.phl[417]";
+connectAttr "r_leg_IK_ctrl_heel.o" "SquirtleRN.phl[418]";
+connectAttr "r_leg_IK_ctrl_outerFoot.o" "SquirtleRN.phl[419]";
+connectAttr "r_leg_IK_ctrl_innerFoot.o" "SquirtleRN.phl[420]";
+connectAttr "r_leg_IK_ctrl_scaleX.o" "SquirtleRN.phl[421]";
+connectAttr "r_leg_IK_ctrl_scaleY.o" "SquirtleRN.phl[422]";
+connectAttr "r_leg_IK_ctrl_scaleZ.o" "SquirtleRN.phl[423]";
+connectAttr "r_leg_IK_ctrl_rotateX.o" "SquirtleRN.phl[424]";
+connectAttr "r_leg_IK_ctrl_rotateY.o" "SquirtleRN.phl[425]";
+connectAttr "r_leg_IK_ctrl_rotateZ.o" "SquirtleRN.phl[426]";
+connectAttr "r_leg_IK_ctrl_translateX.o" "SquirtleRN.phl[427]";
+connectAttr "r_leg_IK_ctrl_translateY.o" "SquirtleRN.phl[428]";
+connectAttr "r_leg_IK_ctrl_translateZ.o" "SquirtleRN.phl[429]";
+connectAttr "r_leg_IK_ctrl_Stretchy.o" "SquirtleRN.phl[430]";
+connectAttr "r_leg_PV_ctrl_follow.o" "SquirtleRN.phl[431]";
+connectAttr "r_leg_PV_ctrl_translateX.o" "SquirtleRN.phl[432]";
+connectAttr "r_leg_PV_ctrl_translateY.o" "SquirtleRN.phl[433]";
+connectAttr "r_leg_PV_ctrl_translateZ.o" "SquirtleRN.phl[434]";
+connectAttr "r_leg_PV_ctrl_rotateX.o" "SquirtleRN.phl[435]";
+connectAttr "r_leg_PV_ctrl_rotateY.o" "SquirtleRN.phl[436]";
+connectAttr "r_leg_PV_ctrl_rotateZ.o" "SquirtleRN.phl[437]";
 connectAttr "BG.di" "Floor.do";
 connectAttr "polyPlane1.out" "FloorShape.i";
 connectAttr "BG.di" "pPlane1.do";
@@ -5424,6 +7049,25 @@ connectAttr "PunchingBagCtrl_scaleZ.o" "PunchingBagCtrl.sz";
 connectAttr "groupId7.id" "PunchingBagShape.iog.og[0].gid";
 connectAttr ":initialShadingGroup.mwc" "PunchingBagShape.iog.og[0].gco";
 connectAttr "groupId6.id" "PunchingBagShape.ciog.cog[0].cgid";
+connectAttr "ShotCam2_translateX.o" "ShotCam2.tx";
+connectAttr "ShotCam2_translateY.o" "ShotCam2.ty";
+connectAttr "ShotCam2_translateZ.o" "ShotCam2.tz";
+connectAttr "ShotCam2_rotateX.o" "ShotCam2.rx";
+connectAttr "ShotCam2_rotateY.o" "ShotCam2.ry";
+connectAttr "ShotCam2_rotateZ.o" "ShotCam2.rz";
+connectAttr "ShotCam2_visibility.o" "ShotCam2.v";
+connectAttr "ShotCam2_scaleX.o" "ShotCam2.sx";
+connectAttr "ShotCam2_scaleY.o" "ShotCam2.sy";
+connectAttr "ShotCam2_scaleZ.o" "ShotCam2.sz";
+connectAttr "motionTrail2.pts" "ShotCam2_motionTrailShape.pts";
+connectAttr "motionTrail2.lp" "ShotCam2_motionTrailShape.lp";
+connectAttr "motionTrail2.f" "ShotCam2_motionTrailShape.f";
+connectAttr "motionTrail2.kt" "ShotCam2_motionTrailShape.kt";
+connectAttr "motionTrail2.fk" "ShotCam2_motionTrailShape.fk";
+connectAttr "motionTrail2.ekt" "ShotCam2_motionTrailShape.ekt";
+connectAttr "ShotCam2.msg" "ShotCam2_motionTrailShape.tr";
+connectAttr "motionTrail2.s" "ShotCam2_motionTrailShape.s";
+connectAttr "motionTrail2.b" "ShotCam2_motionTrailShape.b";
 relationship "link" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
@@ -5431,7 +7075,15 @@ relationship "shadowLink" ":lightLinker1" ":initialParticleSE.message" ":default
 connectAttr "layerManager.dli[0]" "defaultLayer.id";
 connectAttr "renderLayerManager.rlmi[0]" "defaultRenderLayer.rlid";
 connectAttr "layerManager.dli[1]" "BG.id";
+connectAttr "shot1.msg" "sequencer1.shts" -na;
+connectAttr "shot2.msg" "sequencer1.shts" -na;
+connectAttr "ShotCamShape.msg" "shot1.ccm";
+connectAttr "ShotCamShape2.msg" "shot2.ccm";
+connectAttr "ShotCam2.wm" "motionTrail2.im";
+connectAttr "ShotCam2.rp" "motionTrail2.lp";
+connectAttr "ShotCam2.msg" "motionTrail2.so";
 connectAttr "trackInfoManager1.msg" ":sequenceManager1.tim";
+connectAttr "sequencer1.msg" ":sequenceManager1.seqts" -na;
 connectAttr "defaultRenderLayer.msg" ":defaultRenderingList1.r" -na;
 connectAttr "FloorShape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "pPlaneShape1.iog" ":initialShadingGroup.dsm" -na;
