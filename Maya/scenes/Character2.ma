@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Character2.ma
-//Last modified: Thu, Nov 26, 2026 12:20:53 PM
+//Last modified: Wed, Dec 02, 2026 10:59:48 PM
 //Codeset: 1252
 requires maya "2027";
 requires "stereoCamera" "10.0";
@@ -14,12 +14,12 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "16256470-42DB-1CE6-92EB-BC8D683054BD";
+fileInfo "UUID" "5B132954-4A54-C854-11B9-B388F9344033";
 createNode transform -s -n "persp";
 	rename -uid "50A247D5-C042-AED7-01B4-DCB89E9990C4";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 17.120748698989647 12.21292046430254 19.222277936436654 ;
-	setAttr ".r" -type "double3" -8.3999999999943942 401.99999999991547 5.3498230970930056e-16 ;
+	setAttr ".t" -type "double3" 4.9971999481826783 3.6963278715222874 18.147273603498029 ;
+	setAttr ".r" -type "double3" 365.99999999894203 734.39999999999657 0 ;
 	setAttr ".rp" -type "double3" 2.2204460492503131e-16 -1.7763568394002505e-15 0 ;
 	setAttr ".rpt" -type "double3" 4.5984228575923028e-16 1.3542659583793884e-16 -1.7060677095543478e-15 ;
 createNode camera -s -n "perspShape" -p "persp";
@@ -27,7 +27,7 @@ createNode camera -s -n "perspShape" -p "persp";
 	setAttr -k off ".v" no;
 	setAttr ".pze" yes;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 25.079770579064235;
+	setAttr ".coi" 20.387170544364846;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -34741,7 +34741,7 @@ createNode mesh -n "Character2Shape" -p "Character2";
 	setAttr -k off ".v";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr ".pv" -type "double2" 0.25597134977579117 0.1839594691991806 ;
+	setAttr ".pv" -type "double2" 0.59640057384967804 0.38111117482185364 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr -s 3740 ".uvst[0].uvsp";
 	setAttr ".uvst[0].uvsp[0:249]" -type "float2" 0.36396727 0.22729206 0.34242287
@@ -35852,7 +35852,7 @@ createNode mesh -n "Character2Shape" -p "Character2";
 		-2.2913756 0.39446396 1.5857713 -2.3336537 0.77972937 1.6919668 -2.0223162 -0.34954467 
 		1.8914769 -2.1996038 0.037226364 0.67318714 -1.7077466 -0.0093706697 1.700888 -2.4875793 
 		0.72578305 1.9903158 -2.4597161 0.34608644 1.2584736 -1.9644812 -0.85319465 1.7643206 
-		-2.2906427 -0.42993107 0.72257608 -1.8322818 -1.2011167 0.71489489 -1.9408746 -1.3865492 
+		-2.2906427 -0.42993107 0.72257608 -1.8322818 -1.2011167 0.71489489 -1.9408746 -1.487385 
 		0.94097352 -2.0004208 -1.330308 0.90423167 -1.9263606 -1.0715564 -8.4372587e-06 -1.6140755 
 		-0.99318922 0.0035613179 -1.3594986 1.3854413 -6.3946363e-06 -1.8485487 -0.98823816 
 		-5.4699058e-06 -1.8307284 -0.77807295 -7.6467404e-06 -1.8427526 -0.93530685 -7.5522939e-06 
@@ -35884,10 +35884,10 @@ createNode mesh -n "Character2Shape" -p "Character2";
 		1.5696074 -1.3325202 -0.64553136 1.9053438 -1.4522281 -0.40306669 2.0163314 -1.4016626 
 		-0.10585867 2.0724807 -1.596171 0.32293504 1.5974468 -1.7600888 0.96236855 1.2767828 
 		-1.3222798 -0.80602837 -2.6468645e-06 -1.4667803 -0.59574091 -1.941939e-06 -1.7895498 
-		0.75780851 0.33611724 -1.7461071 0.79400545 1.128278 -1.72163 1.3324399 0.53923875 
-		-1.556529 -0.62827569 0.55075938 -1.5963632 -1.0940992 0.51409185 -1.8077973 -1.2226504 
-		0.46822366 -1.8937154 -1.4548652 0.44805533 -1.8516971 -1.4208307 0.43985289 -1.7252553 
-		-1.3654306 0.39897886 -1.5570879 -1.0322388 0.38738301 -1.3266792 -0.96001858 1.4494102 
+		0.75780851 0.34025019 -1.7310472 0.79639357 1.128278 -1.72163 1.3324399 0.36165082 
+		-1.5745864 -0.60108608 0.43382743 -1.6103064 -0.99060905 0.39513382 -1.8073128 -1.1434373 
+		0.40671974 -1.8897805 -1.4073045 0.38420147 -1.851297 -1.3680226 0.37326786 -1.7326391 
+		-1.3306885 0.39897886 -1.5570879 -1.0322388 0.38738301 -1.3266792 -0.96001858 1.4494102 
 		-0.96831012 0.027593071 1.4927602 -0.95331824 0.024406247 1.4924707 -0.95269585 0.090695433 
 		1.4442952 -0.98065853 0.10439812 1.4978521 -0.92891651 0.1625596 1.4478188 -0.96247619 
 		0.1514672 1.4821801 -0.92735499 0.0071877539 1.4832658 -0.9327054 0.085433476 1.4618977 
@@ -36216,7 +36216,7 @@ createNode mesh -n "Character2Shape" -p "Character2";
 		-0.88381118 -0.59877628 1.459379 -0.9508329 0.03004331 1.1896358 -0.80826378 0.34857738 
 		1.8590052 -1.3772464 0.14037248 1.6822162 -1.105793 -0.47782615 1.6976273 -1.103382 
 		0.047513008 1.5581917 -0.96733284 -0.5456872 1.3668647 -0.85119838 -0.76676309 0.79540211 
-		-0.82593179 -0.89318269 0.63018972 -1.6812763 0.029062193 0.50035173 -0.75007683 
+		-0.82593179 -0.89318269 0.39307973 -1.6812763 0.029062193 0.50035173 -0.75007683 
 		-0.92674315 1.2141012 -0.097792238 -0.29637429 1.2688017 -0.37839121 -0.55899745 
 		0.40913206 -0.22136928 -0.37280372 0.26979157 -0.047844879 -0.34020841 0.16235615 
 		-0.96119136 1.272143 0.27159321 -1.2220697 1.3609011 1.2087319 -1.0804871 0.88982213 
@@ -36470,7 +36470,7 @@ createNode mesh -n "Character2Shape" -p "Character2";
 		-0.95756727 -0.18334065 -0.093076915 -1.16676 -2.1383309 0.94743294 -1.6721386 -2.4286435 
 		0.73944062 -1.9656037 -2.3980429 0.36779705 -1.9398683 -2.2388303 -0.016267313 -1.1498026 
 		-1.9330542 -0.70059776 -0.9274354 -1.7225645 -0.92132765 -1.809809 -2.0097866 -0.38764793 
-		-0.72217262 -1.8325912 -1.199612 -0.71453238 -1.9411795 -1.3853197 -0.92554665 -2.000437 
+		-0.72217262 -1.8325912 -1.199612 -0.71453238 -1.9411795 -1.4861555 -0.92554665 -2.000437 
 		-1.329263 -0.89015543 -1.9263043 -1.0701663 -0.74436605 -1.6147776 -1.0438033 -1.9024609 
 		-1.7673559 -0.34119868 -1.402985 -1.7223219 -0.86679077 -1.4446559 -1.5096362 -0.67022586 
 		-1.8227997 -1.5318258 -0.36206043 -2.0964177 -1.8994594 0.47602153 -2.1186345 -2.1834297 
@@ -36484,15 +36484,15 @@ createNode mesh -n "Character2Shape" -p "Character2";
 		-2.1235147 1.4953372 -1.1331356 -1.5251133 -0.83782816 -1.2171338 -1.3140004 -0.7871294 
 		-1.0411826 -1.7204353 -1.1932476 -1.9708179 -2.2170124 -0.071006544 -1.8458519 -2.02652 
 		-0.43211225 -1.9618413 -2.0361044 -0.30664241 -2.0991552 -2.1696382 -0.012737692 
-		-0.44794223 -1.8524159 -1.4202236 -0.68030035 -1.847923 -1.3959879 -0.46809512 -1.8935374 
-		-1.453897 -0.23407751 -2.261811 1.588652 -0.25351232 -2.3570108 1.7864522 -0.51412272 
-		-1.8075241 -1.2212893 -1.7002056 -2.4875796 0.72641712 -1.9899404 -2.459708 0.34610665 
-		-2.0266738 -2.3909726 0.2882098 -1.6418344 -2.5199084 0.83274752 -0.53903663 -1.5561883 
-		-0.62766165 -0.55031627 -1.5959493 -1.093594 -0.5170306 -2.3707292 1.7280235 -1.2225943 
+		-0.38410214 -1.8519386 -1.3674806 -0.68030035 -1.847923 -1.3959879 -0.40660492 -1.8896207 
+		-1.4064355 -0.23407751 -2.261811 1.588652 -0.25351232 -2.3570108 1.7864522 -0.39516005 
+		-1.8070892 -1.1423239 -1.7002056 -2.4875796 0.72641712 -1.9899404 -2.459708 0.34610665 
+		-2.0266738 -2.3909726 0.2882098 -1.6418344 -2.5199084 0.83274752 -0.36145654 -1.5742958 
+		-0.60056359 -0.43346092 -1.6099626 -0.99018967 -0.5170306 -2.3707292 1.7280235 -1.2225943 
 		-2.4543533 1.2583469 -1.3325061 -2.0403266 -0.87577218 -1.1784509 -1.9701152 -0.83359379 
 		-2.1351905 -2.0419235 -0.024401546 -1.949644 -1.919929 -0.32540274 -1.3964224 -1.8600634 
-		-0.85451114 -0.98189533 -1.8965416 -1.2893807 -0.69059819 -1.693957 -1.3439999 -0.44018114 
-		-1.7252488 -1.3642459 -2.0611544 -2.323369 0.31072235 -0.3358312 -1.7466329 0.79118413 
+		-0.85451114 -0.98189533 -1.8965416 -1.2893807 -0.69059819 -1.693957 -1.3439999 -0.37356067 
+		-1.7326336 -1.3296386 -2.0611544 -2.323369 0.31072235 -0.33904329 -1.7313679 0.79366344 
 		-0.27473539 -1.9010698 1.1184535 -0.5266338 -2.0109632 1.1433132 -1.6081483 -2.4016671 
 		1.0059241 -1.5729578 -2.5199587 0.97746366 -0.69436949 -1.6497489 1.523773 -1.1470513 
 		-1.7206125 1.3342527 -1.2498991 -2.3090942 1.062835 -1.2576911 -2.3639159 1.1749541 
@@ -36831,7 +36831,7 @@ createNode mesh -n "Character2Shape" -p "Character2";
 		-1.2852337 -0.93248433 -0.76653373 -1.2364414 -0.91970599 -0.74485123 -0.47686601 
 		-0.41879737 0.35616308 -0.43066186 -0.51885039 0.52669597 -0.095154628 -0.54663664 
 		0.52773267 -0.096295469 -0.42043224 0.52415645 -0.20050795 -0.60172647 0.53101134;
-	setAttr ".pt[2822:2987]" -0.29835221 -0.40662104 0.46021783 -0.62979329 -1.681525 
+	setAttr ".pt[2822:2987]" -0.29835221 -0.40662104 0.46021783 -0.3926833 -1.681525 
 		0.028967656 -1.6217993 -1.1864496 -0.48863298 -1.6729994 -1.1904485 -0.29120719 -1.6347463 
 		-1.1911734 0.073679104 -1.4311087 -1.1584188 0.70529735 -1.1817517 -1.0896596 0.91173595 
 		-0.71619213 -1.088748 1.1457409 -0.57349843 -0.85525393 -0.97078377 -0.49810824 -1.0015318 
@@ -67507,8 +67507,6 @@ createNode mesh -n "UpperEyelidLShape" -p "UpperEyelidL";
 createNode transform -n "UpperEyelidR";
 	rename -uid "D93B6B3F-447E-430F-9BCC-27A3BC862C28";
 	setAttr ".v" no;
-	setAttr ".rp" -type "double3" -0.26967958360910416 12.453245639801025 1.1544414758682251 ;
-	setAttr ".sp" -type "double3" -0.26967958360910416 12.453245639801025 1.1544414758682251 ;
 createNode mesh -n "UpperEyelidRShape" -p "UpperEyelidR";
 	rename -uid "BF13797D-4551-39B1-E9AB-A7BCE6F8EDCE";
 	setAttr -k off ".v";
@@ -67965,17 +67963,195 @@ createNode mesh -n "UpperEyelidRShape" -p "UpperEyelidR";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "polySurface1";
+	rename -uid "9DEE7934-4143-E947-8D60-E18261E31D99";
+	setAttr ".v" no;
+	setAttr ".t" -type "double3" 0 0 0.021693580494134168 ;
+	setAttr ".rp" -type "double3" 0 8.1944117546081543 0.32728791236877441 ;
+	setAttr ".sp" -type "double3" 0 8.1944117546081543 0.32728791236877441 ;
+createNode mesh -n "polySurfaceShape2" -p "polySurface1";
+	rename -uid "9A4D4753-4EA9-21DB-9BAA-CAA31997B788";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0.5 0.5 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 371 ".pt";
+	setAttr ".pt[0:165]" -type "float3"  0.013491372 0.22537437 0.095486954 
+		0.0062352717 0.2393592 0.047493733 0 0.1541665 0.032061394 0 0.14340821 0.079069369 
+		-0.0062352717 0.2393592 0.047493733 -0.013491372 0.22537437 0.095486954 -0.20869514 
+		0.36021554 0.11236544 0.0092486003 0.24706605 0.033059552 -0.0092486003 0.24706605 
+		0.033059552 0.20869514 0.36021554 0.11236544 0.0041695721 0.21155994 0.0011119023 
+		-0.13078178 0.21870777 -0.14814925 0.13078178 0.21870777 -0.14814925 -0.0041695721 
+		0.21155994 0.0011119023 0.0054970132 0.15606114 -0.11205475 0 0.14701587 -0.024337878 
+		0 0.14701587 -0.024337878 -0.0054970132 0.15606114 -0.11205475 0 0.09889964 -0.031933621 
+		0 0.081738219 -0.12827206 0.13789459 -0.023419484 0.091430455 0.1401061 0.00086665992 
+		0.074480794 0.14019734 0.012271508 0.065504655 0.13776265 -0.009037829 0.085214831 
+		-0.13776265 -0.009037829 0.085214831 -0.14019734 0.012271508 0.065504655 -0.1401061 
+		0.00086663011 0.074480794 -0.13789459 -0.023419484 0.091430455 0.14102249 0.013343391 
+		0.036281258 0.14096104 0.025266565 0.024422562 -0.14096104 0.025266565 0.024422562 
+		-0.14102249 0.013343391 0.036281258 0.14431725 0.0069109844 -0.0034254454 0.1442107 
+		0.013983316 -0.026762895 -0.1442107 0.013983316 -0.026762895 -0.14431725 0.0069109844 
+		-0.0034254454 0.14289246 -0.014148177 -0.023114432 0.14163408 -0.013128799 -0.050169483 
+		-0.14163408 -0.013128829 -0.050169483 -0.14289246 -0.014148177 -0.023114432 0.13667786 
+		-0.048460204 -0.059553713 0.13652208 -0.044138998 -0.032056361 -0.13652208 -0.044138998 
+		-0.032056361 -0.13667786 -0.048460204 -0.059553713 0.1306199 -0.072038211 -0.011002686 
+		0.12969467 -0.086195484 -0.027781721 -0.12969467 -0.086195514 -0.027781721 -0.1306199 
+		-0.072038211 -0.011002686 0.13172698 -0.095416263 0.011108027 0.13217592 -0.075803898 
+		0.023578204 -0.13217592 -0.075803898 0.023578204 -0.13172698 -0.095416263 0.011108027 
+		0.13430502 -0.063261814 0.068376794 0.13291951 -0.071844786 0.059875481 -0.13291951 
+		-0.071844786 0.059875481 -0.13430502 -0.063261844 0.068376794 0.13462314 -0.056691207 
+		0.08242134 0.13581452 -0.054455563 0.089779712 -0.13581452 -0.054455563 0.089779712 
+		-0.13462314 -0.056691207 0.08242134 0.087637305 0.24808256 -0.087425999 0.081000254 
+		0.30801988 0.072242521 -0.081000254 0.30801988 0.07224267 -0.087637305 0.24808256 
+		-0.087425888 0.071010984 0.24284294 0.22964056 -0.071010984 0.24284294 0.22964072 
+		0.063394681 0.1553376 0.25029951 -0.063394681 0.1553376 0.25029951 0.057896215 0.037128918 
+		0.21693534 -0.057896215 0.037128918 0.21693534 0.05656267 -0.077916659 0.12725803 
+		-0.05656267 -0.077916659 0.12725803 0.057818159 -0.15368457 0.01433661 -0.057818159 
+		-0.15368457 0.01433661 0.047914606 -0.13206239 -0.12589429 -0.047914606 -0.13206239 
+		-0.12589425 0.056627609 -0.031359058 -0.21854562 -0.056627609 -0.031359058 -0.21854559 
+		0.067764506 0.088131703 -0.21168807 -0.067764506 0.088131703 -0.21168803 -0.048667379 
+		-0.27438673 0.26267055 -0.047451444 -0.35248524 0.038632561 0.047451444 -0.35248506 
+		0.038632561 0.048667379 -0.27438655 0.26267055 -0.051360559 -0.24980117 -0.23424613 
+		0.051360559 -0.24980141 -0.23424621 -0.057292785 -0.073361777 -0.45812374 0.057292785 
+		-0.073361963 -0.45812377 -0.045531038 0.15767992 -0.46819258 0.045531038 0.15767966 
+		-0.46819267 -0.031286187 0.34362531 -0.25093669 0.031275433 0.34362596 -0.25094727 
+		0.038118344 0.46672964 -0.025228716 -0.038135421 0.46673518 -0.025235159 0.07243374 
+		0.33806601 0.27675611 -0.072437182 0.33806658 0.27675727 0.033848986 0.10925745 0.45100084 
+		-0.033848986 0.10925777 0.45100093 -0.0083161984 -0.15714498 0.42625445 0.0083161984 
+		-0.15714477 0.42625448 0.044760905 0.21012512 0.044048175 0.082646951 0.22245282 
+		0.048392538 0.17759797 0.19432971 0.20982936 0.10369754 0.14063212 0.13852903 -0.10369754 
+		0.14063212 0.13852903 -0.17759797 0.19432971 0.20982936 -0.082646951 0.22245282 0.048392866 
+		-0.044761386 0.21012484 0.044049248 0.2865229 0.020597769 0.19399546 0.18273735 -0.014553552 
+		0.15151063 -0.18273735 -0.014553552 0.15151063 -0.2865229 0.020597769 0.19399546 
+		0.3452107 -0.16847488 -0.039730459 0.25954258 -0.20917714 0.0034203937 -0.25954258 
+		-0.20917714 0.0034203937 -0.3452107 -0.16847488 -0.039730459 0.32849649 -0.12710902 
+		-0.35393241 0.24926662 -0.21505319 -0.24553004 -0.24926662 -0.21505319 -0.24553004 
+		-0.32849649 -0.12710902 -0.35393241 0.14214367 0.011236791 -0.41137394 0.16451263 
+		-0.0060557169 -0.37038213 -0.16451263 -0.0060557169 -0.37038213 -0.14214367 0.011236791 
+		-0.41137394 0.15117335 0.12041909 -0.2301452 0.11967401 0.090336889 -0.26839668 -0.1196808 
+		0.090336889 -0.26840627 -0.15118013 0.12041909 -0.23015481 -0.089513548 0 0.22103149 
+		-0.090686202 0 0.31830177 -0.1791033 0 0.10671777 -0.135875 0 0.10671777 0.135875 
+		0 0.10671777 0.1791033 0 0.10671777 0.090686202 0 0.31830177 0.089513548 0 0.22103149 
+		-0.061219174 0 0.2530033 -0.062106811 0 0.33652285 0.062106811 0 0.33652285 0.061219174 
+		0 0.2530033 0 0 0.19497661 0 0 0.28564209 -0.17888612 0 0.095636785 -0.12815765 0 
+		0.091325924 0.12815765 0 0.091325924 0.17888612 0 0.095636785 -0.077794015 0 -0.19886665 
+		-0.042320691 0 -0.18317431 0.042320691 0 -0.18317431 0.077794015 0 -0.19886665 0 
+		0 -0.30089056 0 0 -0.25757807 0 0 -0.25757807 0 0 -0.30089056 0 0 -0.31188032 0 0 
+		-0.27455005 0.049706526 0.20523147 0.10458788 0.12082388 0.22356597 0.097239919 -0.049707748 
+		0.20523101 0.10458723 -0.12082388 0.22356597 0.097239703 0.082866862 0.16250893 -0.092413478 
+		0.10969412 0.19214009 -0.048056904 -0.082866862 0.16250893 -0.092411906 -0.10969412 
+		0.19214009 -0.048056904 -0.1324203 0.27385613 -0.038095757 -0.09344285 0.19295861 
+		-0.18825333;
+	setAttr ".pt[166:331]" 0.093442895 0.19295847 -0.18824835 0.13242047 0.27385592 
+		-0.038092043 -0.16716999 0.24549271 0.228609 0.16716516 0.24548823 0.22860417 -0.059888702 
+		0.087016009 -0.36597338 0.059888702 0.087015934 -0.36597064 -0.020877436 -0.0079223448 
+		-0.37603968 0.020877436 -0.0079223448 -0.37603825 0.026544431 -0.20732988 -0.25924543 
+		-0.026544431 -0.20732988 -0.25924543 -0.16335937 0.00073918188 0.37224403 0.16335937 
+		0.00073931715 0.37224403 -0.098641485 -0.16723801 0.30738366 0.098641485 -0.16723795 
+		0.30738366 -0.0062305504 -0.21825363 0.073645756 0.0062305504 -0.21825361 0.073645756 
+		0.024792053 -0.26651624 -0.085113429 -0.024792116 -0.26652846 -0.085113585 0.34537491 
+		-0.21801634 -0.18982022 0.25251913 -0.25622281 -0.1443157 -0.34537491 -0.21801634 
+		-0.18982022 -0.25251913 -0.25622281 -0.1443157 -0.097951226 0.28346312 -0.28416023 
+		-0.057766739 0.38296008 -0.080790229 -0.050269511 0.33934653 0.26099047 -0.06969329 
+		0.035927992 0.48654324 -0.070153177 -0.2209259 0.41700152 -0.07276585 -0.27442971 
+		0.17609529 -0.062394071 -0.30919391 -0.007329897 -0.066504829 -0.21735948 -0.25266889 
+		-0.085853763 -0.032983169 -0.42774919 -0.097651392 0.13191049 -0.45429417 0.097944349 
+		0.28346553 -0.28416923 0.057756916 0.38296717 -0.080793247 0.050269403 0.33934629 
+		0.2608614 0.06969329 0.035928275 0.48654324 0.070153177 -0.22092569 0.41700152 0.07276585 
+		-0.27442959 0.17609529 0.062394071 -0.30919385 -0.0073299082 0.066504829 -0.21735966 
+		-0.25266889 0.085853763 -0.032983411 -0.42774925 0.097651392 0.13191044 -0.4542942 
+		0.014311339 -0.25826412 0.033590969 0.0050826189 -0.17758328 0.21805933 0.026859887 
+		-0.022853032 0.3221333 0.046262473 0.15585642 0.3353624 0.062017135 0.32066548 0.28057453 
+		0.042667605 0.39228183 0.059452146 0.032473907 0.30798939 -0.13206375 0.030665122 
+		0.13973732 -0.30517679 0.014643589 -0.047556326 -0.32184592 0.0070276624 -0.21304543 
+		-0.19936824 -0.014311339 -0.25826398 0.033590984 -0.0050826189 -0.17758307 0.21805939 
+		-0.026859887 -0.022852888 0.32213333 -0.046262473 0.15585648 0.33536246 -0.062014762 
+		0.32066527 0.28057411 -0.042673625 0.39228323 0.059450984 -0.032473907 0.30798939 
+		-0.13206416 -0.030665122 0.13973735 -0.30517679 -0.014643589 -0.04755637 -0.32184592 
+		-0.0070276624 -0.21304554 -0.19936824 -0.20428874 0.1422175 -0.25331277 0.20428874 
+		0.1422175 -0.25331277 0.0090572862 0.1194229 -0.21778122 -0.0090572853 0.1194229 
+		-0.21778122 0.088938244 0.13152495 -0.30669892 -0.088938646 0.13152495 -0.30669951 
+		0.012393203 0.083086155 -0.30162838 -0.012393283 0.083086155 -0.3016285 0 0.059935201 
+		-0.22612584 0 0.045914236 -0.30157322 -0.13617404 0.25320023 -0.091580734 -0.096139319 
+		0.23227552 -0.059262678 -0.080698915 0.26099357 0.052244298 -0.11344497 0.26410511 
+		0.096176438 0.13617404 0.25320023 -0.091580734 0.096139319 0.23227552 -0.059262678 
+		0.080698915 0.26099357 0.052244298 0.11344497 0.26410511 0.096176438 -0.026183242 
+		0.19220351 0.17719987 -0.0025396752 0.18138564 0.11576571 0.0025396752 0.18138564 
+		0.11576571 0.026183242 0.19220351 0.17719987 0 0.26812929 0.24245907 0 0.15691511 
+		0.15931752 -0.19812748 0.10887005 0.25267327 0.19812748 0.10887005 0.25267327 0 0.27259123 
+		0.49506748 0.013855424 0 0.40989852 0 0 0.39377934 -0.013855424 0 0.40989852 -0.097382419 
+		0 0.31066108 0.097382419 0 0.31066108 -0.1722393 0.17838462 0.28610799 -0.13933818 
+		0.22813053 0.24865189 -0.13839272 0.24406107 0.10324145 -0.086773612 0.23634064 0.047839139 
+		-0.11381873 0.21461922 -0.04858505 -0.14209096 0.15334517 -0.23184429 -0.16003342 
+		0.091332205 -0.37924576 0.1722393 0.17838462 0.28610799 0.13933818 0.22813053 0.24865189 
+		0.13839272 0.24406107 0.10324145 0.086773612 0.23634064 0.047839139 0.11381873 0.21461922 
+		-0.04858505 0.14209096 0.15334517 -0.23184429 0.16003342 0.091332205 -0.37924576 
+		-0.13314076 0.071719177 0.29997629 -0.039399981 0.078514099 0.36807668 0 -0.078033552 
+		0.64494461 0.039399981 0.078472272 0.36807579 0.13314076 0.071719177 0.29997629 0.33471552 
+		-0.0088621881 0.067972071 -0.33471552 -0.0088621881 0.067972071 0.29834449 0.060340811 
+		0.29719207 -0.29834449 0.060340811 0.29719207 0.34625021 -0.1087017 -0.10653954 -0.34625021 
+		-0.1087017 -0.10653954 0.33245546 -0.022778269 0.0096677719 -0.33245546 -0.022778269 
+		0.0096677719 0.14065541 0 -0.016792024 0.095814764 0 -0.01868201 -0.14065541 0 -0.016792024 
+		-0.095814764 0 -0.01868201 0.34797701 -0.13894036 -0.20827809 0.34476638 -0.015123152 
+		-0.092095785 -0.3447592 -0.01512821 -0.091689005 -0.34797701 -0.13894036 -0.20827809 
+		0.31479084 0 -0.260216 -0.31479084 0 -0.260216 0.33706924 -0.10470372 -0.31828913 
+		-0.33706924 -0.10470372 -0.31828913 0.19803232 0 -0.2152413 0.26128852 0 -0.016938319 
+		0.27613023 0 0.067392983 0.27389085 0 0.085970156 0.10191849 0 0.34898502 0.045055024 
+		0 0.44722992 0 0 0.40406969 -0.045055024 0 0.44722992 -0.10191849 0 0.34898502 -0.27389085 
+		0 0.085970156 -0.27613023 0 0.067392983 -0.26128852 0 -0.016938319 -0.19803232 0 
+		-0.2152413 0.045822732 0 -0.52737314 0 0 -0.53804916 -0.045822732 0 -0.52737314 -0.016698604 
+		0 -0.45607543 0 0 -0.45552319 0.016698604 0 -0.45607543 -0.055952124 0.014551504 
+		-0.48577735 0 0.0036709297 -0.48502073 0.055952124 0.014551504 -0.48577735 0.0038834319 
+		0 -0.25357738 0.019673901 0 -0.27896717 0.086558342 0 -0.39428705 0.18121068 0 -0.43180349 
+		0.21233562 0.053623319 -0.48480299 -0.0038834319 0 -0.25357738 -0.019673901 0 -0.27896717 
+		-0.086558342 0 -0.39428705 -0.18121068 0 -0.43180349 -0.21233523 0.053623319 -0.48480242 
+		0.090034299 0.037325162 -0.41857883;
+	setAttr ".pt[332:370]" 0.030306827 0.048923492 -0.41059667 0 0.025330473 -0.40629777 
+		-0.030306805 0.04908352 -0.41059661 -0.09003412 0.037428599 -0.41858152 0.0044590374 
+		-0.0090020606 0.37225372 0 -0.054572444 0.43518424 -0.0044590374 -0.0090020606 0.37225372 
+		-0.11023834 0.0036033506 0.27739787 -0.34978935 -0.013941281 0.038371742 -0.35019344 
+		-0.028706348 -0.078232273 -0.36058491 -0.0338347 -0.17279059 -0.35618502 -0.014106954 
+		-0.28009918 -0.22575192 0.0095115071 -0.4147135 -0.056157522 0.0026388438 -0.51154852 
+		0 0 -0.5153296 0.056157608 0.0026388438 -0.51154864 0.22575256 0.0095115071 -0.41471446 
+		0.35618502 -0.014106954 -0.28009918 0.36058491 -0.0338347 -0.17279059 0.35019362 
+		-0.028684421 -0.078233324 0.34978831 -0.01391866 0.038371611 0.11023834 0.0035448649 
+		0.27739558 -0.28757191 0.035009205 -0.44306734 -0.35357487 0.18447725 -0.48894283 
+		-0.29029164 0.03263443 -0.34595582 -0.25858134 -0.080014691 -0.21475019 -0.2536746 
+		-0.065189429 -0.039590627 -0.19923483 0.21076934 0.31025428 -0.11314767 0.2735216 
+		0.27240461 -0.11745973 0.44399828 0.068168543 0 0.43281513 0.44205806 0.11745973 
+		0.44399828 0.068168543 0.11314767 0.2735216 0.27240461 0.19923483 0.21076934 0.31025428 
+		0.2536746 -0.065189429 -0.039590627 0.25858134 -0.080014691 -0.21475019 0.29029164 
+		0.03263443 -0.34595582 0.35357487 0.1844238 -0.48893154 0.28757221 0.034907244 -0.44306281;
+createNode transform -n "polySurface2";
+	rename -uid "341F12FF-4AB8-855C-04FF-2689D57B49AE";
+	setAttr ".t" -type "double3" 0 0 0.021693580494134168 ;
+createNode mesh -n "polySurfaceShape3" -p "polySurface2";
+	rename -uid "AF1ED2D5-405F-221C-EB04-40BC1CA11FC2";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0.5 0.5 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "6D5BE510-4211-58EF-4C42-5682C80D5C69";
+	rename -uid "5CCE281A-4318-AFDD-E2EE-9AAB1F9A2659";
 	setAttr -s 23 ".lnk";
 	setAttr -s 23 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "5BC961BA-4A3A-FC76-F9FA-96ACADAFFFDC";
+	rename -uid "0CC11C04-41E9-218B-7A48-529D11A281B4";
 	setAttr ".bsdt[0].bscd" -type "Int32Array" 0 ;
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "A039A6C5-4801-A99E-8006-3E8021CBBF83";
+	rename -uid "29D685BA-4953-9308-C9CC-A4BB3428E2B0";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "1575E124-464A-EFDA-7389-8487907DCB60";
+	rename -uid "9EA38E8D-4E2E-5031-F5DD-DE813EB35CE6";
 	setAttr ".cdl" 4;
 	setAttr -s 5 ".dli[1:4]"  4 2 1 3;
 	setAttr -s 3 ".dli";
@@ -67983,7 +68159,7 @@ createNode displayLayer -n "defaultLayer";
 	rename -uid "245B7425-9044-A2D8-FC0D-D7BE352D35D7";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "DF3B07E8-4084-8B22-6F67-FEABDC7B381C";
+	rename -uid "63DA4F2B-4E5C-D53E-277A-C985F539794F";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "E778C103-224F-CBEA-0502-8FBA2ED2A106";
 	setAttr ".g" yes;
@@ -68067,17 +68243,17 @@ createNode script -n "GenericMesh_EdgeFlow:GenericMesh_V10_1:uiConfigurationScri
 		"// Maya Mel UI Configuration File.\n//\n//  This script is machine generated.  Edit at your own risk.\n//\n//\n\nglobal string $gMainPane;\nif (`paneLayout -exists $gMainPane`) {\n\n\tglobal int $gUseScenePanelConfig;\n\tint    $useSceneConfig = $gUseScenePanelConfig;\n\tint    $nodeEditorPanelVisible = stringArrayContains(\"nodeEditorPanel1\", `getPanel -vis`);\n\tint    $nodeEditorWorkspaceControlOpen = (`workspaceControl -exists nodeEditorPanel1Window` && `workspaceControl -q -visible nodeEditorPanel1Window`);\n\tint    $menusOkayInPanels = `optionVar -q allowMenusInPanels`;\n\tint    $nVisPanes = `paneLayout -q -nvp $gMainPane`;\n\tint    $nPanes = 0;\n\tstring $editorName;\n\tstring $panelName;\n\tstring $itemFilterName;\n\tstring $panelConfig;\n\n\t//\n\t//  get current state of the UI\n\t//\n\tsceneUIReplacement -update $gMainPane;\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Top View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Top View\")) -mbv $menusOkayInPanels  $panelName;\n"
 		+ "\t\t$editorName = $panelName;\n        modelEditor -e \n            -docTag \"RADRENDER\" \n            -camera \"|top\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 1\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n"
 		+ "            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n"
-		+ "            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 655\n            -height 317\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n"
+		+ "            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n"
 		+ "            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Side View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Side View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -docTag \"RADRENDER\" \n            -camera \"|side\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 1\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 1\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n"
 		+ "            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n"
 		+ "            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n"
-		+ "            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 655\n            -height 317\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Front View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Front View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -docTag \"RADRENDER\" \n            -camera \"|front\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n"
+		+ "            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Front View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Front View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -docTag \"RADRENDER\" \n            -camera \"|front\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n"
 		+ "            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 1\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 1\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n"
 		+ "            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n"
-		+ "            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 655\n            -height 317\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n"
+		+ "            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n"
 		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -docTag \"RADRENDER\" \n            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 1\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 1\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n"
 		+ "            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n"
-		+ "            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1317\n            -height 681\n            -sceneRenderFilter 0\n"
+		+ "            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1186\n            -height 683\n            -sceneRenderFilter 0\n"
 		+ "            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"Outliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"Outliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 0\n            -showReferenceMembers 0\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n"
 		+ "            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -isSet 0\n            -isSetMember 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n"
 		+ "            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n            -longNames 0\n            -niceNames 1\n            -selectCommand \"print(\\\"\\\")\" \n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            -renderFilterIndex 0\n            -selectionOrder \"chronological\" \n            -expandAttribute 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"Outliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"Outliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n"
@@ -68108,8 +68284,8 @@ createNode script -n "GenericMesh_EdgeFlow:GenericMesh_V10_1:uiConfigurationScri
 		+ "            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -isSet 0\n            -isSetMember 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n"
 		+ "            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n            -longNames 0\n            -niceNames 1\n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            -renderFilterIndex 0\n            -selectionOrder \"chronological\" \n            -expandAttribute 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.png\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"single\\\" -ps 1 100 100 $gMainPane;\"\n\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n"
 		+ "\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -docTag \\\"RADRENDER\\\" \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 1\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1317\\n    -height 681\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -docTag \\\"RADRENDER\\\" \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 1\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1317\\n    -height 681\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -docTag \\\"RADRENDER\\\" \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 1\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1186\\n    -height 683\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -docTag \\\"RADRENDER\\\" \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 1\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1186\\n    -height 683\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t$configName;\n\n            setNamedPanelLayout (localizedPanelLabel(\"Current Layout\"));\n        }\n\n        panelHistory -e -clear mainPanelHistory;\n        sceneUIReplacement -clear;\n\t}\n\n\ngrid -spacing 5 -size 12 -divisions 5 -displayAxes yes -displayGridLines yes -displayDivisionLines yes -displayPerspectiveLabels no -displayOrthographicLabels no -displayAxesBold yes -perspectiveLabelPosition axis -orthographicLabelPosition edge;\nviewManip -drawCompass 0 -compassAngle 0 -frontParameters \"\" -homeParameters \"\" -selectionLockParameters \"\";\n}\n");
 	setAttr ".st" 3;
 createNode script -n "GenericMesh_EdgeFlow:GenericMesh_V10_1:sceneConfigurationScriptNode";
@@ -68125,6 +68301,7 @@ createNode cameraView -n "GenericMesh_EdgeFlow:GenericMesh_V10_1:cameraView1";
 	setAttr ".fl" 34.999999999999979;
 createNode displayLayer -n "GenericMesh_EdgeFlow:GenericMesh";
 	rename -uid "0C6A38FE-4F48-7959-9E27-10AD8B562DCC";
+	setAttr ".dt" 2;
 	setAttr ".c" 29;
 	setAttr ".ufem" -type "stringArray" 0  ;
 	setAttr ".do" 2;
@@ -68162,6 +68339,7 @@ createNode materialInfo -n "materialInfo1";
 	rename -uid "1A7EE163-C74A-E40A-3ECE-568956876928";
 createNode displayLayer -n "Eyes";
 	rename -uid "CA149DDE-4244-A6BD-71BE-7C9931D722CC";
+	setAttr ".dt" 2;
 	setAttr ".c" 3;
 	setAttr ".ufem" -type "stringArray" 0  ;
 	setAttr ".do" 3;
@@ -68328,6 +68506,7 @@ createNode animCurveTU -n "Character2_visibility";
 	setAttr ".kot[0]"  5;
 	setAttr ".kox[0]"  0;
 	setAttr ".koy[0]"  0;
+	setAttr ".ots[0]"  9;
 createNode animCurveTA -n "Character2_rotateX";
 	rename -uid "420312EA-4D61-5F08-9898-84816E643F19";
 	setAttr ".tan" 18;
@@ -68358,6 +68537,2722 @@ createNode animCurveTU -n "Character2_scaleZ";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
 	setAttr ".ktv[0]"  1 1;
+createNode polyCreateFace -n "polyCreateFace1";
+	rename -uid "EE360F8A-4DE9-D1CA-9E38-E4BFCB661840";
+	setAttr -s 4 ".v[0:3]" -type "float3"  1.092636 10.285185 0.92074001 
+		0.771456 10.755627 0.63373101 0 10.595571 0.99380898 0 10.163701 1.28439;
+	setAttr ".l[0]"  4;
+	setAttr ".tx" 1;
+createNode polyAppendVertex -n "polyAppendVertex1";
+	rename -uid "C48EAEFC-4A85-05C0-DCB0-4ABFB523557D";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -0.771456 10.755627 0.63373101 
+		-1.092636 10.285185 0.92074001;
+	setAttr -s 4 ".d[0:3]"  3 2 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex2";
+	rename -uid "0EDF04B2-48DF-144F-C122-F08C46DD3B83";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  1.8160909 10.754169 -0.14482599 
+		0.96456403 11.069909 0.101131;
+	setAttr -s 4 ".d[0:3]"  -1 -1 1 0;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex3";
+	rename -uid "7F39DB06-45CF-2547-914F-28AC00916F50";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -0.96456403 11.069909 0.101131 
+		-1.8160909 10.754169 -0.14482599;
+	setAttr -s 4 ".d[0:3]"  5 4 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex4";
+	rename -uid "A18D9D1D-4B15-F5BD-7822-2BACE8B1D342";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  0.74611199 11.072615 -0.44488201 
+		1.557983 10.49512 -0.80878001;
+	setAttr -s 4 ".d[0:3]"  -1 7 6 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex5";
+	rename -uid "4FC870E7-48CA-B285-8800-4081296A1CE9";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -1.557983 10.49512 -0.80878001 
+		-0.74611199 11.072615 -0.44488201;
+	setAttr -s 4 ".d[0:3]"  -1 9 8 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex6";
+	rename -uid "324A65E1-4242-4713-5C75-3DB3B1C38E1D";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  0.52587903 10.329171 -1.208244 
+		0.35833099 11.037634 -0.82665199;
+	setAttr -s 4 ".d[0:3]"  -1 -1 10 11;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex7";
+	rename -uid "A64D819A-4B2D-3F82-B096-25A7A805C58A";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -0.35833099 11.037634 -0.82665199 
+		-0.52587903 10.329171 -1.208244;
+	setAttr -s 4 ".d[0:3]"  12 13 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex8";
+	rename -uid "2FF7C507-4EC7-591C-2940-A88A96B6F5B4";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  0 11.036519 -0.91686702 0 
+		10.345109 -1.161358;
+	setAttr -s 4 ".d[0:3]"  -1 15 14 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex9";
+	rename -uid "0AB94F98-4B5A-2B02-260B-BAB0403DB5DC";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  19 17 16 18;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex10";
+	rename -uid "F0EAE898-473D-81AE-171E-C8B9D1CE9401";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".v[0:3]" -type "float3"  6.8680749 9.7913361 0.25929901 
+		6.8864102 9.9702187 0.170423 6.7188768 10.041805 0.14696699 6.7035651 9.8976154 0.23653901;
+	setAttr -s 4 ".d[0:3]"  -1 -1 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex11";
+	rename -uid "F9F0829A-4022-F1D1-004F-DDB369573309";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".v[0:3]" -type "float3"  -6.7035651 9.8976154 0.23653901 
+		-6.7188768 10.041805 0.14696699 -6.8864102 9.9702187 0.170423 -6.8680749 9.7913361 
+		0.25929901;
+	setAttr -s 4 ".d[0:3]"  -1 -1 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex12";
+	rename -uid "05ED1ED6-4CB6-39E5-F03A-DB8B23CECDE2";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  6.904902 10.070317 -0.053713199 
+		6.7202978 10.124698 -0.127588;
+	setAttr -s 4 ".d[0:3]"  -1 -1 22 21;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex13";
+	rename -uid "91EFC09F-4BD5-DCB0-BA36-C691FA45E5E5";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -6.7202978 10.124698 -0.127588 
+		-6.904902 10.070317 -0.053713199;
+	setAttr -s 4 ".d[0:3]"  26 25 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex14";
+	rename -uid "D32ADE88-4368-DBED-9328-DA99E480CF18";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  6.8815551 10.015135 -0.32613799 
+		6.7199159 10.059207 -0.36683801;
+	setAttr -s 4 ".d[0:3]"  -1 -1 29 28;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex15";
+	rename -uid "0F824311-4F4A-306C-F7D3-3E862FDF2861";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -6.7199159 10.059207 -0.36683801 
+		-6.8815551 10.015135 -0.32613799;
+	setAttr -s 4 ".d[0:3]"  31 30 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex16";
+	rename -uid "2FCE37A6-4B57-AB76-2645-11974FA8A2A8";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  6.8951268 9.9162922 -0.46396399 
+		6.708406 9.9471111 -0.503052;
+	setAttr -s 4 ".d[0:3]"  -1 -1 33 32;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak1";
+	rename -uid "C2CEBC6B-49AF-3D32-1FE6-64B10ED6294C";
+	setAttr ".uopa" yes;
+	setAttr -s 36 ".tk[32:35]" -type "float3"  0.0087594986 0.0066843033
+		 0.020199478 0.0089435577 0.0072221756 0.02006492 -0.0089435577 0.0072221756 0.02006492
+		 -0.0087594986 0.0066843033 0.020199478;
+createNode polyAppendVertex -n "polyAppendVertex17";
+	rename -uid "C0873D88-43F5-787D-F7CF-FAB9521ADC68";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -6.708406 9.9471111 -0.503052 
+		-6.8951268 9.9162922 -0.46396399;
+	setAttr -s 4 ".d[0:3]"  35 34 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex18";
+	rename -uid "8F68B19E-4517-A9D7-9638-42BEE1E41F3C";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  6.6962538 9.7830296 -0.59992999 
+		6.858252 9.7431583 -0.55953503;
+	setAttr -s 4 ".d[0:3]"  -1 37 36 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex19";
+	rename -uid "91831152-442C-D39E-B8E7-E197A0D2DB57";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -6.858252 9.7431583 -0.55953503 
+		-6.6962538 9.7830296 -0.59992999;
+	setAttr -s 4 ".d[0:3]"  -1 39 38 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex20";
+	rename -uid "3CCB2A8A-440A-74B8-0091-FDB377069645";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  6.8478999 9.5634813 -0.46712801 
+		6.6689062 9.5733585 -0.46363401;
+	setAttr -s 4 ".d[0:3]"  40 41 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex21";
+	rename -uid "41045E96-4718-0920-5E57-0A924FF4DC7D";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -6.6689062 9.5733585 -0.46363401 
+		-6.8478999 9.5634813 -0.46712801;
+	setAttr -s 4 ".d[0:3]"  -1 -1 42 43;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex22";
+	rename -uid "413A641F-4649-6FB1-FBF2-DA80EFED1F8D";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  6.679389 9.5170259 -0.29455501 
+		6.8520679 9.5327129 -0.27101201;
+	setAttr -s 4 ".d[0:3]"  -1 45 44 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex23";
+	rename -uid "8B6537F9-4994-0245-AFF2-3B92C679A7C6";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -6.8520679 9.5327129 -0.27101201 
+		-6.679389 9.5170259 -0.29455501;
+	setAttr -s 4 ".d[0:3]"  -1 47 46 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex24";
+	rename -uid "5597B5EE-4249-CEA9-1B7E-23B2B2334098";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  6.8345051 9.5706406 0.029488301 
+		6.6723599 9.5918436 0.0171663;
+	setAttr -s 4 ".d[0:3]"  -1 -1 48 49;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex25";
+	rename -uid "3B298B04-4DBA-0C2C-AB3F-E29454BAF63F";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -6.6723599 9.5918436 0.0171663 
+		-6.8345051 9.5706406 0.029488301;
+	setAttr -s 4 ".d[0:3]"  50 51 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex26";
+	rename -uid "28482FF5-4A3A-C589-18CE-A98C8234ACF4";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  6.6741509 9.64956 0.173595 
+		6.8557448 9.6012039 0.20071299;
+	setAttr -s 4 ".d[0:3]"  -1 53 52 -1;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak2";
+	rename -uid "EDA32699-4DBF-1512-DB92-52AEE18212CE";
+	setAttr ".uopa" yes;
+	setAttr -s 56 ".tk[48:55]" -type "float3"  0.0030589104 0.0013971329
+		 0.015989989 0 0 0 0 0 0 -0.0030589104 0.0013971329 0.015989989 0.02391243 -0.0034227371
+		 0.0041418094 0 0 1.8626451e-09 0 0 1.8626451e-09 -0.02391243 -0.0034227371 0.0041418094;
+createNode polyAppendVertex -n "polyAppendVertex27";
+	rename -uid "667AA720-46FE-3BF3-3FC1-32AC6224B474";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -6.8557448 9.6012039 0.20071299 
+		-6.6741509 9.64956 0.173595;
+	setAttr -s 4 ".d[0:3]"  -1 55 54 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex28";
+	rename -uid "F38FEEC1-47EA-BA11-B0A7-0D8E053E53A2";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  56 57 20 23;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex29";
+	rename -uid "5BA720B5-4543-0A01-1785-4CB67997AE17";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  24 27 58 59;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex30";
+	rename -uid "2306CAD3-4B3B-59CF-D517-F2835F138847";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  5.6683869 10.363642 -0.54292202 
+		5.6237512 10.487291 -0.25008601;
+	setAttr -s 4 ".d[0:3]"  -1 -1 29 33;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex31";
+	rename -uid "D5DB7C62-4DB5-52AA-A412-E1AD6F5DB9B1";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -5.6237512 10.487291 -0.25008601 
+		-5.6683869 10.363642 -0.54292202;
+	setAttr -s 4 ".d[0:3]"  34 30 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex32";
+	rename -uid "17E9D8C8-4A97-E12E-D214-8DB6737D2A63";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  5.6279941 10.43725 0.0064195199;
+	setAttr -s 4 ".d[0:3]"  22 29 61 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex33";
+	rename -uid "B1B47F43-4C8A-4303-3D68-2EBAE8DF2671";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -5.6279941 10.43725 0.0064195199;
+	setAttr -s 4 ".d[0:3]"  -1 62 30 25;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex34";
+	rename -uid "B6929488-4D02-9D81-FAF4-01A78CCB81A0";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  5.6205268 10.28272 0.222014;
+	setAttr -s 4 ".d[0:3]"  23 22 64 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex35";
+	rename -uid "CAD05D65-4404-EF91-5FF5-65A789F172B3";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -5.6205268 10.28272 0.222014;
+	setAttr -s 4 ".d[0:3]"  -1 65 25 24;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex36";
+	rename -uid "40CBB594-4657-1808-384A-DC8C3A19EC07";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  5.61833 9.9525337 0.35260201;
+	setAttr -s 4 ".d[0:3]"  56 23 66 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex37";
+	rename -uid "C908A7A3-4F62-A0EF-A9E7-F5AD3710CA46";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -5.61833 9.9525337 0.35260201;
+	setAttr -s 4 ".d[0:3]"  -1 67 24 59;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex38";
+	rename -uid "3059C849-44C3-4D6C-FB47-9DB4E2CFEB01";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  5.5970712 9.5413332 0.30087101;
+	setAttr -s 4 ".d[0:3]"  68 -1 53 56;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex39";
+	rename -uid "638BD2B0-4C81-4E29-ADE7-4EBF15E90D73";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -5.5970712 9.5413332 0.30087101;
+	setAttr -s 4 ".d[0:3]"  59 54 -1 69;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex40";
+	rename -uid "8C2B1669-41C7-B6FC-76A0-EF826F013E33";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  5.585001 9.2841082 -0.012612;
+	setAttr -s 4 ".d[0:3]"  48 53 70 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex41";
+	rename -uid "75762535-404C-90BE-B0CE-AC9449A46D8F";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -5.585001 9.2841082 -0.012612;
+	setAttr -s 4 ".d[0:3]"  -1 71 54 51;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex42";
+	rename -uid "3D374843-47ED-6D9A-77C1-0287306B0835";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  5.5773149 9.2139025 -0.345539;
+	setAttr -s 4 ".d[0:3]"  45 48 72 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex43";
+	rename -uid "C205890E-4437-9E8B-C296-05997E29EB97";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -5.5773149 9.2139025 -0.345539;
+	setAttr -s 4 ".d[0:3]"  -1 73 51 46;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex44";
+	rename -uid "18256D25-482B-FB26-29CD-708F13969CAA";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  5.5723429 9.5205173 -0.72166401;
+	setAttr -s 4 ".d[0:3]"  40 45 74 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex45";
+	rename -uid "AD5165C5-4E3F-C006-E73B-D0A9E9BC5A5C";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -5.5723429 9.5205173 -0.72166401;
+	setAttr -s 4 ".d[0:3]"  -1 75 46 43;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex46";
+	rename -uid "7E229C29-48DE-2114-3CB4-79B0DDCF9B2F";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  5.6113448 9.8324022 -0.83767402;
+	setAttr -s 4 ".d[0:3]"  37 40 76 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex47";
+	rename -uid "00BC84E2-402F-3F5B-6874-8CAD295C4AF2";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -5.6113448 9.8324022 -0.83767402;
+	setAttr -s 4 ".d[0:3]"  -1 77 43 38;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex48";
+	rename -uid "3B18EE5D-46C7-0B9E-A411-169B58A028E8";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  33 37 78 60;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex49";
+	rename -uid "55BE43B7-4C37-5228-047A-B192DE4F9BCB";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  63 79 38 34;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex50";
+	rename -uid "F82B2625-4AAF-A651-5B54-F58F40DA309F";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  4.7320218 9.4473381 0.085070401 
+		4.7396512 9.2914028 -0.232899;
+	setAttr -s 4 ".d[0:3]"  72 70 -1 -1;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak3";
+	rename -uid "69C29BBA-4466-81A6-E108-E0A4430BBC0D";
+	setAttr ".uopa" yes;
+	setAttr -s 80 ".tk[60:79]" -type "float3"  -0.031823158 0.0076007843
+		 -0.0079820156 0 0 0 0 0 0 0.031823158 0.0076007843 -0.0079820156 -0.025378227 -0.061940193
+		 0.17619257 0.025378227 -0.061940193 0.17619257 -0.026710987 -0.27535534 0.11993323
+		 0.026710987 -0.27535534 0.11993323 -0.033967495 -0.26810265 -0.027722448 0.033967495
+		 -0.26810265 -0.027722448 -0.018657207 -0.15817928 -0.17303936 0.018657207 -0.15817928
+		 -0.17303936 -0.012753963 -0.10895061 -0.21406581 0.012753963 -0.10895061 -0.21406581
+		 -0.0028147697 0.12420368 -0.21261516 0.0028147697 0.12420368 -0.21261516 0.028260231
+		 0.1643095 -0.098637521 -0.028260231 0.1643095 -0.098637521 -0.012538433 0.17991257
+		 0.038616836 0.012538433 0.17991257 0.038616836;
+createNode polyAppendVertex -n "polyAppendVertex51";
+	rename -uid "60639D68-4B94-5C7F-95C9-E1AE95F422BB";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -4.7396512 9.2914028 -0.232899 
+		-4.7320218 9.4473381 0.085070401;
+	setAttr -s 4 ".d[0:3]"  -1 -1 71 73;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex52";
+	rename -uid "814EDFFF-4D39-0E1C-42ED-16B77059900E";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  4.7558799 9.4401302 -0.48889601;
+	setAttr -s 4 ".d[0:3]"  74 72 81 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex53";
+	rename -uid "61357A75-438A-6A71-DB17-93A3E59EDB29";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -4.7558799 9.4401302 -0.48889601;
+	setAttr -s 4 ".d[0:3]"  -1 82 73 75;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex54";
+	rename -uid "B821EEAD-4CDC-D129-7235-459675C74863";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  4.9357252 9.6809645 -0.754403;
+	setAttr -s 4 ".d[0:3]"  76 74 84 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex55";
+	rename -uid "905EE95C-421B-91F1-337E-ADBDA6406B4F";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -4.9357252 9.6809645 -0.754403;
+	setAttr -s 4 ".d[0:3]"  -1 85 75 77;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex56";
+	rename -uid "B114D5E1-43C9-7E6B-5FB5-71A1E121A605";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  4.8171391 9.986537 -0.76528901;
+	setAttr -s 4 ".d[0:3]"  78 76 86 -1;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak4";
+	rename -uid "90BC9AF4-4098-A0D6-77BC-ADA4F293B575";
+	setAttr ".uopa" yes;
+	setAttr -s 88 ".tk[84:87]" -type "float3"  -0.042135715 0.0089349747
+		 0.0016972125 0.042135715 0.0089349747 0.0016972125 -0.17225313 0.021151543 -0.01732254
+		 0.17225313 0.021151543 -0.01732254;
+createNode polyAppendVertex -n "polyAppendVertex57";
+	rename -uid "A8578993-4023-5A29-17ED-9FB73BAF9F37";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -4.8171391 9.986537 -0.76528901;
+	setAttr -s 4 ".d[0:3]"  -1 87 77 79;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex58";
+	rename -uid "490FFAC1-412C-A4A4-A104-66B0FDC82526";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  4.8089318 10.198469 -0.510019;
+	setAttr -s 4 ".d[0:3]"  60 78 88 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex59";
+	rename -uid "851F6BC4-4BBA-E548-2F49-C5B5C0F07598";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -4.8089318 10.198469 -0.510019;
+	setAttr -s 4 ".d[0:3]"  -1 89 79 63;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex60";
+	rename -uid "C8F04F25-442C-32C5-CD10-DC8332782C73";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  4.840178 10.269582 -0.283483;
+	setAttr -s 4 ".d[0:3]"  90 -1 61 60;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex61";
+	rename -uid "FECF4DE1-4392-8612-7340-93A2041686AB";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -4.840178 10.269582 -0.283483;
+	setAttr -s 4 ".d[0:3]"  63 62 -1 91;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex62";
+	rename -uid "E745EE9C-48F9-0534-4296-119ABAA372D3";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  4.8036699 10.09989 0.070639998;
+	setAttr -s 4 ".d[0:3]"  64 61 92 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex63";
+	rename -uid "A3DFDA92-4C5D-29EF-F54F-B3A3CB3E95BD";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -4.8036699 10.09989 0.070639998;
+	setAttr -s 4 ".d[0:3]"  -1 93 62 65;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex64";
+	rename -uid "BCAE4B98-436D-0EAE-0DE7-CF8E7047D774";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  4.7782178 9.9712191 0.173583;
+	setAttr -s 4 ".d[0:3]"  66 64 94 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex65";
+	rename -uid "4CFAB241-4844-C2A3-4DC8-20BBB0BA2E55";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -4.7782178 9.9712191 0.173583;
+	setAttr -s 4 ".d[0:3]"  -1 95 65 67;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex66";
+	rename -uid "1C8BF2D6-4A4B-6AE3-45AD-A49AC5610857";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  4.7638459 9.696475 0.227026;
+	setAttr -s 4 ".d[0:3]"  96 -1 68 66;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex67";
+	rename -uid "ABCA77D4-472B-47BC-EB4D-32BF1C35A138";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -4.7638459 9.696475 0.227026;
+	setAttr -s 4 ".d[0:3]"  67 69 -1 97;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex68";
+	rename -uid "8D3C061B-4675-7CE9-A2AD-BEB957244BB4";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  98 80 70 68;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex69";
+	rename -uid "564C07DE-41C2-29E1-BBC8-6BAC19ACBD9C";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  69 71 83 99;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex70";
+	rename -uid "C41A1856-49CC-D0DC-9C47-93812DB71729";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".v[0:3]" -type "float3"  2.773134 10.645337 0.192212 
+		2.4960091 10.738112 0.237881 2.25823 10.267497 0.77018499 2.5937181 10.237839 0.589387;
+	setAttr -s 4 ".d[0:3]"  -1 -1 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex71";
+	rename -uid "A8B49775-4D08-E2DF-C74A-2E996D4D8D09";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".v[0:3]" -type "float3"  -2.5937181 10.237839 0.589387 
+		-2.25823 10.267497 0.77018499 -2.4960091 10.738112 0.237881 -2.773134 10.645337 0.192212;
+	setAttr -s 4 ".d[0:3]"  -1 -1 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex72";
+	rename -uid "D1E13A13-4126-6278-232A-99B567BC4753";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  2.4108191 9.5616207 0.30830401 
+		2.5637479 9.7785263 0.40515599;
+	setAttr -s 4 ".d[0:3]"  103 102 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex73";
+	rename -uid "B3CE0C61-41AE-E81B-C265-A39B5110DC49";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -2.5637479 9.7785263 0.40515599 
+		-2.4108191 9.5616207 0.30830401;
+	setAttr -s 4 ".d[0:3]"  -1 -1 105 104;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex74";
+	rename -uid "A6728E4E-48C6-F5C1-5232-88BC1A7BA2E5";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  2.4824221 9.3381023 -0.21829399 
+		2.7001369 9.3631325 -0.137284;
+	setAttr -s 4 ".d[0:3]"  109 108 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex75";
+	rename -uid "E88AB18B-4064-D723-1E1B-5A9DA559DD5A";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -2.7001369 9.3631325 -0.137284 
+		-2.4824221 9.3381023 -0.21829399;
+	setAttr -s 4 ".d[0:3]"  -1 -1 111 110;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex76";
+	rename -uid "ACD9D3A8-424D-3BB9-8E21-848E7CFCE213";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  2.628058 9.1596518 -0.81237698 
+		2.84708 9.2387733 -0.69617403;
+	setAttr -s 4 ".d[0:3]"  -1 -1 113 112;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex77";
+	rename -uid "9B83FE81-479D-83F2-3C5E-1A82D1E15C17";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -2.84708 9.2387733 -0.69617403 
+		-2.628058 9.1596518 -0.81237698;
+	setAttr -s 4 ".d[0:3]"  115 114 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex78";
+	rename -uid "C496CA4D-4ED2-34FF-C364-2D87C35740E6";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  2.5994289 9.5811558 -1.4199131 
+		2.970412 9.6512585 -1.167244;
+	setAttr -s 4 ".d[0:3]"  -1 -1 117 116;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex79";
+	rename -uid "15B0ED7E-461C-C3A5-29E8-1F8E5F9B59FD";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -2.970412 9.6512585 -1.167244 
+		-2.5994289 9.5811558 -1.4199131;
+	setAttr -s 4 ".d[0:3]"  119 118 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex80";
+	rename -uid "A55EB367-4AFE-C52F-AF5F-F6AA6C630818";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  2.7382021 10.276911 -1.048061 
+		2.995146 10.172559 -1.0952229;
+	setAttr -s 4 ".d[0:3]"  -1 -1 121 120;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex81";
+	rename -uid "5FB2872B-4A1D-270A-1AF7-47909019BAB3";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -2.995146 10.172559 -1.0952229 
+		-2.7382021 10.276911 -1.048061;
+	setAttr -s 4 ".d[0:3]"  123 122 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex82";
+	rename -uid "65346CB0-470A-CAD2-A318-75B6D7B66BBE";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  2.590734 10.753403 -0.43065101 
+		2.90452 10.7086 -0.43238899;
+	setAttr -s 4 ".d[0:3]"  125 124 -1 -1;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak5";
+	rename -uid "97D799B2-4403-F129-7534-6EA1893BE160";
+	setAttr ".uopa" yes;
+	setAttr -s 128 ".tk[124:127]" -type "float3"  -0.10601878 0.016809464 0.013920188
+		 0 0 0 0 0 0 0.10601878 0.016809464 0.013920188;
+createNode polyAppendVertex -n "polyAppendVertex83";
+	rename -uid "85681875-41D7-363B-40CA-51BA2D589463";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -2.90452 10.7086 -0.43238899 
+		-2.590734 10.753403 -0.43065101;
+	setAttr -s 4 ".d[0:3]"  -1 -1 127 126;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex84";
+	rename -uid "0397BFDC-42BB-0517-E09D-049575F1E527";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  129 128 101 100;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex85";
+	rename -uid "EBA3B25D-4806-4BF1-792A-08A621D94DF6";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  107 106 131 130;
+	setAttr ".tx" 2;
+createNode polyMergeVert -n "polyMergeVert1";
+	rename -uid "53255B6E-42DB-386C-3ED8-8BB92D0C006C";
+	setAttr ".ics" -type "componentList" 3 "vtx[100:101]" "vtx[106:107]" "vtx[128:131]";
+	setAttr ".ix" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.021693580494134168 1;
+	setAttr ".d" 0.001;
+createNode polyTweak -n "polyTweak6";
+	rename -uid "28A6DC7A-46E8-EBAB-71E4-9695AE2E0745";
+	setAttr ".uopa" yes;
+	setAttr -s 132 ".tk[100:131]" -type "float3"  0.11942434 0.14269161 -0.33771652
+		 0.072906256 0.0869627 -0.38835737 0 0 0 0 0 0 0 0 0 0 0 0 -0.072906256 0.0869627
+		 -0.38835737 -0.11942434 0.14269161 -0.33771652 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.048392057 0.064136505
+		 0.049179792 -0.048546076 0.062119484 0.051576138 0.048546076 0.062119484 0.051576138
+		 0.048392057 0.064136505 0.049179792 -0.021818638 0.07167244 0.28017467 -0.011961699
+		 0.079428673 0.28688446 0.011961699 0.079428673 0.28688446 0.021818638 0.07167244
+		 0.28017467;
+createNode polyAppendVertex -n "polyAppendVertex86";
+	rename -uid "8178E2CC-4AF7-E927-084C-719B88294808";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".v[0:3]" -type "float3"  -1.838695 5.427074 1.969533 
+		-1.813395 5.813334 2.1603141 -3.1486809 6.0055571 0.627451 -3.098665 5.6294808 0.74220598;
+	setAttr -s 4 ".d[0:3]"  -1 -1 -1 -1;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak7";
+	rename -uid "DE9B7FFC-478F-E3D7-A2F3-C395E14A12F5";
+	setAttr ".uopa" yes;
+	setAttr -s 128 ".tk[103:127]" -type "float3"  0.15850496 0.061738014 -0.026795149
+		 -0.15850496 0.061738014 -0.026795149 0 0 0 0 0 0 0 0 0 0 0 0 0.14847565 0.026361465
+		 -0.060861886 -0.14847565 0.026361465 -0.060861886 0 0 0 -0.0064108372 -0.013259888
+		 -0.017802283 0.13639522 0.037432671 0.019637242 -0.13639522 0.037432671 0.019637242
+		 0.0064108372 -0.013259888 -0.017802283 0 0 0 0.12473702 0.0043754578 0.01570338 -0.12473702
+		 0.0043754578 0.01570338 0 0 0 -0.001483202 0.12714958 0.044771314 0 0 0 0 0 0 0.001483202
+		 0.12714958 0.044771314 0 0 0 0 0 0 0 0 0 0 0 0;
+createNode polyAppendVertex -n "polyAppendVertex87";
+	rename -uid "6563AB67-476A-7E0F-A957-B5AA206EBCE8";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".v[0:3]" -type "float3"  3.098665 5.6294808 0.74220598 
+		3.1486809 6.0055571 0.627451 1.813395 5.813334 2.1603141 1.838695 5.427074 1.969533;
+	setAttr -s 4 ".d[0:3]"  -1 -1 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex88";
+	rename -uid "38270F77-4A54-68D5-4226-DBB98815B3B4";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -0.83437699 5.3270712 2.4265699 
+		-0.78492498 5.7217979 2.663831;
+	setAttr -s 4 ".d[0:3]"  -1 -1 129 128;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex89";
+	rename -uid "ABB6232E-42BE-30E3-26A9-F0A26F6C05D7";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  0.78492498 5.7217979 2.663831 
+		0.83437699 5.3270712 2.4265699;
+	setAttr -s 4 ".d[0:3]"  135 134 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex90";
+	rename -uid "E43CE752-4239-5BC7-BEA0-B581AFEE3852";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  0 5.2799158 2.590405 0 5.7362971 
+		2.736119;
+	setAttr -s 4 ".d[0:3]"  -1 -1 137 136;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex91";
+	rename -uid "EFBD354B-4035-3688-D4B0-AC9EA345B99B";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  139 138 141 140;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex92";
+	rename -uid "B78CB9D2-42D2-4E6B-6EDA-49BA2E970C47";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -3.016793 6.147562 -0.51299399 
+		-3.117696 5.7241201 -0.57837301;
+	setAttr -s 4 ".d[0:3]"  -1 -1 131 130;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex93";
+	rename -uid "5C2B60F6-47D3-254C-B8FB-26A29D01F5E8";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  3.117696 5.7241201 -0.57837301 
+		3.016793 6.147562 -0.51299399;
+	setAttr -s 4 ".d[0:3]"  133 132 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex94";
+	rename -uid "AE1468A8-4437-645F-1112-718FFAD3D748";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -1.598598 6.036006 -1.924932 
+		-1.582299 5.6508479 -1.796406;
+	setAttr -s 4 ".d[0:3]"  -1 -1 143 142;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex95";
+	rename -uid "89747F8C-4465-1124-7DAF-2AB530357405";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  1.582299 5.6508479 -1.796406 
+		1.598598 6.036006 -1.924932;
+	setAttr -s 4 ".d[0:3]"  145 144 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex96";
+	rename -uid "21571E13-441A-508F-E475-27A79636C161";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -1.027531 6.0040541 -2.1375439 
+		-1.061133 5.7219391 -1.983821;
+	setAttr -s 4 ".d[0:3]"  147 146 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex97";
+	rename -uid "10BA5B97-429E-6424-532F-DB83A95D0566";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  1.061133 5.7219391 -1.983821 
+		1.027531 6.0040541 -2.1375439;
+	setAttr -s 4 ".d[0:3]"  -1 -1 149 148;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex98";
+	rename -uid "219C7108-42EB-98F2-E687-458BFE665C3A";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  0 6.0566082 -1.681546 0 5.7194762 
+		-1.465358;
+	setAttr -s 4 ".d[0:3]"  -1 -1 151 150;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex99";
+	rename -uid "4F1A3D22-4277-1018-C21F-418C63AE153C";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  153 152 155 154;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit1";
+	rename -uid "F57CE71C-4AAE-149A-8FDE-23AF93B976FE";
+	setAttr -s 2 ".e[0:1]"  0.406225 0.59377497;
+	setAttr -s 2 ".d[0:1]"  -2147483478 -2147483476;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyTweak -n "polyTweak8";
+	rename -uid "8CC1A4C5-4939-8911-7B6C-D49C00F57634";
+	setAttr ".uopa" yes;
+	setAttr -s 156 ".tk[29:155]" -type "float3"  0.00045824051 -0.010011673
+		 0.068898469 -0.00045824051 -0.010011673 0.068898469 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.20570278 -0.063184738
+		 0.030127525 0.17319775 -0.065071106 0.083950117 -0.17319775 -0.065071106 0.083950117
+		 -0.20570278 -0.063184738 0.030127525 0.15900421 -0.19388771 0.067081988 -0.15900421
+		 -0.19388771 0.067081988 0.12297869 -0.067416191 -0.0095284283 -0.12297869 -0.067416191
+		 -0.0095284283 0.11697817 -0.025640488 -0.02325356 -0.11697817 -0.025640488 -0.02325356
+		 0.12246561 0.027716637 -0.014539279 -0.12246561 0.027716637 -0.014539279 0.13434505
+		 0.071182251 0.053519487 -0.13434505 0.071182251 0.053519487 0.087031841 0.020316124
+		 0.00068771839 -0.087031841 0.020316124 0.00068771839 0.057519913 -0.016880989 0.019175291
+		 -0.057519913 -0.016880989 0.019175291 0.15304089 -0.030910492 0.030487895 -0.15304089
+		 -0.030910492 0.030487895 0.022196293 -0.00050735474 0.00054273754 -0.019799709 0.017343521
+		 0.053182423 0.019799709 0.017343521 0.053182423 -0.022196293 -0.00050735474 0.00054273754
+		 0.0044193268 0.001449585 -0.0044123232 -0.0044193268 0.001449585 -0.0044123232 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.01268959 0.032150269 0.074676841 0.01268959
+		 0.032150269 0.074676841 0.0023808479 0.033528328 -0.039750811 -0.0023808479 0.033528328
+		 -0.039750811 -0.015313148 -0.040952682 0.018984139 0.015313148 -0.040952682 0.018984139
+		 0.001891613 -0.045413017 -0.024478391 -0.001891613 -0.045413017 -0.024478391 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.0007545948 0.14779568 0.054933429 -0.0078511238
+		 0.15745354 -0.03222847 0.0078511238 0.15745354 -0.03222847 -0.0007545948 0.14779568
+		 0.054933429 0.0014417171 -0.077408791 -0.057100177 0 0 0 0 0 0 -0.0014417171 -0.077408791
+		 -0.057100177 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.63920188 0.02680397 0.59853601 -0.72846055
+		 0.047030926 0.50513875 0.72846055 0.047030926 0.50513875 0.63920188 0.02680397 0.59853601
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+createNode polySplit -n "polySplit2";
+	rename -uid "9C5443AB-403A-6D0A-AA92-3AAFCB5696A1";
+	setAttr -s 2 ".e[0:1]"  0.59377497 0.406225;
+	setAttr -s 2 ".d[0:1]"  -2147483474 -2147483472;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit3";
+	rename -uid "66939C36-443E-05A9-17A3-E3B2A1DE9402";
+	setAttr -s 2 ".e[0:1]"  0.576563 0.423437;
+	setAttr -s 2 ".d[0:1]"  -2147483440 -2147483439;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyTweak -n "polyTweak9";
+	rename -uid "8B93F310-4314-2971-1017-FB966359428F";
+	setAttr ".uopa" yes;
+	setAttr -s 160 ".tk[156:159]" -type "float3"  -0.024546862 0.047924042 0.04327184
+		 0.039638281 0.050773621 0.060763687 0.024546862 0.047924995 0.043271899 -0.039638042
+		 0.050773621 0.060763657;
+createNode polySplit -n "polySplit4";
+	rename -uid "C059E636-4132-7DEB-5430-24AD5FCAB438";
+	setAttr -s 2 ".e[0:1]"  0.423437 0.576563;
+	setAttr -s 2 ".d[0:1]"  -2147483438 -2147483437;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex100";
+	rename -uid "FD33EFC8-4AE1-607E-44D8-88BF2460AE48";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  3.8036051 10.586739 -0.27764499 
+		3.790957 10.500649 -0.69424403;
+	setAttr -s 4 ".d[0:3]"  -1 -1 160 100;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak10";
+	rename -uid "D2138F1F-4AFC-A24B-D451-CE989260D497";
+	setAttr ".uopa" yes;
+	setAttr -s 164 ".tk[160:163]" -type "float3"  0.015275955 0.076664925 -0.078864336
+		 -0.029406786 0.10812855 -0.090740323 -0.015275955 0.076664925 -0.078864336 0.029406786
+		 0.10812855 -0.090740323;
+createNode polyAppendVertex -n "polyAppendVertex101";
+	rename -uid "94F4D09D-418B-1596-3D9D-08B802920148";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -3.790957 10.500649 -0.69424403 
+		-3.8036051 10.586739 -0.27764499;
+	setAttr -s 4 ".d[0:3]"  107 162 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex102";
+	rename -uid "586212E4-4F73-E4E4-F404-ECBFBB81BA2D";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  165 164 92 90;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex103";
+	rename -uid "B08D193A-4D2F-A73E-D51C-4F81D792F233";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  91 93 167 166;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex104";
+	rename -uid "D3C97A77-4435-A876-6B72-D7AFA1FBD9AB";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  3.8073599 10.563563 0.13278399;
+	setAttr -s 4 ".d[0:3]"  100 156 -1 164;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex105";
+	rename -uid "3AE32175-4D3C-DA9C-CC9D-C48B0752DA6C";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -3.8073599 10.563563 0.13278399;
+	setAttr -s 4 ".d[0:3]"  167 -1 158 107;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex106";
+	rename -uid "071403F7-4BBF-3048-FBC1-01B7C9EFCD5C";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  164 168 94 92;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex107";
+	rename -uid "099B7CE0-4B43-DDD7-CE84-E98D73A24930";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  93 95 169 167;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex108";
+	rename -uid "ADEB2037-48D8-8B89-4B47-5ABB1062223A";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  3.7291329 10.113949 -1.0233279;
+	setAttr -s 4 ".d[0:3]"  125 160 165 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex109";
+	rename -uid "D1CB99A4-4BD8-546A-A9D4-CDAC33C9A576";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -3.7291329 10.113949 -1.0233279;
+	setAttr -s 4 ".d[0:3]"  -1 166 162 126;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex110";
+	rename -uid "BBF67F4B-4835-7B5B-7935-BFAA34903686";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  90 88 170 165;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex111";
+	rename -uid "332238BE-4D9A-0308-BA26-FD9059AA0D3A";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  166 171 89 91;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex112";
+	rename -uid "17FE13F4-4A6C-0087-C059-ED93C89FB0E2";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  3.69591 9.7595634 -0.96346998;
+	setAttr -s 4 ".d[0:3]"  -1 170 88 86;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex113";
+	rename -uid "061FEAD7-45C0-C400-A16C-52A0D7F3F449";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -3.69591 9.7595634 -0.96346998;
+	setAttr -s 4 ".d[0:3]"  87 89 171 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex114";
+	rename -uid "2F572F05-4234-9C0D-E1BE-A783CD398F58";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  121 125 170 172;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex115";
+	rename -uid "39FB8D07-4C89-54DC-4EE8-7080A0012962";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  173 171 126 122;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex116";
+	rename -uid "3E699FCB-4F77-6462-B471-69812E3BEAA2";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  3.6509459 9.367877 -0.76550198;
+	setAttr -s 4 ".d[0:3]"  -1 172 86 84;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex117";
+	rename -uid "703FA483-4E5C-D10B-7A1F-35A61E97EA47";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -3.6509459 9.367877 -0.76550198;
+	setAttr -s 4 ".d[0:3]"  85 87 173 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex118";
+	rename -uid "2281C515-4CAF-0F0B-64B9-49BBE99D44A9";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  172 174 117 121;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex119";
+	rename -uid "296BD606-4241-9274-43CD-B48454E09D40";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  122 118 175 173;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex120";
+	rename -uid "27FCB0C4-4265-6D67-F1E7-E08C8ED48160";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  3.8333199 10.105161 0.50873101;
+	setAttr -s 4 ".d[0:3]"  -1 168 156 103;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak11";
+	rename -uid "8A45F74A-4A6A-1CAF-82C4-D0A046D2977E";
+	setAttr ".uopa" yes;
+	setAttr -s 176 ".tk[102:175]" -type "float3"  0.0035758018 -0.17657471 0.042456865
+		 -0.035510778 -0.13476658 -0.052408934 0.035510778 -0.13476658 -0.052408934 -0.0035758018
+		 -0.17657471 0.042456865 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.0089523792
+		 -0.10174561 0.092797473 -0.0089523792 -0.10174561 0.092797473 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0;
+createNode polyAppendVertex -n "polyAppendVertex121";
+	rename -uid "1EEFF1E6-463E-11D0-7BE8-4B969B73E542";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -3.8333199 10.105161 0.50873101;
+	setAttr -s 4 ".d[0:3]"  104 158 169 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex122";
+	rename -uid "D07A49B6-489D-F083-DDF0-C1919A34692A";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  96 94 168 176;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex123";
+	rename -uid "D43CF9C4-455E-13F0-8E53-ACB96CDFC3D4";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  177 169 95 97;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex124";
+	rename -uid "33107249-40F9-BCC3-3795-A3AB07AE8D96";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  3.812963 9.6243773 0.48710099;
+	setAttr -s 4 ".d[0:3]"  -1 176 103 109;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak12";
+	rename -uid "5B4CE2DE-45D2-EE75-324F-11AB216C92C6";
+	setAttr ".uopa" yes;
+	setAttr -s 178 ".tk[109:177]" -type "float3"  -0.0093901157 -0.047719002
+		 -0.040963203 0.0093901157 -0.047719002 -0.040963203 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+createNode polyAppendVertex -n "polyAppendVertex125";
+	rename -uid "DADB9B65-4BC7-601A-B158-48AE8A3619B0";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -3.812963 9.6243773 0.48710099;
+	setAttr -s 4 ".d[0:3]"  110 104 177 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex126";
+	rename -uid "2463AF6F-47A7-5D38-555A-05896746BCA7";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  98 96 176 178;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex127";
+	rename -uid "B35B1456-4EB9-C6B9-09BF-8194CAEDC248";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  179 177 97 99;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex128";
+	rename -uid "70D60328-46CB-7E2F-A45D-20B0FA7AFB8D";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  3.8264861 9.3925209 0.144504;
+	setAttr -s 4 ".d[0:3]"  80 98 178 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex129";
+	rename -uid "001371ED-4FEA-5F03-B105-6E9C486012D8";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -3.8264861 9.3925209 0.144504;
+	setAttr -s 4 ".d[0:3]"  -1 179 99 83;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex130";
+	rename -uid "84127B73-4CB1-BBFB-46AA-8685597C472A";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  180 178 109 113;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex131";
+	rename -uid "B1D170A5-4FB7-6E17-B0B3-65B1DFBF669E";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  114 110 179 181;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex132";
+	rename -uid "F355F797-4F67-4F53-7084-C5A9F74A0EA7";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  3.889575 9.2202864 -0.27864099;
+	setAttr -s 4 ".d[0:3]"  81 80 180 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex133";
+	rename -uid "3908AA66-4C2E-5DB9-6261-2495E7841990";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -3.889575 9.2202864 -0.27864099;
+	setAttr -s 4 ".d[0:3]"  -1 181 83 82;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit5";
+	rename -uid "71DC5263-44D2-368E-DDA1-B7A23FF54EEC";
+	setAttr -s 2 ".e[0:1]"  0.55065298 0.44934699;
+	setAttr -s 2 ".d[0:1]"  -2147483458 -2147483456;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit6";
+	rename -uid "BF73D760-4B15-EC61-B7E6-B787D3D73A8C";
+	setAttr -s 2 ".e[0:1]"  0.44934699 0.55065298;
+	setAttr -s 2 ".d[0:1]"  -2147483455 -2147483454;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex134";
+	rename -uid "3988AABC-4FF8-48F5-402C-739BD1FB7746";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  182 180 113 185;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak13";
+	rename -uid "5C9B3A3A-4EC6-5A60-5626-9DA6C0B35F34";
+	setAttr ".uopa" yes;
+	setAttr -s 188 ".tk[178:187]" -type "float3"  0 0 -2.9802322e-08 0 0 -2.9802322e-08
+		 0 0 0 0 0 0 0 0 0 0 0 0 0.020914555 -0.01099968 0.011483192 0.019216776 -0.055686951
+		 0.04563719 -0.020914555 -0.01099968 0.011483192 -0.019216537 -0.055686951 0.04563719;
+createNode polyAppendVertex -n "polyAppendVertex135";
+	rename -uid "5839689F-4A37-7859-B678-E1AAA86EF9FE";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  187 114 181 183;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex136";
+	rename -uid "BE9E394E-43F8-C7E2-1B00-CF8DB55290AF";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  174 182 185 117;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex137";
+	rename -uid "417E641D-4C12-0A17-0891-1CB2D90AA236";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  118 187 183 175;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex138";
+	rename -uid "4125C00B-490A-4356-C24B-B59C79D60B9F";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  182 174 84 81;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak14";
+	rename -uid "FF0221E5-4CF8-10CC-449A-08BB6D7DFA52";
+	setAttr ".uopa" yes;
+	setAttr -s 188 ".tk[96:187]" -type "float3"  -0.0043158531 0.0019006729
+		 0.0029648989 0.0043158531 0.0019006729 0.0029648989 -0.0045461655 0.010139465 0.0040551424
+		 0.0045461655 0.010139465 0.0040551424 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 -0.010881186 -0.019438744 -0.0023891926 0.010881186 -0.019438744 -0.0023891926
+		 -0.025612593 0.049441338 -0.0033937693 0.025612593 0.049441338 -0.0033937693 -0.0051538944
+		 -0.012842178 -0.02418942 0.0051538944 -0.012842178 -0.02418942 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0;
+createNode polyAppendVertex -n "polyAppendVertex139";
+	rename -uid "F0E4E9D2-4231-899A-42C8-CA8764F58B3A";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  82 85 175 183;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit7";
+	rename -uid "B3DA7365-4A42-A271-7A59-5A917D1D8FCD";
+	setAttr -s 11 ".e[0:10]"  0.052600902 0.94739902 0.94739902 0.94739902
+		 0.94739902 0.94739902 0.94739902 0.052600902 0.052600902 0.052600902 0.052600902;
+	setAttr -s 11 ".d[0:10]"  -2147483376 -2147483375 -2147483368 -2147483344 -2147483338 -2147483336 
+		-2147483330 -2147483354 -2147483360 -2147483362 -2147483376;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyTweak -n "polyTweak15";
+	rename -uid "5D55E6F0-41E4-8768-562D-47BC4D9706AB";
+	setAttr ".uopa" yes;
+	setAttr -s 188 ".tk[61:187]" -type "float3"  0.015119553 -0.0069074631
+		 0.013772219 -0.015119553 -0.0069074631 0.013772219 0 0 0 0.0049982071 0.00079154968
+		 -0.00088107586 -0.0049982071 0.00079154968 -0.00088107586 0.015170097 -0.012444496
+		 -0.0038121343 -0.015170097 -0.012444496 -0.0038121343 0.0056066513 -0.00064945221
+		 -0.0010420382 -0.0056066513 -0.00064945221 -0.0010420382 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.011597633 -0.006319046 -0.0062993318 0.0061516762
+		 0.00071334839 -0.0028198212 -0.0061516762 0.00071334839 -0.0028198212 0.011597633
+		 -0.006319046 -0.0062993318 0.0074138641 0.0037441254 -0.0098280311 -0.0074138641
+		 0.0037441254 -0.0098280311 -0.01294136 -0.00053405762 0.0023086071 0.01294136 -0.00053405762
+		 0.0023086071 -0.007707119 0.01201725 0.0039483905 0.007707119 0.01201725 0.0039483905
+		 0.0044693947 -0.0014047623 -0.0014790297 -0.0044693947 -0.0014047623 -0.0014790297
+		 -0.0096349716 0.0061893463 0.015772939 0.0096349716 0.0061893463 0.015772939 0.0061097145
+		 -0.006690979 0.010492835 -0.0061097145 -0.006690979 0.010492835 -0.034237862 0.01243782
+		 0.026516274 0.034237862 0.01243782 0.026516274 -0.029536724 0.040999413 0.02638793
+		 0.029536724 0.040999413 0.02638793 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0.069595337 -0.025043488 0.07355167 0.093696356 -0.017519951 0.04843688
+		 -0.093696356 -0.017519951 0.04843688 -0.069595337 -0.025043488 0.07355167 0.019481897
+		 -0.039244652 0.027999073 -0.019481897 -0.039244652 0.027999073 0.11847305 0.017422676
+		 0.064053237 -0.11847305 0.017422676 0.064053237 0.12036157 0.0025453568 0.005954504
+		 -0.12036157 0.0025453568 0.005954504 0.16407251 -0.059363365 0.10658914 -0.16407251
+		 -0.059363365 0.10658914 -0.033471107 -0.046565056 -0.0051342249 0.033471107 -0.046565056
+		 -0.0051342249 -0.040578365 0.03834343 -0.0047470331 0.040578365 0.03834343 -0.0047470331
+		 -0.029767513 -0.022521019 -0.05741062 0.029767513 -0.022521019 -0.05741062 -0.078748703
+		 0.015277863 0.029259175 0.078748703 0.015277863 0.029259175 0 0 0 0 0 0 0 0 0 0 0
+		 0;
+createNode polySplit -n "polySplit8";
+	rename -uid "45138A33-47DD-10B9-18F5-31925FDD3C94";
+	setAttr -s 11 ".e[0:10]"  0.94739902 0.052600902 0.052600902 0.052600902
+		 0.052600902 0.052600902 0.052600902 0.94739902 0.94739902 0.94739902 0.94739902;
+	setAttr -s 11 ".d[0:10]"  -2147483374 -2147483373 -2147483367 -2147483343 -2147483337 -2147483334 
+		-2147483328 -2147483352 -2147483358 -2147483361 -2147483374;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit9";
+	rename -uid "1A56BEAF-44EF-C193-540E-5BAE4B0470C3";
+	setAttr -s 11 ".e[0:10]"  0.172565 0.82743502 0.172565 0.172565 0.172565
+		 0.172565 0.172565 0.172565 0.172565 0.172565 0.172565;
+	setAttr -s 11 ".d[0:10]"  -2147483518 -2147483517 -2147483483 -2147483488 -2147483492 -2147483495 
+		-2147483500 -2147483504 -2147483508 -2147483512 -2147483518;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyTweak -n "polyTweak16";
+	rename -uid "DD81A7DE-4D2E-75AA-1F13-D7BAB3916CD0";
+	setAttr ".uopa" yes;
+	setAttr -s 208 ".tk[188:207]" -type "float3"  -0.0010538101 -0.014982224
+		 0.00029885769 0.00060987473 -0.014051437 0.0046063364 -0.0030035973 -0.015821457
+		 -0.013472825 0.014475346 0.0018644333 0.015978307 -0.00033903122 0.0010347366 -0.0017198622
+		 0.00085687637 -0.0029067993 0.0050248131 0.0026140213 -0.0091571808 0.0033886731
+		 0.0018177032 0.014746666 0.0080587268 -0.0016093254 0.0037279129 0.0073393583 -0.00014591217
+		 -0.00036334991 0.001252532 0.001054287 -0.014982224 0.00029885769 -0.00060987473
+		 -0.014051437 0.0046063364 0.0030031204 -0.015821457 -0.01347281 -0.014475346 0.0018644333
+		 0.015978336 0.00033855438 0.0010347366 -0.0017198473 -0.00085735321 -0.0029067993
+		 0.0050248206 -0.0026140213 -0.0091571808 0.0033886731 -0.0018181801 0.014745712 0.0080587268
+		 0.0016088486 0.0037279129 0.0073393583 0.00014638901 -0.00036334991 0.001252532;
+createNode polySplit -n "polySplit10";
+	rename -uid "187D648A-4300-7E12-C5E4-31BC45DA95CF";
+	setAttr -s 11 ".e[0:10]"  0.82743502 0.172565 0.82743502 0.82743502
+		 0.82743502 0.82743502 0.82743502 0.82743502 0.82743502 0.82743502 0.82743502;
+	setAttr -s 11 ".d[0:10]"  -2147483515 -2147483513 -2147483482 -2147483486 -2147483490 -2147483494 
+		-2147483498 -2147483502 -2147483506 -2147483510 -2147483515;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex140";
+	rename -uid "26CDCB7B-4E28-EBCE-81B6-6B8D149B0E9D";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  0 157 101 6;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak17";
+	rename -uid "B972CA7D-4A3F-91E4-0BC1-53B034BB527B";
+	setAttr ".uopa" yes;
+	setAttr -s 228 ".tk[76:227]" -type "float3"  0.043052197 -0.0065202713
+		 0.010629296 -0.043052197 -0.0065202713 0.010629296 0 0 0 0 0 0 -0.012095928 0.0055084229
+		 0.005248718 0.0058813095 0.0025444031 0.0023395866 -0.0058813095 0.0025444031 0.0023395866
+		 0.012095928 0.0055084229 0.005248718 0.0023503304 0.0013666153 -0.0034464002 -0.0023503304
+		 0.0013666153 -0.0034464002 0.0027475357 -0.0054388046 0.0020452142 -0.0027475357
+		 -0.0054388046 0.0020452142 0.0099225044 0.0068912506 0.0087260604 -0.0099225044 0.0068912506
+		 0.0087260604 0.013134956 -0.002404213 0.0007661581 -0.013134956 -0.002404213 0.0007661581
+		 0.015462875 -0.019753456 -0.047369927 -0.015462875 -0.019753456 -0.047369927 -0.0064282417
+		 0.011247635 -0.016144648 0.0064282417 0.011247635 -0.016144648 0.019394398 -0.0077524185
+		 -0.01596953 -0.019394398 -0.0077524185 -0.01596953 -0.023364067 -0.020470619 -0.0077156425
+		 0.023364067 -0.020470619 -0.0077156425 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.003590107 0.0050430298 0.00035309792
+		 0.003590107 0.0050430298 0.00035309792 -0.026165485 0.0036201477 -0.00045353174 0.026165485
+		 0.0036201477 -0.00045353174 -0.04300046 0.0022974014 -0.0008199811 0.04300046 0.0022974014
+		 -0.0008199811 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.037223101 0.001496315 -0.00136289
+		 0.037223101 0.001496315 -0.00136289 0 0 0 0 0 0 0 0 0 0 0 0 -0.28274155 0.067876816
+		 -0.023907125 -0.28397512 0.024168968 -0.025315061 -0.30614042 0.13470554 0.073385566
+		 -0.30297041 0.037214279 0.11292714 -0.28574419 -0.048420906 0.088672936 -0.28441525
+		 -0.020209312 -0.0031571165 -0.28489447 -0.018800735 0.0050403178 -0.28633642 -0.057777405
+		 -0.050358593 -0.26600552 0.021349907 -0.03938657 -0.27675724 0.03613472 -0.063001633
+		 0.28274155 0.067876816 -0.023907125 0.28397512 0.024168968 -0.025315061 0.30614042
+		 0.13470554 0.073385566 0.30297041 0.037214279 0.11292714 0.28574419 -0.048420906
+		 0.088672936 0.28441525 -0.020209312 -0.0031571165 0.28489447 -0.018800735 0.0050403178
+		 0.28633642 -0.057777405 -0.050358593 0.26600552 0.021349907 -0.03938657 0.27675724
+		 0.03613472 -0.063001633 0.13866043 -0.010590553 -0.0095874071 0.1406045 -0.028870583
+		 0.046687394 0.15990019 -0.0096540451 0.030104011 0.22063828 -0.0060176849 0.0077957511
+		 0.19585705 0.075370789 0.056833938 0.22154331 0.047294617 -0.044100329 0.22331095
+		 0.036467552 -0.017199576 0.19262123 0.013149261 0.01421541 0.17717838 -0.012692451
+		 0.00010514259 0.12931204 -0.058189392 -0.074555933 -0.13866043 -0.010590553 -0.0095874071
+		 -0.14060402 -0.028871536 0.046687394 -0.15990019 -0.0096530914 0.030104011 -0.22063828
+		 -0.0060176849 0.0077957511 -0.19585752 0.075370789 0.056833938 -0.22154379 0.047294617
+		 -0.044100329 -0.22331095 0.036468506 -0.017199576 -0.19262171 0.013149261 0.01421541
+		 -0.17717838 -0.012692451 0.00010514259 -0.12931204 -0.058189392 -0.074555933;
+createNode polyAppendVertex -n "polyAppendVertex141";
+	rename -uid "8A0D78B1-4AF6-2C86-2BF3-468809D432C4";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  9 106 159 5;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex142";
+	rename -uid "9974140B-4DDF-71B0-8810-5492EF3F930E";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  101 161 11 6;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex143";
+	rename -uid "B5F01188-44FD-E805-8B59-ECB5A2C5F85B";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  9 12 163 106;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex144";
+	rename -uid "124E849D-4F85-D52C-CA9E-F0B2B0E06724";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  1.462981 10.300421 -1.037284;
+	setAttr -s 4 ".d[0:3]"  -1 11 161 124;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex145";
+	rename -uid "30605999-492B-FCFB-4BF2-3FBE34C3E068";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -1.462981 10.300421 -1.037284;
+	setAttr -s 4 ".d[0:3]"  127 163 12 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex146";
+	rename -uid "38A6B263-42B4-A2F9-305A-F39776B770C8";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  0.49100101 10.006017 -1.333867;
+	setAttr -s 4 ".d[0:3]"  11 228 -1 14;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak18";
+	rename -uid "5DA1B308-4AF8-D74B-8372-E1ACEE7F43A0";
+	setAttr ".uopa" yes;
+	setAttr -s 230 ".tk[228:229]" -type "float3"  0.019125342 -0.15417004 -0.16812646
+		 -0.019125342 -0.15417004 -0.16812646;
+createNode polyAppendVertex -n "polyAppendVertex147";
+	rename -uid "076778DA-462D-A685-9B33-D2884B12F2F9";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -0.49100101 10.006017 -1.333867;
+	setAttr -s 4 ".d[0:3]"  17 -1 229 12;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex148";
+	rename -uid "01F30AEE-422C-5E54-0E2D-778E7B3AEA00";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  1.506761 9.9129229 -1.339458;
+	setAttr -s 4 ".d[0:3]"  124 120 -1 228;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex149";
+	rename -uid "37D05B33-4C05-AECA-BDD7-D7B9DF1F0896";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -1.506761 9.9129229 -1.339458;
+	setAttr -s 4 ".d[0:3]"  229 -1 123 127;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex150";
+	rename -uid "4ABEDB14-4EB4-2D13-955F-3FA75AF756DC";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  0.45372099 9.7233496 -1.349194;
+	setAttr -s 4 ".d[0:3]"  228 232 -1 230;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex151";
+	rename -uid "9B9CC11F-4D51-498D-7B04-2AAE06E63E95";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -0.45372099 9.7233496 -1.349194;
+	setAttr -s 4 ".d[0:3]"  231 -1 233 229;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex152";
+	rename -uid "6FF13C7E-4884-E6F4-6ABB-62B7B65FF82D";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  0 10.065 -1.2158459;
+	setAttr -s 4 ".d[0:3]"  -1 19 14 230;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak19";
+	rename -uid "5DF9F897-483D-C6F9-7760-C0884D128E0E";
+	setAttr ".uopa" yes;
+	setAttr -s 236 ".tk[230:235]" -type "float3"  0.051761091 0.043787003 0.0018810034
+		 -0.051761091 0.043787003 0.0018810034 0 0 0 0 0 0 0.25973201 0.11760521 -0.021272063
+		 -0.25973201 0.11760521 -0.021272063;
+createNode polyAppendVertex -n "polyAppendVertex153";
+	rename -uid "2F3A090F-4015-D61D-B6AD-D181CE731E6F";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  231 17 19 236;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex154";
+	rename -uid "848EEC3F-4F6B-2B4C-968C-9E985AFD60C1";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  0 9.7261934 -1.181964;
+	setAttr -s 4 ".d[0:3]"  230 234 -1 236;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex155";
+	rename -uid "2AA551FF-4B5F-0A7E-1AEB-EBBAEA1BD507";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  236 237 235 231;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit11";
+	rename -uid "B7B75976-4E39-AD0D-A458-ACA97EFF3339";
+	setAttr -s 5 ".e[0:4]"  0.54411602 0.54411602 0.54411602 0.54411602
+		 0.45588401;
+	setAttr -s 5 ".d[0:4]"  -2147483219 -2147483228 -2147483231 -2147483234 -2147483233;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyTweak -n "polyTweak20";
+	rename -uid "6535850F-4AA9-5504-C369-2D8D203FA835";
+	setAttr ".uopa" yes;
+	setAttr -s 238 ".tk[128:237]" -type "float3"  -0.12139785 -0.047514439 -0.15235984
+		 -0.09783864 0.023160934 -0.069085836 0 0 0 0 0 0 0 0 0 0 0 0 0.09783864 0.023160934
+		 -0.069085836 0.12139785 -0.047514439 -0.15235984 -0.15081936 -0.01086235 -0.050579548
+		 -0.22860122 -0.012219906 -0.050818682 0.22860122 -0.012219906 -0.050818682 0.15081936
+		 -0.01086235 -0.050579548 0 0.051339626 0.061231852 0 0.027238369 0.0014712811 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.13178039 -0.058609962
+		 2.0742416e-05 0.13178039 -0.058609962 2.0742416e-05 0 0 0 0 0.080332756 -0.0078355074;
+createNode polySplit -n "polySplit12";
+	rename -uid "164A232D-43D9-7BFD-6B09-4199DCA058BE";
+	setAttr -s 5 ".e[0:4]"  0.45588401 0.45588401 0.45588401 0.45588401
+		 0.54411602;
+	setAttr -s 5 ".d[0:4]"  -2147483222 -2147483230 -2147483232 -2147483235 -2147483236;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex156";
+	rename -uid "2CF8E4A4-474F-3750-8443-FAA93BD53610";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -1.040689 9.920826 1.247357 
+		-0.68679798 10.059263 1.235754;
+	setAttr -s 4 ".d[0:3]"  5 242 -1 -1;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak21";
+	rename -uid "4BCE839F-42A3-6923-6326-BCAAF8C62640";
+	setAttr ".uopa" yes;
+	setAttr -s 248 ".tk[238:247]" -type "float3"  -0.0018398762 0.015686989
+		 -0.018550396 0.00021934509 -0.02801609 0.025763512 -0.011393309 -0.083287239 0.068593085
+		 -0.014785767 -0.085550308 -0.0025274009 0.018305659 -0.093981743 -0.099530041 0.0018398762
+		 0.015686989 -0.018550277 -0.00021934509 -0.028017044 0.025763512 0.01139307 -0.083288193
+		 0.068593085 0.014785528 -0.085550308 -0.002527386 -0.018305659 -0.093980789 -0.099530041;
+createNode polyAppendVertex -n "polyAppendVertex157";
+	rename -uid "22386039-441E-F006-4EFD-26A89F201B10";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  0.68679798 10.059263 1.235754 
+		1.040689 9.920826 1.247357;
+	setAttr -s 4 ".d[0:3]"  -1 -1 247 0;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex158";
+	rename -uid "3BB77016-468D-657E-0068-63A22C250C7D";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  0 9.7875528 1.315248 0 9.960515 
+		1.241905;
+	setAttr -s 4 ".d[0:3]"  249 248 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex159";
+	rename -uid "25D3EAB8-431E-D8BA-C149-81A85D222EAF";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  253 252 251 250;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex160";
+	rename -uid "F3C315A2-4E31-807C-355E-B185CFCF23AE";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  5 249 253 3;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex161";
+	rename -uid "65DF2D34-4C5D-DA35-6ED2-4FA41EF70509";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  3 253 250 0;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex162";
+	rename -uid "DB20C699-4EA9-326C-3F7B-249FDB50DA98";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  242 159 105 248;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak22";
+	rename -uid "A49CE2ED-4E14-2D39-C2E8-E98DAC9AA42E";
+	setAttr ".uopa" yes;
+	setAttr -s 254 ".tk";
+	setAttr ".tk[0:165]" -type "float3"  -0.23772317 -0.0017747879 0.059300065
+		 0 0 0 0 0 0 0 0.092242241 -0.050870895 0 0 0 0.23772317 -0.0017747879 0.059300065
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+createNode polyAppendVertex -n "polyAppendVertex163";
+	rename -uid "844A7090-4AB6-429D-C577-B1A434451787";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  251 102 157 247;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex164";
+	rename -uid "86D0FDE2-42E9-1C83-6395-0C99AE095A29";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -1.009537 9.6016054 1.6938469;
+	setAttr -s 4 ".d[0:3]"  105 111 -1 248;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak23";
+	rename -uid "85290ADB-40E3-D005-F55F-2D9770DA3F7E";
+	setAttr ".uopa" yes;
+	setAttr -s 254 ".tk[249:253]" -type "float3"  0.047439039 0.052395821 -0.029084444
+		 -0.047439039 0.052395821 -0.029084444 0 0 0 0 0 0 0 0.094239235 0.019667149;
+createNode polyAppendVertex -n "polyAppendVertex165";
+	rename -uid "4C316532-4FBC-D8F4-512E-05B453336959";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  1.009537 9.6016054 1.6938469;
+	setAttr -s 4 ".d[0:3]"  251 -1 108 102;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex166";
+	rename -uid "4C141A84-45DD-2250-28D9-1B844E1170E9";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  0 9.5212374 1.477882;
+	setAttr -s 4 ".d[0:3]"  248 254 -1 252;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex167";
+	rename -uid "394B4DD2-47C2-9645-3290-2384B1523483";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  252 256 255 251;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex168";
+	rename -uid "1B913D95-415D-E191-80B9-19BDE2693D32";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  256 254 137 141;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex169";
+	rename -uid "EA2B1A7D-47A2-FC30-E6A5-0DBE3340749C";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  141 138 255 256;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit13";
+	rename -uid "67B605AF-4648-287B-7C30-D3B2F34D864E";
+	setAttr -s 3 ".e[0:2]"  0.53561699 0.53561699 0.46438301;
+	setAttr -s 3 ".d[0:2]"  -2147483167 -2147483169 -2147483168;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex170";
+	rename -uid "898BFA9A-413A-FCA1-0626-FD83FA05FC44";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -2.0008349 7.7391572 1.7505341;
+	setAttr -s 4 ".d[0:3]"  259 -1 129 137;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak24";
+	rename -uid "FF64C7DD-4D41-3002-7C55-168DAC1D910B";
+	setAttr ".uopa" yes;
+	setAttr -s 260 ".tk[257:259]" -type "float3"  0.0098967552 0.0054349899
+		 0.030110121 0 0.044268131 0.24501944 -0.0098967552 0.0054349899 0.030110121;
+createNode polyAppendVertex -n "polyAppendVertex171";
+	rename -uid "4726E1C6-4DBE-A65E-A497-38A0A94F8D26";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  2.0008349 7.7391572 1.7505341;
+	setAttr -s 4 ".d[0:3]"  138 134 -1 257;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit14";
+	rename -uid "6181C77D-4F94-94C3-C37D-F68433853558";
+	setAttr -s 7 ".e[0:6]"  0.43967801 0.43967801 0.43967801 0.56032199
+		 0.56032199 0.56032199 0.56032199;
+	setAttr -s 7 ".d[0:6]"  -2147483176 -2147483178 -2147483233 -2147483205 -2147483206 -2147483207 
+		-2147483208;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit15";
+	rename -uid "E67C214C-4A5C-DE90-24A9-C99057CA08F2";
+	setAttr -s 7 ".e[0:6]"  0.56032199 0.56032199 0.56032199 0.43967801
+		 0.43967801 0.43967801 0.43967801;
+	setAttr -s 7 ".d[0:6]"  -2147483173 -2147483177 -2147483195 -2147483235 -2147483232 -2147483230 
+		-2147483222;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex172";
+	rename -uid "582B0141-4E84-ADB4-9D39-5C99F8F64F82";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  254 262 260 259;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak25";
+	rename -uid "80C92487-4D6F-E1D3-1F9B-4BAE340BC383";
+	setAttr ".uopa" yes;
+	setAttr -s 276 ".tk[262:275]" -type "float3"  -0.065046549 0.068972588 0.13407934
+		 0.01171577 -0.060148239 -0.063699603 0.0059149265 -0.055958748 -0.036996931 -0.00016689301
+		 -0.043940544 0.015646905 -0.011592388 -0.032784462 0.026610851 -0.00080418587 -0.011238098
+		 0.014314055 -0.00042867661 0.00365448 -0.0043218136 0.065046549 0.068972588 0.13407934
+		 -0.01171577 -0.060148239 -0.063699603 -0.0059149265 -0.055958748 -0.036996931 0.00016689301
+		 -0.043940544 0.015646905 0.011592388 -0.032784462 0.026610851 0.00080418587 -0.011238098
+		 0.014314055 0.00042867661 0.00365448 -0.0043218136;
+createNode polyAppendVertex -n "polyAppendVertex173";
+	rename -uid "8DD38788-450E-B0B4-6996-E79F6ACB8E7C";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  257 261 269 255;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit16";
+	rename -uid "FD8F62C0-49A9-6B45-85E6-22A655698764";
+	setAttr -s 5 ".e[0:4]"  0.47152901 0.47152901 0.52847099 0.52847099
+		 0.52847099;
+	setAttr -s 5 ".d[0:4]"  -2147483131 -2147483168 -2147483165 -2147483166 -2147483130;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex174";
+	rename -uid "4398CB54-41EC-DABB-C808-6BB5BA878B36";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  2.881845 7.6290669 0.449424;
+	setAttr -s 4 ".d[0:3]"  134 133 -1 261;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak26";
+	rename -uid "7991C974-4063-D7D2-F614-D0BFF5DBD551";
+	setAttr ".uopa" yes;
+	setAttr -s 281 ".tk[276:280]" -type "float3"  -0.20148742 0.1233902 0.13624907
+		 -0.024136066 0.0050563812 0.46960056 0 0.18678761 0.18848372 0.024136066 0.0050563812
+		 0.46960056 0.20148742 0.1233902 0.13624907;
+createNode polyAppendVertex -n "polyAppendVertex175";
+	rename -uid "A357B48F-4CFF-8328-20BC-A28B897F4E5A";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -2.881845 7.6290669 0.449424;
+	setAttr -s 4 ".d[0:3]"  260 -1 130 129;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex176";
+	rename -uid "056D4D9E-450F-9A1F-4C37-7ABF12641F40";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  2.5681331 8.6239481 0.290409;
+	setAttr -s 4 ".d[0:3]"  280 261 281 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex177";
+	rename -uid "E18B082A-4AE7-344B-EC02-03A0751244CA";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -2.5681331 8.6239481 0.290409;
+	setAttr -s 4 ".d[0:3]"  -1 282 260 276;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex178";
+	rename -uid "B70A5D78-4600-CEE5-D5AA-788FC4BE7EC6";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  269 280 283 108;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex179";
+	rename -uid "926A4013-4898-5F05-FBAD-178BD80515A4";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  111 284 276 262;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex180";
+	rename -uid "C14D528F-4E51-C0D1-BB98-32B33EE1B26D";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  2.5977509 8.6957636 -0.148102;
+	setAttr -s 4 ".d[0:3]"  112 108 283 -1;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak27";
+	rename -uid "EDDAD489-47E6-BA25-9FFA-4997750AEAFD";
+	setAttr ".uopa" yes;
+	setAttr -s 285 ".tk[143:284]" -type "float3"  0.037890911 -0.02589035 0.11388558
+		 -0.037890911 -0.02589035 0.11388558 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+createNode polyAppendVertex -n "polyAppendVertex181";
+	rename -uid "2B6C9F12-49BF-E0E6-CBAA-54B8D4E8EE5F";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -2.5977509 8.6957636 -0.148102;
+	setAttr -s 4 ".d[0:3]"  -1 284 111 115;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex182";
+	rename -uid "FF4171A1-44A4-8A9E-A1DF-F9B20C66E053";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  2.934783 7.712502 -0.075482503;
+	setAttr -s 4 ".d[0:3]"  285 283 281 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex183";
+	rename -uid "96703829-41B0-B271-CC56-81A4D7EDBFF8";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -2.934783 7.712502 -0.075482503;
+	setAttr -s 4 ".d[0:3]"  -1 282 284 286;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex184";
+	rename -uid "78B926F7-48AE-6314-DE45-F996B942E7BD";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  287 281 133 145;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex185";
+	rename -uid "18D97C14-423B-1EB3-0830-C3B442B5A4A8";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  142 130 282 288;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit17";
+	rename -uid "F274BA82-4394-4C4C-EE86-35A533D35CB8";
+	setAttr -s 2 ".e[0:1]"  0.52297401 0.47702599;
+	setAttr -s 2 ".d[0:1]"  -2147483408 -2147483407;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyTweak -n "polyTweak28";
+	rename -uid "59D0F71F-41CB-BFC8-F017-54B531058477";
+	setAttr ".uopa" yes;
+	setAttr -s 289 ".tk[142:288]" -type "float3"  -0.2870295 -0.025695324 0.65482122
+		 -0.171978 -0.036546707 0.63717127 0.171978 -0.036546707 0.63717127 0.2870295 -0.025695324
+		 0.65482122 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+createNode polySplit -n "polySplit18";
+	rename -uid "2B1F6266-4087-4980-8090-199A2FC64122";
+	setAttr -s 2 ".e[0:1]"  0.47702599 0.52297401;
+	setAttr -s 2 ".d[0:1]"  -2147483411 -2147483409;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex186";
+	rename -uid "43FC34C6-4CBD-4451-9303-8AB5DBCA9E59";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  2.646399 8.7795305 -0.53709501 
+		2.8342111 7.6411262 -0.60012603;
+	setAttr -s 4 ".d[0:3]"  -1 285 287 -1;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak29";
+	rename -uid "1AA2E95C-48E2-966E-0F04-1DAFB6AC6121";
+	setAttr ".uopa" yes;
+	setAttr -s 293 ".tk[289:292]" -type "float3"  0.11040235 -0.010524273 -0.084938288
+		 0.17040515 0.058909893 -0.1120379 -0.11040235 -0.010524273 -0.084938288 -0.17040515
+		 0.058909893 -0.1120379;
+createNode polyAppendVertex -n "polyAppendVertex187";
+	rename -uid "52194556-4795-CBC9-3E75-08A2D31C9430";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -2.8342111 7.6411262 -0.60012603 
+		-2.646399 8.7795305 -0.53709501;
+	setAttr -s 4 ".d[0:3]"  -1 288 286 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex188";
+	rename -uid "F1223BB6-4367-C1AF-A4D9-9D97B198765E";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  184 112 285 293;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex189";
+	rename -uid "D575D88F-461F-9004-E4FF-739D23CB4E45";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  296 286 115 186;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex190";
+	rename -uid "49629B75-432D-2432-EC42-1791C06F74D0";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  294 287 145 289;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex191";
+	rename -uid "EBCD79B0-468F-B567-318C-C8A45C24FFB9";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  291 142 288 295;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex192";
+	rename -uid "DDE70114-49CD-9A8B-C284-F59A3FD89FEB";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  2.2951019 7.7352672 -1.092943;
+	setAttr -s 4 ".d[0:3]"  -1 294 289 149;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex193";
+	rename -uid "2354ED35-4EE4-3AF6-6C49-0BBFA9FFFDCB";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -2.2951019 7.7352672 -1.092943;
+	setAttr -s 4 ".d[0:3]"  146 291 295 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex194";
+	rename -uid "220F3262-4F7C-714B-263E-188D12E53C78";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  2.6610789 8.797183 -0.95305699;
+	setAttr -s 4 ".d[0:3]"  -1 293 294 297;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex195";
+	rename -uid "CF6925EB-434F-987C-1547-DB867BD3C793";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -2.6610789 8.797183 -0.95305699;
+	setAttr -s 4 ".d[0:3]"  298 295 296 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex196";
+	rename -uid "31562F6E-49A8-99C8-142A-3F93BB5FA618";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  116 184 293 299;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex197";
+	rename -uid "444AFADE-432B-E48C-A7EC-3C9853B1F8C5";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  300 296 186 119;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit19";
+	rename -uid "2B1855F4-4626-1AD1-0654-6C8C9817D7AF";
+	setAttr -s 13 ".e[0:12]"  0.51836699 0.51836699 0.51836699 0.51836699
+		 0.51836699 0.51836699 0.51836699 0.48163301 0.48163301 0.48163301 0.48163301 0.48163301
+		 0.48163301;
+	setAttr -s 13 ".d[0:12]"  -2147483084 -2147483086 -2147483102 -2147483120 -2147483159 -2147483167 
+		-2147483169 -2147483164 -2147483160 -2147483117 -2147483101 -2147483085 -2147483082;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex198";
+	rename -uid "1FE62574-4CA1-34EE-7E48-1B8C68D98B6E";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  0.78977799 7.826396 -1.3287899 
+		0 7.8643641 -1.266729;
+	setAttr -s 4 ".d[0:3]"  237 234 -1 -1;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak30";
+	rename -uid "5DB70E01-4BC5-64B7-2961-47A9CE4F10F5";
+	setAttr ".uopa" yes;
+	setAttr -s 314 ".tk";
+	setAttr ".tk[11:176]" -type "float3"  -0.12461019 0.070310593 0.06477946 0.12461019
+		 0.070310593 0.06477946 0 0 0 0.085201323 0.25127697 0.18891001 0 0 0 0 0 0 -0.085201323
+		 0.25127697 0.18891001 0 0 0 0 0.18667316 0.041720152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0;
+	setAttr ".tk[228:313]" -0.065276265 0.080764771 0.08542037 0.065276265 0.080764771
+		 0.08542037 0.12064147 0.1262846 0.097903371 -0.12064147 0.1262846 0.097903371 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0.0031871796 -0.00044178963 0 0 0 0 0 0 0.018814802 0.03107357
+		 -0.027113914 0 0 0 0 0 0 0 0 0 0 0 0 -0.018814802 0.03107357 -0.027113914 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 -0.01388073 -0.014499187 0.034106851 0.013923883 0.0042324066 -0.012414992 0.0329175
+		 0.0072240829 -0.0074028559 0.1047864 0.0056009293 0.025546193 0.039454699 0.008790493
+		 0.041718841 0.032412529 0.03396225 0.10561967 0 0.042534828 0.1105566 -0.032412529
+		 0.03396225 0.10561967 -0.039454699 0.008790493 0.041718841 -0.1047864 0.0056009293
+		 0.025546193 -0.0329175 0.0072240829 -0.0074028559 -0.013923883 0.0042324066 -0.012414992
+		 0.01388073 -0.014499187 0.034106851;
+createNode polyAppendVertex -n "polyAppendVertex199";
+	rename -uid "414408BF-419D-BC41-F427-A4AFDD802B5D";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -0.78977799 7.826396 -1.3287899;
+	setAttr -s 4 ".d[0:3]"  315 -1 235 237;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex200";
+	rename -uid "CDE88D36-48CC-BF88-A998-EF9D81661C03";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  315 314 153 154;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex201";
+	rename -uid "6AAF752D-4D35-03A1-B30D-08A3EFBE17A9";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  154 150 316 315;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit20";
+	rename -uid "A0A7D6E9-40AD-8911-C63A-9CBD13280001";
+	setAttr -s 3 ".e[0:2]"  0.52506298 0.52506298 0.47493699;
+	setAttr -s 3 ".d[0:2]"  -2147483042 -2147483044 -2147483043;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyTweak -n "polyTweak31";
+	rename -uid "BEFE5043-475B-2D16-0CC4-1AA0919DD454";
+	setAttr ".uopa" yes;
+	setAttr -s 317 ".tk[315:316]" -type "float3"  0 -0.0074853897 -0.0025236607
+		 0 0 0;
+createNode polyAppendVertex -n "polyAppendVertex202";
+	rename -uid "06EDC150-4A0E-4ACD-1412-F294A9A2643D";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  297 301 319 314;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak32";
+	rename -uid "6DD03FEE-4818-2C42-A0E1-E7AF25751E6E";
+	setAttr ".uopa" yes;
+	setAttr -s 320 ".tk[317:319]" -type "float3"  -0.0012475848 -0.031023502
+		 0.028540134 0 0.0065121651 -0.021928191 0.0012475848 -0.031023502 0.028540254;
+createNode polyAppendVertex -n "polyAppendVertex203";
+	rename -uid "775602A7-4FF8-BDC1-F48E-41847C851DE7";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  316 317 313 298;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex204";
+	rename -uid "5AC5BB8B-4ECE-DA9C-94D0-9E9CCA1EBB5A";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  301 149 153 319;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex205";
+	rename -uid "F46902C8-4753-9F78-CDC0-CDA1C67DD4C3";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  317 150 146 313;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit21";
+	rename -uid "9FDDD650-4CF5-A767-6A3A-E08855FA96B9";
+	setAttr -s 3 ".e[0:2]"  0.548509 0.548509 0.451491;
+	setAttr -s 3 ".d[0:2]"  -2147483045 -2147483049 -2147483048;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex206";
+	rename -uid "DC04227E-4C50-14E9-6628-6ABF0B93D779";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  299 297 314 322;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak33";
+	rename -uid "086BB624-4FC2-D4FC-E5B8-13AFE4394090";
+	setAttr ".uopa" yes;
+	setAttr -s 323 ".tk[320:322]" -type "float3"  0.015170753 0.0028467178 -0.040590644
+		 0 -0.0050239563 0.071627617 -0.015170753 0.0028467178 -0.040590644;
+createNode polyAppendVertex -n "polyAppendVertex207";
+	rename -uid "50B89AAA-4D14-A42B-F62A-7EA8B8AF207B";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  320 316 298 300;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit22";
+	rename -uid "1DEBF185-40E0-C9FB-965D-ADB3949678DB";
+	setAttr -s 5 ".e[0:4]"  0.49218601 0.50781399 0.49218601 0.50781399
+		 0.50781399;
+	setAttr -s 5 ".d[0:4]"  -2147483402 -2147483400 -2147483035 -2147483036 -2147483027;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit23";
+	rename -uid "FAA4E472-456B-5D49-1E5A-F283EEA5C64F";
+	setAttr -s 5 ".e[0:4]"  0.50781399 0.49218601 0.50781399 0.49218601
+		 0.49218601;
+	setAttr -s 5 ".d[0:4]"  -2147483405 -2147483404 -2147483033 -2147483034 -2147483026;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex208";
+	rename -uid "CD57DF7A-4242-69D7-1A61-B4995E03C34F";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  116 299 327 120;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak34";
+	rename -uid "11AD2C82-4A75-0A11-2A76-8A979B93C2B4";
+	setAttr ".uopa" yes;
+	setAttr -s 333 ".tk[323:332]" -type "float3"  0.051685333 -0.026165009 -0.082061648
+		 0.075965643 -0.046746731 -0.11867309 0.015534401 0.046580791 -0.047733545 0.020090103
+		 -0.031646729 -0.086912632 0.0035556555 0.081597328 -0.31247675 -0.051685333 -0.026165009
+		 -0.082061648 -0.075965643 -0.046746731 -0.11867309 -0.015534401 0.046580791 -0.047733545
+		 -0.020090103 -0.031646729 -0.086912632 -0.0035556555 0.081597328 -0.31247675;
+createNode polyAppendVertex -n "polyAppendVertex209";
+	rename -uid "AF358539-4159-5D7A-AAFC-A2B847DDB6D2";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  123 332 300 119;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex210";
+	rename -uid "80157365-4BC9-93E5-7B41-F4909697CF54";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  232 327 322 234;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex211";
+	rename -uid "13B2C23A-42B9-D596-0982-FFA930A522BC";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  235 320 332 233;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit24";
+	rename -uid "CF0C3D58-460D-ACE7-1948-AA959AECB5C9";
+	setAttr -s 5 ".e[0:4]"  0.30420399 0.30420399 0.69579601 0.69579601
+		 0.69579601;
+	setAttr -s 5 ".d[0:4]"  -2147483005 -2147483048 -2147483031 -2147483032 -2147483004;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex212";
+	rename -uid "DE9A17EE-4DB7-252C-2F5C-72BFB1642C42";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  333 232 243 275;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak35";
+	rename -uid "54BC4984-4462-BA4C-D40E-E6A7DFAB221A";
+	setAttr ".uopa" yes;
+	setAttr -s 338 ".tk[333:337]" -type "float3"  0.002173543 0.0068874359 -0.050888181
+		 -0.00025236607 -8.7738037e-05 -0.0022011995 0 0.0014257431 0.013844728 0.00025236607
+		 -8.7738037e-05 -0.0022011995 -0.002173543 0.0068874359 -0.050888181;
+createNode polyAppendVertex -n "polyAppendVertex213";
+	rename -uid "F9FED8BF-4C41-6EF2-F639-8385A593558A";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  268 238 233 337;
+	setAttr ".tx" 2;
+createNode polyMergeVert -n "polyMergeVert2";
+	rename -uid "A68EBF78-4DF1-0029-7F00-3C8EB054D546";
+	setAttr ".ics" -type "componentList" 3 "vtx[232:233]" "vtx[238]" "vtx[243]";
+	setAttr ".ix" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.021693580494134168 1;
+	setAttr ".d" 0.001;
+createNode polyTweak -n "polyTweak36";
+	rename -uid "0DCDF395-48FA-1A83-D73E-B2987DDE4384";
+	setAttr ".uopa" yes;
+	setAttr -s 338 ".tk[238:337]" -type "float3"  0.59598148 0.015230179 0.0080763102
+		 0 0 0 0 0 0 0 0 0 0 0 0 -0.59598148 0.015230179 0.0080763102 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+createNode polyAppendVertex -n "polyAppendVertex214";
+	rename -uid "E21158F9-4215-0971-2F52-119F58311BF4";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  273 120 325 331;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex215";
+	rename -uid "67392BDE-459A-2FC2-7B5E-40BC10D3BE39";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  335 330 123 266;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit25";
+	rename -uid "ACD9E858-43A3-2FDB-0492-F698DFBBA0BB";
+	setAttr -s 19 ".e[0:18]"  0.518466 0.518466 0.481534 0.481534 0.481534
+		 0.481534 0.481534 0.481534 0.518466 0.518466 0.518466 0.481534 0.518466 0.518466
+		 0.518466 0.518466 0.518466 0.518466 0.518466;
+	setAttr -s 19 ".d[0:18]"  -2147483168 -2147483167 -2147483130 -2147483131 -2147483115 -2147483106 
+		-2147483093 -2147483080 -2147483010 -2147483047 -2147483051 -2147483032 -2147483019 -2147483082 -2147483096 -2147483108 -2147483117 -2147483132 
+		-2147483168;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyTweak -n "polyTweak37";
+	rename -uid "C70E6439-4067-D3F6-1A72-DD8BABEB1C73";
+	setAttr ".uopa" yes;
+	setAttr -s 336 ".tk";
+	setAttr ".tk[146:311]" -type "float3"  -0.084569216 0.074329376 -0.016773701
+		 -0.090279341 -0.00080490112 -0.011285663 0.090279341 -0.00080490112 -0.011285663
+		 0.084569216 0.074329376 -0.016773701 0.21280736 0.16813278 0.054529428 0.22342193
+		 -0.044044018 0.082419753 -0.22342193 -0.044044018 0.082419753 -0.21280736 0.16813278
+		 0.054529428 0 0.056622982 0.0051683187 0 0.088021278 -0.084604979 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0.007996738 0.019342422 0.023553014 -0.007996738 0.019342422 0.023553014
+		 -0.034674644 0.097611427 0.043498516 0.034674644 0.097611427 0.043498516 0.11982709
+		 0.11302376 0.005817771 -0.11982709 0.11302376 0.005817771 0 0.072937012 0.0082076788
+		 0 0.043700218 -0.0044981241 0.33070135 0.064515114 0.069871664 0.21586108 0.09407711
+		 0.044539154 0.18774128 0.065898895 0.067473538 0 0 0 -0.33070135 0.064515114 0.069871664
+		 -0.21586108 0.09407711 0.044539154 -0.18774128 0.065898895 0.067473538 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0.057834625 0.093032837 -0.042401582 0.11496067 0.07220459 0.010967851
+		 0.21983242 0.065295219 -0.0043023825 0.42306411 0.065989494 0.041044116 0 0 0 0 0
+		 0 0 0 0 -0.057834625 0.093032837 -0.042401582 -0.11496067 0.07220459 0.010967851
+		 -0.21983242 0.065295219 -0.0043023825 -0.42306411 0.065989494 0.041044116 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.00481987
+		 0.03888464 0.0014466643 -0.0013144016 0.0011434555 -0.0013979077 -0.00481987 0.03888464
+		 0.0014466643 0.0013144016 0.0011434555 -0.0013979077 0.022923708 -0.087176323 -0.018326581
+		 -0.02605176 0.1351161 -0.0021957159 0.02605176 0.1351161 -0.0021957159 -0.022923708
+		 -0.087176323 -0.018326581 0.070801973 0.079329014 0.017133951 -0.070801973 0.079329014
+		 0.017133951 -0.017980814 -0.040372849 -0.032451212 0.017980814 -0.040372849 -0.032451212
+		 0.030221939 0.05219698 0.034489632 -0.035884619 0.063718319 -0.018524647 -0.00046253204
+		 -0.0095925331 -0.011418187 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.00046253204
+		 -0.0095925331 -0.011418187 0.035884619 0.063718319 -0.018524647 -0.030221939 0.05219698
+		 0.034489632;
+	setAttr ".tk[312:335]" 0.023611426 -0.0361619 -0.0095047951 0 -0.083953381
+		 -0.027182937 -0.023611426 -0.0361619 -0.0095047951 0.090690136 0.04658556 0.057745457
+		 0 -0.10243559 -0.033804893 -0.090690136 0.04658556 0.057745457 -0.16033262 -0.19543648
+		 -0.035613298 0 -0.26842117 -0.011802197 0.16033262 -0.19543648 -0.035613298 -0.043294907
+		 -0.019333363 -0.021104217 0.029547572 0.11031914 0.010439754 0.011829019 -0.028358459
+		 -0.023824096 0.074509382 0.1282196 -0.029464483 0.12632656 0.03700161 0.079416871
+		 0.043294907 -0.019333363 -0.021104217 -0.029547572 0.11031914 0.010439754 -0.011829019
+		 -0.028358459 -0.023824096 -0.074509382 0.1282196 -0.029464483 -0.12632656 0.03700161
+		 0.079416871 0 0 0 0.1475333 -0.09171772 -0.013250709 0 -0.15389919 0.01718545 -0.1475333
+		 -0.09171772 -0.013250709 0 0 0;
+createNode polySplit -n "polySplit26";
+	rename -uid "1A13F734-49EB-2050-DAF0-2B80ED67D334";
+	setAttr -s 17 ".e[0:16]"  0.31551301 0.68448699 0.68448699 0.68448699
+		 0.68448699 0.68448699 0.68448699 0.68448699 0.31551301 0.31551301 0.31551301 0.31551301
+		 0.31551301 0.31551301 0.31551301 0.31551301 0.68448699;
+	setAttr -s 17 ".d[0:16]"  -2147482995 -2147483008 -2147483077 -2147483089 -2147483110 -2147483113 
+		-2147483133 -2147483170 -2147483129 -2147483128 -2147483127 -2147483114 -2147483112 -2147483090 -2147483078 -2147483009 -2147482996;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyTweak -n "polyTweak38";
+	rename -uid "028BA4A6-4BC1-9213-0C99-C2BB45561359";
+	setAttr ".uopa" yes;
+	setAttr -s 354 ".tk[336:353]" -type "float3"  4.9233437e-05 0.00064563751
+		 -0.000613451 0 0.0045976639 0.056771994 -4.9233437e-05 0.00064563751 -0.000613451
+		 -0.058037519 -0.032016754 0.070201039 0.040961981 -0.022147179 -0.0011072755 0.032829762
+		 -0.0037279129 -0.0015779436 0.036552668 -0.00040149689 0.0046002865 -0.010392904
+		 -0.0032491684 -0.0054138899 -0.001203537 -0.0047864914 -0.021042109 0.0014067292
+		 -0.00022602081 -0.0051691532 0 0.00075435638 -0.003038764 -0.0014067292 -0.00022602081
+		 -0.0051691532 0.001203537 -0.0047864914 -0.021042109 0.010392904 -0.0032491684 -0.0054138899
+		 -0.036552668 -0.00040149689 0.0046002865 -0.032829762 -0.0037279129 -0.0015779436
+		 -0.040961981 -0.022147179 -0.0011072755 0.058037519 -0.032016754 0.070201039;
+createNode polyCreateFace -n "polyCreateFace2";
+	rename -uid "1F3D1958-4189-3FE1-194A-5FBC5E96EECE";
+	setAttr -s 4 ".v[0:3]" -type "float3"  0 5.1625099 2.4250841 0 4.9291439 
+		1.928475 1.022598 5.067822 1.918576 1.028973 5.2766299 2.2889781;
+	setAttr ".l[0]"  4;
+	setAttr ".tx" 1;
+createNode polyAppendVertex -n "polyAppendVertex216";
+	rename -uid "B71EB4BA-4F81-52AF-6B74-0F85AC790AF4";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -1.028973 5.2766299 2.2889781 
+		-1.022598 5.067822 1.918576;
+	setAttr -s 4 ".d[0:3]"  -1 -1 1 0;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex217";
+	rename -uid "00BC1112-4639-1F25-CE04-74887443C717";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  2.565604 5.2817149 1.364953 
+		2.5222909 5.5254321 1.468187;
+	setAttr -s 4 ".d[0:3]"  3 2 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex218";
+	rename -uid "1683E59C-4FD8-3B2A-CB80-DFA0A362FC30";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -2.5222909 5.5254321 1.468187 
+		-2.565604 5.2817149 1.364953;
+	setAttr -s 4 ".d[0:3]"  -1 -1 5 4;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex219";
+	rename -uid "AAFC3BF9-4049-16F8-6365-F8AB3547A352";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  3.175452 5.4875231 0.78051603 
+		3.150609 5.841135 0.623276;
+	setAttr -s 4 ".d[0:3]"  -1 -1 7 6;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak39";
+	rename -uid "FC42E4D6-452D-3782-4649-2882CE34FDCD";
+	setAttr ".uopa" yes;
+	setAttr -s 10 ".tk[6:9]" -type "float3"  -0.62695825 0.018505096 0.34320188
+		 -0.56528938 -0.083395958 0.43424881 0.56528938 -0.083395958 0.43424881 0.62695825
+		 0.018505096 0.34320188;
+createNode polyAppendVertex -n "polyAppendVertex220";
+	rename -uid "FF6BDC5F-4C35-761C-F362-5B9284EF13DF";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -3.150609 5.841135 0.623276 
+		-3.175452 5.4875231 0.78051603;
+	setAttr -s 4 ".d[0:3]"  9 8 -1 -1;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit27";
+	rename -uid "66DCCD30-488F-D72E-6087-BB8997E91680";
+	setAttr -s 2 ".e[0:1]"  0.42598799 0.57401198;
+	setAttr -s 2 ".d[0:1]"  -2147483635 -2147483633;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit28";
+	rename -uid "666265FA-418A-EAD0-7444-A08A5FD088B4";
+	setAttr -s 2 ".e[0:1]"  0.57401198 0.42598799;
+	setAttr -s 2 ".d[0:1]"  -2147483632 -2147483631;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex221";
+	rename -uid "BC37100A-4FFC-AE49-F696-AB9356DE0129";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  3.057374 5.6032591 -0.536017 
+		3.0483551 5.9028659 -0.43677399;
+	setAttr -s 4 ".d[0:3]"  11 10 -1 -1;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak40";
+	rename -uid "22277847-4DDA-D8AE-7E87-F4A3B6687A72";
+	setAttr ".uopa" yes;
+	setAttr -s 18 ".tk[14:17]" -type "float3"  0.11333203 0.0017066002 0.023538232
+		 0.097309113 -0.014234543 0.067673326 -0.11333203 0.0017066002 0.023538232 -0.097309113
+		 -0.01423502 0.067673445;
+createNode polyAppendVertex -n "polyAppendVertex222";
+	rename -uid "50198667-4A91-3564-AF7E-7BAFE5F26EC9";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -3.0483551 5.9028659 -0.43677399 
+		-3.057374 5.6032591 -0.536017;
+	setAttr -s 4 ".d[0:3]"  -1 -1 13 12;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex223";
+	rename -uid "BE3BE264-4DBF-1EAE-C23E-A09F7EAC9241";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  2.3704231 5.817697 -1.34867 
+		2.4487269 6.0797238 -1.244056;
+	setAttr -s 4 ".d[0:3]"  19 18 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex224";
+	rename -uid "E52DF425-4019-494E-1AE0-2EA0E6F549B8";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -2.4487269 6.0797238 -1.244056 
+		-2.3704231 5.817697 -1.34867;
+	setAttr -s 4 ".d[0:3]"  -1 -1 21 20;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex225";
+	rename -uid "665D324A-4037-01E9-2284-98ACC511F719";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  1.056499 5.8255138 -2.0504949 
+		1.040573 6.0307822 -2.1522889;
+	setAttr -s 4 ".d[0:3]"  -1 -1 23 22;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak41";
+	rename -uid "661A923D-497D-DEC3-6E4D-3A9675B4693E";
+	setAttr ".uopa" yes;
+	setAttr -s 26 ".tk[22:25]" -type "float3"  -0.025654793 0.0056066513
+		 -0.027948141 -0.11663771 0.055287838 -0.091413975 0.11663771 0.055287838 -0.091413975
+		 0.025654793 0.0056066513 -0.027948141;
+createNode polyAppendVertex -n "polyAppendVertex226";
+	rename -uid "8F483A4E-4062-DCFC-9A66-52A9099D612D";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -1.040573 6.0307822 -2.1522889 
+		-1.056499 5.8255138 -2.0504949;
+	setAttr -s 4 ".d[0:3]"  25 24 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex227";
+	rename -uid "144A2EC5-4E4A-465A-6D67-0FBB272D84E5";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  0 5.8537879 -1.57761 0 6.0585728 
+		-1.6825531;
+	setAttr -s 4 ".d[0:3]"  27 26 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex228";
+	rename -uid "242D3039-4CDD-5CFC-DA73-128F684EB3DE";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  31 30 29 28;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex229";
+	rename -uid "152E52AD-4CED-4F18-4FF4-51A85505C303";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -0.64713502 4.809824 0.36656699 
+		0 4.7717829 0.30015999;
+	setAttr -s 4 ".d[0:3]"  -1 -1 1 5;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex230";
+	rename -uid "02DC23E1-4B96-244D-00D9-B1B31039661E";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  0.64713502 4.809824 0.36656699;
+	setAttr -s 4 ".d[0:3]"  2 1 33 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex231";
+	rename -uid "9BBA98B7-40D2-9FB8-E9E5-7DBB4FC25B36";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  33 32 29 30;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex232";
+	rename -uid "35B51C04-4A41-6CF4-F2D3-EE891D66FFA8";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  30 26 34 33;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex233";
+	rename -uid "6BF38563-49F1-ABCF-099A-BBAA8E9D0851";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".v[0:3]" -type "float3"  -1.940631 1.1056499 -0.169989 
+		-1.887477 0.87371302 -0.247366 -1.564895 0.86187398 -0.38587299 -1.5525 1.1121579 
+		-0.29962701;
+	setAttr -s 4 ".d[0:3]"  -1 -1 -1 -1;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak42";
+	rename -uid "9E29D0D9-4500-38E6-BCC5-57872FB18C80";
+	setAttr ".uopa" yes;
+	setAttr -s 35 ".tk[32:34]" -type "float3"  -0.015888155 -0.0024385452
+		 -0.136612 0 0.038625717 -0.13483243 0.015888155 -0.0024385452 -0.136612;
+createNode polyAppendVertex -n "polyAppendVertex234";
+	rename -uid "94C19B8E-4F51-5899-1456-9DAEAB8B6ACE";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".v[0:3]" -type "float3"  1.5525 1.1121579 -0.29962701 
+		1.564895 0.86187398 -0.38587299 1.887477 0.87371302 -0.247366 1.940631 1.1056499 
+		-0.169989;
+	setAttr -s 4 ".d[0:3]"  -1 -1 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex235";
+	rename -uid "D3286890-4B57-B57F-BE7B-80B4C3430179";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -1.557653 0.85896498 -0.65719801 
+		-1.50967 1.07329 -0.65801001;
+	setAttr -s 4 ".d[0:3]"  38 37 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex236";
+	rename -uid "2AD76F7C-46A3-14B7-A2B7-17A6E73D5B7C";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  1.50967 1.07329 -0.65801001 
+		1.557653 0.85896498 -0.65719801;
+	setAttr -s 4 ".d[0:3]"  -1 -1 40 39;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex237";
+	rename -uid "BC1067A2-441F-352D-614E-90BDC5DA07C3";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -1.659847 0.88705498 -0.97211999 
+		-1.621665 1.186862 -1.101783;
+	setAttr -s 4 ".d[0:3]"  -1 -1 44 43;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex238";
+	rename -uid "0F40D71C-4B9B-466A-2E8F-DA983E6ED7DA";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  1.621665 1.186862 -1.101783 
+		1.659847 0.88705498 -0.97211999;
+	setAttr -s 4 ".d[0:3]"  46 45 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex239";
+	rename -uid "7A52DFE9-4330-7B40-776E-16ABA02152E1";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -1.930555 0.91023099 -1.0091749 
+		-1.985798 1.276144 -1.24222;
+	setAttr -s 4 ".d[0:3]"  47 -1 -1 48;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex240";
+	rename -uid "B3CBAABB-4D21-66D6-29EB-AF999579C89A";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  1.985798 1.276144 -1.24222 
+		1.930555 0.91023099 -1.0091749;
+	setAttr -s 4 ".d[0:3]"  49 -1 -1 50;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex241";
+	rename -uid "518D21D5-4EA9-65E2-9E88-8C863635573C";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -2.3427119 1.293633 -0.94831598 
+		-2.1537449 0.9296 -0.80910301;
+	setAttr -s 4 ".d[0:3]"  -1 52 51 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex242";
+	rename -uid "BBB458AF-4834-6772-063C-38839BFEF13A";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  2.1537449 0.9296 -0.80910301 
+		2.3427119 1.293633 -0.94831598;
+	setAttr -s 4 ".d[0:3]"  -1 54 53 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex243";
+	rename -uid "15ED2B33-4169-FC80-A7AC-3A93867F9FBF";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -2.2021899 0.88854402 -0.52482897 
+		-2.3795321 1.21387 -0.502635;
+	setAttr -s 4 ".d[0:3]"  55 56 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex244";
+	rename -uid "21B9930F-4F3B-593B-92D1-2B849D56A963";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  2.3795321 1.21387 -0.502635 
+		2.2021899 0.88854402 -0.52482897;
+	setAttr -s 4 ".d[0:3]"  -1 -1 57 58;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit29";
+	rename -uid "A809BF1F-4B85-9E83-CD17-FEBB4E37247B";
+	setAttr -s 2 ".e[0:1]"  0.35788599 0.64211398;
+	setAttr -s 2 ".d[0:1]"  -2147483565 -2147483564;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyTweak -n "polyTweak43";
+	rename -uid "27EDE942-4AD2-A84D-FE53-F283280D87FF";
+	setAttr ".uopa" yes;
+	setAttr -s 63 ".tk[51:62]" -type "float3"  0.06174171 0.0013558865 -0.025355697
+		 -0.00078392029 0.0037295818 -0.0021756887 0.00078392029 0.0037295818 -0.0021756887
+		 -0.06174171 0.0013558865 -0.025355697 0 0 0 0 0 0 0 0 0 0 0 0 0.0086138248 0.025245905
+		 0.00058495998 -0.039431334 0.012715101 -0.11079973 0.039431334 0.012715101 -0.11079973
+		 -0.0086138248 0.025245905 0.00058495998;
+createNode polySplit -n "polySplit30";
+	rename -uid "6C79F0DC-4868-71AB-1DBC-F6A3901708EB";
+	setAttr -s 2 ".e[0:1]"  0.64211398 0.35788599;
+	setAttr -s 2 ".d[0:1]"  -2147483561 -2147483562;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex245";
+	rename -uid "0CB3768C-47FC-230B-EC1A-CEBD1B5C77E9";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  60 59 36 35;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak44";
+	rename -uid "83C4AD0A-41E2-8B63-4E30-C39F9FDF5B19";
+	setAttr ".uopa" yes;
+	setAttr -s 67 ".tk[55:66]" -type "float3"  -0.015950918 -0.0017558336
+		 0.040535867 -0.018685818 -0.001426518 0.039992213 0.018685818 -0.001426518 0.039992213
+		 0.015950918 -0.0017558336 0.040535867 0 0 0 0 0 0 0 0 0 0 0 0 0.00054121017 0.01439476
+		 -0.085772038 -0.014222383 0.035173178 -0.08931607 -0.00054097176 0.01439476 -0.085772038
+		 0.014222383 0.035173178 -0.08931601;
+createNode polyAppendVertex -n "polyAppendVertex246";
+	rename -uid "6AF227A9-4126-BE9D-EB59-6B9E82CFC547";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  42 41 62 61;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit31";
+	rename -uid "DCB8E03E-49E1-B4F0-0922-5D94DE621417";
+	setAttr -s 2 ".e[0:1]"  0.54049802 0.45950201;
+	setAttr -s 2 ".d[0:1]"  -2147483548 -2147483547;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit32";
+	rename -uid "7B40E649-4822-510E-303A-33B1AFD1316A";
+	setAttr -s 2 ".e[0:1]"  0.45950201 0.54049802;
+	setAttr -s 2 ".d[0:1]"  -2147483546 -2147483545;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex247";
+	rename -uid "AC410CCD-441B-D689-2F1B-6593C9AFA13C";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  -1.681374 2.578826 0.65896499 
+		-2.2689171 2.6466751 0.87891501;
+	setAttr -s 4 ".d[0:3]"  -1 -1 35 38;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak45";
+	rename -uid "F6638B36-4A3E-32B3-9520-D880EEDF9C70";
+	setAttr ".uopa" yes;
+	setAttr -s 71 ".tk[67:70]" -type "float3"  -0.089625597 -0.0080301762
+		 0.074441075 -0.038640499 0.00047779083 0.025591671 0.089625597 -0.0080301762 0.074441075
+		 0.038640499 0.00047779083 0.025591671;
+createNode polyAppendVertex -n "polyAppendVertex248";
+	rename -uid "6D768555-4C00-79BC-F906-3287FACEE1EE";
+	setAttr ".uopa" yes;
+	setAttr -s 2 ".v[0:1]" -type "float3"  2.2689171 2.6466751 0.87891501 
+		1.681374 2.578826 0.65896499;
+	setAttr -s 4 ".d[0:3]"  39 42 -1 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex249";
+	rename -uid "26EE7B89-4C22-49E1-7F00-6AA88C3A3D52";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -1.412562 2.596627 0.169379;
+	setAttr -s 4 ".d[0:3]"  -1 71 38 44;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex250";
+	rename -uid "1F106251-46FA-209A-CD90-63A524852A07";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  1.412562 2.596627 0.169379;
+	setAttr -s 4 ".d[0:3]"  45 39 74 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex251";
+	rename -uid "6DA12C96-4949-A8DE-3993-64BC8C0FD4E5";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -1.438798 2.728596 -0.59241301;
+	setAttr -s 4 ".d[0:3]"  -1 75 44 48;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex252";
+	rename -uid "0F6A7071-4AB6-02DD-B850-DC8509490018";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  1.438798 2.728596 -0.59241301;
+	setAttr -s 4 ".d[0:3]"  49 45 76 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex253";
+	rename -uid "CD1620DD-4D66-8297-F601-46B2D0144B20";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -1.9324141 2.9629769 -0.76840699;
+	setAttr -s 4 ".d[0:3]"  48 52 -1 77;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex254";
+	rename -uid "70E709B5-4E34-B981-116D-3D8A68B83A35";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  1.9324141 2.9629769 -0.76840699;
+	setAttr -s 4 ".d[0:3]"  78 -1 53 49;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex255";
+	rename -uid "5A9D2EDA-4DD7-E34E-7A2D-18B88586672D";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -2.2592039 2.9569609 -0.84144402;
+	setAttr -s 4 ".d[0:3]"  52 63 -1 79;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex256";
+	rename -uid "5CEA3258-40A4-4DCA-E592-BB9AC9B7B941";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  2.2592039 2.9569609 -0.84144402;
+	setAttr -s 4 ".d[0:3]"  80 -1 65 53;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex257";
+	rename -uid "09FE5A53-4D5E-ACF3-95B9-E2B50B131A9A";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -2.4505379 2.936425 -0.64118499;
+	setAttr -s 4 ".d[0:3]"  63 55 -1 81;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex258";
+	rename -uid "CCDBBAB5-4A89-0FA5-E69C-CEBC9EB7C902";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  2.4505379 2.936425 -0.64118499;
+	setAttr -s 4 ".d[0:3]"  82 -1 58 65;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex259";
+	rename -uid "D675ECF5-4C00-2352-7F36-898BF4B4B6D2";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -2.734494 2.8453169 -0.307668;
+	setAttr -s 4 ".d[0:3]"  -1 83 55 60;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex260";
+	rename -uid "32782A11-4C64-4B83-F312-A6A581FFDDC4";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  2.734494 2.8453169 -0.307668;
+	setAttr -s 4 ".d[0:3]"  61 58 84 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex261";
+	rename -uid "7B10AB26-4573-183B-9E90-B8ABE4C5B8E1";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -2.719949 2.7490721 0.206167;
+	setAttr -s 4 ".d[0:3]"  -1 85 60 67;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex262";
+	rename -uid "FBA768DF-412A-36FA-52DE-D5AA7024FC7D";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  2.719949 2.7490721 0.206167;
+	setAttr -s 4 ".d[0:3]"  69 61 86 -1;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex263";
+	rename -uid "A6C9E8A7-426F-5A28-6268-99BF8192B154";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  72 87 67 35;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex264";
+	rename -uid "DD144656-4803-DF91-FD09-6BB72A2DBC32";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  42 69 88 73;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex265";
+	rename -uid "96BBE695-4AF7-F4CC-4B39-A9A05F36FAA5";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  9 16 72 71;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak46";
+	rename -uid "85903BBB-4AD6-FAE7-FD32-5FAF35D2A48E";
+	setAttr ".uopa" yes;
+	setAttr -s 89 ".tk[71:88]" -type "float3"  0.095710278 0.58757496 0.3743962
+		 -0.028550863 0.54931736 0.23448533 0.028550863 0.54931736 0.23448533 -0.095710278
+		 0.58757496 0.3743962 0.23489904 0.5117991 0.19715801 -0.23489904 0.5117991 0.19715801
+		 0.045265913 0.44704247 0.098734826 -0.045265913 0.44704247 0.098734826 0.027079105
+		 0.25057054 0.064915001 -0.027079105 0.25057054 0.064915001 -0.023249149 0.28917694
+		 0.07645756 0.023249149 0.28917694 0.07645756 -0.13555121 0.27208972 0.081693649 0.13555121
+		 0.27208972 0.081693649 -0.23344231 0.4520812 0.17798485 0.23344231 0.4520812 0.17798485
+		 -0.066476583 0.45218396 0.22414355 0.066476583 0.45218396 0.22414355;
+createNode polyAppendVertex -n "polyAppendVertex266";
+	rename -uid "DD847C36-4B02-166A-01E0-58BFEF3228C2";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  74 73 14 6;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit33";
+	rename -uid "B7D3CDFA-498B-D33A-A119-E7827BDB7909";
+	setAttr -s 3 ".e[0:2]"  0.45102799 0.45102799 0.54897201;
+	setAttr -s 3 ".d[0:2]"  -2147483593 -2147483595 -2147483594;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyTweak -n "polyTweak47";
+	rename -uid "E9049A5B-434E-C0CB-30A2-719D99A93F93";
+	setAttr ".uopa" yes;
+	setAttr -s 89 ".tk[75:88]" -type "float3"  -0.0058767796 -0.010713816
+		 -0.15003341 0.0058767796 -0.010713816 -0.15003341 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+createNode polySplit -n "polySplit34";
+	rename -uid "8A892565-43F2-1921-AD15-FC8706C02FE7";
+	setAttr -s 3 ".e[0:2]"  0.49628699 0.50371301 0.50371301;
+	setAttr -s 3 ".d[0:2]"  -2147483600 -2147483598 -2147483597;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyTweak -n "polyTweak48";
+	rename -uid "1780E3EA-4DE0-14DB-C832-D9B0E632B538";
+	setAttr ".uopa" yes;
+	setAttr -s 92 ".tk[89:91]" -type "float3"  -0.010953188 -0.22633791 -0.12643528
+		 0 -0.19958735 -0.072324634 0.010953188 -0.22633791 -0.12643528;
+createNode polyAppendVertex -n "polyAppendVertex267";
+	rename -uid "57FB3FA9-4204-0136-D1D5-9EABF8E41AAF";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  32 92 75 77;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak49";
+	rename -uid "0B840DC2-4D10-5481-1CD1-E5A0332CAC75";
+	setAttr ".uopa" yes;
+	setAttr -s 95 ".tk[89:94]" -type "float3"  -0.041949272 -0.12303877 0.22410822
+		 0 0.033370018 -0.092823446 0.041949272 -0.12303877 0.22410822 0.044540763 -0.099886894
+		 0.0012128353 0 -0.13408518 0.087623477 -0.044540763 -0.099886894 0.0012128353;
+createNode polyAppendVertex -n "polyAppendVertex268";
+	rename -uid "8AEA827B-4B39-19A9-BD54-068BA0F123A4";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  78 76 94 34;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex269";
+	rename -uid "2DFE97D9-4488-49AC-C843-DDB58239936B";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  77 79 91 32;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex270";
+	rename -uid "BD175CE6-45EF-9E99-9E1B-ABA38BB5B56A";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  34 89 80 78;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex271";
+	rename -uid "F44F7C43-4B3B-4578-9569-D481C73A7C42";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  16 13 87 72;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak50";
+	rename -uid "B78BF903-4800-55AA-1ECB-16862808770B";
+	setAttr ".uopa" yes;
+	setAttr -s 95 ".tk[2:94]" -type "float3"  0.078994632 -0.044315815 -0.13694191
+		 0 0 0 0 0 0 -0.078994632 -0.044315815 -0.13694191 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0;
+createNode polyAppendVertex -n "polyAppendVertex272";
+	rename -uid "9B1DAFCF-4A5E-873C-B6C6-7B861A267EAE";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  73 88 10 14;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex273";
+	rename -uid "5A0665D5-4D6B-B63F-22C1-ECA4BCF4B8A4";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  13 21 85 87;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex274";
+	rename -uid "662BDDDB-4363-D9D5-7BCE-D4B6ED6407E3";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  88 86 18 10;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit35";
+	rename -uid "B7515B72-42A9-C5DC-2BE4-9BB3D55FF3FF";
+	setAttr -s 2 ".e[0:1]"  0.46368599 0.53631401;
+	setAttr -s 2 ".d[0:1]"  -2147483614 -2147483612;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit36";
+	rename -uid "B0CF75DE-4D4B-3841-2C31-EF984DCF4CA1";
+	setAttr -s 2 ".e[0:1]"  0.53631401 0.46368599;
+	setAttr -s 2 ".d[0:1]"  -2147483617 -2147483616;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex275";
+	rename -uid "42A603A4-4A50-8106-1A88-C4B5D082A0B9";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  21 96 83 85;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak51";
+	rename -uid "F4EC3B56-4F98-E2FC-8AA5-A3A46845D2AD";
+	setAttr ".uopa" yes;
+	setAttr -s 99 ".tk[95:98]" -type "float3"  -0.020776033 0.01705122 -0.02060473
+		 -0.00091028214 -0.00022745132 -0.0010374784 0.020776033 0.01705122 -0.02060473 0.00091028214
+		 -0.00022745132 -0.0010374784;
+createNode polyAppendVertex -n "polyAppendVertex276";
+	rename -uid "765D12F2-4DA7-7970-5A09-E085A4169F87";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  86 84 98 18;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex277";
+	rename -uid "FA5FA5ED-493A-7640-1141-B6B53280473B";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  96 25 81 83;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex278";
+	rename -uid "DD2ADDC7-412F-5DFC-E211-D295DF22B92F";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  84 82 22 98;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit37";
+	rename -uid "76EA1CDB-4793-E6F9-52B2-1ABC904332BF";
+	setAttr -s 2 ".e[0:1]"  0.603926 0.396074;
+	setAttr -s 2 ".d[0:1]"  -2147483608 -2147483607;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit38";
+	rename -uid "FE4BE08B-4E53-5F93-2526-6ABC5D723A88";
+	setAttr -s 2 ".e[0:1]"  0.396074 0.603926;
+	setAttr -s 2 ".d[0:1]"  -2147483611 -2147483609;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit39";
+	rename -uid "91E070AE-4201-66B0-73B1-70B442654FEB";
+	setAttr -s 6 ".e[0:5]"  0.64125597 0.358744 0.358744 0.358744 0.358744
+		 0.358744;
+	setAttr -s 6 ".d[0:5]"  -2147483502 -2147483501 -2147483482 -2147483480 -2147483472 -2147483470;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyTweak -n "polyTweak52";
+	rename -uid "E4E5033F-4A40-450C-657F-47940677772D";
+	setAttr ".uopa" yes;
+	setAttr -s 103 ".tk[99:102]" -type "float3"  -0.01128602 -0.0061774254
+		 -0.015560389 -0.031075597 0.0068364143 -0.031858444 0.01128602 -0.0061774254 -0.015560389
+		 0.031075597 0.0068364143 -0.031858444;
+createNode polySplit -n "polySplit40";
+	rename -uid "39558ADB-4EB1-F433-520D-BDA2DEB31C75";
+	setAttr -s 6 ".e[0:5]"  0.358744 0.64125597 0.64125597 0.64125597
+		 0.64125597 0.64125597;
+	setAttr -s 6 ".d[0:5]"  -2147483500 -2147483499 -2147483481 -2147483479 -2147483471 -2147483469;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex279";
+	rename -uid "9E53BB46-4F38-DB64-7DFB-D794A12E7A6A";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -1.752404 4.983377 -1.157364;
+	setAttr -s 4 ".d[0:3]"  108 -1 79 81;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak53";
+	rename -uid "F8D08FD1-46C0-5A80-95A4-E09904483903";
+	setAttr ".uopa" yes;
+	setAttr -s 115 ".tk[103:114]" -type "float3"  -0.04690361 -0.028017044 0.13756275
+		 -0.073404551 0.011722088 0.11800718 -0.079272985 -0.026823044 0.056269288 0.028795481
+		 0.0098824501 0.027622968 0.071253538 0.008919239 0.088207543 0.034818172 0.12114668
+		 0.1434921 0.046903729 -0.028017044 0.13756275 0.073404551 0.011722088 0.11800706
+		 0.079272985 -0.026823044 0.056269288 -0.028795719 0.0098824501 0.027622968 -0.071253777
+		 0.008919239 0.088207543 -0.034818172 0.12114668 0.1434921;
+createNode polyAppendVertex -n "polyAppendVertex280";
+	rename -uid "5AA4355A-4FCB-8762-DA22-73B555BB5F7E";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  1.752404 4.983377 -1.157364;
+	setAttr -s 4 ".d[0:3]"  82 80 -1 114;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex281";
+	rename -uid "9D9D2443-4B31-8D0F-EE39-548D35FC5D75";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  25 99 115 108;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex282";
+	rename -uid "247ECED5-4D79-2A55-A441-BA95BCF113EB";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  114 116 101 22;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex283";
+	rename -uid "36FA0199-4E36-7BA5-0BBC-048955CB188E";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  99 29 91 115;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex284";
+	rename -uid "39F581BD-4746-561C-2DEB-D5B3AFA29379";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  116 89 26 101;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex285";
+	rename -uid "B0F69DD2-4F57-9B62-A9A0-F68DF51893C4";
+	setAttr ".uopa" yes;
+	setAttr -s 3 ".d[0:2]"  115 91 79;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex286";
+	rename -uid "CF1D1B3E-4319-0434-7D18-0E96F68E09D6";
+	setAttr ".uopa" yes;
+	setAttr -s 3 ".d[0:2]"  80 89 116;
+	setAttr ".tx" 2;
+createNode polySplit -n "polySplit41";
+	rename -uid "F646A38D-40DA-4780-C5DD-EFA33D9707E6";
+	setAttr -s 3 ".e[0:2]"  0.79038602 0.79038602 0.20961399;
+	setAttr -s 3 ".d[0:2]"  -2147483484 -2147483488 -2147483487;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyTweak -n "polyTweak54";
+	rename -uid "7E932E24-4B1E-BA3F-190A-73B64FBC6AC2";
+	setAttr ".uopa" yes;
+	setAttr -s 123 ".tk[117:122]" -type "float3"  0.0024425983 -0.009542942
+		 -0.0055288076 -0.012659311 -0.013479233 -0.035728693 -0.020212173 -0.022814274 -0.049288869
+		 -0.0024425983 -0.009542942 -0.0055288076 0.012659311 -0.013479233 -0.035728812 0.020212054
+		 -0.022814751 -0.04928875;
+createNode polySplit -n "polySplit42";
+	rename -uid "739AEB14-474E-EA4D-A88A-1ABBB6DF83DC";
+	setAttr -s 3 ".e[0:2]"  0.20961399 0.20961399 0.79038602;
+	setAttr -s 3 ".d[0:2]"  -2147483483 -2147483486 -2147483485;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit43";
+	rename -uid "C8FA28BA-4626-D054-AE31-EA863129C611";
+	setAttr -s 6 ".e[0:5]"  0.51422799 0.48577201 0.48577201 0.51422799
+		 0.51422799 0.48577201;
+	setAttr -s 6 ".d[0:5]"  -2147483430 -2147483488 -2147483484 -2147483434 -2147483608 -2147483467;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyTweak -n "polyTweak55";
+	rename -uid "73F642DD-4B69-58B3-04A4-4F9138A45BDE";
+	setAttr ".uopa" yes;
+	setAttr -s 123 ".tk[117:122]" -type "float3"  -0.16294611 0.012804508 0.21621132
+		 -0.073150992 -0.0067028999 0.033185631 0.079878926 0.00016260147 -0.0095773339 0.16294611
+		 0.012804508 0.21621132 0.073150933 -0.0067028999 0.033185638 -0.079878926 0.00016260147
+		 -0.0095773339;
+createNode polySplit -n "polySplit44";
+	rename -uid "8C939C3D-479B-A892-78B8-9C930464EB5F";
+	setAttr -s 6 ".e[0:5]"  0.48577201 0.51422799 0.51422799 0.48577201
+		 0.48577201 0.51422799;
+	setAttr -s 6 ".d[0:5]"  -2147483485 -2147483426 -2147483427 -2147483433 -2147483465 -2147483609;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyMergeVert -n "polyMergeVert3";
+	rename -uid "B090144A-4344-4BC0-2584-418E5425ED57";
+	setAttr ".ics" -type "componentList" 2 "vtx[117:125]" "vtx[129:131]";
+	setAttr ".ix" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.021693580494134168 1;
+	setAttr ".d" 0.001;
+createNode polyTweak -n "polyTweak56";
+	rename -uid "8EFC0D53-476D-ACE5-39A7-AD8F86B3670D";
+	setAttr ".uopa" yes;
+	setAttr -s 135 ".tk[117:134]" -type "float3"  -0.33262944 -0.74305964 -0.079086006
+		 -0.2259016 -0.67473888 -0.33477348 0 0 0 0.33262944 -0.74305964 -0.079086006 0.2259016
+		 -0.67473888 -0.33477348 0 0 0 0.16052693 -0.039060831 -0.038487613 0.033389091 -0.014980793
+		 -0.023596078 0.022210479 -0.0035097599 -0.057638943 0.0043495893 -0.016993046 -0.0098451376
+		 -0.017298341 -0.018418312 -0.048821449 -0.025215626 -0.026848316 -0.071166754 -0.16052693
+		 -0.039060831 -0.038487613 -0.033389091 -0.014980793 -0.023596078 -0.022210479 -0.0035097599
+		 -0.057638943 -0.0043495893 -0.016993046 -0.0098451376 0.017298341 -0.018418312 -0.048821449
+		 0.025215626 -0.026848316 -0.071166754;
+createNode polyMergeVert -n "polyMergeVert4";
+	rename -uid "D476D9B6-49A3-E2E9-8F82-92B1149807AD";
+	setAttr ".ics" -type "componentList" 3 "vtx[119]" "vtx[122:123]" "vtx[127]";
+	setAttr ".ix" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.021693580494134168 1;
+	setAttr ".d" 0.001;
+createNode polyTweak -n "polyTweak57";
+	rename -uid "8C347345-48D4-3BB8-9B51-AD996D6CBB11";
+	setAttr ".uopa" yes;
+	setAttr -s 131 ".tk[119:130]" -type "float3"  -0.036594927 -0.74674273 -0.38523155
+		 0 0 0 0 0 0 0.036594927 -0.74674273 -0.38523155 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0;
+createNode polySplit -n "polySplit45";
+	rename -uid "1E4B36C1-45A8-3094-E3EE-1E81F6FEAD40";
+	setAttr -s 3 ".e[0:2]"  0.42824599 0.42824599 0.57175398;
+	setAttr -s 3 ".d[0:2]"  -2147483531 -2147483584 -2147483583;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyTweak -n "polyTweak58";
+	rename -uid "087BEB7A-42DC-7D51-8D52-AE819530185F";
+	setAttr ".uopa" yes;
+	setAttr -s 129 ".tk[108:128]" -type "float3"  0.017259359 -0.12304831 0.099698901
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.017259359 -0.12304831 0.099698901 0 0 0 0 0 0 0.29099417
+		 0.56666613 0.058154166 0.16504622 0.56753922 0.17897651 0.01891607 0.56021118 0.23461491
+		 -0.29099417 0.56666613 0.058154166 -0.16504622 0.56753922 0.17897651 -0.01891607
+		 0.56021118 0.23461491 -0.060658932 -0.0077347755 -0.013448596 0 0 0 0 0 0 0.060658932
+		 -0.0077347755 -0.013448596 0 0 0 0 0 0;
+createNode polySplit -n "polySplit46";
+	rename -uid "E94C63DA-4050-0949-6EB4-B69DF209DD7A";
+	setAttr -s 3 ".e[0:2]"  0.57175398 0.57175398 0.42824599;
+	setAttr -s 3 ".d[0:2]"  -2147483529 -2147483581 -2147483579;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyAppendVertex -n "polyAppendVertex287";
+	rename -uid "A4C062EE-492E-D955-46F1-C1A589623A38";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  -1.11396 4.335815 1.556023;
+	setAttr -s 4 ".d[0:3]"  71 129 -1 103;
+	setAttr ".tx" 2;
+createNode polyTweak -n "polyTweak59";
+	rename -uid "941E8CB2-4C35-57E5-429A-719264952B4B";
+	setAttr ".uopa" yes;
+	setAttr -s 135 ".tk[129:134]" -type "float3"  0.12692356 -0.088761568 0.0013667941
+		 0.046140194 -0.0084313154 0.023376405 0.025947928 -0.006665647 -0.0056917071 -0.12692356
+		 -0.088761806 0.0013667941 -0.046140194 -0.0084313154 0.023376405 -0.025947928 -0.0066655874
+		 -0.0056917667;
+createNode polyAppendVertex -n "polyAppendVertex288";
+	rename -uid "C6E9440C-40C6-127E-11F6-649FD079A808";
+	setAttr ".uopa" yes;
+	setAttr ".v[0]" -type "float3"  1.11396 4.335815 1.556023;
+	setAttr -s 4 ".d[0:3]"  109 -1 132 74;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex289";
+	rename -uid "5E9BDC1F-447D-E7EC-BE73-23BEE378F62C";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  119 135 129 75;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex290";
+	rename -uid "2A0513B4-4FF3-0E6C-B181-0494F67BD197";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  76 132 136 122;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex291";
+	rename -uid "4A0D7B35-4BDE-3CC6-FB61-DE94D7D46BFF";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  5 135 119 92;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex292";
+	rename -uid "ECB5BE4E-477F-AF48-83C3-B8AA52A6BE2B";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  94 122 136 2;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex293";
+	rename -uid "B1511743-4D99-12B2-E7C7-15872F8B9865";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  5 9 103 135;
+	setAttr ".tx" 2;
+createNode polyAppendVertex -n "polyAppendVertex294";
+	rename -uid "B38639AF-4938-EECF-3C59-2EB6A2480303";
+	setAttr ".uopa" yes;
+	setAttr -s 4 ".d[0:3]"  136 109 6 2;
+	setAttr ".tx" 2;
 select -ne :time1;
 	setAttr -av -k on ".cch";
 	setAttr -av -cb on ".ihi";
@@ -68423,7 +71318,7 @@ select -ne :initialShadingGroup;
 	setAttr -cb on ".ihi";
 	setAttr -av -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 2 ".dsm";
+	setAttr -s 4 ".dsm";
 	setAttr -k on ".mwc";
 	setAttr -cb on ".an";
 	setAttr -cb on ".il";
@@ -68624,10 +71519,10 @@ connectAttr "lambert11SG.mwc" "EyeRShape.iog.og[1].gco";
 connectAttr "groupId5.id" "EyeRShape.ciog.cog[0].cgid";
 connectAttr "GenericMesh_EdgeFlow:GenericMesh.di" "HumanMesh1.do";
 connectAttr "GenericMesh_EdgeFlow:GenericMesh.di" "HumanMesh2.do";
-connectAttr "GenericMesh_EdgeFlow:GenericMesh.di" "Character2.do";
-connectAttr "Character2_translateX.o" "Character2.tx";
 connectAttr "Character2_translateY.o" "Character2.ty";
+connectAttr "Character2_translateX.o" "Character2.tx";
 connectAttr "Character2_translateZ.o" "Character2.tz";
+connectAttr "GenericMesh_EdgeFlow:GenericMesh.di" "Character2.do";
 connectAttr "Character2_visibility.o" "Character2.v";
 connectAttr "Character2_rotateX.o" "Character2.rx";
 connectAttr "Character2_rotateY.o" "Character2.ry";
@@ -68635,6 +71530,8 @@ connectAttr "Character2_rotateZ.o" "Character2.rz";
 connectAttr "Character2_scaleX.o" "Character2.sx";
 connectAttr "Character2_scaleY.o" "Character2.sy";
 connectAttr "Character2_scaleZ.o" "Character2.sz";
+connectAttr "polySplit26.out" "polySurfaceShape2.i";
+connectAttr "polyAppendVertex294.out" "polySurfaceShape3.i";
 relationship "link" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" "GenericMesh_EdgeFlow:GenericMesh_V10_1:AR__GenericMeshv3a_lambert3SG.message" ":defaultLightSet.message";
@@ -68813,6 +71710,413 @@ connectAttr "groupId1.msg" "lambert12SG.gn" -na;
 connectAttr "groupId4.msg" "lambert12SG.gn" -na;
 connectAttr "lambert12SG.msg" "materialInfo13.sg";
 connectAttr "eye_whites.msg" "materialInfo13.m";
+connectAttr "polyCreateFace1.out" "polyAppendVertex1.ip";
+connectAttr "polyAppendVertex1.out" "polyAppendVertex2.ip";
+connectAttr "polyAppendVertex2.out" "polyAppendVertex3.ip";
+connectAttr "polyAppendVertex3.out" "polyAppendVertex4.ip";
+connectAttr "polyAppendVertex4.out" "polyAppendVertex5.ip";
+connectAttr "polyAppendVertex5.out" "polyAppendVertex6.ip";
+connectAttr "polyAppendVertex6.out" "polyAppendVertex7.ip";
+connectAttr "polyAppendVertex7.out" "polyAppendVertex8.ip";
+connectAttr "polyAppendVertex8.out" "polyAppendVertex9.ip";
+connectAttr "polyAppendVertex9.out" "polyAppendVertex10.ip";
+connectAttr "polyAppendVertex10.out" "polyAppendVertex11.ip";
+connectAttr "polyAppendVertex11.out" "polyAppendVertex12.ip";
+connectAttr "polyAppendVertex12.out" "polyAppendVertex13.ip";
+connectAttr "polyAppendVertex13.out" "polyAppendVertex14.ip";
+connectAttr "polyAppendVertex14.out" "polyAppendVertex15.ip";
+connectAttr "polyTweak1.out" "polyAppendVertex16.ip";
+connectAttr "polyAppendVertex15.out" "polyTweak1.ip";
+connectAttr "polyAppendVertex16.out" "polyAppendVertex17.ip";
+connectAttr "polyAppendVertex17.out" "polyAppendVertex18.ip";
+connectAttr "polyAppendVertex18.out" "polyAppendVertex19.ip";
+connectAttr "polyAppendVertex19.out" "polyAppendVertex20.ip";
+connectAttr "polyAppendVertex20.out" "polyAppendVertex21.ip";
+connectAttr "polyAppendVertex21.out" "polyAppendVertex22.ip";
+connectAttr "polyAppendVertex22.out" "polyAppendVertex23.ip";
+connectAttr "polyAppendVertex23.out" "polyAppendVertex24.ip";
+connectAttr "polyAppendVertex24.out" "polyAppendVertex25.ip";
+connectAttr "polyTweak2.out" "polyAppendVertex26.ip";
+connectAttr "polyAppendVertex25.out" "polyTweak2.ip";
+connectAttr "polyAppendVertex26.out" "polyAppendVertex27.ip";
+connectAttr "polyAppendVertex27.out" "polyAppendVertex28.ip";
+connectAttr "polyAppendVertex28.out" "polyAppendVertex29.ip";
+connectAttr "polyAppendVertex29.out" "polyAppendVertex30.ip";
+connectAttr "polyAppendVertex30.out" "polyAppendVertex31.ip";
+connectAttr "polyAppendVertex31.out" "polyAppendVertex32.ip";
+connectAttr "polyAppendVertex32.out" "polyAppendVertex33.ip";
+connectAttr "polyAppendVertex33.out" "polyAppendVertex34.ip";
+connectAttr "polyAppendVertex34.out" "polyAppendVertex35.ip";
+connectAttr "polyAppendVertex35.out" "polyAppendVertex36.ip";
+connectAttr "polyAppendVertex36.out" "polyAppendVertex37.ip";
+connectAttr "polyAppendVertex37.out" "polyAppendVertex38.ip";
+connectAttr "polyAppendVertex38.out" "polyAppendVertex39.ip";
+connectAttr "polyAppendVertex39.out" "polyAppendVertex40.ip";
+connectAttr "polyAppendVertex40.out" "polyAppendVertex41.ip";
+connectAttr "polyAppendVertex41.out" "polyAppendVertex42.ip";
+connectAttr "polyAppendVertex42.out" "polyAppendVertex43.ip";
+connectAttr "polyAppendVertex43.out" "polyAppendVertex44.ip";
+connectAttr "polyAppendVertex44.out" "polyAppendVertex45.ip";
+connectAttr "polyAppendVertex45.out" "polyAppendVertex46.ip";
+connectAttr "polyAppendVertex46.out" "polyAppendVertex47.ip";
+connectAttr "polyAppendVertex47.out" "polyAppendVertex48.ip";
+connectAttr "polyAppendVertex48.out" "polyAppendVertex49.ip";
+connectAttr "polyTweak3.out" "polyAppendVertex50.ip";
+connectAttr "polyAppendVertex49.out" "polyTweak3.ip";
+connectAttr "polyAppendVertex50.out" "polyAppendVertex51.ip";
+connectAttr "polyAppendVertex51.out" "polyAppendVertex52.ip";
+connectAttr "polyAppendVertex52.out" "polyAppendVertex53.ip";
+connectAttr "polyAppendVertex53.out" "polyAppendVertex54.ip";
+connectAttr "polyAppendVertex54.out" "polyAppendVertex55.ip";
+connectAttr "polyTweak4.out" "polyAppendVertex56.ip";
+connectAttr "polyAppendVertex55.out" "polyTweak4.ip";
+connectAttr "polyAppendVertex56.out" "polyAppendVertex57.ip";
+connectAttr "polyAppendVertex57.out" "polyAppendVertex58.ip";
+connectAttr "polyAppendVertex58.out" "polyAppendVertex59.ip";
+connectAttr "polyAppendVertex59.out" "polyAppendVertex60.ip";
+connectAttr "polyAppendVertex60.out" "polyAppendVertex61.ip";
+connectAttr "polyAppendVertex61.out" "polyAppendVertex62.ip";
+connectAttr "polyAppendVertex62.out" "polyAppendVertex63.ip";
+connectAttr "polyAppendVertex63.out" "polyAppendVertex64.ip";
+connectAttr "polyAppendVertex64.out" "polyAppendVertex65.ip";
+connectAttr "polyAppendVertex65.out" "polyAppendVertex66.ip";
+connectAttr "polyAppendVertex66.out" "polyAppendVertex67.ip";
+connectAttr "polyAppendVertex67.out" "polyAppendVertex68.ip";
+connectAttr "polyAppendVertex68.out" "polyAppendVertex69.ip";
+connectAttr "polyAppendVertex69.out" "polyAppendVertex70.ip";
+connectAttr "polyAppendVertex70.out" "polyAppendVertex71.ip";
+connectAttr "polyAppendVertex71.out" "polyAppendVertex72.ip";
+connectAttr "polyAppendVertex72.out" "polyAppendVertex73.ip";
+connectAttr "polyAppendVertex73.out" "polyAppendVertex74.ip";
+connectAttr "polyAppendVertex74.out" "polyAppendVertex75.ip";
+connectAttr "polyAppendVertex75.out" "polyAppendVertex76.ip";
+connectAttr "polyAppendVertex76.out" "polyAppendVertex77.ip";
+connectAttr "polyAppendVertex77.out" "polyAppendVertex78.ip";
+connectAttr "polyAppendVertex78.out" "polyAppendVertex79.ip";
+connectAttr "polyAppendVertex79.out" "polyAppendVertex80.ip";
+connectAttr "polyAppendVertex80.out" "polyAppendVertex81.ip";
+connectAttr "polyTweak5.out" "polyAppendVertex82.ip";
+connectAttr "polyAppendVertex81.out" "polyTweak5.ip";
+connectAttr "polyAppendVertex82.out" "polyAppendVertex83.ip";
+connectAttr "polyAppendVertex83.out" "polyAppendVertex84.ip";
+connectAttr "polyAppendVertex84.out" "polyAppendVertex85.ip";
+connectAttr "polyTweak6.out" "polyMergeVert1.ip";
+connectAttr "polySurfaceShape2.wm" "polyMergeVert1.mp";
+connectAttr "polyAppendVertex85.out" "polyTweak6.ip";
+connectAttr "polyTweak7.out" "polyAppendVertex86.ip";
+connectAttr "polyMergeVert1.out" "polyTweak7.ip";
+connectAttr "polyAppendVertex86.out" "polyAppendVertex87.ip";
+connectAttr "polyAppendVertex87.out" "polyAppendVertex88.ip";
+connectAttr "polyAppendVertex88.out" "polyAppendVertex89.ip";
+connectAttr "polyAppendVertex89.out" "polyAppendVertex90.ip";
+connectAttr "polyAppendVertex90.out" "polyAppendVertex91.ip";
+connectAttr "polyAppendVertex91.out" "polyAppendVertex92.ip";
+connectAttr "polyAppendVertex92.out" "polyAppendVertex93.ip";
+connectAttr "polyAppendVertex93.out" "polyAppendVertex94.ip";
+connectAttr "polyAppendVertex94.out" "polyAppendVertex95.ip";
+connectAttr "polyAppendVertex95.out" "polyAppendVertex96.ip";
+connectAttr "polyAppendVertex96.out" "polyAppendVertex97.ip";
+connectAttr "polyAppendVertex97.out" "polyAppendVertex98.ip";
+connectAttr "polyAppendVertex98.out" "polyAppendVertex99.ip";
+connectAttr "polyTweak8.out" "polySplit1.ip";
+connectAttr "polyAppendVertex99.out" "polyTweak8.ip";
+connectAttr "polySplit1.out" "polySplit2.ip";
+connectAttr "polyTweak9.out" "polySplit3.ip";
+connectAttr "polySplit2.out" "polyTweak9.ip";
+connectAttr "polySplit3.out" "polySplit4.ip";
+connectAttr "polyTweak10.out" "polyAppendVertex100.ip";
+connectAttr "polySplit4.out" "polyTweak10.ip";
+connectAttr "polyAppendVertex100.out" "polyAppendVertex101.ip";
+connectAttr "polyAppendVertex101.out" "polyAppendVertex102.ip";
+connectAttr "polyAppendVertex102.out" "polyAppendVertex103.ip";
+connectAttr "polyAppendVertex103.out" "polyAppendVertex104.ip";
+connectAttr "polyAppendVertex104.out" "polyAppendVertex105.ip";
+connectAttr "polyAppendVertex105.out" "polyAppendVertex106.ip";
+connectAttr "polyAppendVertex106.out" "polyAppendVertex107.ip";
+connectAttr "polyAppendVertex107.out" "polyAppendVertex108.ip";
+connectAttr "polyAppendVertex108.out" "polyAppendVertex109.ip";
+connectAttr "polyAppendVertex109.out" "polyAppendVertex110.ip";
+connectAttr "polyAppendVertex110.out" "polyAppendVertex111.ip";
+connectAttr "polyAppendVertex111.out" "polyAppendVertex112.ip";
+connectAttr "polyAppendVertex112.out" "polyAppendVertex113.ip";
+connectAttr "polyAppendVertex113.out" "polyAppendVertex114.ip";
+connectAttr "polyAppendVertex114.out" "polyAppendVertex115.ip";
+connectAttr "polyAppendVertex115.out" "polyAppendVertex116.ip";
+connectAttr "polyAppendVertex116.out" "polyAppendVertex117.ip";
+connectAttr "polyAppendVertex117.out" "polyAppendVertex118.ip";
+connectAttr "polyAppendVertex118.out" "polyAppendVertex119.ip";
+connectAttr "polyTweak11.out" "polyAppendVertex120.ip";
+connectAttr "polyAppendVertex119.out" "polyTweak11.ip";
+connectAttr "polyAppendVertex120.out" "polyAppendVertex121.ip";
+connectAttr "polyAppendVertex121.out" "polyAppendVertex122.ip";
+connectAttr "polyAppendVertex122.out" "polyAppendVertex123.ip";
+connectAttr "polyTweak12.out" "polyAppendVertex124.ip";
+connectAttr "polyAppendVertex123.out" "polyTweak12.ip";
+connectAttr "polyAppendVertex124.out" "polyAppendVertex125.ip";
+connectAttr "polyAppendVertex125.out" "polyAppendVertex126.ip";
+connectAttr "polyAppendVertex126.out" "polyAppendVertex127.ip";
+connectAttr "polyAppendVertex127.out" "polyAppendVertex128.ip";
+connectAttr "polyAppendVertex128.out" "polyAppendVertex129.ip";
+connectAttr "polyAppendVertex129.out" "polyAppendVertex130.ip";
+connectAttr "polyAppendVertex130.out" "polyAppendVertex131.ip";
+connectAttr "polyAppendVertex131.out" "polyAppendVertex132.ip";
+connectAttr "polyAppendVertex132.out" "polyAppendVertex133.ip";
+connectAttr "polyAppendVertex133.out" "polySplit5.ip";
+connectAttr "polySplit5.out" "polySplit6.ip";
+connectAttr "polyTweak13.out" "polyAppendVertex134.ip";
+connectAttr "polySplit6.out" "polyTweak13.ip";
+connectAttr "polyAppendVertex134.out" "polyAppendVertex135.ip";
+connectAttr "polyAppendVertex135.out" "polyAppendVertex136.ip";
+connectAttr "polyAppendVertex136.out" "polyAppendVertex137.ip";
+connectAttr "polyTweak14.out" "polyAppendVertex138.ip";
+connectAttr "polyAppendVertex137.out" "polyTweak14.ip";
+connectAttr "polyAppendVertex138.out" "polyAppendVertex139.ip";
+connectAttr "polyTweak15.out" "polySplit7.ip";
+connectAttr "polyAppendVertex139.out" "polyTweak15.ip";
+connectAttr "polySplit7.out" "polySplit8.ip";
+connectAttr "polyTweak16.out" "polySplit9.ip";
+connectAttr "polySplit8.out" "polyTweak16.ip";
+connectAttr "polySplit9.out" "polySplit10.ip";
+connectAttr "polyTweak17.out" "polyAppendVertex140.ip";
+connectAttr "polySplit10.out" "polyTweak17.ip";
+connectAttr "polyAppendVertex140.out" "polyAppendVertex141.ip";
+connectAttr "polyAppendVertex141.out" "polyAppendVertex142.ip";
+connectAttr "polyAppendVertex142.out" "polyAppendVertex143.ip";
+connectAttr "polyAppendVertex143.out" "polyAppendVertex144.ip";
+connectAttr "polyAppendVertex144.out" "polyAppendVertex145.ip";
+connectAttr "polyTweak18.out" "polyAppendVertex146.ip";
+connectAttr "polyAppendVertex145.out" "polyTweak18.ip";
+connectAttr "polyAppendVertex146.out" "polyAppendVertex147.ip";
+connectAttr "polyAppendVertex147.out" "polyAppendVertex148.ip";
+connectAttr "polyAppendVertex148.out" "polyAppendVertex149.ip";
+connectAttr "polyAppendVertex149.out" "polyAppendVertex150.ip";
+connectAttr "polyAppendVertex150.out" "polyAppendVertex151.ip";
+connectAttr "polyTweak19.out" "polyAppendVertex152.ip";
+connectAttr "polyAppendVertex151.out" "polyTweak19.ip";
+connectAttr "polyAppendVertex152.out" "polyAppendVertex153.ip";
+connectAttr "polyAppendVertex153.out" "polyAppendVertex154.ip";
+connectAttr "polyAppendVertex154.out" "polyAppendVertex155.ip";
+connectAttr "polyTweak20.out" "polySplit11.ip";
+connectAttr "polyAppendVertex155.out" "polyTweak20.ip";
+connectAttr "polySplit11.out" "polySplit12.ip";
+connectAttr "polyTweak21.out" "polyAppendVertex156.ip";
+connectAttr "polySplit12.out" "polyTweak21.ip";
+connectAttr "polyAppendVertex156.out" "polyAppendVertex157.ip";
+connectAttr "polyAppendVertex157.out" "polyAppendVertex158.ip";
+connectAttr "polyAppendVertex158.out" "polyAppendVertex159.ip";
+connectAttr "polyAppendVertex159.out" "polyAppendVertex160.ip";
+connectAttr "polyAppendVertex160.out" "polyAppendVertex161.ip";
+connectAttr "polyTweak22.out" "polyAppendVertex162.ip";
+connectAttr "polyAppendVertex161.out" "polyTweak22.ip";
+connectAttr "polyAppendVertex162.out" "polyAppendVertex163.ip";
+connectAttr "polyTweak23.out" "polyAppendVertex164.ip";
+connectAttr "polyAppendVertex163.out" "polyTweak23.ip";
+connectAttr "polyAppendVertex164.out" "polyAppendVertex165.ip";
+connectAttr "polyAppendVertex165.out" "polyAppendVertex166.ip";
+connectAttr "polyAppendVertex166.out" "polyAppendVertex167.ip";
+connectAttr "polyAppendVertex167.out" "polyAppendVertex168.ip";
+connectAttr "polyAppendVertex168.out" "polyAppendVertex169.ip";
+connectAttr "polyAppendVertex169.out" "polySplit13.ip";
+connectAttr "polyTweak24.out" "polyAppendVertex170.ip";
+connectAttr "polySplit13.out" "polyTweak24.ip";
+connectAttr "polyAppendVertex170.out" "polyAppendVertex171.ip";
+connectAttr "polyAppendVertex171.out" "polySplit14.ip";
+connectAttr "polySplit14.out" "polySplit15.ip";
+connectAttr "polyTweak25.out" "polyAppendVertex172.ip";
+connectAttr "polySplit15.out" "polyTweak25.ip";
+connectAttr "polyAppendVertex172.out" "polyAppendVertex173.ip";
+connectAttr "polyAppendVertex173.out" "polySplit16.ip";
+connectAttr "polyTweak26.out" "polyAppendVertex174.ip";
+connectAttr "polySplit16.out" "polyTweak26.ip";
+connectAttr "polyAppendVertex174.out" "polyAppendVertex175.ip";
+connectAttr "polyAppendVertex175.out" "polyAppendVertex176.ip";
+connectAttr "polyAppendVertex176.out" "polyAppendVertex177.ip";
+connectAttr "polyAppendVertex177.out" "polyAppendVertex178.ip";
+connectAttr "polyAppendVertex178.out" "polyAppendVertex179.ip";
+connectAttr "polyTweak27.out" "polyAppendVertex180.ip";
+connectAttr "polyAppendVertex179.out" "polyTweak27.ip";
+connectAttr "polyAppendVertex180.out" "polyAppendVertex181.ip";
+connectAttr "polyAppendVertex181.out" "polyAppendVertex182.ip";
+connectAttr "polyAppendVertex182.out" "polyAppendVertex183.ip";
+connectAttr "polyAppendVertex183.out" "polyAppendVertex184.ip";
+connectAttr "polyAppendVertex184.out" "polyAppendVertex185.ip";
+connectAttr "polyTweak28.out" "polySplit17.ip";
+connectAttr "polyAppendVertex185.out" "polyTweak28.ip";
+connectAttr "polySplit17.out" "polySplit18.ip";
+connectAttr "polyTweak29.out" "polyAppendVertex186.ip";
+connectAttr "polySplit18.out" "polyTweak29.ip";
+connectAttr "polyAppendVertex186.out" "polyAppendVertex187.ip";
+connectAttr "polyAppendVertex187.out" "polyAppendVertex188.ip";
+connectAttr "polyAppendVertex188.out" "polyAppendVertex189.ip";
+connectAttr "polyAppendVertex189.out" "polyAppendVertex190.ip";
+connectAttr "polyAppendVertex190.out" "polyAppendVertex191.ip";
+connectAttr "polyAppendVertex191.out" "polyAppendVertex192.ip";
+connectAttr "polyAppendVertex192.out" "polyAppendVertex193.ip";
+connectAttr "polyAppendVertex193.out" "polyAppendVertex194.ip";
+connectAttr "polyAppendVertex194.out" "polyAppendVertex195.ip";
+connectAttr "polyAppendVertex195.out" "polyAppendVertex196.ip";
+connectAttr "polyAppendVertex196.out" "polyAppendVertex197.ip";
+connectAttr "polyAppendVertex197.out" "polySplit19.ip";
+connectAttr "polyTweak30.out" "polyAppendVertex198.ip";
+connectAttr "polySplit19.out" "polyTweak30.ip";
+connectAttr "polyAppendVertex198.out" "polyAppendVertex199.ip";
+connectAttr "polyAppendVertex199.out" "polyAppendVertex200.ip";
+connectAttr "polyAppendVertex200.out" "polyAppendVertex201.ip";
+connectAttr "polyTweak31.out" "polySplit20.ip";
+connectAttr "polyAppendVertex201.out" "polyTweak31.ip";
+connectAttr "polyTweak32.out" "polyAppendVertex202.ip";
+connectAttr "polySplit20.out" "polyTweak32.ip";
+connectAttr "polyAppendVertex202.out" "polyAppendVertex203.ip";
+connectAttr "polyAppendVertex203.out" "polyAppendVertex204.ip";
+connectAttr "polyAppendVertex204.out" "polyAppendVertex205.ip";
+connectAttr "polyAppendVertex205.out" "polySplit21.ip";
+connectAttr "polyTweak33.out" "polyAppendVertex206.ip";
+connectAttr "polySplit21.out" "polyTweak33.ip";
+connectAttr "polyAppendVertex206.out" "polyAppendVertex207.ip";
+connectAttr "polyAppendVertex207.out" "polySplit22.ip";
+connectAttr "polySplit22.out" "polySplit23.ip";
+connectAttr "polyTweak34.out" "polyAppendVertex208.ip";
+connectAttr "polySplit23.out" "polyTweak34.ip";
+connectAttr "polyAppendVertex208.out" "polyAppendVertex209.ip";
+connectAttr "polyAppendVertex209.out" "polyAppendVertex210.ip";
+connectAttr "polyAppendVertex210.out" "polyAppendVertex211.ip";
+connectAttr "polyAppendVertex211.out" "polySplit24.ip";
+connectAttr "polyTweak35.out" "polyAppendVertex212.ip";
+connectAttr "polySplit24.out" "polyTweak35.ip";
+connectAttr "polyAppendVertex212.out" "polyAppendVertex213.ip";
+connectAttr "polyTweak36.out" "polyMergeVert2.ip";
+connectAttr "polySurfaceShape2.wm" "polyMergeVert2.mp";
+connectAttr "polyAppendVertex213.out" "polyTweak36.ip";
+connectAttr "polyMergeVert2.out" "polyAppendVertex214.ip";
+connectAttr "polyAppendVertex214.out" "polyAppendVertex215.ip";
+connectAttr "polyTweak37.out" "polySplit25.ip";
+connectAttr "polyAppendVertex215.out" "polyTweak37.ip";
+connectAttr "polyTweak38.out" "polySplit26.ip";
+connectAttr "polySplit25.out" "polyTweak38.ip";
+connectAttr "polyCreateFace2.out" "polyAppendVertex216.ip";
+connectAttr "polyAppendVertex216.out" "polyAppendVertex217.ip";
+connectAttr "polyAppendVertex217.out" "polyAppendVertex218.ip";
+connectAttr "polyTweak39.out" "polyAppendVertex219.ip";
+connectAttr "polyAppendVertex218.out" "polyTweak39.ip";
+connectAttr "polyAppendVertex219.out" "polyAppendVertex220.ip";
+connectAttr "polyAppendVertex220.out" "polySplit27.ip";
+connectAttr "polySplit27.out" "polySplit28.ip";
+connectAttr "polyTweak40.out" "polyAppendVertex221.ip";
+connectAttr "polySplit28.out" "polyTweak40.ip";
+connectAttr "polyAppendVertex221.out" "polyAppendVertex222.ip";
+connectAttr "polyAppendVertex222.out" "polyAppendVertex223.ip";
+connectAttr "polyAppendVertex223.out" "polyAppendVertex224.ip";
+connectAttr "polyTweak41.out" "polyAppendVertex225.ip";
+connectAttr "polyAppendVertex224.out" "polyTweak41.ip";
+connectAttr "polyAppendVertex225.out" "polyAppendVertex226.ip";
+connectAttr "polyAppendVertex226.out" "polyAppendVertex227.ip";
+connectAttr "polyAppendVertex227.out" "polyAppendVertex228.ip";
+connectAttr "polyAppendVertex228.out" "polyAppendVertex229.ip";
+connectAttr "polyAppendVertex229.out" "polyAppendVertex230.ip";
+connectAttr "polyAppendVertex230.out" "polyAppendVertex231.ip";
+connectAttr "polyAppendVertex231.out" "polyAppendVertex232.ip";
+connectAttr "polyTweak42.out" "polyAppendVertex233.ip";
+connectAttr "polyAppendVertex232.out" "polyTweak42.ip";
+connectAttr "polyAppendVertex233.out" "polyAppendVertex234.ip";
+connectAttr "polyAppendVertex234.out" "polyAppendVertex235.ip";
+connectAttr "polyAppendVertex235.out" "polyAppendVertex236.ip";
+connectAttr "polyAppendVertex236.out" "polyAppendVertex237.ip";
+connectAttr "polyAppendVertex237.out" "polyAppendVertex238.ip";
+connectAttr "polyAppendVertex238.out" "polyAppendVertex239.ip";
+connectAttr "polyAppendVertex239.out" "polyAppendVertex240.ip";
+connectAttr "polyAppendVertex240.out" "polyAppendVertex241.ip";
+connectAttr "polyAppendVertex241.out" "polyAppendVertex242.ip";
+connectAttr "polyAppendVertex242.out" "polyAppendVertex243.ip";
+connectAttr "polyAppendVertex243.out" "polyAppendVertex244.ip";
+connectAttr "polyTweak43.out" "polySplit29.ip";
+connectAttr "polyAppendVertex244.out" "polyTweak43.ip";
+connectAttr "polySplit29.out" "polySplit30.ip";
+connectAttr "polyTweak44.out" "polyAppendVertex245.ip";
+connectAttr "polySplit30.out" "polyTweak44.ip";
+connectAttr "polyAppendVertex245.out" "polyAppendVertex246.ip";
+connectAttr "polyAppendVertex246.out" "polySplit31.ip";
+connectAttr "polySplit31.out" "polySplit32.ip";
+connectAttr "polyTweak45.out" "polyAppendVertex247.ip";
+connectAttr "polySplit32.out" "polyTweak45.ip";
+connectAttr "polyAppendVertex247.out" "polyAppendVertex248.ip";
+connectAttr "polyAppendVertex248.out" "polyAppendVertex249.ip";
+connectAttr "polyAppendVertex249.out" "polyAppendVertex250.ip";
+connectAttr "polyAppendVertex250.out" "polyAppendVertex251.ip";
+connectAttr "polyAppendVertex251.out" "polyAppendVertex252.ip";
+connectAttr "polyAppendVertex252.out" "polyAppendVertex253.ip";
+connectAttr "polyAppendVertex253.out" "polyAppendVertex254.ip";
+connectAttr "polyAppendVertex254.out" "polyAppendVertex255.ip";
+connectAttr "polyAppendVertex255.out" "polyAppendVertex256.ip";
+connectAttr "polyAppendVertex256.out" "polyAppendVertex257.ip";
+connectAttr "polyAppendVertex257.out" "polyAppendVertex258.ip";
+connectAttr "polyAppendVertex258.out" "polyAppendVertex259.ip";
+connectAttr "polyAppendVertex259.out" "polyAppendVertex260.ip";
+connectAttr "polyAppendVertex260.out" "polyAppendVertex261.ip";
+connectAttr "polyAppendVertex261.out" "polyAppendVertex262.ip";
+connectAttr "polyAppendVertex262.out" "polyAppendVertex263.ip";
+connectAttr "polyAppendVertex263.out" "polyAppendVertex264.ip";
+connectAttr "polyTweak46.out" "polyAppendVertex265.ip";
+connectAttr "polyAppendVertex264.out" "polyTweak46.ip";
+connectAttr "polyAppendVertex265.out" "polyAppendVertex266.ip";
+connectAttr "polyTweak47.out" "polySplit33.ip";
+connectAttr "polyAppendVertex266.out" "polyTweak47.ip";
+connectAttr "polyTweak48.out" "polySplit34.ip";
+connectAttr "polySplit33.out" "polyTweak48.ip";
+connectAttr "polyTweak49.out" "polyAppendVertex267.ip";
+connectAttr "polySplit34.out" "polyTweak49.ip";
+connectAttr "polyAppendVertex267.out" "polyAppendVertex268.ip";
+connectAttr "polyAppendVertex268.out" "polyAppendVertex269.ip";
+connectAttr "polyAppendVertex269.out" "polyAppendVertex270.ip";
+connectAttr "polyTweak50.out" "polyAppendVertex271.ip";
+connectAttr "polyAppendVertex270.out" "polyTweak50.ip";
+connectAttr "polyAppendVertex271.out" "polyAppendVertex272.ip";
+connectAttr "polyAppendVertex272.out" "polyAppendVertex273.ip";
+connectAttr "polyAppendVertex273.out" "polyAppendVertex274.ip";
+connectAttr "polyAppendVertex274.out" "polySplit35.ip";
+connectAttr "polySplit35.out" "polySplit36.ip";
+connectAttr "polyTweak51.out" "polyAppendVertex275.ip";
+connectAttr "polySplit36.out" "polyTweak51.ip";
+connectAttr "polyAppendVertex275.out" "polyAppendVertex276.ip";
+connectAttr "polyAppendVertex276.out" "polyAppendVertex277.ip";
+connectAttr "polyAppendVertex277.out" "polyAppendVertex278.ip";
+connectAttr "polyAppendVertex278.out" "polySplit37.ip";
+connectAttr "polySplit37.out" "polySplit38.ip";
+connectAttr "polyTweak52.out" "polySplit39.ip";
+connectAttr "polySplit38.out" "polyTweak52.ip";
+connectAttr "polySplit39.out" "polySplit40.ip";
+connectAttr "polyTweak53.out" "polyAppendVertex279.ip";
+connectAttr "polySplit40.out" "polyTweak53.ip";
+connectAttr "polyAppendVertex279.out" "polyAppendVertex280.ip";
+connectAttr "polyAppendVertex280.out" "polyAppendVertex281.ip";
+connectAttr "polyAppendVertex281.out" "polyAppendVertex282.ip";
+connectAttr "polyAppendVertex282.out" "polyAppendVertex283.ip";
+connectAttr "polyAppendVertex283.out" "polyAppendVertex284.ip";
+connectAttr "polyAppendVertex284.out" "polyAppendVertex285.ip";
+connectAttr "polyAppendVertex285.out" "polyAppendVertex286.ip";
+connectAttr "polyTweak54.out" "polySplit41.ip";
+connectAttr "polyAppendVertex286.out" "polyTweak54.ip";
+connectAttr "polySplit41.out" "polySplit42.ip";
+connectAttr "polyTweak55.out" "polySplit43.ip";
+connectAttr "polySplit42.out" "polyTweak55.ip";
+connectAttr "polySplit43.out" "polySplit44.ip";
+connectAttr "polyTweak56.out" "polyMergeVert3.ip";
+connectAttr "polySurfaceShape3.wm" "polyMergeVert3.mp";
+connectAttr "polySplit44.out" "polyTweak56.ip";
+connectAttr "polyTweak57.out" "polyMergeVert4.ip";
+connectAttr "polySurfaceShape3.wm" "polyMergeVert4.mp";
+connectAttr "polyMergeVert3.out" "polyTweak57.ip";
+connectAttr "polyTweak58.out" "polySplit45.ip";
+connectAttr "polyMergeVert4.out" "polyTweak58.ip";
+connectAttr "polySplit45.out" "polySplit46.ip";
+connectAttr "polyTweak59.out" "polyAppendVertex287.ip";
+connectAttr "polySplit46.out" "polyTweak59.ip";
+connectAttr "polyAppendVertex287.out" "polyAppendVertex288.ip";
+connectAttr "polyAppendVertex288.out" "polyAppendVertex289.ip";
+connectAttr "polyAppendVertex289.out" "polyAppendVertex290.ip";
+connectAttr "polyAppendVertex290.out" "polyAppendVertex291.ip";
+connectAttr "polyAppendVertex291.out" "polyAppendVertex292.ip";
+connectAttr "polyAppendVertex292.out" "polyAppendVertex293.ip";
+connectAttr "polyAppendVertex293.out" "polyAppendVertex294.ip";
 connectAttr "GenericMesh_EdgeFlow:GenericMesh_V10_1:AR__GenericMeshv3a_lambert4SG.pa" ":renderPartition.st"
 		 -na;
 connectAttr "GenericMesh_EdgeFlow:GenericMesh_V10_1:AR__GenericMeshv3a_GenaricMesh2_lambert5SG.pa" ":renderPartition.st"
@@ -68865,6 +72169,8 @@ connectAttr "eye_whites.msg" ":defaultShaderList1.s" -na;
 connectAttr "defaultRenderLayer.msg" ":defaultRenderingList1.r" -na;
 connectAttr "EyeLShape.ciog.cog[0]" ":initialShadingGroup.dsm" -na;
 connectAttr "EyeRShape.ciog.cog[0]" ":initialShadingGroup.dsm" -na;
+connectAttr "polySurfaceShape2.iog" ":initialShadingGroup.dsm" -na;
+connectAttr "polySurfaceShape3.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "GenericHumamWithBear:groupId54.msg" ":initialShadingGroup.gn" -na;
 connectAttr "GenericHumamWithBear:groupId76.msg" ":initialShadingGroup.gn" -na;
 connectAttr "GenericHumamWithBear:Scale_groupId54.msg" ":initialShadingGroup.gn"
