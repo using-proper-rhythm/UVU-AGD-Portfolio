@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: PunchingBagFight.ma
-//Last modified: Sat, Dec 05, 2026 12:31:03 AM
+//Last modified: Sat, Dec 05, 2026 05:30:34 PM
 //Codeset: 1252
 file -rdi 1 -ns "Squirtle" -rfn "SquirtleRN" -op "v=0;" -typ "mayaAscii" "C:/GitHub/UVU-AGD-Portfolio/Maya//scenes/Squirtle.ma";
 file -r -ns "Squirtle" -dr 1 -rfn "SquirtleRN" -op "v=0;" -typ "mayaAscii" "C:/GitHub/UVU-AGD-Portfolio/Maya//scenes/Squirtle.ma";
@@ -8,30 +8,29 @@ requires maya "2027";
 requires "stereoCamera" "10.0";
 requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" "mtoa" "5.6.2";
 requires -nodeType "UsdDefaultSettings" -dataType "pxrUsdStageData" "mayaUsdPlugin" "0.37.0";
-requires "stereoCamera" "10.0";
 currentUnit -l centimeter -a degree -t film;
 fileInfo "application" "maya";
 fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "E0046553-4A31-6B31-73D6-8DA2C86A822C";
+fileInfo "UUID" "CF0BC557-4374-BBDB-A7F6-B68283DBDDE7";
 createNode transform -s -n "persp";
 	rename -uid "776F5B23-4B3A-608E-F7E0-57A18A5482A7";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -4.8825056987336959 4.2391883025932353 3.4216835319491601 ;
-	setAttr ".r" -type "double3" -6.3383527266328779 -801.39999999922657 -2.6586981110396318e-15 ;
-	setAttr ".rp" -type "double3" 0 -8.8817841970012523e-16 8.8817841970012523e-16 ;
-	setAttr ".rpt" -type "double3" 3.1359629756896418e-16 -2.2150290059700214e-16 -1.3861608892476849e-15 ;
+	setAttr ".t" -type "double3" -8.2710628983850327 2.2391169091040561 -0.019458985143683938 ;
+	setAttr ".r" -type "double3" 359.06164727212865 -104.60000000000667 0 ;
+	setAttr ".rp" -type "double3" 2.4980018054066022e-16 0 1.7763568394002505e-15 ;
+	setAttr ".rpt" -type "double3" -8.3708297152767218e-16 -2.0707665655456149e-16 -2.3919982628480278e-15 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "E2690579-456E-A110-6526-38BDF5C24743";
 	setAttr -k off ".v" no;
-	setAttr ".fl" 34.999999999999993;
-	setAttr ".coi" 9.0402939611077091;
+	setAttr ".fl" 34.999999999999979;
+	setAttr ".coi" 12.307079909828438;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
-	setAttr ".tp" -type "double3" 2.316921552857186 2.7558652548450611 3.6509106232473543 ;
+	setAttr ".tp" -type "double3" 3.1183526619714064 1.1721774159025531 1.5405531849722964 ;
 	setAttr ".hc" -type "string" "viewSet -p %camera";
 createNode transform -s -n "top";
 	rename -uid "249DCEB4-4F99-025B-AB92-7997460A7782";
@@ -1681,7 +1680,7 @@ createNode transform -n "bend1Handle" -p "PunchingBagCtrl";
 createNode deformBend -n "bend1HandleShape" -p "bend1Handle";
 	rename -uid "D94D47A2-4B3F-4271-9483-D3B765FF6038";
 	setAttr -k off ".v";
-	setAttr ".dd" -type "doubleArray" 3 -1 0 0.090498553807113649 ;
+	setAttr ".dd" -type "doubleArray" 3 -1 0 -0.017453292519943295 ;
 	setAttr ".hw" 2.5289249420166016;
 createNode transform -n "ShotCam2";
 	rename -uid "64CE1003-4887-E453-D19A-C0A7229DBB6E";
@@ -4247,7 +4246,6 @@ createNode mesh -n "Eye_dupeShape2" -p "Eye_dupe2";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode transform -n "Squirtle:COG_ctrl_motionTrail";
 	rename -uid "FFFB23D4-47F1-BD5A-17FD-4CBC5A1D9522";
-	setAttr ".v" no;
 	setAttr -l on ".t";
 	setAttr -k off ".tx";
 	setAttr -k off ".ty";
@@ -4563,7 +4561,7 @@ createNode camera -n "ubercamShape" -p "ubercam";
 	setAttr -av ".motion_blur_override";
 	setAttr -av ".ai_fov";
 createNode fosterParent -n "SquirtleRNfosterParent1";
-	rename -uid "F456272E-4EB6-C6D8-0415-7C9591B27428";
+	rename -uid "DAE4347F-4F95-FDAA-FE33-1FAA3C998D57";
 createNode parentConstraint -n "waterGun_01_FK_ctrl_parentConstraint1" -p "SquirtleRNfosterParent1";
 	rename -uid "60EB8322-4FE2-A44A-6509-AB8AA61C62CA";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "head_ctrlW0" -dv 1 -min 0 -at "double";
@@ -4581,35 +4579,35 @@ createNode parentConstraint -n "waterGun_01_FK_ctrl_parentConstraint1" -p "Squir
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -0.12332401691671313 0.47730228790867013 0.72198285796051076 ;
 	setAttr ".tg[0].tor" -type "double3" 6.4034327908737865 6.6500152699426271 -1.0017638893614091 ;
-	setAttr ".lr" -type "double3" 87.315797689762988 249.31524842056379 -63.940503591164578 ;
+	setAttr ".lr" -type "double3" 124.1349533874219 209.93405808573999 -103.48370399842307 ;
 	setAttr ".rst" -type "double3" 0.19472110992878466 3.7240479389042065 3.8881973977775397 ;
 	setAttr ".rsrr" -type "double3" -180 148.21944947139491 180 ;
 	setAttr -k on ".w0";
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "EFD7B6F4-4962-CC31-5400-4290455FDE14";
+	rename -uid "BC1B57C5-4703-8DFE-70A2-74AFD6321E5F";
 	setAttr -s 7 ".lnk";
 	setAttr -s 7 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "87545301-4C59-25A4-A052-CE885957529E";
+	rename -uid "9225011D-48CD-DCB3-0F63-FBAD30ECE9EC";
 	setAttr ".bsdt[0].bscd" -type "Int32Array" 1 0 ;
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "FB9D8074-4C8B-D0E3-870C-539AF44A3CA4";
+	rename -uid "E4536B4D-45E2-8868-FA3C-3DBE4AD226D3";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "76933704-4D70-172B-6DFF-97B8D1590F6D";
-	setAttr ".cdl" 3;
-	setAttr -s 3 ".dli[1:2]"  1 3;
-	setAttr -s 3 ".dli";
+	rename -uid "D79A9804-49E9-C87A-5B7E-FC87D7BC7E4E";
+	setAttr ".cdl" 1;
+	setAttr -s 4 ".dli[1:3]"  1 3 2;
+	setAttr -s 4 ".dli";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "7BD46BD9-4A5A-BCA9-D3B7-778B3872AA55";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "D1AB0C93-4196-39A4-FEA1-50BEECB4455A";
+	rename -uid "78698195-4E62-A52F-B1C8-DBAF67AF43A7";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "1C1DC466-47D8-660C-89C9-6795EAA421C2";
 	setAttr ".g" yes;
 createNode reference -n "SquirtleRN";
 	rename -uid "BAF570E2-47BF-84CB-8C5E-F2A28F7735B8";
-	setAttr -s 552 ".phl";
+	setAttr -s 573 ".phl";
 	setAttr ".phl[1]" 0;
 	setAttr ".phl[2]" 0;
 	setAttr ".phl[3]" 0;
@@ -5162,10 +5160,31 @@ createNode reference -n "SquirtleRN";
 	setAttr ".phl[550]" 0;
 	setAttr ".phl[551]" 0;
 	setAttr ".phl[552]" 0;
+	setAttr ".phl[553]" 0;
+	setAttr ".phl[554]" 0;
+	setAttr ".phl[555]" 0;
+	setAttr ".phl[556]" 0;
+	setAttr ".phl[557]" 0;
+	setAttr ".phl[558]" 0;
+	setAttr ".phl[559]" 0;
+	setAttr ".phl[560]" 0;
+	setAttr ".phl[561]" 0;
+	setAttr ".phl[562]" 0;
+	setAttr ".phl[563]" 0;
+	setAttr ".phl[564]" 0;
+	setAttr ".phl[565]" 0;
+	setAttr ".phl[566]" 0;
+	setAttr ".phl[567]" 0;
+	setAttr ".phl[568]" 0;
+	setAttr ".phl[569]" 0;
+	setAttr ".phl[570]" 0;
+	setAttr ".phl[571]" 0;
+	setAttr ".phl[572]" 0;
+	setAttr ".phl[573]" 0;
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"SquirtleRN"
 		"SquirtleRN" 0
-		"SquirtleRN" 590
+		"SquirtleRN" 613
 		0 "|SquirtleRNfosterParent1|waterGun_01_FK_ctrl_parentConstraint1" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl" 
 		"-s -r "
 		1 "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl" 
@@ -5195,8 +5214,6 @@ createNode reference -n "SquirtleRN";
 		
 		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_FK_ctrls_grp|Squirtle:r_arm_FK_ctrl_zero|Squirtle:r_arm_FK_ctrl_grp|Squirtle:r_arm_FK_ctrl|Squirtle:r_elbow_FK_ctrl_zero|Squirtle:r_elbow_FK_ctrl_grp|Squirtle:r_elbow_FK_ctrl|Squirtle:r_wrist_FK_ctrl_zero" 
 		"rotate" " -type \"double3\" -7.49600609074473656 0 0"
-		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_04_bendy_ctrl_offset|Squirtle:r_arm_04_bendy_ctrl_grp|Squirtle:r_arm_04_bendy_ctrl_auto|Squirtle:r_arm_04_bendy_ctrl" 
-		"translate" " -type \"double3\" 0 0 0"
 		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_IKFK_switch_ctrl_zero|Squirtle:l_arm_IKFK_switch_ctrl_grp|Squirtle:l_arm_IKFK_switch_ctrl" 
 		"IKFKSwitch" " -k 1 0"
 		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl" 
@@ -5225,6 +5242,12 @@ createNode reference -n "SquirtleRN";
 		"translate" " -type \"double3\" 0 0 0"
 		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl|Squirtle:tongue_01_ctrl_zero|Squirtle:tongue_01_ctrl_grp|Squirtle:tongue_01_ctrl|Squirtle:tongue_02_ctrl_zero|Squirtle:tongue_02_ctrl_grp|Squirtle:tongue_02_ctrl|Squirtle:tongue_03_ctrl_zero|Squirtle:tongue_03_ctrl_grp|Squirtle:tongue_03_ctrl|Squirtle:tongue_04_ctrl_zero|Squirtle:tongue_04_ctrl_grp|Squirtle:tongue_04_ctrl" 
 		"rotate" " -type \"double3\" 0 0 0"
+		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl" 
+		"toe" " -k 1"
+		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl" 
+		"foot" " -k 1"
+		2 "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl" 
+		"tipFoot" " -k 1"
 		2 "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl" 
 		"blendParent1" " -k 1"
 		2 "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_follicle_grp|Squirtle:waterGun_01_follicle|Squirtle:waterGun_01_ctrl_zero|Squirtle:waterGun_01_ctrl_grp|Squirtle:waterGun_01_ctrl" 
@@ -5522,830 +5545,872 @@ createNode reference -n "SquirtleRN";
 		"SquirtleRN.placeHolderList[139]" ""
 		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_FK_ctrls_grp|Squirtle:r_arm_FK_ctrl_zero|Squirtle:r_arm_FK_ctrl_grp|Squirtle:r_arm_FK_ctrl|Squirtle:r_elbow_FK_ctrl_zero|Squirtle:r_elbow_FK_ctrl_grp|Squirtle:r_elbow_FK_ctrl|Squirtle:r_wrist_FK_ctrl_zero|Squirtle:r_wrist_FK_ctrl_grp|Squirtle:r_wrist_FK_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[140]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_baseArm_ctrl_zero|Squirtle:r_baseArm_ctrl_grp|Squirtle:r_baseArm_ctrl.follow" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_02_bendy_ctrl_offset|Squirtle:r_arm_02_bendy_ctrl_grp|Squirtle:r_arm_02_bendy_ctrl_auto|Squirtle:r_arm_02_bendy_ctrl.visibility" 
 		"SquirtleRN.placeHolderList[141]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_baseArm_ctrl_zero|Squirtle:r_baseArm_ctrl_grp|Squirtle:r_baseArm_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_02_bendy_ctrl_offset|Squirtle:r_arm_02_bendy_ctrl_grp|Squirtle:r_arm_02_bendy_ctrl_auto|Squirtle:r_arm_02_bendy_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[142]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_baseArm_ctrl_zero|Squirtle:r_baseArm_ctrl_grp|Squirtle:r_baseArm_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_02_bendy_ctrl_offset|Squirtle:r_arm_02_bendy_ctrl_grp|Squirtle:r_arm_02_bendy_ctrl_auto|Squirtle:r_arm_02_bendy_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[143]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_baseArm_ctrl_zero|Squirtle:r_baseArm_ctrl_grp|Squirtle:r_baseArm_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_02_bendy_ctrl_offset|Squirtle:r_arm_02_bendy_ctrl_grp|Squirtle:r_arm_02_bendy_ctrl_auto|Squirtle:r_arm_02_bendy_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[144]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_baseArm_ctrl_zero|Squirtle:r_baseArm_ctrl_grp|Squirtle:r_baseArm_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_02_bendy_ctrl_offset|Squirtle:r_arm_02_bendy_ctrl_grp|Squirtle:r_arm_02_bendy_ctrl_auto|Squirtle:r_arm_02_bendy_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[145]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_baseArm_ctrl_zero|Squirtle:r_baseArm_ctrl_grp|Squirtle:r_baseArm_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_02_bendy_ctrl_offset|Squirtle:r_arm_02_bendy_ctrl_grp|Squirtle:r_arm_02_bendy_ctrl_auto|Squirtle:r_arm_02_bendy_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[146]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_baseArm_ctrl_zero|Squirtle:r_baseArm_ctrl_grp|Squirtle:r_baseArm_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_02_bendy_ctrl_offset|Squirtle:r_arm_02_bendy_ctrl_grp|Squirtle:r_arm_02_bendy_ctrl_auto|Squirtle:r_arm_02_bendy_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[147]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_03_bendy_ctrl_offset|Squirtle:r_arm_03_bendy_ctrl_auto|Squirtle:r_arm_03_bendy_ctrl_multDiv|Squirtle:r_arm_03_bendy_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[148]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_03_bendy_ctrl_offset|Squirtle:r_arm_03_bendy_ctrl_auto|Squirtle:r_arm_03_bendy_ctrl_multDiv|Squirtle:r_arm_03_bendy_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[149]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_03_bendy_ctrl_offset|Squirtle:r_arm_03_bendy_ctrl_auto|Squirtle:r_arm_03_bendy_ctrl_multDiv|Squirtle:r_arm_03_bendy_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[150]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_03_bendy_ctrl_offset|Squirtle:r_arm_03_bendy_ctrl_auto|Squirtle:r_arm_03_bendy_ctrl_multDiv|Squirtle:r_arm_03_bendy_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[151]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_03_bendy_ctrl_offset|Squirtle:r_arm_03_bendy_ctrl_auto|Squirtle:r_arm_03_bendy_ctrl_multDiv|Squirtle:r_arm_03_bendy_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[152]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_03_bendy_ctrl_offset|Squirtle:r_arm_03_bendy_ctrl_auto|Squirtle:r_arm_03_bendy_ctrl_multDiv|Squirtle:r_arm_03_bendy_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[153]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_03_bendy_ctrl_offset|Squirtle:r_arm_03_bendy_ctrl_auto|Squirtle:r_arm_03_bendy_ctrl_multDiv|Squirtle:r_arm_03_bendy_ctrl.visibility" 
 		"SquirtleRN.placeHolderList[154]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_04_bendy_ctrl_offset|Squirtle:r_arm_04_bendy_ctrl_grp|Squirtle:r_arm_04_bendy_ctrl_auto|Squirtle:r_arm_04_bendy_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[155]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_04_bendy_ctrl_offset|Squirtle:r_arm_04_bendy_ctrl_grp|Squirtle:r_arm_04_bendy_ctrl_auto|Squirtle:r_arm_04_bendy_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[156]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_04_bendy_ctrl_offset|Squirtle:r_arm_04_bendy_ctrl_grp|Squirtle:r_arm_04_bendy_ctrl_auto|Squirtle:r_arm_04_bendy_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[157]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_04_bendy_ctrl_offset|Squirtle:r_arm_04_bendy_ctrl_grp|Squirtle:r_arm_04_bendy_ctrl_auto|Squirtle:r_arm_04_bendy_ctrl.visibility" 
 		"SquirtleRN.placeHolderList[158]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_04_bendy_ctrl_offset|Squirtle:r_arm_04_bendy_ctrl_grp|Squirtle:r_arm_04_bendy_ctrl_auto|Squirtle:r_arm_04_bendy_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[159]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_04_bendy_ctrl_offset|Squirtle:r_arm_04_bendy_ctrl_grp|Squirtle:r_arm_04_bendy_ctrl_auto|Squirtle:r_arm_04_bendy_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[160]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_bendy_ctrl_grp|Squirtle:r_arm_04_bendy_ctrl_offset|Squirtle:r_arm_04_bendy_ctrl_grp|Squirtle:r_arm_04_bendy_ctrl_auto|Squirtle:r_arm_04_bendy_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[161]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_baseArm_ctrl_zero|Squirtle:r_baseArm_ctrl_grp|Squirtle:r_baseArm_ctrl.follow" 
 		"SquirtleRN.placeHolderList[162]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_baseArm_ctrl_zero|Squirtle:r_baseArm_ctrl_grp|Squirtle:r_baseArm_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[163]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_baseArm_ctrl_zero|Squirtle:r_baseArm_ctrl_grp|Squirtle:r_baseArm_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[164]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_baseArm_ctrl_zero|Squirtle:r_baseArm_ctrl_grp|Squirtle:r_baseArm_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[165]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_baseArm_ctrl_zero|Squirtle:r_baseArm_ctrl_grp|Squirtle:r_baseArm_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[166]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_baseArm_ctrl_zero|Squirtle:r_baseArm_ctrl_grp|Squirtle:r_baseArm_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[167]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_baseArm_ctrl_zero|Squirtle:r_baseArm_ctrl_grp|Squirtle:r_baseArm_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[168]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[169]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[170]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[171]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[172]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[173]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[174]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[175]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[176]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[177]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[178]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[179]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[180]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[181]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[182]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[183]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[184]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[185]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_firstFinguer_01_ctrl_zero|Squirtle:r_arm_firstFinguer_01_ctrl_grp|Squirtle:r_arm_firstFinguer_01_ctrl|Squirtle:r_arm_firstFinguer_02_ctrl_zero|Squirtle:r_arm_firstFinguer_02_ctrl_grp|Squirtle:r_arm_firstFinguer_02_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[186]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[187]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[188]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[189]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[190]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[191]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[192]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[193]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[194]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[195]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[196]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[197]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[198]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[199]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[200]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[201]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[202]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[203]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_secondFinguer_01_ctrl_zero|Squirtle:r_arm_secondFinguer_01_ctrl_grp|Squirtle:r_arm_secondFinguer_01_ctrl|Squirtle:r_arm_secondFinguer_02_ctrl_zero|Squirtle:r_arm_secondFinguer_02_ctrl_grp|Squirtle:r_arm_secondFinguer_02_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[204]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[205]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[206]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[207]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[208]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[209]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[210]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[211]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[212]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[213]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl|Squirtle:l_wrist_FK_ctrl_zero|Squirtle:l_wrist_FK_ctrl_grp|Squirtle:l_wrist_FK_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[214]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl|Squirtle:l_wrist_FK_ctrl_zero|Squirtle:l_wrist_FK_ctrl_grp|Squirtle:l_wrist_FK_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[215]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl|Squirtle:l_wrist_FK_ctrl_zero|Squirtle:l_wrist_FK_ctrl_grp|Squirtle:l_wrist_FK_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[216]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl|Squirtle:l_wrist_FK_ctrl_zero|Squirtle:l_wrist_FK_ctrl_grp|Squirtle:l_wrist_FK_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[217]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl|Squirtle:l_wrist_FK_ctrl_zero|Squirtle:l_wrist_FK_ctrl_grp|Squirtle:l_wrist_FK_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[218]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl|Squirtle:l_wrist_FK_ctrl_zero|Squirtle:l_wrist_FK_ctrl_grp|Squirtle:l_wrist_FK_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[219]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_offset|Squirtle:l_arm_02_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_auto|Squirtle:l_arm_02_bendy_ctrl.visibility" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[220]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_offset|Squirtle:l_arm_02_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_auto|Squirtle:l_arm_02_bendy_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[221]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_offset|Squirtle:l_arm_02_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_auto|Squirtle:l_arm_02_bendy_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_arm_ctrls_grp|Squirtle:r_arm_finguer_grp_zero|Squirtle:r_arm_finguer_grp|Squirtle:r_arm_thirdFinguer_01_ctrl_zero|Squirtle:r_arm_thirdFinguer_01_ctrl_grp|Squirtle:r_arm_thirdFinguer_01_ctrl|Squirtle:r_arm_thirdFinguer_02_ctrl_zero|Squirtle:r_arm_thirdFinguer_02_ctrl_grp|Squirtle:r_arm_thirdFinguer_02_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[222]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_offset|Squirtle:l_arm_02_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_auto|Squirtle:l_arm_02_bendy_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[223]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_offset|Squirtle:l_arm_02_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_auto|Squirtle:l_arm_02_bendy_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[224]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_offset|Squirtle:l_arm_02_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_auto|Squirtle:l_arm_02_bendy_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[225]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_offset|Squirtle:l_arm_02_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_auto|Squirtle:l_arm_02_bendy_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[226]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_03_bendy_ctrl_offset|Squirtle:l_arm_03_bendy_ctrl_auto|Squirtle:l_arm_03_bendy_ctrl_multDiv|Squirtle:l_arm_03_bendy_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[227]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_03_bendy_ctrl_offset|Squirtle:l_arm_03_bendy_ctrl_auto|Squirtle:l_arm_03_bendy_ctrl_multDiv|Squirtle:l_arm_03_bendy_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[228]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_03_bendy_ctrl_offset|Squirtle:l_arm_03_bendy_ctrl_auto|Squirtle:l_arm_03_bendy_ctrl_multDiv|Squirtle:l_arm_03_bendy_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[229]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_03_bendy_ctrl_offset|Squirtle:l_arm_03_bendy_ctrl_auto|Squirtle:l_arm_03_bendy_ctrl_multDiv|Squirtle:l_arm_03_bendy_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[230]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_03_bendy_ctrl_offset|Squirtle:l_arm_03_bendy_ctrl_auto|Squirtle:l_arm_03_bendy_ctrl_multDiv|Squirtle:l_arm_03_bendy_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[231]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_03_bendy_ctrl_offset|Squirtle:l_arm_03_bendy_ctrl_auto|Squirtle:l_arm_03_bendy_ctrl_multDiv|Squirtle:l_arm_03_bendy_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[232]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_03_bendy_ctrl_offset|Squirtle:l_arm_03_bendy_ctrl_auto|Squirtle:l_arm_03_bendy_ctrl_multDiv|Squirtle:l_arm_03_bendy_ctrl.visibility" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[233]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_offset|Squirtle:l_arm_04_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_auto|Squirtle:l_arm_04_bendy_ctrl.visibility" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[234]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_offset|Squirtle:l_arm_04_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_auto|Squirtle:l_arm_04_bendy_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl|Squirtle:l_wrist_FK_ctrl_zero|Squirtle:l_wrist_FK_ctrl_grp|Squirtle:l_wrist_FK_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[235]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_offset|Squirtle:l_arm_04_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_auto|Squirtle:l_arm_04_bendy_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl|Squirtle:l_wrist_FK_ctrl_zero|Squirtle:l_wrist_FK_ctrl_grp|Squirtle:l_wrist_FK_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[236]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_offset|Squirtle:l_arm_04_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_auto|Squirtle:l_arm_04_bendy_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl|Squirtle:l_wrist_FK_ctrl_zero|Squirtle:l_wrist_FK_ctrl_grp|Squirtle:l_wrist_FK_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[237]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_offset|Squirtle:l_arm_04_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_auto|Squirtle:l_arm_04_bendy_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl|Squirtle:l_wrist_FK_ctrl_zero|Squirtle:l_wrist_FK_ctrl_grp|Squirtle:l_wrist_FK_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[238]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_offset|Squirtle:l_arm_04_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_auto|Squirtle:l_arm_04_bendy_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl|Squirtle:l_wrist_FK_ctrl_zero|Squirtle:l_wrist_FK_ctrl_grp|Squirtle:l_wrist_FK_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[239]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_offset|Squirtle:l_arm_04_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_auto|Squirtle:l_arm_04_bendy_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_FK_ctrls_grp|Squirtle:l_arm_FK_ctrl_zero|Squirtle:l_arm_FK_ctrl_grp|Squirtle:l_arm_FK_ctrl|Squirtle:l_elbow_FK_ctrl_zero|Squirtle:l_elbow_FK_ctrl_grp|Squirtle:l_elbow_FK_ctrl|Squirtle:l_wrist_FK_ctrl_zero|Squirtle:l_wrist_FK_ctrl_grp|Squirtle:l_wrist_FK_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[240]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_offset|Squirtle:l_arm_02_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_auto|Squirtle:l_arm_02_bendy_ctrl.visibility" 
 		"SquirtleRN.placeHolderList[241]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_offset|Squirtle:l_arm_02_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_auto|Squirtle:l_arm_02_bendy_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[242]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_offset|Squirtle:l_arm_02_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_auto|Squirtle:l_arm_02_bendy_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[243]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_offset|Squirtle:l_arm_02_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_auto|Squirtle:l_arm_02_bendy_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[244]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_offset|Squirtle:l_arm_02_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_auto|Squirtle:l_arm_02_bendy_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[245]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_offset|Squirtle:l_arm_02_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_auto|Squirtle:l_arm_02_bendy_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[246]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_offset|Squirtle:l_arm_02_bendy_ctrl_grp|Squirtle:l_arm_02_bendy_ctrl_auto|Squirtle:l_arm_02_bendy_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[247]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_03_bendy_ctrl_offset|Squirtle:l_arm_03_bendy_ctrl_auto|Squirtle:l_arm_03_bendy_ctrl_multDiv|Squirtle:l_arm_03_bendy_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[248]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_03_bendy_ctrl_offset|Squirtle:l_arm_03_bendy_ctrl_auto|Squirtle:l_arm_03_bendy_ctrl_multDiv|Squirtle:l_arm_03_bendy_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[249]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_03_bendy_ctrl_offset|Squirtle:l_arm_03_bendy_ctrl_auto|Squirtle:l_arm_03_bendy_ctrl_multDiv|Squirtle:l_arm_03_bendy_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[250]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_03_bendy_ctrl_offset|Squirtle:l_arm_03_bendy_ctrl_auto|Squirtle:l_arm_03_bendy_ctrl_multDiv|Squirtle:l_arm_03_bendy_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[251]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_03_bendy_ctrl_offset|Squirtle:l_arm_03_bendy_ctrl_auto|Squirtle:l_arm_03_bendy_ctrl_multDiv|Squirtle:l_arm_03_bendy_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[252]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_03_bendy_ctrl_offset|Squirtle:l_arm_03_bendy_ctrl_auto|Squirtle:l_arm_03_bendy_ctrl_multDiv|Squirtle:l_arm_03_bendy_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[253]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_03_bendy_ctrl_offset|Squirtle:l_arm_03_bendy_ctrl_auto|Squirtle:l_arm_03_bendy_ctrl_multDiv|Squirtle:l_arm_03_bendy_ctrl.visibility" 
 		"SquirtleRN.placeHolderList[254]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_offset|Squirtle:l_arm_04_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_auto|Squirtle:l_arm_04_bendy_ctrl.visibility" 
 		"SquirtleRN.placeHolderList[255]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_offset|Squirtle:l_arm_04_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_auto|Squirtle:l_arm_04_bendy_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[256]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_offset|Squirtle:l_arm_04_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_auto|Squirtle:l_arm_04_bendy_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[257]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_offset|Squirtle:l_arm_04_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_auto|Squirtle:l_arm_04_bendy_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[258]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_offset|Squirtle:l_arm_04_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_auto|Squirtle:l_arm_04_bendy_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[259]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_offset|Squirtle:l_arm_04_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_auto|Squirtle:l_arm_04_bendy_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[260]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_offset|Squirtle:l_arm_04_bendy_ctrl_grp|Squirtle:l_arm_04_bendy_ctrl_auto|Squirtle:l_arm_04_bendy_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[261]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[262]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[263]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[264]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[265]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[266]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[267]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[268]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[269]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[270]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[271]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[272]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[273]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[274]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[275]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[276]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[277]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[278]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_firstFinguer_01_ctrl_zero|Squirtle:l_arm_firstFinguer_01_ctrl_grp|Squirtle:l_arm_firstFinguer_01_ctrl|Squirtle:l_arm_firstFinguer_02_ctrl_zero|Squirtle:l_arm_firstFinguer_02_ctrl_grp|Squirtle:l_arm_firstFinguer_02_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[279]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[280]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[281]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[282]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[283]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[284]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[285]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[286]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[287]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[288]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[289]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[290]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[291]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[292]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[293]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[294]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_baseArm_ctrl_zero|Squirtle:l_baseArm_ctrl_grp|Squirtle:l_baseArm_ctrl.follow" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[295]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_baseArm_ctrl_zero|Squirtle:l_baseArm_ctrl_grp|Squirtle:l_baseArm_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[296]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_baseArm_ctrl_zero|Squirtle:l_baseArm_ctrl_grp|Squirtle:l_baseArm_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_secondFinguer_01_ctrl_zero|Squirtle:l_arm_secondFinguer_01_ctrl_grp|Squirtle:l_arm_secondFinguer_01_ctrl|Squirtle:l_arm_secondFinguer_02_ctrl_zero|Squirtle:l_arm_secondFinguer_02_ctrl_grp|Squirtle:l_arm_secondFinguer_02_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[297]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_baseArm_ctrl_zero|Squirtle:l_baseArm_ctrl_grp|Squirtle:l_baseArm_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[298]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_baseArm_ctrl_zero|Squirtle:l_baseArm_ctrl_grp|Squirtle:l_baseArm_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[299]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_baseArm_ctrl_zero|Squirtle:l_baseArm_ctrl_grp|Squirtle:l_baseArm_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[300]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_baseArm_ctrl_zero|Squirtle:l_baseArm_ctrl_grp|Squirtle:l_baseArm_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[301]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.visibility" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[302]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[303]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[304]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[305]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[306]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[307]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[308]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[309]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[310]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[311]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.gimballVisibility" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[312]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.follow" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[313]" ""
-		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.translate" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[314]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_arm_finguer_grp|Squirtle:l_arm_thirdFinguer_01_ctrl_zero|Squirtle:l_arm_thirdFinguer_01_ctrl_grp|Squirtle:l_arm_thirdFinguer_01_ctrl|Squirtle:l_arm_thirdFinguer_02_ctrl_zero|Squirtle:l_arm_thirdFinguer_02_ctrl_grp|Squirtle:l_arm_thirdFinguer_02_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[315]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_baseArm_ctrl_zero|Squirtle:l_baseArm_ctrl_grp|Squirtle:l_baseArm_ctrl.follow" 
 		"SquirtleRN.placeHolderList[316]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_baseArm_ctrl_zero|Squirtle:l_baseArm_ctrl_grp|Squirtle:l_baseArm_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[317]" ""
-		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.rotatePivot" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_baseArm_ctrl_zero|Squirtle:l_baseArm_ctrl_grp|Squirtle:l_baseArm_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[318]" ""
-		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.rotatePivotTranslate" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_baseArm_ctrl_zero|Squirtle:l_baseArm_ctrl_grp|Squirtle:l_baseArm_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[319]" ""
-		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.rotate" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_baseArm_ctrl_zero|Squirtle:l_baseArm_ctrl_grp|Squirtle:l_baseArm_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[320]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_baseArm_ctrl_zero|Squirtle:l_baseArm_ctrl_grp|Squirtle:l_baseArm_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[321]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:l_arm_ctrls_grp|Squirtle:l_baseArm_ctrl_zero|Squirtle:l_baseArm_ctrl_grp|Squirtle:l_baseArm_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[322]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.visibility" 
 		"SquirtleRN.placeHolderList[323]" ""
-		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.rotateOrder" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[324]" ""
-		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.scale" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[325]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[326]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[327]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[328]" ""
-		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.parentMatrix" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[329]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[330]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[331]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[332]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.gimballVisibility" 
 		"SquirtleRN.placeHolderList[333]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.follow" 
 		"SquirtleRN.placeHolderList[334]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.rotateZ" 
+		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.translate" 
 		"SquirtleRN.placeHolderList[335]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[336]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[337]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[338]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.scaleX" 
+		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.rotatePivot" 
 		"SquirtleRN.placeHolderList[339]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.scaleY" 
+		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.rotatePivotTranslate" 
 		"SquirtleRN.placeHolderList[340]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.scaleZ" 
+		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.rotate" 
 		"SquirtleRN.placeHolderList[341]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[342]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[343]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[344]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.rotateX" 
+		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.rotateOrder" 
 		"SquirtleRN.placeHolderList[345]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.rotateY" 
+		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.scale" 
 		"SquirtleRN.placeHolderList[346]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[347]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[348]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[349]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.scaleZ" 
+		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl.parentMatrix" 
 		"SquirtleRN.placeHolderList[350]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[351]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[352]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[353]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[354]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[355]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[356]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[357]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[358]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_BaseEyebrowShape_ctrl_zero|Squirtle:r_BaseEyebrowShape_ctrl_grp|Squirtle:r_BaseEyebrowShape_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[359]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[360]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[361]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[362]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[363]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[364]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[365]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[366]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[367]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:l_baseEye_ctrl_zero|Squirtle:l_baseEye_ctrl_grp|Squirtle:l_baseEye_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[368]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[369]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[370]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[371]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[372]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[373]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[374]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[375]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[376]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:upperHead_ctrl_zero|Squirtle:upperHead_ctrl_grp|Squirtle:upperHead_ctrl|Squirtle:r_baseEye_ctrl_zero|Squirtle:r_baseEye_ctrl_grp|Squirtle:r_baseEye_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[377]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[378]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[379]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[380]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[381]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[382]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[383]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[384]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[385]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_cornerLip_zero|Squirtle:l_cornerLip_ctrl_grp|Squirtle:l_cornerLip_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[386]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[387]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[388]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[389]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[390]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[391]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[392]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[393]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[394]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_upperLip_03_zero|Squirtle:l_upperLip_03_grp|Squirtle:l_upperLip_03_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[395]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[396]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[397]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[398]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[399]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[400]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[401]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[402]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[403]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:l_lowerLip_03_zero|Squirtle:l_lowerLip_03_grp|Squirtle:l_lowerLip_03_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[404]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[405]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[406]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[407]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[408]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[409]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[410]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[411]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[412]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_lowerLip_03_zero|Squirtle:r_lowerLip_03_grp|Squirtle:r_lowerLip_03_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[413]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[414]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[415]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[416]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[417]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[418]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[419]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[420]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[421]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_upperLip_03_zero|Squirtle:r_upperLip_03_grp|Squirtle:r_upperLip_03_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[422]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[423]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[424]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[425]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[426]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[427]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[428]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[429]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[430]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lip_ctrl_grp|Squirtle:r_cornerLip_zero|Squirtle:r_cornerLip_grp|Squirtle:r_cornerLip_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[431]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[432]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[433]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[434]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[435]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[436]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[437]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[438]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[439]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:jaw_ctrl_zero|Squirtle:jaw_ctrl_grp|Squirtle:jaw_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[440]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[441]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[442]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[443]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[444]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[445]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[446]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[447]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[448]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_cheeck_ctrl_zero|Squirtle:l_cheeck_ctrl_grp|Squirtle:l_cheeck_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[449]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[450]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[451]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[452]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[453]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[454]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[455]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[456]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[457]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_cheeck_ctrl_zero|Squirtle:r_cheeck_ctrl_grp|Squirtle:r_cheeck_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[458]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[459]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[460]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[461]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[462]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[463]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[464]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[465]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[466]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:r_corner_ctrl_zero|Squirtle:r_corner_ctrl_grp|Squirtle:r_corner_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[467]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[468]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[469]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[470]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[471]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[472]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[473]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.follow" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[474]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.toe" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[475]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.foot" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:l_corner_ctrl_zero|Squirtle:l_corner_ctrl_grp|Squirtle:l_corner_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[476]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.tipFoot" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[477]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.heel" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[478]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.outerFoot" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[479]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.innerFoot" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[480]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[481]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[482]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[483]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[484]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:upper_ctrl_zero|Squirtle:upper_ctrl_grp|Squirtle:upper_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[485]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[486]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[487]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[488]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[489]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.Stretchy" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[490]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.follow" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[491]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[492]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[493]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:neck_ctrl_zero|Squirtle:neck_ctrl_grp|Squirtle:neck_ctrl|Squirtle:head_ctrl_zero|Squirtle:head_ctrl_grp|Squirtle:head_ctrl|Squirtle:headGimball_ctrl_zero|Squirtle:headGimball_ctrl_grp|Squirtle:headGimball_ctrl|Squirtle:lowerHead_ctrl_zero|Squirtle:lowerHead_ctrl_grp|Squirtle:lowerHead_ctrl|Squirtle:lower_ctrl_zero|Squirtle:lower_ctrl_grp|Squirtle:lower_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[494]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.follow" 
 		"SquirtleRN.placeHolderList[495]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.toe" 
 		"SquirtleRN.placeHolderList[496]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.foot" 
 		"SquirtleRN.placeHolderList[497]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.tipFoot" 
 		"SquirtleRN.placeHolderList[498]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.heel" 
 		"SquirtleRN.placeHolderList[499]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.outerFoot" 
 		"SquirtleRN.placeHolderList[500]" ""
-		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.blendParent1" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.innerFoot" 
 		"SquirtleRN.placeHolderList[501]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.blendParent1" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[502]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[503]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[504]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[505]" ""
-		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.parentInverseMatrix" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[506]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[507]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[508]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[509]" ""
-		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.rotatePivot" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[510]" ""
-		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.rotatePivotTranslate" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_IK_ctrl_zero|Squirtle:r_leg_IK_ctrl_grp|Squirtle:r_leg_IK_ctrl.Stretchy" 
 		"SquirtleRN.placeHolderList[511]" ""
-		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.rotateOrder" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.follow" 
 		"SquirtleRN.placeHolderList[512]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[513]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[514]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[515]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[516]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[517]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:world_ctrl_zero|Squirtle:world_ctrl_grp|Squirtle:world_ctrl|Squirtle:Local_ctrl_zero|Squirtle:Local_ctrl_grp|Squirtle:Local_ctrl|Squirtle:r_leg_ctrl_grp|Squirtle:r_leg_IK_ctrls_grp|Squirtle:r_leg_PV_ctrl_zero|Squirtle:r_leg_PV_ctrl_grp|Squirtle:r_leg_PV_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[518]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[519]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[520]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[521]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.scaleX" 
+		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.blendParent1" 
 		"SquirtleRN.placeHolderList[522]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.blendParent1" 
 		"SquirtleRN.placeHolderList[523]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[524]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[525]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[526]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.translateZ" 
+		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.parentInverseMatrix" 
 		"SquirtleRN.placeHolderList[527]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[528]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[529]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[530]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.scaleX" 
+		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.rotatePivot" 
 		"SquirtleRN.placeHolderList[531]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.scaleY" 
+		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.rotatePivotTranslate" 
 		"SquirtleRN.placeHolderList[532]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.scaleZ" 
+		5 3 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl.rotateOrder" 
 		"SquirtleRN.placeHolderList[533]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[534]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[535]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[536]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[537]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[538]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[539]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.scaleX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[540]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.scaleY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[541]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.scaleZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[542]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.translateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.scaleX" 
 		"SquirtleRN.placeHolderList[543]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.translateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.scaleY" 
 		"SquirtleRN.placeHolderList[544]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.translateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.scaleZ" 
 		"SquirtleRN.placeHolderList[545]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.rotateX" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.translateX" 
 		"SquirtleRN.placeHolderList[546]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.rotateY" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.translateY" 
 		"SquirtleRN.placeHolderList[547]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.rotateZ" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.translateZ" 
 		"SquirtleRN.placeHolderList[548]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl|Squirtle:waterSettings_ctrl_zero|Squirtle:waterSettings_ctrl_grp|Squirtle:waterSettings_ctrl.length" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.rotateX" 
 		"SquirtleRN.placeHolderList[549]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl|Squirtle:waterSettings_ctrl_zero|Squirtle:waterSettings_ctrl_grp|Squirtle:waterSettings_ctrl.textureSettings" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.rotateY" 
 		"SquirtleRN.placeHolderList[550]" ""
-		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl|Squirtle:waterSettings_ctrl_zero|Squirtle:waterSettings_ctrl_grp|Squirtle:waterSettings_ctrl.waterOffset" 
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl.rotateZ" 
 		"SquirtleRN.placeHolderList[551]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.scaleX" 
+		"SquirtleRN.placeHolderList[552]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.scaleY" 
+		"SquirtleRN.placeHolderList[553]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.scaleZ" 
+		"SquirtleRN.placeHolderList[554]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.translateX" 
+		"SquirtleRN.placeHolderList[555]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.translateY" 
+		"SquirtleRN.placeHolderList[556]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.translateZ" 
+		"SquirtleRN.placeHolderList[557]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.rotateX" 
+		"SquirtleRN.placeHolderList[558]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.rotateY" 
+		"SquirtleRN.placeHolderList[559]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl.rotateZ" 
+		"SquirtleRN.placeHolderList[560]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.scaleX" 
+		"SquirtleRN.placeHolderList[561]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.scaleY" 
+		"SquirtleRN.placeHolderList[562]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.scaleZ" 
+		"SquirtleRN.placeHolderList[563]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.translateX" 
+		"SquirtleRN.placeHolderList[564]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.translateY" 
+		"SquirtleRN.placeHolderList[565]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.translateZ" 
+		"SquirtleRN.placeHolderList[566]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.rotateX" 
+		"SquirtleRN.placeHolderList[567]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.rotateY" 
+		"SquirtleRN.placeHolderList[568]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl.rotateZ" 
+		"SquirtleRN.placeHolderList[569]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl|Squirtle:waterSettings_ctrl_zero|Squirtle:waterSettings_ctrl_grp|Squirtle:waterSettings_ctrl.length" 
+		"SquirtleRN.placeHolderList[570]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl|Squirtle:waterSettings_ctrl_zero|Squirtle:waterSettings_ctrl_grp|Squirtle:waterSettings_ctrl.textureSettings" 
+		"SquirtleRN.placeHolderList[571]" ""
+		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl|Squirtle:waterSettings_ctrl_zero|Squirtle:waterSettings_ctrl_grp|Squirtle:waterSettings_ctrl.waterOffset" 
+		"SquirtleRN.placeHolderList[572]" ""
 		5 4 "SquirtleRN" "|Squirtle:Squirtle|Squirtle:WaterGun|Squirtle:waterGun_world_zero|Squirtle:waterGun_world_grp|Squirtle:waterGun_world_ctrl|Squirtle:waterGun_01_FK_ctrl_zero|Squirtle:waterGun_01_FK_ctrl_grp|Squirtle:waterGun_01_FK_ctrl|Squirtle:waterGun_02_FK_ctrl_zero|Squirtle:waterGun_02_FK_ctrl_grp|Squirtle:waterGun_02_FK_ctrl|Squirtle:waterGun_03_FK_ctrl_zero|Squirtle:waterGun_03_FK_ctrl_grp|Squirtle:waterGun_03_FK_ctrl|Squirtle:waterGun_04_FK_ctrl_zero|Squirtle:waterGun_04_FK_ctrl_grp|Squirtle:waterGun_04_FK_ctrl|Squirtle:waterGun_05_FK_ctrl_zero|Squirtle:waterGun_05_FK_ctrl_grp|Squirtle:waterGun_05_FK_ctrl|Squirtle:waterSettings_ctrl_zero|Squirtle:waterSettings_ctrl_grp|Squirtle:waterSettings_ctrl.foam" 
-		"SquirtleRN.placeHolderList[552]" "";
+		"SquirtleRN.placeHolderList[573]" "";
 	setAttr ".ptag" -type "string" "";
 lockNode -l 1 ;
 createNode aiOptions -s -n "defaultArnoldRenderOptions";
@@ -6376,100 +6441,101 @@ createNode animCurveTL -n "head_ctrl_translateX";
 	rename -uid "2B18D101-4F8A-2FF6-178C-F4B82E9241FA";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 23 ".ktv[0:22]"  1 -0.08312212921214622 5 -0.08312212921214622
+	setAttr -s 24 ".ktv[0:23]"  1 -0.08312212921214622 5 -0.08312212921214622
 		 9 -0.08312212921214622 10 -0.15431391441902564 12 -0.0045589243783719681 13 0.37852739600282526
-		 14 0.11351541573988752 15 0.16761579220903036 17 -0.21193943602868182 20 -0.21193943602868182
-		 23 -0.086515665462823688 25 0.03436296929780551 27 -0.12520296180940654 29 -0.35893408212076117
-		 34 0.21651120526421389 41 0.21651120526421389 43 0.21651120526421389 45 0.25256150575079095
-		 49 0.22343324181126104 56 0.93397805516737298 58 0.91714661015025711 61 0.77337987194779123
-		 66 0.5562807493832308;
-	setAttr -s 23 ".kit[9:22]"  1 18 18 18 18 18 18 18 
+		 14 0.11351541573988752 15 0.16761579220903036 16 -0.04092480842617522 17 -0.21193943602868182
+		 20 -0.21193943602868182 23 0.094264163624218217 25 0.03436296929780551 27 -0.12520296180940654
+		 29 -0.35866731193800444 34 0.21651120526421389 41 0.21651120526421389 43 0.21651120526421389
+		 45 0.25256150575079095 49 0.22343324181126104 56 0.93397805516737298 58 0.91714661015025711
+		 61 0.77337987194779123 66 0.5562807493832308;
+	setAttr -s 24 ".kit[10:23]"  1 18 18 18 18 18 18 18 
 		18 18 18 18 18 18;
-	setAttr -s 23 ".kot[9:22]"  1 18 18 18 18 18 18 18 
+	setAttr -s 24 ".kot[10:23]"  1 18 18 18 18 18 18 18 
 		18 18 18 18 18 18;
-	setAttr -s 23 ".kix[9:22]"  1 0.64580422696584427 1 0.39017954655644727 
+	setAttr -s 24 ".kix[10:23]"  1 1 0.60478800383182674 0.39040402845693484 
 		1 1 1 1 1 1 1 0.8552465730318356 0.67852888051964244 1;
-	setAttr -s 23 ".kiy[9:22]"  0 0.76350304546416081 0 -0.92073879110690526 
+	setAttr -s 24 ".kiy[10:23]"  0 0 -0.79638650818626644 -0.92064363060013443 
 		0 0 0 0 0 0 0 -0.51822128412223767 -0.73457372557202227 0;
-	setAttr -s 23 ".kox[9:22]"  1 0.64580422696584416 1 0.39017954655644727 
+	setAttr -s 24 ".kox[10:23]"  1 1 0.60478800383182674 0.39040402845693484 
 		1 1 1 1 1 1 1 0.8552465730318356 0.67852888051964255 1;
-	setAttr -s 23 ".koy[9:22]"  0 0.7635030454641607 0 -0.92073879110690526 
+	setAttr -s 24 ".koy[10:23]"  0 0 -0.79638650818626655 -0.92064363060013443 
 		0 0 0 0 0 0 0 -0.51822128412223767 -0.73457372557202227 0;
 createNode animCurveTL -n "head_ctrl_translateY";
 	rename -uid "7FD7DA4E-4F22-29A3-FE49-1AAAE1F6CB13";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 23 ".ktv[0:22]"  1 4.4408920985006281e-16 5 0 9 0 10 -0.53768113789248184
+	setAttr -s 24 ".ktv[0:23]"  1 4.4408920985006281e-16 5 0 9 0 10 -0.53768113789248184
 		 12 0.39630773643614514 13 -0.37719441435787476 14 0.15627500829495236 15 -0.21914956139475036
-		 17 0.018530639592339915 20 0.018530639592339915 23 0.099910353366269911 25 0.034069895427189051
-		 27 -0.077222132105097915 29 -0.1253855669730963 34 -0.15404569868447016 41 -0.15404569868447016
-		 43 -0.15404569868447016 45 0.10418935996913978 49 0.16099155585826941 56 0.63774618317799781
-		 58 0.83888412583709149 61 0.57340013003076207 66 -0.00017640411871577832;
-	setAttr -s 23 ".kit[9:22]"  1 18 18 18 18 18 18 18 
+		 16 -0.097961912021363978 17 0.018530639592339915 20 0.018530639592339915 23 0.084104112106272874
+		 25 0.034069895427189051 27 -0.077222132105097915 29 -0.12233445145165583 34 -0.15404569868447016
+		 41 -0.15404569868447016 43 -0.15404569868447016 45 0.10418935996913978 49 0.16099155585826941
+		 56 0.63774618317799781 58 0.83888412583709149 61 0.57340013003076207 66 -0.00017640411871577832;
+	setAttr -s 24 ".kit[10:23]"  1 18 18 18 18 18 18 18 
 		18 18 18 18 18 18;
-	setAttr -s 23 ".kot[9:22]"  1 18 18 18 18 18 18 18 
+	setAttr -s 24 ".kot[10:23]"  1 18 18 18 18 18 18 18 
 		18 18 18 18 18 18;
-	setAttr -s 23 ".kix[9:22]"  1 1 0.68526383129009483 0.72256568460267534 
+	setAttr -s 24 ".kix[10:23]"  1 1 0.7185247471825541 0.72920016827084766 
 		0.96701806287917469 1 1 1 0.69921819848296141 0.69921819848296141 0.48405703596821598 
 		1 0.36920223829384857 1;
-	setAttr -s 23 ".kiy[9:22]"  0 0 -0.72829491384027967 -0.6913022721173907 
+	setAttr -s 24 ".kiy[10:23]"  0 0 -0.69550139301531722 -0.68430045637407499 
 		-0.25470780526989883 0 0 0 0.71490832343052357 0.71490832343052357 0.87503644834353345 
 		0 -0.92934907717111992 0;
-	setAttr -s 23 ".kox[9:22]"  1 1 0.68526383129009483 0.72256568460267534 
+	setAttr -s 24 ".kox[10:23]"  1 1 0.7185247471825541 0.72920016827084766 
 		0.96701806287917469 1 1 1 0.69921819848296141 0.69921819848296141 0.48405703596821598 
 		1 0.36920223829384857 1;
-	setAttr -s 23 ".koy[9:22]"  0 0 -0.72829491384027967 -0.6913022721173907 
+	setAttr -s 24 ".koy[10:23]"  0 0 -0.69550139301531722 -0.68430045637407499 
 		-0.25470780526989883 0 0 0 0.71490832343052357 0.71490832343052346 0.87503644834353345 
 		0 -0.92934907717112003 0;
 createNode animCurveTL -n "head_ctrl_translateZ";
 	rename -uid "BF10A992-41AF-E225-4C58-6787C6413922";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 22 ".ktv[0:21]"  1 0.093197843788162843 5 0.093197843788162843
+	setAttr -s 23 ".ktv[0:22]"  1 0.093197843788162843 5 0.093197843788162843
 		 9 0.093197843788162843 10 0.80817746264384283 12 -0.84783871996133109 13 -0.82353584408843117
-		 14 -1.0101274045665098 15 -0.32712551300998394 17 -0.18974759035778022 20 -0.18974759035778022
-		 23 -0.32189274701018905 25 -0.24697520148121482 27 -0.0029716151615734321 29 0.18352938354146209
-		 34 -0.032925071398431746 41 -0.032925071398431746 43 -0.032925071398431746 45 -0.34600932315463861
-		 49 -0.34705219114095331 56 0.24722982396732052 61 0.49715190639018891 66 0.60680140163946661;
-	setAttr -s 22 ".kit[9:21]"  1 18 18 18 18 18 18 18 
+		 14 -1.0101274045665098 15 -0.32712551300998394 16 -0.22357635626431807 17 -0.18974759035778022
+		 20 -0.18974759035778022 23 -0.0090716612184069817 25 -0.24697520148121482 27 -0.0029716151615734321
+		 29 0.18352938354146209 34 -0.032925071398431746 41 -0.032925071398431746 43 -0.032925071398431746
+		 45 -0.34600932315463861 49 -0.34705219114095331 56 0.24722982396732052 61 0.49715190639018891
+		 66 0.60680140163946661;
+	setAttr -s 23 ".kit[10:22]"  1 18 18 18 18 18 18 18 
 		18 18 18 18 18;
-	setAttr -s 22 ".kot[9:21]"  1 18 18 18 18 18 18 18 
+	setAttr -s 23 ".kot[10:22]"  1 18 18 18 18 18 18 18 
 		18 18 18 18 18;
-	setAttr -s 22 ".kix[9:21]"  1 1 0.46316230481951465 0.36103127255745132 
-		1 1 1 1 0.99982385961990772 1 0.50959939503258378 0.75707183984692294 1;
-	setAttr -s 22 ".kiy[9:21]"  0 0 0.8862734788959189 0.93255370903532797 
-		0 0 0 0 -0.018768317312721688 0 0.86041179477179686 0.65333163807578998 0;
-	setAttr -s 22 ".kox[9:21]"  1 1 0.4631623048195147 0.36103127255745132 
-		1 1 1 1 0.99982385961990772 1 0.50959939503258367 0.75707183984692294 1;
-	setAttr -s 22 ".koy[9:21]"  0 0 0.8862734788959189 0.93255370903532797 
-		0 0 0 0 -0.018768317312721688 0 0.86041179477179686 0.65333163807579009 0;
+	setAttr -s 23 ".kix[10:22]"  1 1 1 0.36103127255745132 1 1 1 1 0.99982385961990772 
+		1 0.50959939503258378 0.75707183984692294 1;
+	setAttr -s 23 ".kiy[10:22]"  0 0 0 0.93255370903532797 0 0 0 0 -0.018768317312721688 
+		0 0.86041179477179686 0.65333163807578998 0;
+	setAttr -s 23 ".kox[10:22]"  1 1 1 0.36103127255745132 1 1 1 1 0.99982385961990772 
+		1 0.50959939503258367 0.75707183984692294 1;
+	setAttr -s 23 ".koy[10:22]"  0 0 0 0.93255370903532797 0 0 0 0 -0.018768317312721688 
+		0 0.86041179477179686 0.65333163807579009 0;
 createNode animCurveTA -n "head_ctrl_rotateX";
 	rename -uid "0892035C-4473-A67D-A8DA-1FA16CC073C7";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 28 ".ktv[0:27]"  1 0 3 -8.5569553518224701 5 6.4781634948569833
+	setAttr -s 29 ".ktv[0:28]"  1 0 3 -8.5569553518224701 5 6.4781634948569833
 		 9 6.4781634948569833 10 2.3630146693441878 11 -181.13862433855329 12 -17.03263739967128
-		 13 4.7131320585814969 14 4.660628349894429 15 114.163975553829 16 -200.52071030227697
-		 17 -164.28639355460146 20 -163.15644332098231 23 -176.71158447078386 25 -176.70974449241243
-		 32 -176.69700464216658 34 -176.69700464216658 36 -178.11134058049305 41 -178.11134058049305
-		 43 -178.11134058049305 45 -178.11134058049305 49 -185.01260579513726 51 -185.54350391166517
-		 55 -202.45647908558058 56 -233.23547579155914 58 -244.55626985569529 61 -252.16394107263321
-		 66 -206.67823897255104;
-	setAttr -s 28 ".kit[12:27]"  1 18 18 18 18 18 18 18 
-		18 18 18 18 18 18 18 18;
-	setAttr -s 28 ".kot[12:27]"  1 18 18 18 18 18 18 18 
-		18 18 18 18 18 18 18 18;
-	setAttr -s 28 ".kix[12:27]"  0.45599363551899119 1 0.99999976976736071 
-		1 1 1 1 1 1 0.94861503509875933 0.94861503509875933 0.24279650578807602 0.16770946970465608 
-		0.53341149201667215 1 1;
-	setAttr -s 28 ".kiy[12:27]"  -0.889983035999099 0 0.0006785758804321965 
-		0 0 0 0 0 0 -0.31643248124138523 -0.31643248124138523 -0.97007724268591156 -0.98583646400981895 
-		-0.8458558861795239 0 0;
-	setAttr -s 28 ".kox[12:27]"  0.45599363551899119 1 0.99999976976736071 
-		1 1 1 1 1 1 0.94861503509875933 0.94861503509875933 0.24279650578807599 0.16770946970465608 
-		0.53341149201667215 1 1;
-	setAttr -s 28 ".koy[12:27]"  -0.88998303599909889 0 0.0006785758804321965 
-		0 0 0 0 0 0 -0.31643248124138523 -0.31643248124138523 -0.97007724268591145 -0.98583646400981895 
+		 13 4.7131320585814978 14 4.660628349894429 15 114.163975553829 16 -195.91607277949257
+		 17 -164.28639355460146 20 -164.83841698296138 23 -176.71158447078386 25 -176.70974449241243
+		 29 -179.40096935037514 32 -176.69700464216658 34 -176.69700464216658 36 -178.11134058049305
+		 41 -178.11134058049305 43 -178.11134058049305 45 -178.11134058049305 49 -185.01260579513726
+		 51 -185.54350391166517 55 -202.45647908558058 56 -233.23547579155914 58 -244.55626985569529
+		 61 -252.16394107263321 66 -206.67823897255104;
+	setAttr -s 29 ".kit[12:28]"  1 18 18 18 18 18 18 18 
+		18 18 18 18 18 18 18 18 18;
+	setAttr -s 29 ".kot[12:28]"  1 18 18 18 18 18 18 18 
+		18 18 18 18 18 18 18 18 18;
+	setAttr -s 29 ".kix[12:28]"  0.45599363551899119 1 1 1 1 1 1 1 1 1 0.94861503509875933 
+		0.94861503509875933 0.24279650578807602 0.16770946970465608 0.53341149201667215 1 
+		1;
+	setAttr -s 29 ".kiy[12:28]"  -0.889983035999099 0 0 0 0 0 0 0 0 0 -0.31643248124138523 
+		-0.31643248124138523 -0.97007724268591156 -0.98583646400981895 -0.8458558861795239 
+		0 0;
+	setAttr -s 29 ".kox[12:28]"  0.45599363551899119 1 1 1 1 1 1 1 1 1 0.94861503509875933 
+		0.94861503509875933 0.24279650578807599 0.16770946970465608 0.53341149201667215 1 
+		1;
+	setAttr -s 29 ".koy[12:28]"  -0.88998303599909889 0 0 0 0 0 0 0 0 0 
+		-0.31643248124138523 -0.31643248124138523 -0.97007724268591145 -0.98583646400981895 
 		-0.8458558861795239 0 0;
 createNode animCurveTA -n "head_ctrl_rotateY";
 	rename -uid "12826A63-48D3-098E-89DD-0FABE77B637B";
@@ -6477,8 +6543,8 @@ createNode animCurveTA -n "head_ctrl_rotateY";
 	setAttr ".wgt" no;
 	setAttr -s 26 ".ktv[0:25]"  1 -10.536607344657934 5 -16.7265682668396
 		 9 -16.7265682668396 10 -16.41461202768016 11 -26.75644760759284 12 234.62878374244482
-		 14 250.0006647771001 15 228.21651217110133 16 199.27434860115676 17 216.4176556801778
-		 20 223.10993092413739 23 177.97905526655032 25 178.95953680493056 32 185.74830571741106
+		 14 250.0006647771001 15 228.21651217110133 16 183.81319871913198 17 216.4176556801778
+		 20 200.46038395566373 23 177.97905526655032 25 178.95953680493056 32 185.74830571741106
 		 34 185.74830571741106 36 172.89683443348983 41 172.89683443348983 43 172.89683443348983
 		 45 172.89683443348983 49 178.84474265237097 51 154.72973183286462 55 145.28644730890147
 		 56 146.44401497281117 58 147.53365678124143 61 150.16718728108324 66 150.16718728108324;
@@ -6500,7 +6566,7 @@ createNode animCurveTA -n "head_ctrl_rotateZ";
 	setAttr ".wgt" no;
 	setAttr -s 26 ".ktv[0:25]"  1 0 5 0.35022920279915004 9 0.35022920279915004
 		 10 -0.5435811159320203 11 -171.28931787663117 12 11.028643197496216 14 19.597107781346324
-		 15 -92.112273399501021 16 228.83629993711466 17 177.05446017930564 20 177.29160746751222
+		 15 -92.112273399501021 16 215.61608186735847 17 177.05446017930564 20 183.75222833921907
 		 23 179.09560842536814 25 179.03916162475886 32 178.64832888575728 34 178.64832888575728
 		 36 179.38949202297445 41 179.38949202297445 43 179.38949202297445 45 179.38949202297445
 		 49 179.19367141243478 51 176.9224785382988 55 172.6592010817991 56 174.76394904646185
@@ -6509,18 +6575,18 @@ createNode animCurveTA -n "head_ctrl_rotateZ";
 		18 18 18 18 18 18 18 18;
 	setAttr -s 26 ".kot[10:25]"  1 18 18 18 18 18 18 18 
 		18 18 18 18 18 18 18 18;
-	setAttr -s 26 ".kix[10:25]"  0.95225183897540067 1 0.99978338968112646 
-		1 1 1 1 1 1 0.99811306921479548 0.90980127440010239 1 0.85230748543247004 0.98164360252448468 
-		1 1;
-	setAttr -s 26 ".kiy[10:25]"  0.30531366685421707 0 -0.020812825798453664 
-		0 0 0 0 0 0 -0.061402777320094033 -0.41504414355577851 0 0.52304105983735139 0.19072450713726191 
-		0 0;
-	setAttr -s 26 ".kox[10:25]"  0.95225183897540056 1 0.99978338968112646 
-		1 1 1 1 1 1 0.99811306921479548 0.90980127440010239 1 0.85230748543247015 0.98164360252448468 
-		1 1;
-	setAttr -s 26 ".koy[10:25]"  0.30531366685421707 0 -0.020812825798453664 
-		0 0 0 0 0 0 -0.06140277732009404 -0.41504414355577851 0 0.52304105983735139 0.19072450713726194 
-		0 0;
+	setAttr -s 26 ".kix[10:25]"  0.95225183897540067 0.99937165390182914 
+		0.99978338968112646 1 1 1 1 1 1 0.99811306921479548 0.90980127440010239 1 0.85230748543247004 
+		0.98164360252448468 1 1;
+	setAttr -s 26 ".kiy[10:25]"  0.30531366685421707 -0.035444285541150707 
+		-0.020812825798453664 0 0 0 0 0 0 -0.061402777320094033 -0.41504414355577851 0 0.52304105983735139 
+		0.19072450713726191 0 0;
+	setAttr -s 26 ".kox[10:25]"  0.95225183897540056 0.99937165390182903 
+		0.99978338968112646 1 1 1 1 1 1 0.99811306921479548 0.90980127440010239 1 0.85230748543247015 
+		0.98164360252448468 1 1;
+	setAttr -s 26 ".koy[10:25]"  0.30531366685421707 -0.0354442855411507 
+		-0.020812825798453664 0 0 0 0 0 0 -0.06140277732009404 -0.41504414355577851 0 0.52304105983735139 
+		0.19072450713726194 0 0;
 createNode animCurveTU -n "head_ctrl_scaleX";
 	rename -uid "8C578C56-46BA-9F3A-5C0D-17972554F66C";
 	setAttr ".tan" 18;
@@ -6644,25 +6710,25 @@ createNode animCurveTL -n "r_arm_FK_ctrl_translateX";
 	setAttr ".wgt" no;
 	setAttr -s 23 ".ktv[0:22]"  1 0 9 0 10 0.075904530135787962 11 -0.30769263764715893
 		 12 -0.97202030941745465 15 -0.1408423597450601 16 0.12285707930933704 17 -0.26506268014029821
-		 20 -0.11521222985955695 21 -0.0017203796540471369 23 -0.18002016737084531 25 -0.18002016737084531
-		 27 -0.037520378850688499 29 0.013937715089660265 32 0.10117717832200626 43 0.015828653665934216
+		 20 0.15177417858404435 21 -0.035615699187643214 23 -0.18002016737084531 25 -0.18002016737084531
+		 27 -0.037520378850688499 29 -0.035628804204436863 32 0.10117717832200626 43 0.015828653665934216
 		 46 -0.053441385280647395 49 -0.060885133802922813 51 -0.20142774112770073 54 -0.043921100799902239
 		 59 -0.043921100799902239 62 -0.16498126556746964 66 0.023905960147254074;
 	setAttr -s 23 ".kit[11:22]"  1 18 18 18 18 18 18 18 
 		18 18 18 18;
 	setAttr -s 23 ".kot[11:22]"  1 18 18 18 18 18 18 18 
 		18 18 18 18;
-	setAttr -s 23 ".kix[11:22]"  0.91372430199721855 0.65173100512071425 
-		0.83240295943829856 1 0.96662040541862482 0.98441419358646709 0.98441419358646709 
+	setAttr -s 23 ".kix[11:22]"  0.91372430199721855 0.99768945327277136 
+		0.99768945327277136 1 0.96662040541862482 0.98441419358646709 0.98441419358646709 
 		1 1 1 1 1;
-	setAttr -s 23 ".kiy[11:22]"  0.40633471417009898 0.75845019412242454 
-		0.55417083387558619 0 -0.25621278623115856 -0.17586556077158938 -0.17586556077158938 
+	setAttr -s 23 ".kiy[11:22]"  0.40633471417009898 0.067939346687163546 
+		0.067939346687163546 0 -0.25621278623115856 -0.17586556077158938 -0.17586556077158938 
 		0 0 0 0 0;
-	setAttr -s 23 ".kox[11:22]"  0.91372430199721832 0.65173100512071425 
-		0.83240295943829856 1 0.96662040541862482 0.98441419358646709 0.98441419358646709 
+	setAttr -s 23 ".kox[11:22]"  0.91372430199721832 0.99768945327277136 
+		0.99768945327277125 1 0.96662040541862482 0.98441419358646709 0.98441419358646709 
 		1 1 1 1 1;
-	setAttr -s 23 ".koy[11:22]"  0.40633471417009887 0.75845019412242454 
-		0.55417083387558619 0 -0.25621278623115851 -0.17586556077158938 -0.17586556077158938 
+	setAttr -s 23 ".koy[11:22]"  0.40633471417009887 0.067939346687163546 
+		0.067939346687163532 0 -0.25621278623115851 -0.17586556077158938 -0.17586556077158938 
 		0 0 0 0 0;
 createNode animCurveTL -n "r_arm_FK_ctrl_translateY";
 	rename -uid "2204F4FE-4AC4-B8B2-3CE5-72BF980E6375";
@@ -6670,1085 +6736,1208 @@ createNode animCurveTL -n "r_arm_FK_ctrl_translateY";
 	setAttr ".wgt" no;
 	setAttr -s 23 ".ktv[0:22]"  1 0 9 0 10 0.27817654171033102 11 -0.037484825511197396
 		 12 -0.039864353387264705 15 -0.13221475041810474 16 -0.2401456929714656 17 -0.065940124228627814
-		 20 0.20289397108899693 21 0.30791832944499409 23 0.14213171262726662 25 0.14213171262726662
-		 27 0.30272649884027802 29 0.0094022935234068048 32 0.0013318383572897847 43 -0.071815660370388612
+		 20 -0.090337006872799469 21 -0.086768757013417824 23 0.14213171262726662 25 0.14213171262726662
+		 27 0.30272649884027802 29 -0.033931982025589613 32 0.0013318383572897847 43 -0.071815660370388612
 		 46 0.0074166488917428693 49 0.015930941563662711 51 0.055319925096482966 54 0.030762002752634
 		 59 0.030762002752634 62 0.16923278406092071 66 -0.046819802469835865;
 	setAttr -s 23 ".kit[11:22]"  1 18 18 18 18 18 18 18 
 		18 18 18 18;
 	setAttr -s 23 ".kot[11:22]"  1 18 18 18 18 18 18 18 
 		18 18 18 18;
-	setAttr -s 23 ".kix[11:22]"  0.98047284900098919 1 0.98175373488630646 
-		0.99044607657942452 1 0.9797538525408318 0.97975385254083203 1 1 1 1 1;
-	setAttr -s 23 ".kiy[11:22]"  0.19665450000415341 0 -0.19015678803762892 
-		-0.13790057791185986 0 0.20020586512736768 0.20020586512736771 0 0 0 0 0;
-	setAttr -s 23 ".kox[11:22]"  0.98047284900098919 1 0.98175373488630657 
-		0.99044607657942441 1 0.97975385254083203 0.97975385254083203 1 1 1 1 1;
-	setAttr -s 23 ".koy[11:22]"  0.19665450000415341 0 -0.19015678803762895 
-		-0.13790057791185983 0 0.20020586512736771 0.20020586512736768 0 0 0 0 0;
+	setAttr -s 23 ".kix[11:22]"  0.98047284900098919 1 1 1 1 0.9797538525408318 
+		0.97975385254083203 1 1 1 1 1;
+	setAttr -s 23 ".kiy[11:22]"  0.19665450000415341 0 0 0 0 0.20020586512736768 
+		0.20020586512736771 0 0 0 0 0;
+	setAttr -s 23 ".kox[11:22]"  0.98047284900098919 1 1 1 1 0.97975385254083203 
+		0.97975385254083203 1 1 1 1 1;
+	setAttr -s 23 ".koy[11:22]"  0.19665450000415341 0 0 0 0 0.20020586512736771 
+		0.20020586512736768 0 0 0 0 0;
 createNode animCurveTL -n "r_arm_FK_ctrl_translateZ";
 	rename -uid "5633FF9A-4E32-2D65-701B-67BC5909BFEF";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
 	setAttr -s 19 ".ktv[0:18]"  1 0 9 0 10 0.37434839581088492 11 0.27150955669914839
 		 12 0.12403409110913105 15 -0.43623260699931687 16 -0.55680512087559131 17 -0.25056437488504413
-		 20 -0.42330537323261663 21 -0.46827204073016909 23 0.17304749588159976 25 0.17304749588159976
-		 27 -0.098047567478249151 29 -0.17103437850879177 32 -0.016498118954433608 49 -0.10480386784841168
+		 20 -0.036709203175765745 21 -0.10513162508116833 23 0.17304749588159976 25 0.17304749588159976
+		 27 -0.098047567478249151 29 -0.087232097769881126 32 -0.016498118954433608 49 -0.10480386784841168
 		 51 0.11189878930709858 54 0.36362906713995691 59 0.36362906713995691;
 	setAttr -s 19 ".kit[11:18]"  1 18 18 18 18 18 18 18;
 	setAttr -s 19 ".kot[11:18]"  1 18 18 18 18 18 18 18;
-	setAttr -s 19 ".kix[11:18]"  1 0.43593270936818701 1 1 1 0.40636798342711206 
+	setAttr -s 19 ".kix[11:18]"  1 1 0.93185726966953675 1 1 0.40636798342711206 
 		1 1;
-	setAttr -s 19 ".kiy[11:18]"  0 -0.89997926248492621 0 0 0 0.91370950637792003 
+	setAttr -s 19 ".kiy[11:18]"  0 0 0.36282506661480307 0 0 0.91370950637792003 
 		0 0;
-	setAttr -s 19 ".kox[11:18]"  1 0.43593270936818701 1 1 1 0.406367983427112 
+	setAttr -s 19 ".kox[11:18]"  1 1 0.93185726966953675 1 1 0.406367983427112 
 		1 1;
-	setAttr -s 19 ".koy[11:18]"  0 -0.89997926248492621 0 0 0 0.91370950637791992 
+	setAttr -s 19 ".koy[11:18]"  0 0 0.36282506661480302 0 0 0.91370950637791992 
 		0 0;
 createNode animCurveTA -n "r_arm_FK_ctrl_rotateX";
 	rename -uid "CEFAC473-49F9-5F1A-3C51-0FBF25BEA7EB";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 28 ".ktv[0:27]"  1 -1.6640955894309475 5 5.9727876758840592
+	setAttr -s 29 ".ktv[0:28]"  1 -1.6640955894309475 5 5.9727876758840592
 		 9 5.9727876758840592 10 119.63420641113623 11 231.60570398285483 12 -109.35250039108199
 		 14 -127.27083127011311 15 -60.683574715766007 16 -76.087569527402621 17 -23.019979344538942
-		 20 -67.335203843453698 21 -44.535250263600545 22 -28.681587307628611 23 -5.7026645402538048
-		 25 1.311181985405719 27 17.008328295101979 32 17.008328295101979 34 24.321775445489639
-		 36 29.587379476943909 37 45.686254056757619 39 37.241157123763344 41 11.884719946816714
-		 43 14.189231552881063 49 14.189231552881063 51 25.676642419325763 54 24.53326310111472
-		 59 24.53326310111472 66 19.103339776616036;
-	setAttr -s 28 ".kit[14:27]"  1 18 18 18 18 18 18 18 
-		18 18 18 18 18 18;
-	setAttr -s 28 ".kot[14:27]"  1 18 18 18 18 18 18 18 
-		18 18 18 18 18 18;
-	setAttr -s 28 ".kix[14:27]"  0.19435521638696163 1 1 0.60465041726158386 
-		0.31784412025292075 1 0.27186971452929531 1 1 1 1 1 1 1;
-	setAttr -s 28 ".kiy[14:27]"  0.98093121566355379 0 0 0.79649097477962194 
-		0.94814298247714035 0 -0.96233406794198006 0 0 0 0 0 0 0;
-	setAttr -s 28 ".kox[14:27]"  0.19435521638696163 1 1 0.60465041726158397 
-		0.31784412025292075 1 0.27186971452929531 1 1 1 1 1 1 1;
-	setAttr -s 28 ".koy[14:27]"  0.98093121566355368 0 0 0.79649097477962205 
-		0.94814298247714024 0 -0.96233406794198006 0 0 0 0 0 0 0;
+		 20 105.86416728236964 21 -61.463549527521707 22 4.5515956427031785 23 -5.7026645402538048
+		 25 1.311181985405719 27 17.008328295101979 29 25.697255685418845 32 17.008328295101979
+		 34 24.321775445489639 36 29.587379476943909 37 45.686254056757619 39 37.241157123763344
+		 41 11.884719946816714 43 14.189231552881063 49 14.189231552881063 51 25.676642419325763
+		 54 24.53326310111472 59 24.53326310111472 66 19.103339776616036;
+	setAttr -s 29 ".kit[14:28]"  1 18 18 18 18 18 18 18 
+		18 18 18 18 18 18 18;
+	setAttr -s 29 ".kot[14:28]"  1 18 18 18 18 18 18 18 
+		18 18 18 18 18 18 18;
+	setAttr -s 29 ".kix[14:28]"  0.19435521638696163 0.36462848030614536 
+		1 1 0.60465041726158386 0.31784412025292075 1 0.27186971452929531 1 1 1 1 1 1 1;
+	setAttr -s 29 ".kiy[14:28]"  0.98093121566355379 0.93115308695704324 
+		0 0 0.79649097477962194 0.94814298247714035 0 -0.96233406794198006 0 0 0 0 0 0 0;
+	setAttr -s 29 ".kox[14:28]"  0.19435521638696163 0.36462848030614536 
+		1 1 0.60465041726158397 0.31784412025292075 1 0.27186971452929531 1 1 1 1 1 1 1;
+	setAttr -s 29 ".koy[14:28]"  0.98093121566355368 0.93115308695704324 
+		0 0 0.79649097477962205 0.94814298247714024 0 -0.96233406794198006 0 0 0 0 0 0 0;
 createNode animCurveTA -n "r_arm_FK_ctrl_rotateY";
 	rename -uid "4262974E-4FC5-7C2F-338D-FEB82668AB49";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 28 ".ktv[0:27]"  1 39.560538305922137 5 9.9251212220883467
+	setAttr -s 29 ".ktv[0:28]"  1 39.560538305922137 5 9.9251212220883467
 		 9 9.9251212220883467 10 31.044342177746923 11 39.240682594708645 12 -46.192481102927594
 		 14 -39.083751088636468 15 25.802122856711303 16 57.44736920808716 17 61.121533434151956
-		 20 68.952195471464762 21 42.459314907331191 22 9.53139331074971 23 -45.22317696415579
-		 25 -92.958470723813605 27 46.892621804460852 32 46.892621804460852 34 44.273905957341469
-		 36 41.383744167372626 37 20.382056363252229 39 34.957400626713024 41 36.432563333378432
-		 43 47.471851388155955 49 47.471851388155955 51 12.513208247558111 54 10.053169498742463
-		 59 10.053169498742463 66 28.777721922339012;
-	setAttr -s 28 ".kit[14:27]"  1 18 18 18 18 18 18 18 
-		18 18 18 18 18 18;
-	setAttr -s 28 ".kot[14:27]"  1 18 18 18 18 18 18 18 
-		18 18 18 18 18 18;
-	setAttr -s 28 ".kix[14:27]"  1 1 1 0.8661986184528675 0.48237487028929049 
-		1 0.73341464796928302 0.73341464796928302 1 1 0.69642122083229641 1 1 1;
-	setAttr -s 28 ".kiy[14:27]"  0 0 0 -0.49969986330830996 -0.87596488771719039 
-		0 0.67978154884057618 0.67978154884057618 0 0 -0.71763325116277454 0 0 0;
-	setAttr -s 28 ".kox[14:27]"  1 1 1 0.8661986184528675 0.48237487028929055 
-		1 0.73341464796928302 0.73341464796928302 1 1 0.69642122083229641 1 1 1;
-	setAttr -s 28 ".koy[14:27]"  0 0 0 -0.4996998633083099 -0.87596488771719039 
-		0 0.67978154884057618 0.67978154884057618 0 0 -0.71763325116277454 0 0 0;
+		 20 63.535032960298274 21 44.742584193075125 22 9.53139331074971 23 -45.22317696415579
+		 25 -92.958470723813605 27 46.892621804460852 29 49.871281485530986 32 46.892621804460852
+		 34 44.273905957341469 36 41.383744167372626 37 20.382056363252229 39 34.957400626713024
+		 41 36.432563333378432 43 47.471851388155955 49 47.471851388155955 51 12.513208247558111
+		 54 10.053169498742463 59 10.053169498742463 66 28.777721922339012;
+	setAttr -s 29 ".kit[14:28]"  1 18 18 18 18 18 18 18 
+		18 18 18 18 18 18 18;
+	setAttr -s 29 ".kot[14:28]"  1 18 18 18 18 18 18 18 
+		18 18 18 18 18 18 18;
+	setAttr -s 29 ".kix[14:28]"  1 0.47126376739602654 1 0.905398161968476 
+		0.8661986184528675 0.48237487028929049 1 0.73341464796928302 0.73341464796928302 
+		1 1 0.69642122083229641 1 1 1;
+	setAttr -s 29 ".kiy[14:28]"  0 0.88199232510249415 0 -0.42456350326435927 
+		-0.49969986330830996 -0.87596488771719039 0 0.67978154884057618 0.67978154884057618 
+		0 0 -0.71763325116277454 0 0 0;
+	setAttr -s 29 ".kox[14:28]"  1 0.47126376739602654 1 0.90539816196847578 
+		0.8661986184528675 0.48237487028929055 1 0.73341464796928302 0.73341464796928302 
+		1 1 0.69642122083229641 1 1 1;
+	setAttr -s 29 ".koy[14:28]"  0 0.88199232510249415 0 -0.42456350326435915 
+		-0.4996998633083099 -0.87596488771719039 0 0.67978154884057618 0.67978154884057618 
+		0 0 -0.71763325116277454 0 0 0;
 createNode animCurveTA -n "r_arm_FK_ctrl_rotateZ";
 	rename -uid "DAFD98AC-4D16-5D0E-29C1-DDB04D4549DB";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 28 ".ktv[0:27]"  1 20.442907786051311 5 7.6868872714991623
+	setAttr -s 29 ".ktv[0:28]"  1 20.442907786051311 5 7.6868872714991623
 		 9 7.6868872714991623 10 50.631076807029203 11 -88.595999094663171 12 -213.23014478311097
 		 14 -187.76191360892005 15 -27.871521147174111 16 -419.79436787163525 17 -348.87394133734722
-		 20 -405.108553363873 21 -393.1188051487128 22 -358.93880268268066 23 -322.4639269969415
-		 25 -339.45190707552757 27 -342.11214711061081 32 -342.11214711061081 34 -348.82694849106502
-		 36 -341.09003975425196 37 -310.54875252437751 39 -328.75430221148605 41 -366.30631732566809
-		 43 -362.87563059679167 49 -362.87563059679167 51 -351.97375235576698 54 -359.00588208836365
-		 59 -359.00588208836365 66 -381.49996622239934;
-	setAttr -s 28 ".kit[14:27]"  1 18 18 18 18 18 18 18 
-		18 18 18 18 18 18;
-	setAttr -s 28 ".kot[14:27]"  1 18 18 18 18 18 18 18 
-		18 18 18 18 18 18;
-	setAttr -s 28 ".kix[14:27]"  1 1 1 1 0.20148974213249818 1 0.16880680099128953 
-		1 1 1 1 1 1 1;
-	setAttr -s 28 ".kiy[14:27]"  0 0 0 0 0.97949062466946535 0 -0.98564915864575631 
-		0 0 0 0 0 0 0;
-	setAttr -s 28 ".kox[14:27]"  1 1 1 1 0.20148974213249818 1 0.16880680099128953 
-		1 1 1 1 1 1 1;
-	setAttr -s 28 ".koy[14:27]"  0 0 0 0 0.97949062466946535 0 -0.98564915864575631 
-		0 0 0 0 0 0 0;
+		 20 -224.98710247753206 21 -412.72854722701817 22 -358.93880268268066 23 -322.4639269969415
+		 25 -339.45190707552757 27 -342.11214711061081 29 -328.69670424987652 32 -342.11214711061081
+		 34 -348.82694849106502 36 -341.09003975425196 37 -310.54875252437751 39 -328.75430221148605
+		 41 -366.30631732566809 43 -362.87563059679167 49 -362.87563059679167 51 -351.97375235576698
+		 54 -359.00588208836365 59 -359.00588208836365 66 -381.49996622239934;
+	setAttr -s 29 ".kit[14:28]"  1 18 18 18 18 18 18 18 
+		18 18 18 18 18 18 18;
+	setAttr -s 29 ".kot[14:28]"  1 18 18 18 18 18 18 18 
+		18 18 18 18 18 18 18;
+	setAttr -s 29 ".kix[14:28]"  1 1 1 0.51004230477526746 1 0.20148974213249818 
+		1 0.16880680099128953 1 1 1 1 1 1 1;
+	setAttr -s 29 ".kiy[14:28]"  0 0 0 -0.8601493168860469 0 0.97949062466946535 
+		0 -0.98564915864575631 0 0 0 0 0 0 0;
+	setAttr -s 29 ".kox[14:28]"  1 1 1 0.51004230477526757 1 0.20148974213249818 
+		1 0.16880680099128953 1 1 1 1 1 1 1;
+	setAttr -s 29 ".koy[14:28]"  0 0 0 -0.8601493168860469 0 0.97949062466946535 
+		0 -0.98564915864575631 0 0 0 0 0 0 0;
 createNode animCurveTL -n "r_elbow_FK_ctrl_translateX";
 	rename -uid "4D9A27B7-4B74-0B89-C905-A38F0DCB222F";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 0 10 0 11 0 15 0 16 0 42 0 51 0 62 0;
+	setAttr -s 15 ".ktv[0:14]"  1 0 10 0 11 0 15 0 16 0 21 0 22 0 25 0.17375719816411653
+		 27 0 32 0 36 0 37 0 42 0 51 0 62 0;
 createNode animCurveTL -n "r_elbow_FK_ctrl_translateY";
 	rename -uid "2A261FEF-4C01-F51D-9BD2-0D8DA9EBBCFE";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 0 10 0 11 0 15 0 16 0 42 0 51 0 62 0;
+	setAttr -s 15 ".ktv[0:14]"  1 0 10 0 11 0 15 0 16 0 21 0 22 0 25 -0.028163705341608669
+		 27 0 32 0 36 0 37 0 42 0 51 0 62 0;
 createNode animCurveTL -n "r_elbow_FK_ctrl_translateZ";
 	rename -uid "4E3A1ABF-497C-2F98-C5AC-E783C50339DD";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 0 10 0 11 0 15 0 16 0 42 0 51 0 62 0;
+	setAttr -s 15 ".ktv[0:14]"  1 0 10 0 11 0 15 0 16 0 21 0 22 0 25 0.058336098685293554
+		 27 0 32 0 36 0 37 0 42 0 51 0 62 0;
 createNode animCurveTA -n "r_elbow_FK_ctrl_rotateX";
 	rename -uid "693448C0-452A-9B25-C4AD-8785052C7763";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 9 ".ktv[0:8]"  1 0 10 0 11 0 15 0 16 -9.4617060596694564
-		 23 -12.781382457342113 42 0 51 0 62 0;
+	setAttr -s 16 ".ktv[0:15]"  1 0 10 0 11 0 15 0 16 -9.4617060596694564
+		 21 -178.34810154056444 22 -15.072905757119276 23 -12.781382457342113 25 -10.952913986341249
+		 27 -9.4415459988360357 32 -5.4988392438931148 36 -2.6568594141544777 37 -2.0781911767245305
+		 42 0 51 0 62 0;
 createNode animCurveTA -n "r_elbow_FK_ctrl_rotateY";
 	rename -uid "722A2D3B-4AA5-E483-D6CE-0CA5E2D6AECB";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 24 ".ktv[0:23]"  1 -54.745224630028432 5 -40.423186135246517
+	setAttr -s 26 ".ktv[0:25]"  1 -54.745224630028432 5 -40.423186135246517
 		 9 -40.423186135246517 10 -39.626938421949447 11 16.173153199286702 12 -35.541893684975257
 		 14 -29.864553724514938 15 -39.952300796584019 16 32.099734889666522 17 -79.17689161614382
-		 20 -102.68174802005146 23 -52.496231532818655 25 -5.2550309891331066 27 -77.610684993078522
-		 32 -30.259480952076277 36 -20.096105749956649 37 -39.015469009638899 39 -7.6902349783052895
-		 42 -7.6902349783052895 43 -51.81536570585093 51 -51.81536570585093 57 13.402398587226974
-		 62 13.402398587226974 66 -30.091750406872162;
-	setAttr -s 24 ".kit[2:23]"  1 18 18 18 18 18 18 18 
-		18 18 1 18 18 18 18 18 18 18 18 18 18 18;
-	setAttr -s 24 ".kot[2:23]"  1 18 18 18 18 18 18 18 
-		18 18 1 18 18 18 18 18 18 18 18 18 18 18;
-	setAttr -s 24 ".kix[2:23]"  1 0.70689666502077608 1 1 1 1 1 0.10104741134426873 
-		1 0.12160963195746105 1 1 0.34995154023959879 1 1 1 1 1 1 1 1 1;
-	setAttr -s 24 ".kiy[2:23]"  0 0.70731683493502739 0 0 0 0 0 -0.99488161137927478 
-		0 0.99257800570794985 0 0 0.93676780446593733 0 0 0 0 0 0 0 0 0;
-	setAttr -s 24 ".kox[2:23]"  1 0.70689666502077597 1 1 1 1 1 0.10104741134426873 
-		1 0.12160963195746106 1 1 0.34995154023959879 1 1 1 1 1 1 1 1 1;
-	setAttr -s 24 ".koy[2:23]"  0 0.70731683493502728 0 0 0 0 0 -0.99488161137927478 
-		0 0.99257800570794985 0 0 0.93676780446593733 0 0 0 0 0 0 0 0 0;
+		 20 -102.68174802005146 21 -110.35415831227827 22 -76.589254388118093 23 -52.496231532818655
+		 25 -5.2550309891331066 27 -77.610684993078522 32 -30.259480952076277 36 -20.096105749956649
+		 37 -39.015469009638899 39 -7.6902349783052895 42 -7.6902349783052895 43 -51.81536570585093
+		 51 -51.81536570585093 57 13.402398587226974 62 13.402398587226974 66 -30.091750406872162;
+	setAttr -s 26 ".kit[2:25]"  1 18 18 18 18 18 18 18 
+		18 18 18 18 1 18 18 18 18 18 18 18 18 18 18 18;
+	setAttr -s 26 ".kot[2:25]"  1 18 18 18 18 18 18 18 
+		18 18 18 18 1 18 18 18 18 18 18 18 18 18 18 18;
+	setAttr -s 26 ".kix[2:25]"  1 0.70689666502077608 1 1 1 1 1 0.10104741134426873 
+		0.29286107119118648 1 0.082244094803105308 0.099897996322881516 1 1 0.34995154023959885 
+		1 1 1 1 1 1 1 1 1;
+	setAttr -s 26 ".kiy[2:25]"  0 0.70731683493502739 0 0 0 0 0 -0.99488161137927478 
+		-0.95615500468321091 0 0.99661221589443583 0.99499768358055674 0 0 0.93676780446593733 
+		0 0 0 0 0 0 0 0 0;
+	setAttr -s 26 ".kox[2:25]"  1 0.70689666502077597 1 1 1 1 1 0.10104741134426873 
+		0.29286107119118643 1 0.082244094803105308 0.099897996322881502 1 1 0.34995154023959885 
+		1 1 1 1 1 1 1 1 1;
+	setAttr -s 26 ".koy[2:25]"  0 0.70731683493502728 0 0 0 0 0 -0.99488161137927478 
+		-0.95615500468321069 0 0.99661221589443594 0.99499768358055662 0 0 0.93676780446593733 
+		0 0 0 0 0 0 0 0 0;
 createNode animCurveTA -n "r_elbow_FK_ctrl_rotateZ";
 	rename -uid "E30637A4-484F-23F7-6059-FCA15EA671E0";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 9 ".ktv[0:8]"  1 0 10 0 11 0 15 0 16 -1.7544636034634411
-		 23 8.044293472700522 42 0 51 0 62 0;
+	setAttr -s 16 ".ktv[0:15]"  1 0 10 0 11 0 15 0 16 -1.7544636034634411
+		 21 171.57150506700384 22 9.8791756227522534 23 8.044293472700522 25 6.826881144390665
+		 27 5.8933354263307347 32 3.4245806113911268 36 1.653368035253699 37 1.2930782309253368
+		 42 0 51 0 62 0;
 createNode animCurveTL -n "r_wrist_FK_ctrl_translateX";
 	rename -uid "22978833-4F8C-058F-BB0D-65A4C0FBBD32";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 7 ".ktv[0:6]"  1 0 15 0 16 0 41 0 43 0 49 0 63 0;
+	setAttr -s 10 ".ktv[0:9]"  1 0 15 0 16 0 25 0.36794302292483089 27 0
+		 38 0 41 0 43 0 49 0 63 0;
 createNode animCurveTL -n "r_wrist_FK_ctrl_translateY";
 	rename -uid "BB3FF17D-4F74-C847-4C68-1C8C7E2CC4D0";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 7 ".ktv[0:6]"  1 0 15 0 16 0 41 0 43 0 49 0 63 0;
+	setAttr -s 10 ".ktv[0:9]"  1 0 15 0 16 0 25 -0.059660325142049407 27 0
+		 38 0 41 0 43 0 49 0 63 0;
 createNode animCurveTL -n "r_wrist_FK_ctrl_translateZ";
 	rename -uid "E4E25CC4-4F2D-4E0E-090E-52A2113AAFA6";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 7 ".ktv[0:6]"  1 0 15 0 16 0 41 0 43 0 49 0 63 0;
+	setAttr -s 10 ".ktv[0:9]"  1 0 15 0 16 0 25 0.0031562683837713622 27 0
+		 38 0 41 0 43 0 49 0 63 0;
 createNode animCurveTA -n "r_wrist_FK_ctrl_rotateX";
 	rename -uid "4FFCAAAB-48A6-772B-97ED-19B439EF208A";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 18 ".ktv[0:17]"  1 -8.3323766535654045 5 -9.9196136554741088
+	setAttr -s 20 ".ktv[0:19]"  1 -8.3323766535654045 5 -9.9196136554741088
 		 9 -9.9196136554741088 12 -47.677513971334491 14 -46.579363669477551 15 -42.272551411870843
-		 16 -33.808822649129034 17 -26.271317212997623 20 -0.94026399607458366 23 -0.67121793151927078
-		 25 -0.67121793151927078 41 -0.67121793151927078 43 14.210795418252729 49 14.210795418252729
-		 51 6.9321166527607812 56 -43.874943792285329 63 -43.874943792285329 67 -41.125537364050253;
-	setAttr -s 18 ".kit[2:17]"  1 18 18 18 18 18 18 18 
-		1 18 18 18 18 18 18 18;
-	setAttr -s 18 ".kot[2:17]"  1 18 18 18 18 18 18 18 
-		1 18 18 18 18 18 18 18;
-	setAttr -s 18 ".kix[2:17]"  0.89491163185632261 1 0.82308466166815764 
-		0.35020343375124463 0.28593437595433946 0.27899373436617303 0.99370946635655133 1 
-		1 1 1 1 0.27648497820112566 1 1 1;
-	setAttr -s 18 ".kiy[2:17]"  -0.44624339901925031 0 0.5679186911227827 
-		0.93667366515176331 0.9582492017463945 0.96029292207347716 0.11198882298416223 0 
-		0 0 0 0 -0.96101823959232069 0 0 0;
-	setAttr -s 18 ".kox[2:17]"  0.8949116318563225 1 0.82308466166815752 
-		0.35020343375124463 0.28593437595433951 0.27899373436617303 0.99370946635655133 1 
-		1 1 1 1 0.27648497820112566 1 1 1;
-	setAttr -s 18 ".koy[2:17]"  -0.44624339901925025 0 0.56791869112278259 
-		0.93667366515176331 0.95824920174639461 0.96029292207347716 0.11198882298416223 0 
-		0 0 0 0 -0.96101823959232058 0 0 0;
+		 16 -33.808822649129034 17 -26.271317212997623 20 -0.79202933299074463 23 -0.67121793151927078
+		 25 -0.67121793151927078 27 -0.67121793151927078 38 -0.67121793151927078 41 -0.67121793151927078
+		 43 14.210795418252729 49 14.210795418252729 51 6.9321166527607812 56 -43.874943792285329
+		 63 -43.874943792285329 67 -41.125537364050253;
+	setAttr -s 20 ".kit[2:19]"  1 18 18 18 18 18 18 18 
+		1 18 18 18 18 18 18 18 18 18;
+	setAttr -s 20 ".kot[2:19]"  1 18 18 18 18 18 18 18 
+		1 18 18 18 18 18 18 18 18 18;
+	setAttr -s 20 ".kix[2:19]"  0.89491163185632261 1 0.82308466166815764 
+		0.35020343375124463 0.28593437595433946 0.27783803686723529 0.99872200278979906 1 
+		1 1 1 1 1 1 0.27648497820112566 1 1 1;
+	setAttr -s 20 ".kiy[2:19]"  -0.44624339901925031 0 0.5679186911227827 
+		0.93667366515176331 0.9582492017463945 0.96062793279696002 0.050540688000190272 0 
+		0 0 0 0 0 0 -0.96101823959232069 0 0 0;
+	setAttr -s 20 ".kox[2:19]"  0.8949116318563225 1 0.82308466166815752 
+		0.35020343375124463 0.28593437595433951 0.27783803686723529 0.99872200278979906 1 
+		1 1 1 1 1 1 0.27648497820112566 1 1 1;
+	setAttr -s 20 ".koy[2:19]"  -0.44624339901925025 0 0.56791869112278259 
+		0.93667366515176331 0.95824920174639461 0.96062793279696013 0.050540688000190272 
+		0 0 0 0 0 0 0 -0.96101823959232058 0 0 0;
 createNode animCurveTA -n "r_wrist_FK_ctrl_rotateY";
 	rename -uid "0D2BE1AA-4B2B-D9A2-C4DF-5A8805A7B465";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 17 ".ktv[0:16]"  1 11.668037952396034 5 -11.826167395673657
+	setAttr -s 19 ".ktv[0:18]"  1 11.668037952396034 5 -11.826167395673657
 		 9 -11.826167395673657 12 -11.074916623407542 14 -5.2612587018878836 15 -8.3536603491152306
-		 16 -9.7877045618646115 17 -23.158416095298712 20 -47.046515980625202 23 -17.347777211889511
-		 25 -17.347777211889511 41 -17.347777211889511 43 -17.347777211889511 49 -17.347777211889511
-		 56 -3.6505325368167534 63 -3.6505325368167534 67 -19.915913865222013;
-	setAttr -s 17 ".kit[2:16]"  1 18 18 18 18 18 18 18 
-		1 18 18 18 18 18 18;
-	setAttr -s 17 ".kot[2:16]"  1 18 18 18 18 18 18 18 
-		1 18 18 18 18 18 18;
-	setAttr -s 17 ".kix[2:16]"  1 0.95388520693768619 1 0.72571778597352776 
-		0.4852158386783485 0.24827179652761838 1 1 1 1 1 1 1 1 1;
-	setAttr -s 17 ".kiy[2:16]"  0 0.3001716375433357 0 -0.68799251094883374 
-		-0.87439441323447786 -0.96869041238620135 0 0 0 0 0 0 0 0 0;
-	setAttr -s 17 ".kox[2:16]"  1 0.95388520693768619 1 0.72571778597352776 
-		0.4852158386783485 0.24827179652761841 1 1 1 1 1 1 1 1 1;
-	setAttr -s 17 ".koy[2:16]"  0 0.30017163754333565 0 -0.68799251094883374 
-		-0.87439441323447786 -0.96869041238620146 0 0 0 0 0 0 0 0 0;
+		 16 -9.7877045618646115 17 -23.158416095298712 20 -36.009049467997173 23 -17.347777211889511
+		 25 -17.347777211889511 27 -17.347777211889511 38 -17.347777211889511 41 -17.347777211889511
+		 43 -17.347777211889511 49 -17.347777211889511 56 -3.6505325368167534 63 -3.6505325368167534
+		 67 -19.915913865222013;
+	setAttr -s 19 ".kit[2:18]"  1 18 18 18 18 18 18 18 
+		1 18 18 18 18 18 18 18 18;
+	setAttr -s 19 ".kot[2:18]"  1 18 18 18 18 18 18 18 
+		1 18 18 18 18 18 18 18 18;
+	setAttr -s 19 ".kix[2:18]"  1 0.95388520693768619 1 0.72571778597352776 
+		0.4852158386783485 0.34219441064389777 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 19 ".kiy[2:18]"  0 0.3001716375433357 0 -0.68799251094883374 
+		-0.87439441323447786 -0.93962917436831184 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 19 ".kox[2:18]"  1 0.95388520693768619 1 0.72571778597352776 
+		0.4852158386783485 0.34219441064389777 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 19 ".koy[2:18]"  0 0.30017163754333565 0 -0.68799251094883374 
+		-0.87439441323447786 -0.93962917436831195 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTA -n "r_wrist_FK_ctrl_rotateZ";
 	rename -uid "677C782A-4F7F-AFD6-8DC0-B0880A6A1633";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 17 ".ktv[0:16]"  1 -15.927631437266093 5 -5.1465748651534966
+	setAttr -s 19 ".ktv[0:18]"  1 -15.927631437266093 5 -5.1465748651534966
 		 9 -5.1465748651534966 12 -0.65926600620588405 14 -0.42730958017873732 15 1.2625807830301403
-		 16 0.024133494455201989 17 5.4943795824142798 20 -8.3206249373826502 23 -8.8086935521707428
-		 25 -8.8086935521707428 41 -8.8086935521707428 43 -8.8086935521707428 49 -8.8086935521707428
-		 56 -7.1564520930544084 63 -7.1564520930544084 67 -16.117329153388116;
-	setAttr -s 17 ".kit[2:16]"  1 18 18 18 18 18 18 18 
-		1 18 18 18 18 18 18;
-	setAttr -s 17 ".kot[2:16]"  1 18 18 18 18 18 18 18 
-		1 18 18 18 18 18 18;
-	setAttr -s 17 ".kix[2:16]"  0.86449867935275537 0.98954580929088787 
-		0.98954580929088787 1 1 1 0.97973488423910071 1 1 1 1 1 1 1 1;
-	setAttr -s 17 ".kiy[2:16]"  0.50263508969961679 0.1442189006851797 
-		0.14421890068517967 0 0 0 -0.2002986685052994 0 0 0 0 0 0 0 0;
-	setAttr -s 17 ".kox[2:16]"  0.86449867935275537 0.98954580929088787 
-		0.98954580929088787 1 1 1 0.97973488423910071 1 1 1 1 1 1 1 1;
-	setAttr -s 17 ".koy[2:16]"  0.50263508969961679 0.14421890068517967 
-		0.1442189006851797 0 0 0 -0.2002986685052994 0 0 0 0 0 0 0 0;
+		 16 0.024133494455201989 17 5.4943795824142798 20 -8.5431757913098902 23 -8.8086935521707428
+		 25 -8.8086935521707428 27 -8.8086935521707428 38 -8.8086935521707428 41 -8.8086935521707428
+		 43 -8.8086935521707428 49 -8.8086935521707428 56 -7.1564520930544084 63 -7.1564520930544084
+		 67 -16.117329153388116;
+	setAttr -s 19 ".kit[2:18]"  1 18 18 18 18 18 18 18 
+		1 18 18 18 18 18 18 18 18;
+	setAttr -s 19 ".kot[2:18]"  1 18 18 18 18 18 18 18 
+		1 18 18 18 18 18 18 18 18;
+	setAttr -s 19 ".kix[2:18]"  0.86449867935275537 0.98954580929088787 
+		0.98954580929088787 1 1 1 0.99387187064245175 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 19 ".kiy[2:18]"  0.50263508969961679 0.1442189006851797 
+		0.14421890068517967 0 0 0 -0.11053825014751063 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 19 ".kox[2:18]"  0.86449867935275537 0.98954580929088787 
+		0.98954580929088787 1 1 1 0.99387187064245175 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 19 ".koy[2:18]"  0.50263508969961679 0.14421890068517967 
+		0.1442189006851797 0 0 0 -0.11053825014751063 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTA -n "spine_03_FK_ctrl_rotateX";
 	rename -uid "14081517-422B-1D06-5912-BA82D95D708B";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 24 ".ktv[0:23]"  1 3.1935774129666026 3 -0.45361850663593928
-		 5 6.1550092790290911 9 3.0715630825785882 12 4.5520341469396417 13 3.6043863058307899
-		 14 8.0056438579079199 17 2.4673761625779633 20 2.0932442448757009 23 2.3634530243797767
-		 25 2.4693765795866214 27 5.5348953213948784 29 7.0506810820188734 32 6.157145624343249
-		 34 1.4974017590440658 36 2.2145055014453119 39 2.2015853065885396 41 2.2086797736813129
-		 45 -0.56012035372911817 49 -1.4656673686879962 51 2.0430840407642692 54 -1.6694068496453582
-		 61 -2.848883105268341 65 -0.40219938781634207;
-	setAttr -s 24 ".kit[2:23]"  1 18 18 18 18 18 18 18 
-		1 18 18 18 18 18 18 18 18 18 18 18 18 18;
-	setAttr -s 24 ".kot[2:23]"  1 18 18 18 18 18 18 18 
-		1 18 18 18 18 18 18 18 18 18 18 18 18 18;
-	setAttr -s 24 ".kix[2:23]"  0.95663951623409516 1 1 1 1 0.98794170969976314 
-		1 0.99950390450546656 1 0.90160988733915526 1 0.93654968254316406 1 1 1 1 0.98199175245521086 
-		1 1 0.97964394056733017 1 1;
-	setAttr -s 24 ".kiy[2:23]"  0.2912745027965824 0 0 0 0 -0.15482628405896975 
-		0 0.031495156426464457 0 0.43255012547943611 0 -0.35053486578127796 0 0 0 0 -0.18892378915833655 
-		0 0 -0.2007429941734285 0 0;
-	setAttr -s 24 ".kox[2:23]"  0.95663950542453458 1 1 1 1 0.98794170969976314 
-		1 0.99950390450546633 1 0.90160988733915526 1 0.93654968254316417 1 1 1 1 0.98199175245521109 
-		1 1 0.97964394056733017 1 1;
-	setAttr -s 24 ".koy[2:23]"  0.29127453829866734 0 0 0 0 -0.15482628405896975 
-		0 0.03149515642646445 0 0.43255012547943611 0 -0.35053486578127796 0 0 0 0 -0.1889237891583366 
-		0 0 -0.2007429941734285 0 0;
+	setAttr -s 26 ".ktv[0:25]"  1 3.1935774129666026 3 -0.45361850663593928
+		 5 6.1550092790290911 9 3.0715630825785887 12 4.5520341469396417 13 3.6043863058307899
+		 14 8.0056438579079199 15 6.6529371037932501 16 4.3605871832392262 17 2.2491089460882456
+		 20 2.0317907574930789 23 2.340002706225631 25 2.4693765795866214 27 5.5348953213948784
+		 29 5.8120399425413476 32 6.157145624343249 34 1.4974017590440658 36 2.2145055014453119
+		 39 2.2015853065885396 41 2.2086797736813129 45 -0.56012035372911817 49 -1.4656673686879962
+		 51 2.0430840407642692 54 -1.6694068496453582 61 -2.848883105268341 65 -0.40219938781634207;
+	setAttr -s 26 ".kit[2:25]"  1 18 18 18 18 18 18 18 
+		18 18 1 18 18 18 18 18 18 18 18 18 18 18 18 18;
+	setAttr -s 26 ".kot[2:25]"  1 18 18 18 18 18 18 18 
+		18 18 1 18 18 18 18 18 18 18 18 18 18 18 18 18;
+	setAttr -s 26 ".kix[2:25]"  0.95663951623409516 1 1 1 1 0.79485118800156151 
+		0.73507497466232508 0.99588233986240216 1 0.99932873155049806 1 0.98517480269283908 
+		0.99864401961857374 1 1 1 1 1 0.98199175245521086 1 1 0.97964394056733017 1 1;
+	setAttr -s 26 ".kiy[2:25]"  0.2912745027965824 0 0 0 0 -0.60680440747617037 
+		-0.67798582700907717 -0.090655199245200074 0 0.036634496006802728 0 0.17155351392240736 
+		0.052058832872604204 0 0 0 0 0 -0.18892378915833655 0 0 -0.2007429941734285 0 0;
+	setAttr -s 26 ".kox[2:25]"  0.95663950542453458 1 1 1 1 0.79485118800156151 
+		0.73507497466232508 0.99588233986240216 1 0.99932873155049817 1 0.98517480269283908 
+		0.99864401961857363 1 1 1 1 1 0.98199175245521109 1 1 0.97964394056733017 1 1;
+	setAttr -s 26 ".koy[2:25]"  0.29127453829866734 0 0 0 0 -0.60680440747617037 
+		-0.67798582700907717 -0.090655199245200074 0 0.036634496006802728 0 0.17155351392240736 
+		0.052058832872604197 0 0 0 0 0 -0.1889237891583366 0 0 -0.2007429941734285 0 0;
 createNode animCurveTA -n "spine_03_FK_ctrl_rotateY";
 	rename -uid "61CB2A10-411F-830C-8A39-A0BEB2B707AC";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 18 ".ktv[0:17]"  1 0 5 -1.5499507494298952 9 -5.6113921864499865
-		 12 0.70740074137897035 13 0.69734153838724178 14 0.62692711744514118 17 -3.0939501955922375
-		 20 -0.27242927637684516 23 -6.6857730749020954 25 -3.3548969538891882 27 -0.65647475520805654
-		 29 -4.3523631117775139 32 0 36 -0.049000333060075466 39 0.17937699002743818 41 0.029533351602225102
-		 45 0.035494487673365403 51 1.4087599705262941;
-	setAttr -s 18 ".kit[9:17]"  1 18 18 18 18 18 18 18 
+	setAttr -s 20 ".ktv[0:19]"  1 0 5 -1.5499507494298952 9 -5.6113921864499865
+		 12 0.70740074137897035 13 0.69734153838724178 14 0.62692711744514118 15 -0.43163067311697828
+		 16 -1.6894234489957143 17 -3.2559959528021447 20 -6.2813797312042841 23 -2.3540899859919238
+		 25 -3.3548969538891882 27 -0.65647475520805654 29 -4.3523631117775139 32 0 36 -0.049000333060075466
+		 39 0.17937699002743818 41 0.029533351602225102 45 0.035494487673365403 51 1.4087599705262941;
+	setAttr -s 20 ".kit[11:19]"  1 18 18 18 18 18 18 18 
 		18;
-	setAttr -s 18 ".kot[9:17]"  1 18 18 18 18 18 18 18 
+	setAttr -s 20 ".kot[11:19]"  1 18 18 18 18 18 18 18 
 		18;
-	setAttr -s 18 ".kix[9:17]"  1 1 1 1 1 1 1 0.99999824641558099 1;
-	setAttr -s 18 ".kiy[9:17]"  0 0 0 0 0 0 0 0.0018727428447959157 0;
-	setAttr -s 18 ".kox[9:17]"  1 1 1 1 1 1 1 0.99999824641558099 1;
-	setAttr -s 18 ".koy[9:17]"  0 0 0 0 0 0 0 0.0018727428447959155 0;
+	setAttr -s 20 ".kix[11:19]"  1 1 1 1 1 1 1 0.99999824641558099 1;
+	setAttr -s 20 ".kiy[11:19]"  0 0 0 0 0 0 0 0.0018727428447959157 0;
+	setAttr -s 20 ".kox[11:19]"  1 1 1 1 1 1 1 0.99999824641558099 1;
+	setAttr -s 20 ".koy[11:19]"  0 0 0 0 0 0 0 0.0018727428447959155 0;
 createNode animCurveTA -n "spine_03_FK_ctrl_rotateZ";
 	rename -uid "3B3C4403-4A52-A646-5E68-9C80825E3C49";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 18 ".ktv[0:17]"  1 0 5 -0.010010963994147016 9 -0.49738983792344521
-		 12 -2.3269362367072577 13 -2.1532368062507055 14 -1.6474079915463009 17 0.99435760577125776
-		 20 6.9543045713879073 23 3.9230170028771951 25 1.5823265962343902 27 0.13486189179305821
-		 29 -0.54830840283529958 32 0 36 2.7201720460390395 39 -4.6556681207592687 41 -0.7657051060974267
-		 45 -0.15614244072039671 51 -2.0039918217035915;
+	setAttr -s 20 ".ktv[0:19]"  1 0 5 -0.010010963994147016 9 -0.49738983792344521
+		 12 -2.3269362367072577 13 -2.1532368062507055 14 -1.6474079915463009 15 -0.93135503397761299
+		 16 -5.2698317120449394 17 4.9336874341201264 20 -1.6648666419502736 23 4.3299276881646227
+		 25 1.5823265962343902 27 0.13486189179305821 29 -0.54830840283529958 32 0 36 2.7201720460390395
+		 39 -4.6556681207592687 41 -0.7657051060974267 45 -0.15614244072039671 51 -2.0039918217035915;
 createNode animCurveTA -n "spine_02_FK_ctrl_rotateX";
 	rename -uid "7003B54B-4635-9C47-3C54-9C8F4670E6A1";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 24 ".ktv[0:23]"  1 3.1935774129666026 3 -0.45826355812353009
-		 5 6.1550092790290911 9 3.0715630825785882 12 4.5520341469396417 13 3.6043863058307903
-		 14 8.0056438579079199 17 3.101793869272444 20 3.3831869223559035 23 3.9750755510425511
-		 25 3.4488300518791983 27 7.0479095775417173 29 8.5597296603028088 32 6.157145624343249
-		 34 1.4974017590440658 36 2.2145055014453119 39 2.2015853065885396 41 2.2086797736813129
-		 45 -0.56012035372911817 49 -1.4656673686879962 51 2.0430840407642692 54 -1.6694068496453582
-		 60 -2.848883105268341 64 -0.40219938781634207;
-	setAttr -s 24 ".kit[2:23]"  1 18 18 18 18 18 18 18 
-		1 1 18 1 18 18 18 18 18 18 18 18 18 18;
-	setAttr -s 24 ".kot[2:23]"  1 18 18 18 18 18 18 18 
-		1 1 18 1 18 18 18 18 18 18 18 18 18 18;
-	setAttr -s 24 ".kix[2:23]"  0.9538385698955173 1 1 1 1 1 0.99814670394379623 
-		1 1 0.79053066820728557 1 0.80547840129216353 1 1 1 1 0.98199175245521086 1 1 0.97504643777200317 
-		1 1;
-	setAttr -s 24 ".kiy[2:23]"  0.30031980051217771 0 0 0 0 0 0.06085357348698265 
-		0 0 0.61242245437585208 0 -0.59262513029049013 0 0 0 0 -0.18892378915833655 0 0 -0.22200100042145507 
-		0 0;
-	setAttr -s 24 ".kox[2:23]"  0.9538385763419267 1 1 1 1 1 0.99814670394379623 
-		1 1 0.79053064945179297 1 0.80547840159496797 1 1 1 1 0.98199175245521109 1 1 0.97504643777200317 
-		1 1;
-	setAttr -s 24 ".koy[2:23]"  0.30031978003788973 0 0 0 0 0 0.06085357348698265 
-		0 0 0.61242247858592391 0 -0.59262512987892746 0 0 0 0 -0.1889237891583366 0 0 -0.22200100042145507 
-		0 0;
+	setAttr -s 26 ".ktv[0:25]"  1 3.1935774129666026 3 -0.45826355812353009
+		 5 6.1550092790290911 9 3.0715630825785887 12 4.5520341469396417 13 3.6043863058307903
+		 14 8.0056438579079199 15 6.7342753423357617 16 4.3700220329425576 17 3.2077844384937548
+		 20 3.2516973139048542 23 4.1302101644142839 25 3.4488300518791983 27 7.0479095775417173
+		 29 7.3210885208252829 32 6.157145624343249 34 1.4974017590440658 36 2.2145055014453119
+		 39 2.2015853065885396 41 2.2086797736813129 45 -0.56012035372911817 49 -1.4656673686879962
+		 51 2.0430840407642692 54 -1.6694068496453582 60 -2.848883105268341 64 -0.40219938781634207;
+	setAttr -s 26 ".kit[2:25]"  1 18 18 18 18 18 18 18 
+		18 18 1 1 18 1 18 18 18 18 18 18 18 18 18 18;
+	setAttr -s 26 ".kot[2:25]"  1 18 18 18 18 18 18 18 
+		18 18 1 1 18 1 18 18 18 18 18 18 18 18 18 18;
+	setAttr -s 26 ".kix[2:25]"  0.9538385698955173 1 1 1 1 0.79560884417684918 
+		0.80438521969950916 1 0.99983086994702686 1 1 0.79053066820728557 1 0.80547840129216353 
+		1 1 1 1 0.98199175245521086 1 1 0.97504643777200317 1 1;
+	setAttr -s 26 ".kiy[2:25]"  0.30031980051217771 0 0 0 0 -0.605810669324648 
+		-0.59410808640261104 0 0.018391071229585429 0 0 0.61242245437585208 0 -0.59262513029049013 
+		0 0 0 0 -0.18892378915833655 0 0 -0.22200100042145507 0 0;
+	setAttr -s 26 ".kox[2:25]"  0.9538385763419267 1 1 1 1 0.79560884417684918 
+		0.80438521969950916 1 0.99983086994702686 1 1 0.79053064945179297 1 0.80547840159496797 
+		1 1 1 1 0.98199175245521109 1 1 0.97504643777200317 1 1;
+	setAttr -s 26 ".koy[2:25]"  0.30031978003788973 0 0 0 0 -0.605810669324648 
+		-0.59410808640261115 0 0.018391071229585429 0 0 0.61242247858592391 0 -0.59262512987892746 
+		0 0 0 0 -0.1889237891583366 0 0 -0.22200100042145507 0 0;
 createNode animCurveTA -n "spine_02_FK_ctrl_rotateY";
 	rename -uid "23D18A78-49AC-7934-F9ED-7C84B77C2D96";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 18 ".ktv[0:17]"  1 0 5 -1.5499507494298952 9 -5.6113921864499865
-		 12 0.70740074137897035 13 0.66716392941205593 14 0.62692711744514118 17 1.6523730696270069
-		 20 0.25572938632750647 23 13.171191018706594 25 16.542968795224365 27 -0.31534747595072427
-		 29 -3.9779262761220178 32 0 36 -0.049000333060075466 39 0.17937699002743818 41 0.029533351602225102
-		 45 0.035494487673365403 51 1.4087599705262941;
-	setAttr -s 18 ".kit[9:17]"  1 18 18 18 18 18 18 18 
+	setAttr -s 20 ".ktv[0:19]"  1 0 5 -1.5499507494298952 9 -5.6113921864499865
+		 12 0.70740074137897035 13 0.66716392941205604 14 0.62692711744514118 15 0.89278347541821712
+		 16 1.7560875621956917 17 1.4356416575499147 20 -8.2021574931824439 23 17.488938724438835
+		 25 16.542968795224365 27 -0.31534747595072427 29 -3.9779262761220178 32 0 36 -0.049000333060075466
+		 39 0.17937699002743818 41 0.029533351602225102 45 0.035494487673365403 51 1.4087599705262941;
+	setAttr -s 20 ".kit[11:19]"  1 18 18 18 18 18 18 18 
 		18;
-	setAttr -s 18 ".kot[9:17]"  1 18 18 18 18 18 18 18 
+	setAttr -s 20 ".kot[11:19]"  1 18 18 18 18 18 18 18 
 		18;
-	setAttr -s 18 ".kix[9:17]"  1 0.42190125268971862 1 1 1 1 1 0.99999824641558099 
+	setAttr -s 20 ".kix[11:19]"  1 0.42190125268971862 1 1 1 1 1 0.99999824641558099 
 		1;
-	setAttr -s 18 ".kiy[9:17]"  0 -0.90664178867888401 0 0 0 0 0 0.0018727428447959157 
+	setAttr -s 20 ".kiy[11:19]"  0 -0.90664178867888401 0 0 0 0 0 0.0018727428447959157 
 		0;
-	setAttr -s 18 ".kox[9:17]"  1 0.42190125268971862 1 1 1 1 1 0.99999824641558099 
+	setAttr -s 20 ".kox[11:19]"  1 0.42190125268971862 1 1 1 1 1 0.99999824641558099 
 		1;
-	setAttr -s 18 ".koy[9:17]"  0 -0.90664178867888401 0 0 0 0 0 0.0018727428447959155 
+	setAttr -s 20 ".koy[11:19]"  0 -0.90664178867888401 0 0 0 0 0 0.0018727428447959155 
 		0;
 createNode animCurveTA -n "spine_02_FK_ctrl_rotateZ";
 	rename -uid "7E1327CC-4034-FE86-0BE2-0A8764694123";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 18 ".ktv[0:17]"  1 0 5 -0.010010963994147016 9 -0.49738983792344521
-		 12 -2.3269362367072577 13 -1.8221808102723682 14 -1.317425383837477 17 -1.4376423714183355
-		 20 3.8932738359532597 23 2.1499712964276356 25 -0.24992226413146595 27 -2.4156014871297162
-		 29 -3.309924920277465 32 0 36 2.7201720460390395 39 -4.6556681207592687 41 -0.7657051060974267
-		 45 -0.15614244072039671 51 -2.0039918217035915;
-	setAttr -s 18 ".kit[8:17]"  1 18 18 18 1 18 18 18 
+	setAttr -s 20 ".ktv[0:19]"  1 0 5 -0.010010963994147016 9 -0.49738983792344521
+		 12 -2.3269362367072577 13 -1.8221808102723682 14 -1.317425383837477 15 -1.34859275098807
+		 16 -6.5283476223030332 17 2.494433626983156 20 -5.0002446819469659 23 2.703683178866588
+		 25 -0.24992226413146595 27 -2.4156014871297162 29 -3.309924920277465 32 0 36 2.7201720460390395
+		 39 -4.6556681207592687 41 -0.7657051060974267 45 -0.15614244072039671 51 -2.0039918217035915;
+	setAttr -s 20 ".kit[10:19]"  1 18 18 18 1 18 18 18 
 		18 18;
-	setAttr -s 18 ".kot[8:17]"  1 18 18 18 1 18 18 18 
+	setAttr -s 20 ".kot[10:19]"  1 18 18 18 1 18 18 18 
 		18 18;
-	setAttr -s 18 ".kix[8:17]"  0.92096509045700847 0.90218871640725984 
+	setAttr -s 20 ".kix[10:19]"  0.92096509045700847 0.88134201037580429 
 		0.9523016868424371 1 0.85210059778602776 1 1 0.98215330554296243 1 1;
-	setAttr -s 18 ".kiy[8:17]"  -0.38964509769726874 -0.43134153519852581 
+	setAttr -s 20 ".kiy[10:19]"  -0.38964509769726874 -0.47247884687754615 
 		-0.30515815118893486 0 0.52337803856552323 0 0 0.18808212145504993 0 0;
-	setAttr -s 18 ".kox[8:17]"  0.92096513645696609 0.90218871640725973 
+	setAttr -s 20 ".kox[10:19]"  0.92096513645696609 0.88134201037580429 
 		0.9523016868424371 1 0.85210062061804615 1 1 0.98215330554296243 1 1;
-	setAttr -s 18 ".koy[8:17]"  -0.38964498897175848 -0.43134153519852569 
+	setAttr -s 20 ".koy[10:19]"  -0.38964498897175848 -0.4724788468775461 
 		-0.30515815118893486 0 0.52337800139320034 0 0 0.18808212145504993 0 0;
 createNode animCurveTA -n "spine_01_FK_ctrl_rotateX";
 	rename -uid "54C77297-4DC2-936A-6433-8188BC1BD2F3";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 23 ".ktv[0:22]"  1 3.1935774129666026 3 -0.43822244405264965
-		 5 6.1550092790290911 9 3.0715630825785882 12 4.5520341469396417 13 3.6043863058307961
-		 14 8.0056438579079252 17 2.4638794670039479 20 2.7306027296287794 23 2.8985329809972638
-		 25 2.6192166396919703 27 8.0351494174057354 29 7.0614680593918457 32 6.157145624343249
-		 34 1.4974017590440658 36 2.2090494866667743 39 2.2015853065885396 41 2.2086797736813129
-		 45 -0.56012035372911817 49 -1.4656673686879962 51 2.0430840407642692 54 -1.6694068496453582
-		 59 -2.848883105268341;
-	setAttr -s 23 ".kit[2:22]"  1 18 18 18 18 18 18 18 
-		1 18 18 18 18 18 18 18 1 18 18 1 18;
-	setAttr -s 23 ".kot[2:22]"  1 18 18 18 18 18 18 18 
-		1 18 18 18 18 18 18 18 1 18 18 1 18;
-	setAttr -s 23 ".kix[2:22]"  0.9654092481450165 1 1 1 1 1 0.99953992215756704 
-		1 1 1 0.98784856439599533 0.93515516501329765 1 1 1 1 0.97156922491995945 1 1 0.95398978791132505 
-		1;
-	setAttr -s 23 ".kiy[2:22]"  0.26073930197819006 0 0 0 0 0 0.030330578847832468 
-		0 0 0 -0.15541947696724176 -0.35423836233382749 0 0 0 0 -0.23675565714134281 0 0 
-		-0.29983909778563728 0;
-	setAttr -s 23 ".kox[2:22]"  0.96540926237372826 1 1 1 1 1 0.99953992215756704 
-		1 1 1 0.98784856439599522 0.93515516501329765 1 1 1 1 0.97156921650240713 1 1 0.95398978268215995 
-		1;
-	setAttr -s 23 ".koy[2:22]"  0.26073924929517983 0 0 0 0 0 0.030330578847832468 
-		0 0 0 -0.15541947696724176 -0.35423836233382749 0 0 0 0 -0.23675569168427352 0 0 
-		-0.29983911442312744 0;
+	setAttr -s 25 ".ktv[0:24]"  1 3.1935774129666026 3 -0.43822244405264965
+		 5 6.1550092790290911 9 3.0715630825785887 12 4.5520341469396417 13 3.6043863058307961
+		 14 8.0056438579079252 15 6.5688901269328213 16 3.9898105426689616 17 2.4938276937767183
+		 20 2.3380121749192564 23 2.9659949823129956 25 2.6192166396919703 27 8.0351494174057354
+		 29 5.822826919914327 32 6.157145624343249 34 1.4974017590440658 36 2.2090494866667743
+		 39 2.2015853065885396 41 2.2086797736813129 45 -0.56012035372911817 49 -1.4656673686879962
+		 51 2.0430840407642692 54 -1.6694068496453582 59 -2.848883105268341;
+	setAttr -s 25 ".kit[2:24]"  1 18 18 18 18 18 18 18 
+		18 18 1 18 18 18 18 18 18 18 1 18 18 1 18;
+	setAttr -s 25 ".kot[2:24]"  1 18 18 18 18 18 18 18 
+		18 18 1 18 18 18 18 18 18 18 1 18 18 1 18;
+	setAttr -s 25 ".kix[2:24]"  0.9654092481450165 1 1 1 1 0.76529985408306012 
+		0.76063190273743064 0.99787683469229826 1 1 1 1 1 1 1 1 1 1 0.97156922491995945 1 
+		1 0.95398978791132505 1;
+	setAttr -s 25 ".kiy[2:24]"  0.26073930197819006 0 0 0 0 -0.64367393402284589 
+		-0.64918341671521129 -0.065129277475491729 0 0 0 0 0 0 0 0 0 0 -0.23675565714134281 
+		0 0 -0.29983909778563728 0;
+	setAttr -s 25 ".kox[2:24]"  0.96540926237372826 1 1 1 1 0.76529985408306012 
+		0.76063190273743064 0.99787683469229826 1 1 1 1 1 1 1 1 1 1 0.97156921650240713 1 
+		1 0.95398978268215995 1;
+	setAttr -s 25 ".koy[2:24]"  0.26073924929517983 0 0 0 0 -0.64367393402284589 
+		-0.6491834167152114 -0.065129277475491729 0 0 0 0 0 0 0 0 0 0 -0.23675569168427352 
+		0 0 -0.29983911442312744 0;
 createNode animCurveTA -n "spine_01_FK_ctrl_rotateY";
 	rename -uid "CD2DFBCA-43BC-B468-8FE6-ADB150F9CC98";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 18 ".ktv[0:17]"  1 0 5 -1.5499507494298952 9 -5.6113921864499865
-		 12 0.70740074137897035 13 0.67647016593450682 14 0.62692711744514118 17 0.52127601092995124
-		 20 1.8923448483516603 23 5.2864348730155886 25 8.6282856752083621 27 9.3819658032390745
-		 29 6.6357576730725025 32 0 36 -0.10521640757106446 39 0.17937699002743818 41 0.029533351602225102
-		 45 0.035494487673365403 51 1.4087599705262941;
-	setAttr -s 18 ".kit[11:17]"  1 18 18 18 18 18 18;
-	setAttr -s 18 ".kot[11:17]"  1 18 18 18 18 18 18;
-	setAttr -s 18 ".kix[11:17]"  0.58917263559170474 0.99945414036596403 
+	setAttr -s 20 ".ktv[0:19]"  1 0 5 -1.5499507494298952 9 -5.6113921864499865
+		 12 0.70740074137897035 13 0.67647016593450682 14 0.62692711744514118 15 0.58229229482958589
+		 16 0.90366690002801453 17 0.35094787282068746 20 -4.0454585871642399 23 9.6137891020363195
+		 25 8.6282856752083621 27 9.3819658032390745 29 6.6357576730725025 32 0 36 -0.10521640757106446
+		 39 0.17937699002743818 41 0.029533351602225102 45 0.035494487673365403 51 1.4087599705262941;
+	setAttr -s 20 ".kit[13:19]"  1 18 18 18 18 18 18;
+	setAttr -s 20 ".kot[13:19]"  1 18 18 18 18 18 18;
+	setAttr -s 20 ".kix[13:19]"  0.58917263559170474 0.99945414036596403 
 		1 1 1 0.99999824641558099 1;
-	setAttr -s 18 ".kiy[11:17]"  -0.80800718157076068 -0.033036666074711479 
+	setAttr -s 20 ".kiy[13:19]"  -0.80800718157076068 -0.033036666074711479 
 		0 0 0 0.0018727428447959157 0;
-	setAttr -s 18 ".kox[11:17]"  0.58917265300699373 0.99945414036596392 
+	setAttr -s 20 ".kox[13:19]"  0.58917265300699373 0.99945414036596392 
 		1 1 1 0.99999824641558099 1;
-	setAttr -s 18 ".koy[11:17]"  -0.80800716887209656 -0.033036666074711472 
+	setAttr -s 20 ".koy[13:19]"  -0.80800716887209656 -0.033036666074711472 
 		0 0 0 0.0018727428447959155 0;
 createNode animCurveTA -n "spine_01_FK_ctrl_rotateZ";
 	rename -uid "3924B6AD-484B-8AF3-6E57-6F9A55C4CE19";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 18 ".ktv[0:17]"  1 0 5 -0.010010963994147016 9 -0.49738983792344521
-		 12 -2.3269362367072577 13 -2.1009010814004161 14 -1.6267586812955805 17 1.1500422261565872
-		 20 7.1347423636882663 23 3.9466252441377203 25 1.2819057481641565 27 -0.4116745054163794
-		 29 -0.44454068440063926 32 0 36 2.7201793887148087 39 -4.6556681207592687 41 -0.7657051060974267
-		 45 -0.15614244072039671 51 -2.0039918217035915;
-	setAttr -s 18 ".kit[5:17]"  1 18 18 1 18 18 18 18 
-		18 18 18 1 18;
-	setAttr -s 18 ".kot[5:17]"  1 18 18 1 18 18 18 18 
-		18 18 18 1 18;
-	setAttr -s 18 ".kix[5:17]"  0.97907405214226761 0.85307032437717012 
-		1 0.86182130357988029 0.90972981063889657 0.99978684805507667 1 0.98310135341751859 
-		1 1 0.98215330554296243 0.99796651102547607 1;
-	setAttr -s 18 ".kiy[5:17]"  0.20350430074502143 0.52179595788682542 
-		0 -0.50721202735727378 -0.41520076063865441 -0.020646027610537031 0 0.18306209030993575 
-		0 0 0.18808212145504999 -0.0637404335695822 0;
-	setAttr -s 18 ".kox[5:17]"  0.97907405742378106 0.85307032437717012 
-		1 0.86182133909956893 0.90972981063889657 0.99978684805507667 1 0.9831013534175187 
-		1 1 0.98215330554296243 0.99796651105089651 1;
-	setAttr -s 18 ".koy[5:17]"  0.2035042753352736 0.52179595788682542 
-		0 -0.50721196700455129 -0.41520076063865441 -0.020646027610537031 0 0.18306209030993578 
-		0 0 0.18808212145504999 -0.063740433171581845 0;
+	setAttr -s 20 ".ktv[0:19]"  1 0 5 -0.010010963994147016 9 -0.49738983792344521
+		 12 -2.3269362367072577 13 -2.1009010814004161 14 -1.6267586812955805 15 -1.0108076291949204
+		 16 -5.2327516517182548 17 5.0830871541570986 20 -1.5210044633831497 23 4.3999551653249718
+		 25 1.2819057481641565 27 -0.4116745054163794 29 -0.44454068440063926 32 0 36 2.7201793887148087
+		 39 -4.6556681207592687 41 -0.7657051060974267 45 -0.15614244072039671 51 -2.0039918217035915;
+	setAttr -s 20 ".kit[5:19]"  1 18 18 18 18 1 18 18 
+		18 18 18 18 18 1 18;
+	setAttr -s 20 ".kot[5:19]"  1 18 18 18 18 1 18 18 
+		18 18 18 18 18 1 18;
+	setAttr -s 20 ".kix[5:19]"  0.97907405214226761 1 1 1 1 0.86182130357988029 
+		0.8930395288874442 0.99978684805507667 1 0.98310135341751859 1 1 0.98215330554296243 
+		0.99796651102547607 1;
+	setAttr -s 20 ".kiy[5:19]"  0.20350430074502143 0 0 0 0 -0.50721202735727378 
+		-0.44997822152243289 -0.020646027610537031 0 0.18306209030993575 0 0 0.18808212145504999 
+		-0.0637404335695822 0;
+	setAttr -s 20 ".kox[5:19]"  0.97907405742378106 1 1 1 1 0.86182133909956893 
+		0.8930395288874442 0.99978684805507667 1 0.9831013534175187 1 1 0.98215330554296243 
+		0.99796651105089651 1;
+	setAttr -s 20 ".koy[5:19]"  0.2035042753352736 0 0 0 0 -0.50721196700455129 
+		-0.44997822152243289 -0.020646027610537031 0 0.18306209030993578 0 0 0.18808212145504999 
+		-0.063740433171581845 0;
 createNode animCurveTL -n "COG_ctrl_translateX";
 	rename -uid "62ACC75C-4218-D669-9739-46B3D1AB73AB";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
 	setAttr -s 23 ".ktv[0:22]"  1 -0.16450931556474876 5 -0.26705738439249588
 		 9 -0.35103580661874778 12 -0.086378779264909472 13 0.16205593997951917 14 0.49043754419218266
-		 15 0.60259852244684287 16 0.80179453879149631 17 0.90826780277819441 20 0.59054764921877367
-		 23 1.0544556594872978 27 -0.19761969605636967 29 0.46797568046493399 32 0.29937997312665443
-		 34 0.23851552933323941 36 0.63231820298675068 39 -1.6453790205798975 41 -1.1620315364469991
-		 43 -0.59895744621668157 49 -0.55390877426385843 51 -0.39769602291093492 59 -0.34115435788954479
-		 66 -0.54538433012330212;
+		 15 0.82387 16 0.950636 17 0.90826780277819441 20 0.32112811465628005 23 0.69423891275899874
+		 27 -0.19761969605636967 29 0.46797568046493399 32 0.29937997312665443 34 0.23851552933323941
+		 36 0.63231820298675068 39 -1.6453790205798975 41 -1.1620315364469991 43 -0.59895744621668157
+		 49 -0.55390877426385843 51 -0.39769602291093492 59 -0.34115435788954479 66 -0.54538433012330212;
 	setAttr -s 23 ".kit[1:22]"  1 18 1 18 1 18 18 18 
 		18 18 18 18 1 18 18 18 18 18 18 18 1 18;
 	setAttr -s 23 ".kot[1:22]"  1 18 1 18 1 18 18 18 
 		18 18 18 18 1 18 18 18 18 18 18 18 1 18;
 	setAttr -s 23 ".kix[1:22]"  0.69552808748068784 1 0.21670292786070328 
-		0.14298668002120479 0.17141872687792165 0.2585454207781322 0.26302628622051533 1 
+		0.14298668002120479 0.17141872687792165 0.17818350315253173 1 0.31150361866912063 
 		1 1 1 1 0.60556923083272762 1 1 1 0.15729039776007747 0.87969049716985859 0.8796904971698587 
 		0.89124090715007609 0.81836375687776275 1;
 	setAttr -s 23 ".kiy[1:22]"  -0.71849890711500519 0 0.97623759457244774 
-		0.98972461287800351 0.98519826434862978 0.96599910217073104 0.96478866740703562 0 
+		0.98972461287800351 0.98519826434862978 0.98399727601467057 0 -0.9502449660777178 
 		0 0 0 0 -0.79579262793058014 0 0 0 0.98755239393789962 0.47554666352425062 0.47554666352425073 
 		0.453530203428955 -0.57470058415570968 0;
 	setAttr -s 23 ".kox[1:22]"  0.69552809951227546 1 0.21670292822280035 
-		0.14298668002120477 0.17141874123914541 0.2585454207781322 0.26302628622051533 1 
+		0.14298668002120477 0.17141874123914541 0.17818350315253173 1 0.31150361866912063 
 		1 1 1 1 0.60556933901500143 1 1 1 0.15729039776007744 0.8796904971698587 0.87969049716985859 
 		0.8912409071500762 0.81836377399914972 1;
 	setAttr -s 23 ".koy[1:22]"  -0.71849889546807399 0 0.97623759449207037 
-		0.98972461287800328 0.98519826184986081 0.96599910217073104 0.96478866740703551 0 
+		0.98972461287800328 0.98519826184986081 0.98399727601467057 0 -0.9502449660777178 
 		0 0 0 0 -0.795792545607795 0 0 0 0.98755239393789973 0.47554666352425073 0.47554666352425062 
 		0.45353020342895506 -0.57470055977514811 0;
 createNode animCurveTL -n "COG_ctrl_translateY";
 	rename -uid "AD302C48-47D5-EFD8-18C0-A6AB6ACAEA95";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 27 ".ktv[0:26]"  1 -0.14078317476419122 3 -0.058290585703006964
+	setAttr -s 28 ".ktv[0:27]"  1 -0.14078317476419122 3 -0.058290585703006964
 		 5 -0.4204751250347134 9 -0.45147917811398974 12 0.75919726119002595 13 0.83955155039149942
 		 14 0.85103073456313849 15 0.60180727856655369 16 0.14365583651411545 17 -0.18572394676682569
 		 20 -0.27376552300048385 23 0.074683011647756814 25 0.078707045050506269 27 -0.010969662226414822
-		 32 -0.54770980316241835 34 -0.56206680346008242 36 0.17786985284487034 37 0.16284242366555174
-		 39 -0.2983190117867387 41 -0.38869059167454501 43 -0.3636520079545511 49 -0.45716104324364903
-		 51 -0.1402809210464202 52 -0.23849706889001165 54 -0.19198873488436119 59 -0.14967185689544182
-		 66 -0.21396183299683291;
-	setAttr -s 27 ".kit[11:26]"  1 1 18 1 1 18 18 18 
-		18 18 18 18 18 1 1 18;
-	setAttr -s 27 ".kot[11:26]"  1 1 18 1 1 18 18 18 
-		18 18 18 18 18 1 1 18;
-	setAttr -s 27 ".kix[11:26]"  0.94977457520847597 0.94998258830668492 
-		0.42209954593029464 0.77494787478137472 0.85566656201831282 1 0.67873950809038186 
-		0.29380696181831473 1 1 1 1 1 0.86850676675666516 0.90349453398687229 1;
-	setAttr -s 27 ".kiy[11:26]"  0.31293490742893948 -0.31230286888552861 
-		-0.90654948752146958 -0.6320251509013155 0.51752752066316343 0 -0.73437911201042905 
-		-0.9558647755760703 0 0 0 0 0 0.49567731045296332 -0.42859961159086957 0;
-	setAttr -s 27 ".kox[11:26]"  0.94977457883261429 0.94998258249402423 
-		0.42209954593029464 0.77494787635762419 0.85566655374982203 1 0.67873950809038186 
-		0.29380696181831473 1 1 1 1 1 0.86850679129336239 0.90349451904782829 1;
-	setAttr -s 27 ".koy[11:26]"  0.31293489642948114 -0.31230288656684618 
-		-0.90654948752146958 -0.63202514896862172 0.51752753433407106 0 -0.73437911201042905 
-		-0.9558647755760703 0 0 0 0 0 0.49567726746070168 -0.42859964308260168 0;
+		 29 -0.08220144662149198 32 -0.54770980316241835 34 -0.56206680346008242 36 0.17786985284487034
+		 37 0.16284242366555174 39 -0.2983190117867387 41 -0.38869059167454501 43 -0.3636520079545511
+		 49 -0.45716104324364903 51 -0.1402809210464202 52 -0.23849706889001165 54 -0.19198873488436119
+		 59 -0.14967185689544182 66 -0.21396183299683291;
+	setAttr -s 28 ".kit[11:27]"  1 1 18 18 1 1 18 18 
+		18 18 18 18 18 18 1 1 18;
+	setAttr -s 28 ".kot[11:27]"  1 1 18 18 1 1 18 18 
+		18 18 18 18 18 18 1 1 18;
+	setAttr -s 28 ".kix[11:27]"  0.94977457520847597 0.94998258830668492 
+		0.71942529135556077 0.36331555358558132 0.77494787478137472 0.85566656201831282 1 
+		0.67873950809038186 0.29380696181831473 1 1 1 1 1 0.86850676675666516 0.90349453398687229 
+		1;
+	setAttr -s 28 ".kiy[11:27]"  0.31293490742893948 -0.31230286888552861 
+		-0.69456983101626768 -0.93166614649390511 -0.6320251509013155 0.51752752066316343 
+		0 -0.73437911201042905 -0.9558647755760703 0 0 0 0 0 0.49567731045296332 -0.42859961159086957 
+		0;
+	setAttr -s 28 ".kox[11:27]"  0.94977457883261429 0.94998258249402423 
+		0.71942529135556077 0.36331555358558132 0.77494787635762419 0.85566655374982203 1 
+		0.67873950809038186 0.29380696181831473 1 1 1 1 1 0.86850679129336239 0.90349451904782829 
+		1;
+	setAttr -s 28 ".koy[11:27]"  0.31293489642948114 -0.31230288656684618 
+		-0.69456983101626768 -0.93166614649390511 -0.63202514896862172 0.51752753433407106 
+		0 -0.73437911201042905 -0.9558647755760703 0 0 0 0 0 0.49567726746070168 -0.42859964308260168 
+		0;
 createNode animCurveTL -n "COG_ctrl_translateZ";
 	rename -uid "2DFBAC63-4F5E-919D-0AB3-0F99FD90F6C8";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
 	setAttr -s 23 ".ktv[0:22]"  1 -0.19587975292097126 5 -0.60400075872278802
 		 9 -0.66050045616293618 12 1.683380654259397 13 1.9077629586539864 14 1.8203317246541455
-		 15 1.5817447734252343 16 1.31342426845098 17 1.0233893965788274 20 0.68338494644370607
-		 23 2.8124080999370942 27 2.911972535728871 29 2.8958044112910488 32 2.4865285332568208
-		 34 2.2406466927487956 36 2.452022968627833 39 0.95875105409740402 41 1.3898433454789696
-		 43 1.0141016824123865 49 1.4967932383220834 51 1.7539521762875254 59 1.804381063853427
-		 66 1.6222306035960683;
+		 15 1.524679 16 1.199413 17 1.0233893965788274 20 0.83090581092598237 23 2.4911347555238263
+		 27 2.911972535728871 29 2.8958044112910488 32 2.4865285332568208 34 2.2406466927487956
+		 36 2.452022968627833 39 0.95875105409740402 41 1.3898433454789696 43 1.0141016824123865
+		 49 1.4967932383220834 51 1.7539521762875254 59 1.804381063853427 66 1.6222306035960683;
 	setAttr -s 23 ".kit[8:22]"  1 18 18 18 18 1 18 18 
 		18 18 18 1 18 1 18;
 	setAttr -s 23 ".kot[8:22]"  1 18 18 18 18 1 18 18 
 		18 18 18 1 18 1 18;
-	setAttr -s 23 ".kix[8:22]"  0.15368368358965281 1 0.48726388892277173 
+	setAttr -s 23 ".kix[8:22]"  0.15368368358965281 1 0.13879594627588404 
 		1 0.86426030516532348 0.22118362242920608 1 1 1 1 1 0.2399572281952024 0.91060146933354835 
 		0.69512431513019368 1;
-	setAttr -s 23 ".kiy[8:22]"  -0.98812009664732336 0 0.87325477528145068 
+	setAttr -s 23 ".kiy[8:22]"  -0.98812009664732336 0 0.9903210011392175 
 		0 -0.50304485378099428 -0.97523218013409219 0 0 0 0 0 0.97078346125017789 0.41328557202929639 
 		-0.71888955098455787 0;
-	setAttr -s 23 ".kox[8:22]"  0.15368368492396081 1 0.48726388892277167 
+	setAttr -s 23 ".kox[8:22]"  0.15368368492396081 1 0.13879594627588404 
 		1 0.86426030516532348 0.2211835907588702 1 1 1 1 1 0.23995719478960928 0.91060146933354846 
 		0.69512430527519353 1;
-	setAttr -s 23 ".koy[8:22]"  -0.98812009643979659 0 0.87325477528145057 
+	setAttr -s 23 ".koy[8:22]"  -0.98812009643979659 0 0.9903210011392175 
 		0 -0.50304485378099439 -0.97523218731695516 0 0 0 0 0 0.97078346950733641 0.41328557202929644 
 		-0.71888956051376884 0;
 createNode animCurveTA -n "COG_ctrl_rotateX";
 	rename -uid "53970893-4F89-7E59-2782-26873875C6DB";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 24 ".ktv[0:23]"  1 24.915679434077276 3 19.974581943777363
+	setAttr -s 25 ".ktv[0:24]"  1 24.915679434077276 3 19.974581943777363
 		 5 24.955256322166854 9 39.067370445809487 12 238.56761178114394 13 231.13656833861273
-		 14 238.1510470834157 15 266.79072036534336 16 328.1616492685805 17 367.19813425688153
-		 23 368.13349502291732 25 364.08182839306249 27 359.76587271791414 29 363.73750883752768
-		 32 371.32000523815844 34 378.434445721271 36 361.17879140044272 39 358.91288052649566
-		 43 360.04117417901045 45 351.38438266249233 51 390.35950230189434 54 435.31209365136874
-		 59 413.82494379335668 66 426.47488301384328;
+		 14 238.1510470834157 15 266.79072036534336 16 328.1616492685805 17 365.13592590807849
+		 20 359.40029059823212 23 368.17266204005074 25 364.08182839306249 27 359.76587271791414
+		 29 361.57580792452188 32 371.32000523815844 34 378.434445721271 36 361.17879140044272
+		 39 358.91288052649566 43 360.04117417901045 45 351.38438266249233 51 390.35950230189434
+		 54 435.31209365136874 59 413.82494379335668 66 426.47488301384328;
 createNode animCurveTA -n "COG_ctrl_rotateY";
 	rename -uid "E65EFC2A-4413-5277-599F-0090C082FF39";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 18 ".ktv[0:17]"  1 16.682166201301527 5 -7.6758174083932067
+	setAttr -s 19 ".ktv[0:18]"  1 16.682166201301527 5 -7.6758174083932067
 		 9 -7.6758174083932067 12 2.5772297307498069 13 -14.97269167251037 14 -25.663757913424718
-		 15 -29.931383015348288 16 -39.91524380738629 17 -45.418514306443008 23 8.5947117457281426
-		 25 14.565951763477278 27 -10.35458298939262 29 -9.6662015421455454 32 -8.5999873950810883
-		 34 -8.5999873950810883 36 -5.2350086707971109 39 -5.2547581019496725 43 -5.3655666631507763;
+		 15 -29.931383015348288 16 -39.91524380738629 17 -10.736981069317993 20 -42.706239426732111
+		 23 10.24265388192058 25 14.565951763477278 27 -10.35458298939262 29 -27.217236158424448
+		 32 -8.5999873950810883 34 -8.5999873950810883 36 -5.2350086707971109 39 -5.2547581019496725
+		 43 -5.3655666631507763;
 createNode animCurveTA -n "COG_ctrl_rotateZ";
 	rename -uid "28A46D23-4B02-0A4C-E5E5-F5849C90D1FD";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 18 ".ktv[0:17]"  1 1.9456798125196546 5 0.31060979400941985
+	setAttr -s 19 ".ktv[0:18]"  1 1.9456798125196546 5 0.31060979400941985
 		 9 0.31060979400941985 12 185.9728696004033 13 187.1643477176998 14 182.4242716935149
-		 15 138.06392119290513 16 54.90700337031268 17 -0.28108161663486764 23 -12.24301548554444
-		 25 1.5238172708659552 27 13.305275315476742 29 -9.2556098274214857 32 -1.9175057878589583
-		 34 -1.9175057878589583 36 -11.050347086494479 39 13.364330734321276 43 1.2180871448037001;
+		 15 138.06392119290513 16 54.90700337031268 17 3.8998113719059124 20 9.6671850760838094
+		 23 -12.003703089287601 25 1.5238172708659552 27 13.305275315476742 29 -12.304288328184922
+		 32 -1.9175057878589583 34 -1.9175057878589583 36 -11.050347086494479 39 13.364330734321276
+		 43 1.2180871448037001;
 createNode animCurveTL -n "l_leg_IK_ctrl_translateX";
 	rename -uid "2375D840-4F12-6899-CCED-CBB0B6C71DAA";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 17 ".ktv[0:16]"  1 -0.21750877709213412 5 -0.21750877709213412
+	setAttr -s 18 ".ktv[0:17]"  1 -0.21750877709213412 5 -0.21750877709213412
 		 9 -0.21750877709213412 10 -1.3432112014662547 11 -2.0419964471751459 12 -2.2752778991211375
-		 14 -1.9261724893856216 15 -1.0367895751296707 16 -0.0040275897850292619 17 0.60660484056743824
-		 20 0.60660484056743824 23 0.60660484056743824 32 0.60660484056743824 34 0.60660484056743824
-		 36 0.60660484056743824 39 -0.90163456530870556 41 -0.3974646193289692;
-	setAttr -s 17 ".kit[1:16]"  1 18 18 18 18 18 18 18 
-		18 1 18 18 18 18 18 18;
-	setAttr -s 17 ".kot[1:16]"  1 18 18 18 18 18 18 18 
-		18 1 18 18 18 18 18 18;
-	setAttr -s 17 ".kix[1:16]"  1 1 0.045627353656118246 0.089051834620936771 
-		1 0.1004193162055363 0.043313658062875383 0.050642986812810493 1 1 1 1 1 1 1 1;
-	setAttr -s 17 ".kiy[1:16]"  0 0 -0.99895852996925727 -0.99602699298294384 
-		0 0.9949452049901103 0.99906152314320074 0.99871682066874068 0 0 0 0 0 0 0 0;
-	setAttr -s 17 ".kox[1:16]"  1 1 0.045627353656118246 0.089051834620936771 
-		1 0.1004193162055363 0.043313658062875383 0.050642986812810493 1 1 1 1 1 1 1 1;
-	setAttr -s 17 ".koy[1:16]"  0 0 -0.99895852996925727 -0.99602699298294384 
-		0 0.9949452049901103 0.99906152314320074 0.99871682066874068 0 0 0 0 0 0 0 0;
+		 13 -1.4293413879247303 14 -0.96707312320680339 15 -1.0367895751296707 16 -0.0040275897850292619
+		 17 0.60660484056743824 20 0.60660484056743824 23 0.60660484056743824 32 0.60660484056743824
+		 34 0.60660484056743824 36 0.60660484056743824 39 -0.90163456530870556 41 -0.3974646193289692;
+	setAttr -s 18 ".kit[1:17]"  1 18 18 18 18 18 18 18 
+		18 18 1 18 18 18 18 18 18;
+	setAttr -s 18 ".kot[1:17]"  1 18 18 18 18 18 18 18 
+		18 18 1 18 18 18 18 18 18;
+	setAttr -s 18 ".kix[1:17]"  1 1 0.045627353656118246 0.089051834620936771 
+		1 0.063571678120567618 1 1 0.050642986812810493 1 1 1 1 1 1 1 1;
+	setAttr -s 18 ".kiy[1:17]"  0 0 -0.99895852996925727 -0.99602699298294384 
+		0 0.9979772751625835 0 0 0.99871682066874068 0 0 0 0 0 0 0 0;
+	setAttr -s 18 ".kox[1:17]"  1 1 0.045627353656118246 0.089051834620936771 
+		1 0.063571678120567618 1 1 0.050642986812810493 1 1 1 1 1 1 1 1;
+	setAttr -s 18 ".koy[1:17]"  0 0 -0.99895852996925727 -0.99602699298294384 
+		0 0.99797727516258361 0 0 0.99871682066874068 0 0 0 0 0 0 0 0;
 createNode animCurveTL -n "l_leg_IK_ctrl_translateY";
 	rename -uid "EE888EE7-43C9-E42C-A9ED-7D9ED09666E8";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 17 ".ktv[0:16]"  1 -8.8817841970012563e-16 5 0 9 0 10 0 11 1.086592234220604
-		 12 1.0802016648879138 14 1.208867213193469 15 1.7317866078721462 16 1.0644614572603421
-		 17 0.032301622788345363 20 0.032301622788345363 23 0 32 0 34 0 36 0 39 0.24195327854179727
-		 41 0;
-	setAttr -s 17 ".kit[1:16]"  1 18 18 18 18 18 18 18 
-		18 1 18 18 18 18 18 18;
-	setAttr -s 17 ".kot[1:16]"  1 18 18 18 18 18 18 18 
-		18 1 18 18 18 18 18 18;
-	setAttr -s 17 ".kix[1:16]"  1 1 1 1 1 0.21102940618704621 1 0.048975620214741021 
-		1 1 1 1 1 1 1 1;
-	setAttr -s 17 ".kiy[1:16]"  0 0 0 0 0 0.97747971320347249 0 -0.99879997428142808 
-		0 0 0 0 0 0 0 0;
-	setAttr -s 17 ".kox[1:16]"  1 1 1 1 1 0.21102940618704619 1 0.048975620214741028 
-		1 1 1 1 1 1 1 1;
-	setAttr -s 17 ".koy[1:16]"  0 0 0 0 0 0.97747971320347249 0 -0.99879997428142808 
-		0 0 0 0 0 0 0 0;
+	setAttr -s 18 ".ktv[0:17]"  1 -8.8817841970012563e-16 5 0 9 0 10 0 11 1.086592234220604
+		 12 1.0802016648879138 13 1.0962848584261082 14 1.0768691610398931 15 1.7317866078721462
+		 16 1.0644614572603421 17 0.032301622788345363 20 0.032301622788345363 23 0 32 0 34 0
+		 36 0 39 0.24195327854179727 41 0;
+	setAttr -s 18 ".kit[1:17]"  1 18 18 18 18 18 18 18 
+		18 18 1 18 18 18 18 18 18;
+	setAttr -s 18 ".kot[1:17]"  1 18 18 18 18 18 18 18 
+		18 18 1 18 18 18 18 18 18;
+	setAttr -s 18 ".kix[1:17]"  1 1 1 1 1 1 1 1 0.048975620214741021 1 
+		1 1 1 1 1 1 1;
+	setAttr -s 18 ".kiy[1:17]"  0 0 0 0 0 0 0 0 -0.99879997428142808 0 
+		0 0 0 0 0 0 0;
+	setAttr -s 18 ".kox[1:17]"  1 1 1 1 1 1 1 1 0.048975620214741028 1 
+		1 1 1 1 1 1 1;
+	setAttr -s 18 ".koy[1:17]"  0 0 0 0 0 0 0 0 -0.99879997428142808 0 
+		0 0 0 0 0 0 0;
 createNode animCurveTL -n "l_leg_IK_ctrl_translateZ";
 	rename -uid "E31EC6BF-4E5A-03C2-7DCD-58BCAEE34440";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 17 ".ktv[0:16]"  1 -0.047579266334626218 5 -0.047579266334626218
+	setAttr -s 18 ".ktv[0:17]"  1 -0.047579266334626218 5 -0.047579266334626218
 		 9 -0.047579266334626218 10 -0.312537791561324 11 -0.64454048119873086 12 1.3436484201592644
-		 14 2.1453727886756546 15 2.3000446412353139 16 2.3624605832418344 17 2.3849474200236833
-		 20 2.3849474200236833 23 2.3849474200236833 32 2.3849474200236833 34 2.3849474200236833
-		 36 2.3849474200236833 39 1.6753177133160886 41 1.4343151444451809;
-	setAttr -s 17 ".kit[1:16]"  1 18 18 18 18 18 18 18 
-		18 1 18 18 18 18 18 18;
-	setAttr -s 17 ".kot[1:16]"  1 18 18 18 18 18 18 18 
-		18 1 18 18 18 18 18 18;
-	setAttr -s 17 ".kix[1:16]"  1 1 0.1382553001915508 1 0.04475935724204249 
-		0.12959675589814615 0.35837220953769994 0.70047982523582975 1 1 1 1 1 1 0.21407197326995686 
-		1;
-	setAttr -s 17 ".kiy[1:16]"  0 0 -0.99039662356499591 0 0.99899779776497954 
-		0.99156678083761773 0.93357879122817844 0.71367220377255924 0 0 0 0 0 0 -0.97681789001855768 
-		0;
-	setAttr -s 17 ".kox[1:16]"  1 1 0.1382553001915508 1 0.04475935724204249 
-		0.12959675589814618 0.35837220953769994 0.70047982523582986 1 1 1 1 1 1 0.21407197326995686 
-		1;
-	setAttr -s 17 ".koy[1:16]"  0 0 -0.99039662356499591 0 0.99899779776497954 
-		0.99156678083761784 0.93357879122817844 0.71367220377255924 0 0 0 0 0 0 -0.97681789001855768 
-		0;
+		 13 2.5881530121959373 14 2.7062922948004116 15 2.3000446412353139 16 2.3624605832418344
+		 17 2.3849474200236833 20 2.3849474200236833 23 2.3849474200236833 32 2.3849474200236833
+		 34 2.3849474200236833 36 2.3849474200236833 39 1.6753177133160886 41 1.4343151444451809;
+	setAttr -s 18 ".kit[1:17]"  1 18 18 18 18 18 18 18 
+		18 18 1 18 18 18 18 18 18;
+	setAttr -s 18 ".kot[1:17]"  1 18 18 18 18 18 18 18 
+		18 18 1 18 18 18 18 18 18;
+	setAttr -s 18 ".kix[1:17]"  1 1 0.1382553001915508 1 0.025769736270116007 
+		0.11675956974243769 1 1 0.70047982523582975 1 1 1 1 1 1 0.21407197326995686 1;
+	setAttr -s 18 ".kiy[1:17]"  0 0 -0.99039662356499591 0 0.99966790520280724 
+		0.99316021007366218 0 0 0.71367220377255924 0 0 0 0 0 0 -0.97681789001855768 0;
+	setAttr -s 18 ".kox[1:17]"  1 1 0.1382553001915508 1 0.025769736270116 
+		0.11675956974243769 1 1 0.70047982523582986 1 1 1 1 1 1 0.21407197326995686 1;
+	setAttr -s 18 ".koy[1:17]"  0 0 -0.99039662356499591 0 0.99966790520280713 
+		0.99316021007366218 0 0 0.71367220377255924 0 0 0 0 0 0 -0.97681789001855768 0;
 createNode animCurveTA -n "l_leg_IK_ctrl_rotateX";
 	rename -uid "83045584-4958-4CA0-3D26-C3AA562DFF3F";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 16 ".ktv[0:15]"  1 0 5 0 9 0 10 -0.90344342236458464 11 -37.459332971641153
-		 12 34.222911971448539 14 49.815911207031562 15 98.336237109957224 16 51.556867870751688
-		 17 -3.2746457290040238 20 -3.2746457290040238 23 0.58559686084450691 32 0.58559686084450691
-		 34 0.58559686084450691 36 0.58559686084450691 39 0.66052328203925903;
-	setAttr -s 16 ".kit[1:15]"  1 18 18 18 18 18 18 18 
-		18 1 18 18 18 18 18;
-	setAttr -s 16 ".kot[1:15]"  1 18 18 18 18 18 18 18 
-		18 1 18 18 18 18 18;
-	setAttr -s 16 ".kix[1:15]"  1 1 0.66097633041898729 1 0.1015406535720116 
-		0.11101748900272911 1 0.046937745461072281 1 0.72555660595226268 1 1 1 1 1;
-	setAttr -s 16 ".kiy[1:15]"  0 0 -0.75040675012012625 0 0.99483139057438708 
-		0.99381845280490189 0 -0.99889781662141586 0 -0.6881624892124194 0 0 0 0 0;
-	setAttr -s 16 ".kox[1:15]"  1 1 0.66097633041898729 1 0.1015406535720116 
-		0.11101748900272911 1 0.046937745461072281 1 0.72555660595226268 1 1 1 1 1;
-	setAttr -s 16 ".koy[1:15]"  0 0 -0.75040675012012625 0 0.99483139057438708 
-		0.99381845280490189 0 -0.99889781662141586 0 -0.6881624892124194 0 0 0 0 0;
+	setAttr -s 17 ".ktv[0:16]"  1 0 5 0 9 0 10 -0.90344342236458464 11 -37.459332971641153
+		 12 34.222911971448539 13 60.210247461738611 14 51.833025230986649 15 98.336237109957224
+		 16 51.556867870751688 17 -3.2746457290040238 20 -3.2746457290040238 23 0.58559686084450691
+		 32 0.58559686084450691 34 0.58559686084450691 36 0.58559686084450691 39 0.66052328203925903;
+	setAttr -s 17 ".kit[1:16]"  1 18 18 18 18 18 18 18 
+		18 18 1 18 18 18 18 18;
+	setAttr -s 17 ".kot[1:16]"  1 18 18 18 18 18 18 18 
+		18 18 1 18 18 18 18 18;
+	setAttr -s 17 ".kix[1:16]"  1 1 0.66097633041898729 1 0.048827416029936323 
+		1 1 1 0.046937745461072281 1 0.72555660595226268 1 1 1 1 1;
+	setAttr -s 17 ".kiy[1:16]"  0 0 -0.75040675012012625 0 0.99880723037222718 
+		0 0 0 -0.99889781662141586 0 -0.6881624892124194 0 0 0 0 0;
+	setAttr -s 17 ".kox[1:16]"  1 1 0.66097633041898729 1 0.048827416029936316 
+		1 1 1 0.046937745461072281 1 0.72555660595226268 1 1 1 1 1;
+	setAttr -s 17 ".koy[1:16]"  0 0 -0.75040675012012625 0 0.99880723037222718 
+		0 0 0 -0.99889781662141586 0 -0.6881624892124194 0 0 0 0 0;
 createNode animCurveTA -n "l_leg_IK_ctrl_rotateY";
 	rename -uid "31EABAD3-49F2-6E37-870E-7CB3D712D48B";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 16 ".ktv[0:15]"  1 12.703109323275813 5 12.703109323275813
+	setAttr -s 17 ".ktv[0:16]"  1 12.703109323275813 5 12.703109323275813
 		 9 12.703109323275813 10 56.594390176435603 11 146.60260179026622 12 188.2444059482649
-		 14 193.39271013259994 15 238.98536705893 16 363.27140024513352 17 356.01160466015449
-		 20 356.01160466015449 23 366.57495160915124 32 366.57495160915124 34 366.57495160915124
-		 36 366.57495160915124 39 388.26845684045389;
-	setAttr -s 16 ".kit[1:15]"  1 18 18 18 18 18 18 18 
-		18 1 18 18 18 18 18;
-	setAttr -s 16 ".kot[1:15]"  1 18 18 18 18 18 18 18 
-		18 1 18 18 18 18 18;
-	setAttr -s 16 ".kix[1:15]"  1 1 0.035635800810128626 0.036243909240604083 
-		0.29534953462439761 0.29534953462439761 0.028095127859764923 1 1 1 1 1 1 1 1;
-	setAttr -s 16 ".kiy[1:15]"  0 0 0.99936484313819085 0.9993429736796865 
-		0.95538926747015107 0.95538926747015107 0.99960525398306277 0 0 0 0 0 0 0 0;
-	setAttr -s 16 ".kox[1:15]"  1 1 0.035635800810128626 0.036243909240604083 
-		0.29534953462439761 0.29534953462439756 0.028095127859764923 1 1 1 1 1 1 1 1;
-	setAttr -s 16 ".koy[1:15]"  0 0 0.99936484313819085 0.9993429736796865 
-		0.95538926747015107 0.95538926747015096 0.99960525398306277 0 0 0 0 0 0 0 0;
+		 13 190.81855804043241 14 213.02944497103877 15 238.98536705893 16 363.27140024513352
+		 17 356.01160466015449 20 356.01160466015449 23 366.57495160915124 32 366.57495160915124
+		 34 366.57495160915124 36 366.57495160915124 39 388.26845684045389;
+	setAttr -s 17 ".kit[1:16]"  1 18 18 18 18 18 18 18 
+		18 18 1 18 18 18 18 18;
+	setAttr -s 17 ".kot[1:16]"  1 18 18 18 18 18 18 18 
+		18 18 1 18 18 18 18 18;
+	setAttr -s 17 ".kix[1:16]"  1 1 0.035635800810128626 0.036243909240604083 
+		0.29534953462439861 0.29534953462439861 0.098643889131616758 0.031763690963192669 
+		1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".kiy[1:16]"  0 0 0.99936484313819085 0.9993429736796865 
+		0.95538926747015063 0.95538926747015085 0.99512279801891257 0.99949540666097847 0 
+		0 0 0 0 0 0 0;
+	setAttr -s 17 ".kox[1:16]"  1 1 0.035635800810128626 0.036243909240604083 
+		0.29534953462439861 0.29534953462439861 0.098643889131616758 0.031763690963192669 
+		1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".koy[1:16]"  0 0 0.99936484313819085 0.9993429736796865 
+		0.95538926747015085 0.95538926747015074 0.99512279801891257 0.99949540666097847 0 
+		0 0 0 0 0 0 0;
 createNode animCurveTA -n "l_leg_IK_ctrl_rotateZ";
 	rename -uid "92FAB072-4D70-7D2D-D93C-0DB4420746D8";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 16 ".ktv[0:15]"  1 0 5 0 9 0 10 -0.28239393314541844 11 -93.935007332291718
-		 12 -16.28743440520606 14 -11.55587157475613 15 -9.214053256793818 16 -23.603891688794533
-		 17 -6.0374307458303136 20 -6.0374307458303136 23 -0.23547612064843501 32 -0.23547612064843501
-		 34 -0.23547612064843501 36 -0.23547612064843501 39 0.010305886396770523;
-	setAttr -s 16 ".kit[1:15]"  1 18 18 18 18 18 18 18 
-		18 1 18 18 18 18 18;
-	setAttr -s 16 ".kot[1:15]"  1 18 18 18 18 18 18 18 
-		18 1 18 18 18 18 18;
-	setAttr -s 16 ".kix[1:15]"  1 1 0.94241943703187392 1 0.31881582489447274 
-		0.71149356154185006 1 1 1 0.82623804138927992 1 1 1 1 1;
-	setAttr -s 16 ".kiy[1:15]"  0 0 -0.33443325896884957 0 0.94781668575566702 
-		0.70269261550445639 0 0 0 0.56332113306816978 0 0 0 0 0;
-	setAttr -s 16 ".kox[1:15]"  1 1 0.94241943703187414 1 0.31881582489447274 
-		0.71149356154184995 1 1 1 0.82623804138927992 1 1 1 1 1;
-	setAttr -s 16 ".koy[1:15]"  0 0 -0.33443325896884962 0 0.94781668575566702 
-		0.70269261550445627 0 0 0 0.56332113306816978 0 0 0 0 0;
+	setAttr -s 17 ".ktv[0:16]"  1 0 5 0 9 0 10 -0.28239393314541844 11 -93.935007332291718
+		 12 -16.28743440520606 13 -12.736765357596727 14 -1.8709844170207512 15 -9.214053256793818
+		 16 -23.603891688794533 17 -6.0374307458303136 20 -6.0374307458303136 23 -0.23547612064843501
+		 32 -0.23547612064843501 34 -0.23547612064843501 36 -0.23547612064843501 39 0.010305886396770523;
+	setAttr -s 17 ".kit[1:16]"  1 18 18 18 18 18 18 18 
+		18 18 1 18 18 18 18 18;
+	setAttr -s 17 ".kot[1:16]"  1 18 18 18 18 18 18 18 
+		18 18 1 18 18 18 18 18;
+	setAttr -s 17 ".kix[1:16]"  1 1 0.94241943703187392 1 0.21869447461380126 
+		0.31439980360818959 1 0.21457922660621159 1 1 0.82623804138927992 1 1 1 1 1;
+	setAttr -s 17 ".kiy[1:16]"  0 0 -0.33443325896884957 0 0.97579338323919451 
+		0.94929066333296042 0 -0.97670658619110373 0 0 0.56332113306816978 0 0 0 0 0;
+	setAttr -s 17 ".kox[1:16]"  1 1 0.94241943703187414 1 0.21869447461380123 
+		0.31439980360818959 1 0.21457922660621159 1 1 0.82623804138927992 1 1 1 1 1;
+	setAttr -s 17 ".koy[1:16]"  0 0 -0.33443325896884962 0 0.9757933832391944 
+		0.9492906633329603 0 -0.97670658619110373 0 0 0.56332113306816978 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_scaleX";
 	rename -uid "CD5EC4C8-4EEA-E28F-C4A8-98891D11EF33";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 1 5 1 9 1 10 1 11 1 15 1 16 1 20 1 23 1
-		 32 1 34 1 36 1;
-	setAttr -s 12 ".kit[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kot[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kix[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".kiy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 12 ".kox[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".koy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".ktv[0:12]"  1 1 5 1 9 1 10 1 11 1 13 1 15 1 16 1 20 1
+		 23 1 32 1 34 1 36 1;
+	setAttr -s 13 ".kit[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kot[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kix[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".kiy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".kox[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".koy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_scaleY";
 	rename -uid "857B2DC3-4692-77DA-D54D-DDA41340B95B";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 1 5 1 9 1 10 1 11 1 15 1 16 1 20 1 23 1
-		 32 1 34 1 36 1;
-	setAttr -s 12 ".kit[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kot[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kix[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".kiy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 12 ".kox[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".koy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".ktv[0:12]"  1 1 5 1 9 1 10 1 11 1 13 1 15 1 16 1 20 1
+		 23 1 32 1 34 1 36 1;
+	setAttr -s 13 ".kit[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kot[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kix[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".kiy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".kox[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".koy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_scaleZ";
 	rename -uid "DC52500C-4D5D-0958-0223-22ACC088106D";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 1 5 1 9 1 10 1 11 1 15 1 16 1 20 1 23 1
-		 32 1 34 1 36 1;
-	setAttr -s 12 ".kit[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kot[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kix[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".kiy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 12 ".kox[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".koy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".ktv[0:12]"  1 1 5 1 9 1 10 1 11 1 13 1 15 1 16 1 20 1
+		 23 1 32 1 34 1 36 1;
+	setAttr -s 13 ".kit[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kot[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kix[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".kiy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".kox[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".koy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_Stretchy";
 	rename -uid "5471276C-454F-E7E4-34F3-09A89BE3A91C";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 1 5 1 9 1 10 1 11 1 15 1 16 1 20 1 23 1
-		 32 1 34 1 36 1;
-	setAttr -s 12 ".kit[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kot[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kix[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".kiy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 12 ".kox[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".koy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".ktv[0:12]"  1 1 5 1 9 1 10 1 11 1 13 1 15 1 16 1 20 1
+		 23 1 32 1 34 1 36 1;
+	setAttr -s 13 ".kit[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kot[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kix[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".kiy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".kox[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".koy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_follow";
 	rename -uid "F5A7C6DE-4F65-8BE8-F1C0-B29A30C8152E";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 9 0 10 0 11 0 15 0 16 0 20 0 23 0
-		 32 0 34 0 36 0;
-	setAttr -s 12 ".kit[0:11]"  9 1 9 9 9 9 9 9 
-		9 9 9 9;
-	setAttr -s 12 ".kix[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".kiy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 12 ".kox[0:11]"  0 0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 12 ".koy[0:11]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".ktv[0:12]"  1 0 5 0 9 0 10 0 11 0 13 0 15 0 16 0 20 0
+		 23 0 32 0 34 0 36 0;
+	setAttr -s 13 ".kit[0:12]"  9 1 9 9 9 9 9 9 
+		9 9 9 9 9;
+	setAttr -s 13 ".kix[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".kiy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".kox[0:12]"  0 0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".koy[0:12]"  0 0 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_toe";
 	rename -uid "A81FCEFC-41E4-4BA0-A546-5786D0664DFF";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 9 0 10 0 11 0 15 0 16 0 20 0 23 0
-		 32 0 34 0 36 0;
-	setAttr -s 12 ".kit[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kot[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kix[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".kiy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 12 ".kox[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".koy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".ktv[0:12]"  1 0 5 0 9 0 10 0 11 0 13 0 15 0 16 0 20 0
+		 23 0 32 0 34 0 36 0;
+	setAttr -s 13 ".kit[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kot[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kix[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".kiy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".kox[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".koy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_foot";
 	rename -uid "0DA84D99-46B0-59AE-4E89-6F9F1B4D05E5";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 9 0 10 0 11 0 15 0 16 0 20 0 23 0
-		 32 0 34 0 36 0;
-	setAttr -s 12 ".kit[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kot[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kix[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".kiy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 12 ".kox[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".koy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".ktv[0:12]"  1 0 5 0 9 0 10 0 11 0 13 0 15 0 16 0 20 0
+		 23 0 32 0 34 0 36 0;
+	setAttr -s 13 ".kit[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kot[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kix[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".kiy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".kox[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".koy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_tipFoot";
 	rename -uid "847701EC-47B5-215B-9775-C99B130BB7C2";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 9 0 10 0 11 0 15 0 16 0 20 0 23 0
-		 32 0 34 0 36 0;
-	setAttr -s 12 ".kit[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kot[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kix[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".kiy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 12 ".kox[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".koy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".ktv[0:12]"  1 0 5 0 9 0 10 0 11 0 13 0 15 0 16 0 20 0
+		 23 0 32 0 34 0 36 0;
+	setAttr -s 13 ".kit[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kot[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kix[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".kiy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".kox[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".koy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_heel";
 	rename -uid "D22576B4-42F8-3543-FD9F-3EB865095FF9";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 9 0 10 0 11 0 15 0 16 0 20 0 23 0
-		 32 0 34 0 36 0;
-	setAttr -s 12 ".kit[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kot[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kix[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".kiy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 12 ".kox[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".koy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".ktv[0:12]"  1 0 5 0 9 0 10 0 11 0 13 0 15 0 16 0 20 0
+		 23 0 32 0 34 0 36 0;
+	setAttr -s 13 ".kit[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kot[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kix[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".kiy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".kox[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".koy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_outerFoot";
 	rename -uid "6D2A01BF-4207-3505-A57A-A8892DC77CC1";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 9 0 10 0 11 0 15 0 16 0 20 0 23 0
-		 32 0 34 0 36 0;
-	setAttr -s 12 ".kit[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kot[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kix[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".kiy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 12 ".kox[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".koy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".ktv[0:12]"  1 0 5 0 9 0 10 0 11 0 13 0 15 0 16 0 20 0
+		 23 0 32 0 34 0 36 0;
+	setAttr -s 13 ".kit[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kot[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kix[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".kiy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".kox[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".koy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "l_leg_IK_ctrl_innerFoot";
 	rename -uid "0294D861-4CBD-00D9-B65E-75982C8E27B7";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 9 0 10 0 11 0 15 0 16 0 20 0 23 0
-		 32 0 34 0 36 0;
-	setAttr -s 12 ".kit[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kot[1:11]"  1 18 18 18 18 18 18 18 
-		18 18 18;
-	setAttr -s 12 ".kix[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".kiy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 12 ".kox[1:11]"  1 1 1 1 1 1 1 1 1 1 1;
-	setAttr -s 12 ".koy[1:11]"  0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".ktv[0:12]"  1 0 5 0 9 0 10 0 11 0 13 0 15 0 16 0 20 0
+		 23 0 32 0 34 0 36 0;
+	setAttr -s 13 ".kit[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kot[1:12]"  1 18 18 18 18 18 18 18 
+		18 18 18 18;
+	setAttr -s 13 ".kix[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".kiy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 13 ".kox[1:12]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 13 ".koy[1:12]"  0 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTL -n "r_leg_IK_ctrl_translateX";
 	rename -uid "9B8B9155-486C-4D8B-14D8-F194D59D24E8";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 20 ".ktv[0:19]"  1 0.31960853916418769 5 0.31960853916418769
+	setAttr -s 21 ".ktv[0:20]"  1 0.31960853916418769 5 0.31960853916418769
 		 9 0.31960853916418769 10 0.3762204636760883 11 -0.064045357679970272 12 -2.0132930273477392
-		 14 -1.9858229087600714 15 -1.5112682951025016 16 -0.96458932131266728 17 -1.1844787928316838
-		 20 -1.1844787928316838 23 -0.60185985425448973 25 -0.83427333958612104 27 0.12894130772163523
-		 29 0.12894130772163523 32 0.12894130772163523 34 0.12894130772163523 36 0.12894130772163523
-		 39 1.2644492515148822 42 1.2644492515148822;
-	setAttr -s 20 ".kit[12:19]"  1 18 18 18 18 18 18 18;
-	setAttr -s 20 ".kot[12:19]"  1 18 18 18 18 18 18 18;
-	setAttr -s 20 ".kix[12:19]"  1 1 1 1 1 1 1 1;
-	setAttr -s 20 ".kiy[12:19]"  0 0 0 0 0 0 0 0;
-	setAttr -s 20 ".kox[12:19]"  1 1 1 1 1 1 1 1;
-	setAttr -s 20 ".koy[12:19]"  0 0 0 0 0 0 0 0;
+		 13 -2.0098592625242806 14 -2.1588834288528296 15 -1.5112682951025016 16 -0.36030036390715137
+		 17 -0.10336564034628952 20 -0.10336564034628952 23 -0.096986924598038995 25 -0.83427333958612104
+		 27 0.12894130772163523 29 0.12894130772163523 32 0.12894130772163523 34 0.12894130772163523
+		 36 0.12894130772163523 39 1.2644492515148822 42 1.2644492515148822;
+	setAttr -s 21 ".kit[9:20]"  1 1 18 18 1 18 18 18 
+		18 18 18 18;
+	setAttr -s 21 ".kot[9:20]"  1 1 18 18 1 18 18 18 
+		18 18 18 18;
+	setAttr -s 21 ".kix[9:20]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 21 ".kiy[9:20]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 21 ".kox[9:20]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 21 ".koy[9:20]"  0 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTL -n "r_leg_IK_ctrl_translateY";
 	rename -uid "D744ADE1-4734-0D53-81F8-F5BD8FD83CB8";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 20 ".ktv[0:19]"  1 -0.073251994295938941 5 -0.073251994295938941
-		 9 -0.073251994295938941 10 0 11 0.14589137753045478 12 1.1682698452581486 14 1.0102089709938251
-		 15 0.69528615815746975 16 0.1973609480567837 17 0 20 0 23 0.76046519736667795 25 0.48124506651514137
-		 27 0 29 0 32 0 34 0 36 0.80079763606176957 39 0 42 0;
-	setAttr -s 20 ".kit[12:19]"  1 18 18 18 18 18 18 18;
-	setAttr -s 20 ".kot[12:19]"  1 18 18 18 18 18 18 18;
-	setAttr -s 20 ".kix[12:19]"  1 1 1 1 1 1 1 1;
-	setAttr -s 20 ".kiy[12:19]"  0 0 0 0 0 0 0 0;
-	setAttr -s 20 ".kox[12:19]"  1 1 1 1 1 1 1 1;
-	setAttr -s 20 ".koy[12:19]"  0 0 0 0 0 0 0 0;
+	setAttr -s 21 ".ktv[0:20]"  1 -0.073251994295938941 5 -0.073251994295938941
+		 9 -0.073251994295938941 10 0 11 0.14589137753045478 12 1.1682698452581486 13 1.1286547153843769
+		 14 1.0102089709938251 15 0.69528615815746975 16 0.13090490705087093 17 0 20 0 23 0
+		 25 0.48124506651514137 27 0 29 0 32 0 34 0 36 0.80079763606176957 39 0 42 0;
+	setAttr -s 21 ".kit[9:20]"  1 1 18 18 1 18 18 18 
+		18 18 18 18;
+	setAttr -s 21 ".kot[9:20]"  1 1 18 18 1 18 18 18 
+		18 18 18 18;
+	setAttr -s 21 ".kix[9:20]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 21 ".kiy[9:20]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 21 ".kox[9:20]"  1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 21 ".koy[9:20]"  0 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTL -n "r_leg_IK_ctrl_translateZ";
 	rename -uid "4028091A-4A7D-8764-43FF-97B0BF1EBFB5";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 20 ".ktv[0:19]"  1 -0.36684836457129755 5 -0.36684836457129755
+	setAttr -s 21 ".ktv[0:20]"  1 -0.36684836457129755 5 -0.36684836457129755
 		 9 -0.36684836457129755 10 -0.23392362014014725 11 1.1175512812522044 12 2.3528395259160382
-		 14 1.9352968604457415 15 1.0268086292776257 16 0.11008470656119881 17 0.068987892098662226
-		 20 0.068987892098662226 23 2.887058978881071 25 3.0943460036999317 27 2.2352654808229038
-		 29 2.2352654808229038 32 2.2352654808229038 34 2.2352654808229038 36 2.2352654808229038
-		 39 1.2225184666329894 42 1.2225184666329894;
-	setAttr -s 20 ".kit[12:19]"  1 18 18 18 18 18 18 18;
-	setAttr -s 20 ".kot[12:19]"  1 18 18 18 18 18 18 18;
-	setAttr -s 20 ".kix[12:19]"  1 1 1 1 1 1 1 1;
-	setAttr -s 20 ".kiy[12:19]"  0 0 0 0 0 0 0 0;
-	setAttr -s 20 ".kox[12:19]"  1 1 1 1 1 1 1 1;
-	setAttr -s 20 ".koy[12:19]"  0 0 0 0 0 0 0 0;
+		 13 2.2545707679007578 14 1.0073395467404731 15 1.0268086292776257 16 0.49929979563230209
+		 17 0.27014254882456573 20 0.27014254882456573 23 1.3491216405167226 25 3.0943460036999317
+		 27 2.2352654808229038 29 2.2352654808229038 32 2.2352654808229038 34 2.2352654808229038
+		 36 2.2352654808229038 39 1.2225184666329894 42 1.2225184666329894;
+	setAttr -s 21 ".kit[9:20]"  1 1 18 18 1 18 18 18 
+		18 18 18 18;
+	setAttr -s 21 ".kot[9:20]"  1 1 18 18 1 18 18 18 
+		18 18 18 18;
+	setAttr -s 21 ".kix[9:20]"  0.20283182515430062 0.20283182515430062 
+		1 0.07356722261610088 1 1 1 1 1 1 1 1;
+	setAttr -s 21 ".kiy[9:20]"  0.97921358788804358 0.97921358788804358 
+		0 0.9972902605342906 0 0 0 0 0 0 0 0;
+	setAttr -s 21 ".kox[9:20]"  0.20283182515430062 0.20283182515430062 
+		1 0.073567222616100852 1 1 1 1 1 1 1 1;
+	setAttr -s 21 ".koy[9:20]"  0.97921358788804358 0.97921358788804358 
+		0 0.99729026053429048 0 0 0 0 0 0 0 0;
 createNode animCurveTA -n "r_leg_IK_ctrl_rotateX";
 	rename -uid "C51EA2E5-43B7-AB3D-114E-6ABA0ED30F79";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 20 ".ktv[0:19]"  1 0 5 0 9 0 10 -1.0073345010787522 11 125.12229591018274
-		 12 77.210740040192803 15 25.445799256180116 16 15.115894685374069 17 11.370058289624801
-		 20 11.370058289624801 23 68.632908683637993 25 68.632908683637993 27 1.3919633320265274
-		 29 1.3919633320265274 32 1.3919633320265274 34 1.3919633320265274 36 16.821781252506025
-		 39 0.83109752519061841 42 0.83109752519061841 43 0.5826282146207804;
-	setAttr -s 20 ".kit[11:19]"  1 18 18 18 18 18 18 18 
-		18;
-	setAttr -s 20 ".kot[11:19]"  1 18 18 18 18 18 18 18 
-		18;
-	setAttr -s 20 ".kix[11:19]"  1 1 1 1 1 1 1 1 1;
-	setAttr -s 20 ".kiy[11:19]"  0 0 0 0 0 0 0 0 0;
-	setAttr -s 20 ".kox[11:19]"  1 1 1 1 1 1 1 1 1;
-	setAttr -s 20 ".koy[11:19]"  0 0 0 0 0 0 0 0 0;
+	setAttr -s 22 ".ktv[0:21]"  1 0 5 0 9 0 10 -1.0073345010787522 11 125.12229591018274
+		 12 77.210740040192803 13 56.372849194850431 14 -35.776366782071676 15 25.445799256180116
+		 16 -16.235027328741278 17 11.370058289624801 20 11.370058289624801 23 0.71315426021541406
+		 25 68.632908683637993 27 1.3919633320265274 29 1.3919633320265274 32 1.3919633320265274
+		 34 1.3919633320265274 36 16.821781252506025 39 0.83109752519061841 42 0.83109752519061841
+		 43 0.5826282146207804;
+	setAttr -s 22 ".kit[9:21]"  1 1 18 18 1 18 18 18 
+		18 18 18 18 18;
+	setAttr -s 22 ".kot[9:21]"  1 1 18 18 1 18 18 18 
+		18 18 18 18 18;
+	setAttr -s 22 ".kix[9:21]"  1 1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 22 ".kiy[9:21]"  0 0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 22 ".kox[9:21]"  1 1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 22 ".koy[9:21]"  0 0 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTA -n "r_leg_IK_ctrl_rotateY";
 	rename -uid "8B8C2F3E-45FF-6D4C-8C97-0BB3A03E49E2";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 20 ".ktv[0:19]"  1 0 5 0 9 0 10 -39.482697682385648 11 -106.1215782766924
-		 12 -162.93709747152749 15 -239.82306310035827 16 -256.0330998618827 17 -262.30622397323629
-		 20 -262.30622397323629 23 -369.11351391486897 25 -369.11351391486897 27 -308.31039683001956
-		 29 -308.31039683001956 32 -308.31039683001956 34 -308.31039683001956 36 -328.34715332687199
-		 39 -314.49944934361287 42 -314.49944934361287 43 -358.83543473795299;
-	setAttr -s 20 ".kit[11:19]"  1 18 18 18 18 18 18 18 
-		18;
-	setAttr -s 20 ".kot[11:19]"  1 18 18 18 18 18 18 18 
-		18;
-	setAttr -s 20 ".kix[11:19]"  0.93429677252379417 1 1 1 1 1 1 1 1;
-	setAttr -s 20 ".kiy[11:19]"  -0.35649620033265672 0 0 0 0 0 0 0 0;
-	setAttr -s 20 ".kox[11:19]"  0.93429677252379417 1 1 1 1 1 1 1 1;
-	setAttr -s 20 ".koy[11:19]"  -0.35649620033265672 0 0 0 0 0 0 0 0;
+	setAttr -s 22 ".ktv[0:21]"  1 0 5 0 9 0 10 -39.482697682385648 11 -106.1215782766924
+		 12 -162.93709747152749 13 -192.20570947598119 14 -207.66330883702369 15 -239.82306310035827
+		 16 -262.30622397323629 17 -262.30622397323629 20 -262.30622397323629 23 -366.79806129597637
+		 25 -369.11351391486897 27 -308.31039683001956 29 -308.31039683001956 32 -308.31039683001956
+		 34 -308.31039683001956 36 -328.34715332687199 39 -314.49944934361287 42 -314.49944934361287
+		 43 -358.83543473795299;
+	setAttr -s 22 ".kit[9:21]"  1 1 18 18 1 18 18 18 
+		18 18 18 18 18;
+	setAttr -s 22 ".kot[9:21]"  1 1 18 18 1 18 18 18 
+		18 18 18 18 18;
+	setAttr -s 22 ".kix[9:21]"  1 1 1 0.56645045695146246 0.93429677252379417 
+		1 1 1 1 1 1 1 1;
+	setAttr -s 22 ".kiy[9:21]"  0 0 0 -0.82409579529292543 -0.35649620033265672 
+		0 0 0 0 0 0 0 0;
+	setAttr -s 22 ".kox[9:21]"  1 1 1 0.56645045695146246 0.93429677252379417 
+		1 1 1 1 1 1 1 1;
+	setAttr -s 22 ".koy[9:21]"  0 0 0 -0.82409579529292554 -0.35649620033265672 
+		0 0 0 0 0 0 0 0;
 createNode animCurveTA -n "r_leg_IK_ctrl_rotateZ";
 	rename -uid "DC4EF6D0-425D-0D97-1558-E9B04DB7D132";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 19 ".ktv[0:18]"  1 0 5 0 9 0 10 0.57201193699992603 11 1.9067064566664187
-		 15 10.272002720517188 16 11.666470974341081 17 12.202921322665086 20 12.202921322665086
-		 23 12.888078153186409 25 12.888078153186409 27 1.2264063820378983 29 1.2264063820378983
-		 32 1.2264063820378983 34 1.2264063820378983 36 14.153750512501093 39 -0.19611408899610255
-		 42 -0.19611408899610255 43 -0.77707899413529558;
-	setAttr -s 19 ".kit[10:18]"  1 18 18 18 18 18 18 18 
-		18;
-	setAttr -s 19 ".kot[10:18]"  1 18 18 18 18 18 18 18 
-		18;
-	setAttr -s 19 ".kix[10:18]"  1 1 1 1 1 1 1 1 1;
-	setAttr -s 19 ".kiy[10:18]"  0 0 0 0 0 0 0 0 0;
-	setAttr -s 19 ".kox[10:18]"  1 1 1 1 1 1 1 1 1;
-	setAttr -s 19 ".koy[10:18]"  0 0 0 0 0 0 0 0 0;
+	setAttr -s 21 ".ktv[0:20]"  1 0 5 0 9 0 10 0.57201193699992603 11 1.9067064566664187
+		 13 6.0297321803436601 14 -9.1126372834119636 15 10.272002720517188 16 12.202921322665086
+		 17 12.202921322665086 20 12.202921322665086 23 -0.076159230885679705 25 12.888078153186409
+		 27 1.2264063820378983 29 1.2264063820378983 32 1.2264063820378983 34 1.2264063820378983
+		 36 14.153750512501093 39 -0.19611408899610255 42 -0.19611408899610255 43 -0.77707899413529558;
+	setAttr -s 21 ".kit[8:20]"  1 1 18 18 1 18 18 18 
+		18 18 18 18 18;
+	setAttr -s 21 ".kot[8:20]"  1 1 18 18 1 18 18 18 
+		18 18 18 18 18;
+	setAttr -s 21 ".kix[8:20]"  1 1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 21 ".kiy[8:20]"  0 0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 21 ".kox[8:20]"  1 1 1 1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 21 ".koy[8:20]"  0 0 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_scaleX";
 	rename -uid "59E8A3B8-46A9-2851-22A8-72AC3EBCBA6F";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  1 1 5 1 9 1 10 1 11 1 15 1 16 1 20 1 29 1
-		 32 1 34 1 36 1 42 1;
+	setAttr -s 17 ".ktv[0:16]"  1 1 5 1 9 1 10 1 11 1 13 1 15 1 16 1 17 1
+		 20 1 23 1 25 1 29 1 32 1 34 1 36 1 42 1;
+	setAttr -s 17 ".kit[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kot[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kix[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".kiy[7:16]"  0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 17 ".kox[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".koy[7:16]"  0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_scaleY";
 	rename -uid "F130DFE7-4D44-85F8-7949-148FD65D7E99";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  1 1 5 1 9 1 10 1 11 1 15 1 16 1 20 1 29 1
-		 32 1 34 1 36 1 42 1;
+	setAttr -s 17 ".ktv[0:16]"  1 1 5 1 9 1 10 1 11 1 13 1 15 1 16 1 17 1
+		 20 1 23 1 25 1 29 1 32 1 34 1 36 1 42 1;
+	setAttr -s 17 ".kit[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kot[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kix[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".kiy[7:16]"  0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 17 ".kox[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".koy[7:16]"  0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_scaleZ";
 	rename -uid "BA53BD9A-4374-91CF-A2F1-BDBAEE0A00E8";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  1 1 5 1 9 1 10 1 11 1 15 1 16 1 20 1 29 1
-		 32 1 34 1 36 1 42 1;
+	setAttr -s 17 ".ktv[0:16]"  1 1 5 1 9 1 10 1 11 1 13 1 15 1 16 1 17 1
+		 20 1 23 1 25 1 29 1 32 1 34 1 36 1 42 1;
+	setAttr -s 17 ".kit[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kot[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kix[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".kiy[7:16]"  0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 17 ".kox[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".koy[7:16]"  0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_Stretchy";
 	rename -uid "A09BB4B3-40D5-85FE-1E20-97A78466B359";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  1 1 5 1 9 1 10 1 11 1 15 1 16 1 20 1 29 1
-		 32 1 34 1 36 1 42 1;
+	setAttr -s 17 ".ktv[0:16]"  1 1 5 1 9 1 10 1 11 1 13 1 15 1 16 1 17 1
+		 20 1 23 1 25 1 29 1 32 1 34 1 36 1 42 1;
+	setAttr -s 17 ".kit[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kot[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kix[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".kiy[7:16]"  0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 17 ".kox[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".koy[7:16]"  0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_follow";
 	rename -uid "BD69C61A-44E8-EF13-F94D-9BA6C7F1E6C9";
-	setAttr ".tan" 9;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  1 0 5 0 9 0 10 0 11 0 15 0 16 0 20 0 29 0
-		 32 0 34 0 36 0 42 0;
-	setAttr -s 13 ".kot[0:12]"  5 5 5 5 5 5 5 5 
-		5 5 5 5 5;
-	setAttr -s 13 ".kox[0:12]"  1 1 1 0 0 0 0 1 1 1 1 1 0;
-	setAttr -s 13 ".koy[0:12]"  0 0 0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 13 ".ots[0:12]"  9 9 9 0 0 0 0 9 
-		9 9 9 9 0;
+	setAttr -s 17 ".ktv[0:16]"  1 0 5 0 9 0 10 0 11 0 13 0 15 0 16 0 17 0
+		 20 0 23 0 25 0 29 0 32 0 34 0 36 0 42 0;
+	setAttr -s 17 ".kit[0:16]"  9 9 9 9 9 9 9 1 
+		1 9 9 9 9 9 9 9 9;
+	setAttr -s 17 ".kix[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".kiy[7:16]"  0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 17 ".kox[0:16]"  1 1 1 0 0 0 0 1 1 1 0 0 1 1 1 1 0;
+	setAttr -s 17 ".koy[0:16]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 17 ".ots[0:16]"  9 9 9 0 0 0 0 9 
+		9 0 0 0 9 9 9 9 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_toe";
 	rename -uid "497B4633-4B49-273C-186C-D5B7A4DE1C0B";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  1 0 5 0 9 0 10 0 11 0 15 0 16 0 20 0 29 0
-		 32 0 34 0 36 0 42 0;
+	setAttr -s 17 ".ktv[0:16]"  1 0 5 0 9 0 10 0 11 0 13 0 15 0 16 48 17 0
+		 20 0 23 0 25 0 29 0 32 0 34 0 36 0 42 0;
+	setAttr -s 17 ".kit[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kot[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kix[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".kiy[7:16]"  0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 17 ".kox[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".koy[7:16]"  0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_foot";
 	rename -uid "4EE8AE2E-4299-8E09-CF41-FAAF2B5BBDB9";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  1 0 5 0 9 0 10 0 11 0 15 0 16 0 20 0 29 0
-		 32 0 34 0 36 0 42 0;
+	setAttr -s 17 ".ktv[0:16]"  1 0 5 0 9 0 10 0 11 0 13 0 15 0 16 0 17 0
+		 20 0 23 -59 25 0 29 0 32 0 34 0 36 0 42 0;
+	setAttr -s 17 ".kit[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kot[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kix[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".kiy[7:16]"  0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 17 ".kox[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".koy[7:16]"  0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_tipFoot";
 	rename -uid "F1B38543-4535-C8A6-8BDE-56AFA81AAA91";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  1 0 5 0 9 0 10 0 11 0 15 0 16 0 20 0 29 0
-		 32 0 34 0 36 0 42 0;
+	setAttr -s 17 ".ktv[0:16]"  1 0 5 0 9 0 10 0 11 0 13 0 15 0 16 0 17 0
+		 20 0 23 0 25 0 29 0 32 0 34 0 36 0 42 0;
+	setAttr -s 17 ".kit[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kot[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kix[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".kiy[7:16]"  0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 17 ".kox[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".koy[7:16]"  0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_heel";
 	rename -uid "2D32333A-49F2-12DE-2D50-22A01F0B2E4A";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  1 0 5 0 9 0 10 0 11 0 15 0 16 0 20 0 29 0
-		 32 0 34 0 36 0 42 0;
+	setAttr -s 17 ".ktv[0:16]"  1 0 5 0 9 0 10 0 11 0 13 0 15 0 16 0 17 0
+		 20 0 23 0 25 0 29 0 32 0 34 0 36 0 42 0;
+	setAttr -s 17 ".kit[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kot[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kix[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".kiy[7:16]"  0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 17 ".kox[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".koy[7:16]"  0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_outerFoot";
 	rename -uid "A45FCD8F-4D23-A043-5084-65AF07A9D36A";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  1 0 5 0 9 0 10 0 11 0 15 0 16 0 20 0 29 0
-		 32 0 34 0 36 0 42 0;
+	setAttr -s 17 ".ktv[0:16]"  1 0 5 0 9 0 10 0 11 0 13 0 15 0 16 0 17 0
+		 20 0 23 0 25 0 29 0 32 0 34 0 36 0 42 0;
+	setAttr -s 17 ".kit[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kot[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kix[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".kiy[7:16]"  0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 17 ".kox[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".koy[7:16]"  0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "r_leg_IK_ctrl_innerFoot";
 	rename -uid "3D783FF4-47C8-782F-A4B1-1BAB28C41E2B";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  1 0 5 0 9 0 10 0 11 0 15 0 16 0 20 0 29 0
-		 32 0 34 0 36 0 42 0;
+	setAttr -s 17 ".ktv[0:16]"  1 0 5 0 9 0 10 0 11 0 13 0 15 0 16 0 17 0
+		 20 0 23 0 25 0 29 0 32 0 34 0 36 0 42 0;
+	setAttr -s 17 ".kit[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kot[7:16]"  1 1 18 18 18 18 18 18 
+		18 18;
+	setAttr -s 17 ".kix[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".kiy[7:16]"  0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 17 ".kox[7:16]"  1 1 1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".koy[7:16]"  0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTL -n "r_leg_PV_ctrl_translateX";
 	rename -uid "735942F0-4DC2-80B3-A3BF-94977AF1EFC0";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 17 ".ktv[0:16]"  1 -0.25233772086820716 5 -0.020831410459330173
+	setAttr -s 18 ".ktv[0:17]"  1 -0.25233772086820716 5 -0.020831410459330173
 		 9 -0.020831410459330173 10 0.13609289939886046 11 -0.12744120740010137 12 -0.20420496284794515
-		 14 -0.39825899196706721 15 0.34767702219497332 16 -0.32015078161064137 17 -0.25985214127227962
-		 23 0.090662075030340669 25 -0.34220889452233189 26 -0.2281904885323936 27 -0.405465763241802
-		 39 0.086575990912524631 42 0.086575990912524631 43 -0.64652335339393607;
+		 13 -0.32380012612141984 14 0.13869315603360199 15 0.20460436964659864 16 -0.32015078161064137
+		 17 -0.25985214127227962 23 -0.61880575244159941 25 -0.34220889452233189 26 -0.2281904885323936
+		 27 -0.405465763241802 39 0.086575990912524631 42 0.086575990912524631 43 -0.64652335339393607;
 createNode animCurveTL -n "r_leg_PV_ctrl_translateY";
 	rename -uid "CC3AA28A-4D61-C4BA-DA39-028E16C4DDF3";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 17 ".ktv[0:16]"  1 -8.8817841970012523e-16 5 0.031105331370238624
+	setAttr -s 18 ".ktv[0:17]"  1 -8.8817841970012523e-16 5 0.031105331370238624
 		 9 0.031105331370238624 10 0.047467578912184845 11 0.10533566059317784 12 0.71383398672579967
-		 14 0.76371342571286505 15 0.55774833238614763 16 0.1461621861283452 17 -0.10246233889918974
-		 23 -0.081765722149850492 25 0.74131552302109849 26 0.078462131308265737 27 0.07180313692165631
-		 39 0.035585783157149192 42 0.035585783157149192 43 0.23358011240274984;
+		 13 0.75747849583948179 14 -0.042874769416480094 15 0.5540633639763074 16 0.1461621861283452
+		 17 -0.10246233889918974 23 0.014565663343800217 25 0.74131552302109849 26 0.078462131308265737
+		 27 0.07180313692165631 39 0.035585783157149192 42 0.035585783157149192 43 0.23358011240274984;
 createNode animCurveTL -n "r_leg_PV_ctrl_translateZ";
 	rename -uid "18FD7AEA-4C3E-D681-331F-9A8BFDCD5EC0";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 17 ".ktv[0:16]"  1 -0.83827615127460897 5 -0.86708935347795801
+	setAttr -s 18 ".ktv[0:17]"  1 -0.83827615127460897 5 -0.86708935347795801
 		 9 -0.86708935347795801 10 -1.1661484718545985 11 -2.2777515401869461 12 -2.126925490961372
-		 14 -2.1156029925113358 15 -2.0369392036588452 16 -1.448114617732174 17 -1.1591021420955159
-		 23 -1.0581056831175732 25 -2.1372609464344459 26 -1.3214511616493418 27 -1.3091642623938484
-		 39 -1.0920120961768627 42 -1.0920120961768627 43 -0.88381844918782326;
+		 13 -2.1212642417363536 14 -1.4337474654778657 15 -2.0041205227514212 16 -1.448114617732174
+		 17 -1.1591021420955159 23 -0.24553745200422239 25 -2.1372609464344459 26 -1.3214511616493418
+		 27 -1.3091642623938484 39 -1.0920120961768627 42 -1.0920120961768627 43 -0.88381844918782326;
 createNode animCurveTA -n "r_leg_PV_ctrl_rotateX";
 	rename -uid "D428A709-461A-3D33-09C0-F2860DD30A08";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  1 0 5 0 9 0 10 0 11 0 12 0 15 0 16 0 17 0
-		 42 0 43 0;
+	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 9 0 10 0 11 0 12 0 13 0 15 0 16 0
+		 17 0 42 0 43 0;
 createNode animCurveTA -n "r_leg_PV_ctrl_rotateY";
 	rename -uid "811BF73C-4612-992B-CC93-248A898AE569";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  1 0 5 0 9 0 10 0 11 0 12 0 15 0 16 0 17 0
-		 42 0 43 0;
+	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 9 0 10 0 11 0 12 0 13 0 15 0 16 0
+		 17 0 42 0 43 0;
 createNode animCurveTA -n "r_leg_PV_ctrl_rotateZ";
 	rename -uid "36201394-4D33-95D5-C096-07A0DB5D415F";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  1 0 5 0 9 0 10 0 11 0 12 0 15 0 16 0 17 0
-		 42 0 43 0;
+	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 9 0 10 0 11 0 12 0 13 0 15 0 16 0
+		 17 0 42 0 43 0;
 createNode animCurveTU -n "r_leg_PV_ctrl_follow";
 	rename -uid "BD4147A8-498B-816A-C689-81B74C9804BA";
 	setAttr ".tan" 9;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  1 1 5 1 9 1 10 1 11 1 12 1 15 1 16 1 17 1
-		 42 1 43 1;
-	setAttr -s 11 ".kot[0:10]"  5 5 5 5 5 5 5 5 
-		5 5 5;
-	setAttr -s 11 ".kox[0:10]"  1 1 1 0 0 1 0 0 1 0 0;
-	setAttr -s 11 ".koy[0:10]"  0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 11 ".ots[0:10]"  9 9 9 0 0 9 0 0 
-		9 0 0;
+	setAttr -s 12 ".ktv[0:11]"  1 1 5 1 9 1 10 1 11 1 12 1 13 1 15 1 16 1
+		 17 1 42 1 43 1;
+	setAttr -s 12 ".kot[0:11]"  5 5 5 5 5 5 5 5 
+		5 5 5 5;
+	setAttr -s 12 ".kox[0:11]"  1 1 1 0 0 1 0 0 0 1 0 0;
+	setAttr -s 12 ".koy[0:11]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 12 ".ots[0:11]"  9 9 9 0 0 9 0 0 
+		0 9 0 0;
 createNode animCurveTL -n "l_leg_PV_ctrl_translateX";
 	rename -uid "2C285D26-4BF2-CB19-24F1-9785E82E18B8";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 15 ".ktv[0:14]"  1 -0.42380601183380978 5 -0.27502371863047687
+	setAttr -s 16 ".ktv[0:15]"  1 -0.42380601183380978 5 -0.27502371863047687
 		 9 -0.27502371863047687 10 0.02012036448806747 11 0.6126619574604355 12 -0.28395570563895456
-		 14 -0.24088378452225787 15 0.93703125744803584 16 0.58761956485913192 17 -0.099395878654460701
-		 20 -0.099395878654460701 23 0.18318682273985928 26 0.18318682273985928 28 0.18318682273985928
-		 29 -0.19956938104574201;
+		 13 0.28187815814607348 14 0.11144928065736009 15 -0.0095796795131753952 16 0.58761956485913192
+		 17 -0.099395878654460701 20 -0.099395878654460701 23 0.18318682273985928 26 0.18318682273985928
+		 28 0.18318682273985928 29 -0.39951780249923141;
 createNode animCurveTL -n "l_leg_PV_ctrl_translateY";
 	rename -uid "6BE12486-4657-E841-1B8F-98A64EA44C0C";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 15 ".ktv[0:14]"  1 -0.1045787152641583 5 -0.10457871526415663
+	setAttr -s 16 ".ktv[0:15]"  1 -0.1045787152641583 5 -0.10457871526415663
 		 9 -0.10457871526415663 10 -0.10327200836322382 11 0.20049198978475521 12 -0.07739584593384434
-		 14 0.070162030382757104 15 0.18688380942964009 16 0.23063559438397183 17 0.13295744878896587
-		 20 0.13295744878896587 23 -0.023179519158345169 26 -0.023179519158345169 28 -0.023179519158345169
-		 29 -0.023969278748601962;
+		 13 -0.40123810955719591 14 -0.010297601288147789 15 0.59236647800893494 16 0.23063559438397183
+		 17 0.13295744878896587 20 0.13295744878896587 23 -0.023179519158345169 26 -0.023179519158345169
+		 28 -0.023179519158345169 29 0.20679633315786153;
 createNode animCurveTL -n "l_leg_PV_ctrl_translateZ";
 	rename -uid "BD76D1BB-4F19-A7AB-14EF-07A6989EB3C2";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 15 ".ktv[0:14]"  1 -1.0550925205230899 5 -1.0544887015562212
+	setAttr -s 16 ".ktv[0:15]"  1 -1.0550925205230899 5 -1.0544887015562212
 		 9 -1.0544887015562212 10 -1.0114301560428423 11 -1.5695498843128894 12 -1.0671975530218973
-		 14 -1.2260133339932711 15 -2.2284541608250668 16 -1.7498090321821282 17 -1.5827533319860616
-		 20 -1.5827533319860616 23 -1.2889719133285944 26 -1.2889719133285944 28 -1.2889719133285944
-		 29 -1.2166668193515595;
+		 13 -1.3401476332595563 14 -1.2791568219140097 15 -2.3098056401365659 16 -1.7498090321821282
+		 17 -1.5827533319860616 20 -1.5827533319860616 23 -1.2889719133285944 26 -1.2889719133285944
+		 28 -1.2889719133285944 29 0.3133390446739584;
 createNode animCurveTA -n "l_leg_PV_ctrl_rotateX";
 	rename -uid "8478C450-4D7F-41B6-54E0-B7A3E3523D84";
 	setAttr ".tan" 18;
@@ -7861,28 +8050,31 @@ createNode animCurveTL -n "l_arm_FK_ctrl_translateX";
 	rename -uid "04270837-4BC8-AF15-C529-E394C42DE8BE";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 18 ".ktv[0:17]"  1 0 10 -0.23196827607718554 11 -0.067055792489663521
+	setAttr -s 20 ".ktv[0:19]"  1 0 10 -0.23196827607718554 11 -0.067055792489663521
 		 12 -0.19037763346967418 13 0.0010150037862174761 14 -0.26732451213708197 15 -0.14787124467407525
-		 16 -0.12796330723568244 17 -0.109162271239701 27 0.020479990059986072 29 -0.17367457874817452
-		 34 0.070075566054354624 36 0.27388500109778802 39 0.12499292775099807 43 0.092842608410565797
-		 46 -0.10920464617558748 49 -0.15136957451594524 51 0.019538967679009457;
+		 16 -0.12796330723568244 17 -0.109162271239701 20 -0.099171251573245231 27 0.020479990059986072
+		 29 -0.17367457874817452 32 -0.061759184557434788 34 0.070075566054354624 36 0.27388500109778802
+		 39 0.12499292775099807 43 0.092842608410565797 46 -0.10920464617558748 49 -0.15136957451594524
+		 51 0.019538967679009457;
 createNode animCurveTL -n "l_arm_FK_ctrl_translateY";
 	rename -uid "73D90D0A-4A1C-BD99-85C7-C69E8656F0FD";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 18 ".ktv[0:17]"  1 0 10 0.38518358990881374 11 -0.60797147930794437
+	setAttr -s 20 ".ktv[0:19]"  1 0 10 0.38518358990881374 11 -0.60797147930794437
 		 12 -0.070163468984102667 13 -0.00058308704389434512 14 -0.30837202151699206 15 -0.050645665802505922
-		 16 -0.046898104671847053 17 -0.037964699733124087 27 0.15109163179338062 29 0.28422992522539192
-		 34 0.11708228351895238 36 -0.022676675199328214 39 0.079423608469671003 43 0.15947996742900961
-		 46 0.29803053996178036 49 0.32694444415872614 51 0.5761790817683593;
+		 16 -0.046898104671847053 17 -0.037964699733124087 20 0.36029072597143819 27 0.15109163179338062
+		 29 0.28422992522539192 32 0.2074857894433047 34 0.11708228351895238 36 -0.022676675199328214
+		 39 0.079423608469671003 43 0.15947996742900961 46 0.29803053996178036 49 0.32694444415872614
+		 51 0.5761790817683593;
 createNode animCurveTL -n "l_arm_FK_ctrl_translateZ";
 	rename -uid "FC9EDE16-475B-2749-A71B-099218705465";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  1 0 10 0.050547303322297531 11 0.59969742977317275
+	setAttr -s 16 ".ktv[0:15]"  1 0 10 0.050547303322297531 11 0.59969742977317275
 		 12 -0.17384250833918388 13 0.11126124457732058 14 0.35718432436652969 15 -0.15384529466042363
-		 16 -0.14275718116260358 17 -0.12922570646326581 27 0.011875698678204195 34 0.011875698678204195
-		 43 -0.20714740520968647 51 -0.021132172116506049;
+		 16 -0.14275718116260358 17 -0.12922570646326581 20 0.12311269139761709 27 0.011875698678204195
+		 29 0.011875698678204195 32 0.011875698678204195 34 0.011875698678204195 43 -0.20714740520968647
+		 51 -0.021132172116506049;
 createNode animCurveTA -n "l_arm_FK_ctrl_rotateX";
 	rename -uid "29591A20-406E-1A6A-DC3B-79997BA39B44";
 	setAttr ".tan" 18;
@@ -7890,7 +8082,7 @@ createNode animCurveTA -n "l_arm_FK_ctrl_rotateX";
 	setAttr -s 23 ".ktv[0:22]"  1 -24.357874729226804 5 -5.7785624392570814
 		 9 -5.7785624392570814 10 53.318110742707574 11 -174.0754230867139 12 -158.92602403529628
 		 13 -205.14041875375929 14 -169.65773800215325 15 -130.80439534269965 16 -26.438294503969988
-		 17 24.024310857561193 20 -19.441635268301209 23 -17.093913801996642 27 5.4163182013189264
+		 17 24.024310857561193 20 11.583761370748819 23 -17.093913801996642 27 5.4163182013189264
 		 29 -24.930357315332156 32 66.549279995330025 34 66.549279995330025 36 45.174075381876321
 		 37 46.546838035732769 39 44.996562493170323 41 43.280241014159586 43 7.7071682749170609
 		 51 9.9849665636438569;
@@ -7899,16 +8091,16 @@ createNode animCurveTA -n "l_arm_FK_ctrl_rotateX";
 	setAttr -s 23 ".kot[2:22]"  1 18 18 18 18 18 18 18 
 		18 18 18 18 18 18 18 18 18 18 18 18 18;
 	setAttr -s 23 ".kix[2:22]"  1 1 1 1 1 0.064098526770127812 0.033319478573556834 
-		0.030823609435110755 1 1 0.71299589956785991 1 1 1 1 1 1 0.94617210504963367 0.67995135513932548 
+		0.030823609435110755 1 0.32897037033629861 1 1 1 1 1 1 1 0.94617210504963367 0.67995135513932548 
 		1 1;
 	setAttr -s 23 ".kiy[2:22]"  0 0 0 0 0 0.99794357499104092 0.99944475202363559 
-		0.99952483966202244 0 0 0.70116820178857098 0 0 0 0 0 0 -0.32366394242477015 -0.73325722270168936 
+		0.99952483966202244 0 -0.94434024347202239 0 0 0 0 0 0 0 -0.32366394242477015 -0.73325722270168936 
 		0 0;
 	setAttr -s 23 ".kox[2:22]"  1 1 1 1 1 0.064098526770127812 0.033319478573556834 
-		0.030823609435110755 1 1 0.71299589956785991 1 1 1 1 1 1 0.94617210504963367 0.67995135513932548 
+		0.030823609435110755 1 0.32897037033629861 1 1 1 1 1 1 1 0.94617210504963367 0.67995135513932548 
 		1 1;
 	setAttr -s 23 ".koy[2:22]"  0 0 0 0 0 0.99794357499104092 0.99944475202363559 
-		0.99952483966202244 0 0 0.70116820178857098 0 0 0 0 0 0 -0.32366394242477015 -0.73325722270168936 
+		0.99952483966202244 0 -0.94434024347202239 0 0 0 0 0 0 0 -0.32366394242477015 -0.73325722270168936 
 		0 0;
 createNode animCurveTA -n "l_arm_FK_ctrl_rotateY";
 	rename -uid "6177696A-4743-B791-4EE5-CA8D39B563A3";
@@ -7917,7 +8109,7 @@ createNode animCurveTA -n "l_arm_FK_ctrl_rotateY";
 	setAttr -s 23 ".ktv[0:22]"  1 -18.241694483409315 5 2.3351731201683057
 		 9 2.3351731201683057 10 38.869311728403872 11 -66.768697056048694 12 19.692378059382733
 		 13 -31.455561606520209 14 -33.769381967015718 15 -68.467330080781622 16 -49.120501273674329
-		 17 -70.45691896668805 20 -71.094257526960291 23 15.466831557603596 27 -37.808782755158745
+		 17 -70.45691896668805 20 -59.736355764539702 23 15.466831557603596 27 -37.808782755158745
 		 29 -49.05850581690639 32 28.755471688141807 34 28.755471688141807 36 1.5102329103999605
 		 37 13.183136255727595 39 -4.7599516606604784 41 14.534565523538104 43 23.875962296529362
 		 51 44.986703913775379;
@@ -7926,16 +8118,16 @@ createNode animCurveTA -n "l_arm_FK_ctrl_rotateY";
 	setAttr -s 23 ".kot[2:22]"  1 18 18 18 18 18 18 18 
 		18 18 18 18 18 18 18 18 18 18 18 18 18;
 	setAttr -s 23 ".kix[2:22]"  1 1 1 1 0.32522558747362296 0.32522558747362296 
-		1 1 0.9661624788946277 1 1 0.21671391615258553 1 1 1 1 1 1 0.31634678294173796 0.61696729466059164 
+		1 1 1 0.21736224014803943 1 0.21671391615258553 1 1 1 1 1 1 0.31634678294173796 0.61696729466059164 
 		1;
 	setAttr -s 23 ".kiy[2:22]"  0 0 0 0 -0.94563646146520641 -0.94563646146520652 
-		0 0 -0.2579342249027608 0 0 -0.9762351553523414 0 0 0 0 0 0 0.94864361744672732 0.78698879110136677 
+		0 0 0 0.97609100833776041 0 -0.9762351553523414 0 0 0 0 0 0 0.94864361744672732 0.78698879110136677 
 		0;
 	setAttr -s 23 ".kox[2:22]"  1 1 1 1 0.32522558747362296 0.32522558747362296 
-		1 1 0.9661624788946277 1 1 0.21671391615258551 1 1 1 1 1 1 0.31634678294173801 0.61696729466059164 
+		1 1 1 0.21736224014803943 1 0.21671391615258551 1 1 1 1 1 1 0.31634678294173801 0.61696729466059164 
 		1;
 	setAttr -s 23 ".koy[2:22]"  0 0 0 0 -0.94563646146520652 -0.94563646146520641 
-		0 0 -0.2579342249027608 0 0 -0.9762351553523414 0 0 0 0 0 0 0.94864361744672743 0.78698879110136677 
+		0 0 0 0.97609100833776041 0 -0.9762351553523414 0 0 0 0 0 0 0.94864361744672743 0.78698879110136677 
 		0;
 createNode animCurveTA -n "l_arm_FK_ctrl_rotateZ";
 	rename -uid "F0C01952-4F5A-EE2E-FF2A-789F97342BD5";
@@ -7944,7 +8136,7 @@ createNode animCurveTA -n "l_arm_FK_ctrl_rotateZ";
 	setAttr -s 23 ".ktv[0:22]"  1 12.889672466869508 5 24.269741783996921
 		 9 24.269741783996921 10 131.95449865699052 11 -92.758265229570299 12 -112.66835472794227
 		 13 -63.239755623692965 14 -51.867896124719806 15 -163.74146265164225 16 -258.94952598208465
-		 17 -322.19710650839323 20 -276.42306365396001 23 -358.67474799626308 27 -328.74844931803443
+		 17 -322.19710650839323 20 -311.770076303704 23 -358.67474799626308 27 -328.74844931803443
 		 29 -279.1375573348264 32 -352.00007842887891 34 -352.00007842887891 36 -314.2122012391207
 		 37 -293.37945953548581 39 -307.96745753696018 41 -327.6341694140587 43 -338.79331591502881
 		 51 -334.83401981319645;
@@ -8106,7 +8298,7 @@ createNode animCurveTA -n "l_wrist_FK_ctrl_rotateZ";
 	setAttr ".wgt" no;
 	setAttr -s 17 ".ktv[0:16]"  1 4.5721997410097961 5 0.65062057929143524
 		 9 0.65062057929143524 10 2.0924206559607428 11 30.245255232011125 12 7.7504217238594384
-		 13 -0.40849457158626823 14 -5.1987938657684829 15 12.04542643029451 16 1.9190078636678485
+		 13 -0.40849457158626823 14 -5.1987938657684838 15 12.04542643029451 16 1.9190078636678485
 		 17 -1.1836563919625183 20 -1.1836563919625183 23 7.9786578259341532 27 1.9545344246865157
 		 29 -0.53089334570136271 32 1.9545344246865157 41 1.9545344246865157;
 	setAttr -s 17 ".kit[2:16]"  1 18 18 18 18 18 18 18 
@@ -8125,283 +8317,309 @@ createNode animCurveTL -n "tail_01_ctrl_translateX";
 	rename -uid "3761A09E-4DB2-F7A9-02C7-139533A1B858";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 14 ".ktv[0:13]"  1 -0.008455653110439566 6 -0.008455653110439566
+	setAttr -s 17 ".ktv[0:16]"  1 -0.008455653110439566 6 -0.008455653110439566
 		 8 -0.17261169428306519 10 -0.11639971712488087 11 -0.14893239459170188 12 -0.23270764420433873
-		 13 -0.23270764420433873 14 -0.44817582694895869 17 0.29187998933820475 23 -0.017607234090016244
-		 39 -0.017607234090016244 43 -0.12457266604490297 50 0.085492425197687308 54 0.082359202800774675;
-	setAttr -s 14 ".kit[1:13]"  1 1 18 18 18 18 18 18 
-		18 18 18 18 18;
-	setAttr -s 14 ".kot[1:13]"  1 1 18 18 18 18 18 18 
-		18 18 18 18 18;
-	setAttr -s 14 ".kix[1:13]"  1 1 1 0.58242344279619851 1 1 1 1 1 1 1 
-		1 1;
-	setAttr -s 14 ".kiy[1:13]"  0 0 0 -0.81288555976928478 0 0 0 0 0 0 
-		0 0 0;
-	setAttr -s 14 ".kox[1:13]"  1 1 1 0.58242344279619851 1 1 1 1 1 1 1 
-		1 1;
-	setAttr -s 14 ".koy[1:13]"  0 0 0 -0.81288555976928467 0 0 0 0 0 0 
-		0 0 0;
+		 13 -0.23270764420433873 14 -0.44817582694895869 15 -0.19561969565029122 16 0.079456560589110936
+		 17 -0.086316173617971462 20 0.15704184869583221 23 -0.017607234090016244 39 -0.017607234090016244
+		 43 -0.12457266604490297 50 0.085492425197687308 54 0.082359202800774675;
+	setAttr -s 17 ".kit[1:16]"  1 1 18 18 18 18 18 18 
+		18 18 18 18 18 18 18 18;
+	setAttr -s 17 ".kot[1:16]"  1 1 18 18 18 18 18 18 
+		18 18 18 18 18 18 18 18;
+	setAttr -s 17 ".kix[1:16]"  1 1 1 0.58242344279619851 1 1 1 0.15600450351627082 
+		1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".kiy[1:16]"  0 0 0 -0.81288555976928478 0 0 0 0.98775634388377476 
+		0 0 0 0 0 0 0 0;
+	setAttr -s 17 ".kox[1:16]"  1 1 1 0.58242344279619851 1 1 1 0.15600450351627082 
+		1 1 1 1 1 1 1 1;
+	setAttr -s 17 ".koy[1:16]"  0 0 0 -0.81288555976928467 0 0 0 0.98775634388377476 
+		0 0 0 0 0 0 0 0;
 createNode animCurveTL -n "tail_01_ctrl_translateY";
 	rename -uid "189D013B-48FC-B98B-D39F-57A548BC83DC";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 14 ".ktv[0:13]"  1 0.39335711091484865 6 0.39335711091484865
+	setAttr -s 17 ".ktv[0:16]"  1 0.39335711091484865 6 0.39335711091484865
 		 8 0.59916032206341518 10 0.10448441487140053 11 -0.47599571360270471 12 -0.090806645649048487
-		 13 -0.090806645649048487 14 -0.1872512007152688 17 0.54576932862064587 23 0.75149089640568401
-		 39 0.75149089640568401 43 0.7139090377197701 50 0.25295176847095585 54 0.075161525331634199;
-	setAttr -s 14 ".kit[1:13]"  1 1 18 18 18 18 18 18 
-		18 18 18 18 18;
-	setAttr -s 14 ".kot[1:13]"  1 1 18 18 18 18 18 18 
-		18 18 18 18 18;
-	setAttr -s 14 ".kix[1:13]"  1 1 0.11548431929141335 1 1 1 1 0.37544467533938158 
-		1 1 0.82828231061972168 0.58299304543594677 1;
-	setAttr -s 14 ".kiy[1:13]"  0 0 -0.9933093032876511 0 0 0 0 0.92684480672834668 
-		0 0 -0.56031099749554703 -0.81247714366209711 0;
-	setAttr -s 14 ".kox[1:13]"  1 1 0.11548431929141335 1 1 1 1 0.37544467533938158 
-		1 1 0.82828231061972168 0.58299304543594677 1;
-	setAttr -s 14 ".koy[1:13]"  0 0 -0.9933093032876511 0 0 0 0 0.92684480672834668 
-		0 0 -0.56031099749554691 -0.81247714366209711 0;
+		 13 -0.090806645649048487 14 -0.1872512007152688 15 -0.15347239645154095 16 0.29982513400344846
+		 17 -0.045932522610657486 20 0.26794403216812746 23 0.75149089640568401 39 0.75149089640568401
+		 43 0.7139090377197701 50 0.25295176847095585 54 0.075161525331634199;
+	setAttr -s 17 ".kit[1:16]"  1 1 18 18 18 18 18 18 
+		18 18 18 18 18 18 18 18;
+	setAttr -s 17 ".kot[1:16]"  1 1 18 18 18 18 18 18 
+		18 18 18 18 18 18 18 18;
+	setAttr -s 17 ".kix[1:16]"  1 1 0.11548431929141335 1 1 1 1 0.38028082398567142 
+		1 1 0.29915263611007836 1 1 0.82828231061972168 0.58299304543594677 1;
+	setAttr -s 17 ".kiy[1:16]"  0 0 -0.9933093032876511 0 0 0 0 0.92487106934360241 
+		0 0 0.95420527157860058 0 0 -0.56031099749554703 -0.81247714366209711 0;
+	setAttr -s 17 ".kox[1:16]"  1 1 0.11548431929141335 1 1 1 1 0.38028082398567142 
+		1 1 0.29915263611007836 1 1 0.82828231061972168 0.58299304543594677 1;
+	setAttr -s 17 ".koy[1:16]"  0 0 -0.9933093032876511 0 0 0 0 0.92487106934360241 
+		0 0 0.95420527157860058 0 0 -0.56031099749554691 -0.81247714366209711 0;
 createNode animCurveTL -n "tail_01_ctrl_translateZ";
 	rename -uid "FE9E3CC3-42C8-961C-249A-A88CD457D3B2";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 14 ".ktv[0:13]"  1 -0.093946093655371765 6 -0.093946093655371765
+	setAttr -s 17 ".ktv[0:16]"  1 -0.093946093655371765 6 -0.093946093655371765
 		 8 -0.015661901672386801 10 -0.065243673645848446 11 0.024462444830417089 12 0.25532987770862808
-		 13 0.25532987770862808 14 0.11700558894603363 17 -0.34486719212423156 23 -0.20151532339611977
-		 39 -0.20151532339611977 43 -0.48034217734626572 50 -0.2421135180495764 54 0.053859065136423072;
-	setAttr -s 14 ".kit[1:13]"  1 1 18 18 18 18 18 18 
-		18 18 18 18 18;
-	setAttr -s 14 ".kot[1:13]"  1 1 18 18 18 18 18 18 
-		18 18 18 18 18;
-	setAttr -s 14 ".kix[1:13]"  1 1 1 0.25158919883860104 1 1 0.2675622772542417 
-		1 1 1 1 0.65115702366049155 1;
-	setAttr -s 14 ".kiy[1:13]"  0 0 0 0.96783411544941456 0 0 -0.96354056883481787 
-		0 0 0 0 0.7589430351071218 0;
-	setAttr -s 14 ".kox[1:13]"  1 1 1 0.25158919883860104 1 1 0.2675622772542417 
-		1 1 1 1 0.65115702366049155 1;
-	setAttr -s 14 ".koy[1:13]"  0 0 0 0.96783411544941467 0 0 -0.96354056883481787 
-		0 0 0 0 0.7589430351071218 0;
+		 13 0.25532987770862808 14 0.11700558894603363 15 0.13343026144962455 16 -0.24563687921514732
+		 17 0.020605978362306061 20 -0.19383345266645019 23 -0.20151532339611977 39 -0.20151532339611977
+		 43 -0.48034217734626572 50 -0.2421135180495764 54 0.053859065136423072;
+	setAttr -s 17 ".kit[1:16]"  1 1 18 18 18 18 18 18 
+		18 18 18 18 18 18 18 18;
+	setAttr -s 17 ".kot[1:16]"  1 1 18 18 18 18 18 18 
+		18 18 18 18 18 18 18 18;
+	setAttr -s 17 ".kix[1:16]"  1 1 1 0.25158919883860104 1 1 1 1 1 1 0.98342612995921275 
+		1 1 1 0.65115702366049155 1;
+	setAttr -s 17 ".kiy[1:16]"  0 0 0 0.96783411544941456 0 0 0 0 0 0 -0.18130925766062186 
+		0 0 0 0.7589430351071218 0;
+	setAttr -s 17 ".kox[1:16]"  1 1 1 0.25158919883860104 1 1 1 1 1 1 0.98342612995921275 
+		1 1 1 0.65115702366049155 1;
+	setAttr -s 17 ".koy[1:16]"  0 0 0 0.96783411544941467 0 0 0 0 0 0 -0.18130925766062186 
+		0 0 0 0.7589430351071218 0;
 createNode animCurveTA -n "tail_01_ctrl_rotateX";
 	rename -uid "EF91961C-43B3-F3DB-38FB-8CA25BC5E1EB";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 21 ".ktv[0:20]"  1 20.118027267348072 3 30.155059964666687
+	setAttr -s 23 ".ktv[0:22]"  1 20.118027267348072 3 30.155059964666687
 		 6 20.118027267348072 8 44.947747329770024 10 49.791789320749892 11 -68.06260661436751
-		 12 31.128181356018182 13 70.533051062861603 14 83.187702086701563 17 50.667839155279545
-		 20 68.515827011562692 23 21.309405899119092 25 25.404546724398589 29 22.647878387541081
-		 34 27.96950616397703 39 32.573816310007984 43 48.588929460309643 47 39.142546769145454
-		 54 26.378304041978534 59 9.2946791168953808 62 4.4285241026155591;
-	setAttr -s 21 ".kit[2:20]"  1 1 18 18 18 18 18 18 
-		18 18 18 18 18 18 18 18 18 18 18;
-	setAttr -s 21 ".kot[2:20]"  1 1 18 18 18 18 18 18 
-		18 18 18 18 18 18 18 18 18 18 18;
-	setAttr -s 21 ".kix[2:20]"  0.43174540196246569 1 1 1 0.03442977634975012 
-		0.091331857078387091 1 1 1 1 1 1 0.92336840409000975 0.72150570578230078 1 0.76352753220554981 
-		0.69245555718502472 0.65641017042357075 1;
-	setAttr -s 21 ".kiy[2:20]"  -0.90199551433711078 0 0 0 0.99940711949660743 
-		0.99582051188083731 0 0 0 0 0 0 0.38391508218389697 0.69240848963858315 0 -0.64577527636485366 
-		-0.72146053344834937 -0.75440419415887328 0;
-	setAttr -s 21 ".kox[2:20]"  0.43174540919768706 1 1 1 0.03442977634975012 
-		0.091331857078387091 1 1 1 1 1 1 0.92336840409000986 0.72150570578230078 1 0.7635275322055497 
-		0.69245555718502472 0.65641017042357075 1;
-	setAttr -s 21 ".koy[2:20]"  -0.90199551087392993 0 0 0 0.99940711949660743 
-		0.99582051188083742 0 0 0 0 0 0 0.38391508218389703 0.69240848963858315 0 -0.64577527636485366 
-		-0.72146053344834937 -0.75440419415887316 0;
+		 12 31.128181356018182 13 70.533051062861603 14 83.187702086701563 15 99.655045444964486
+		 16 60.002244255965522 17 3.8098804362359586 20 32.940859809368781 23 21.309405899119092
+		 25 25.404546724398589 29 22.647878387541081 34 27.96950616397703 39 32.573816310007984
+		 43 48.588929460309643 47 39.142546769145454 54 26.378304041978534 59 9.2946791168953808
+		 62 4.4285241026155591;
+	setAttr -s 23 ".kit[2:22]"  1 1 18 18 18 18 18 18 
+		18 18 18 18 18 18 18 18 18 18 18 18 18;
+	setAttr -s 23 ".kot[2:22]"  1 1 18 18 18 18 18 18 
+		18 18 18 18 18 18 18 18 18 18 18 18 18;
+	setAttr -s 23 ".kix[2:22]"  0.43174540196246569 1 1 1 0.03442977634975012 
+		0.091331857078387091 0.16179320467056163 1 0.049754567887983346 1 1 1 1 1 0.92336840409000975 
+		0.72150570578230078 1 0.76352753220554981 0.69245555718502472 0.65641017042357075 
+		1;
+	setAttr -s 23 ".kiy[2:22]"  -0.90199551433711078 0 0 0 0.99940711949660743 
+		0.99582051188083731 0.98682468499852083 0 -0.99876147451445085 0 0 0 0 0 0.38391508218389697 
+		0.69240848963858315 0 -0.64577527636485366 -0.72146053344834937 -0.75440419415887328 
+		0;
+	setAttr -s 23 ".kox[2:22]"  0.43174540919768706 1 1 1 0.03442977634975012 
+		0.091331857078387091 0.1617932046705616 1 0.049754567887983346 1 1 1 1 1 0.92336840409000986 
+		0.72150570578230078 1 0.7635275322055497 0.69245555718502472 0.65641017042357075 
+		1;
+	setAttr -s 23 ".koy[2:22]"  -0.90199551087392993 0 0 0 0.99940711949660743 
+		0.99582051188083742 0.98682468499852083 0 -0.99876147451445085 0 0 0 0 0 0.38391508218389703 
+		0.69240848963858315 0 -0.64577527636485366 -0.72146053344834937 -0.75440419415887316 
+		0;
 createNode animCurveTA -n "tail_01_ctrl_rotateY";
 	rename -uid "96B3DC79-4B3D-3A6B-1D5F-168892E1EA04";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 16 ".ktv[0:15]"  1 0 6 0 8 19.566236528539079 10 21.982923406739395
+	setAttr -s 18 ".ktv[0:17]"  1 0 6 0 8 19.566236528539079 10 21.982923406739395
 		 11 64.685395266229918 12 76.563692288108712 13 -19.36574990707463 14 -15.855218186460476
-		 17 10.608002750898761 20 -24.9120558032254 23 21.44884682177436 25 32.077895188366909
-		 29 -19.262721895934142 34 -7.7850309928174175 39 -10.883198246051345 43 2.0671251426793087;
-	setAttr -s 16 ".kit[1:15]"  1 1 1 18 18 18 18 18 
-		18 18 18 18 18 18 18;
-	setAttr -s 16 ".kot[1:15]"  1 1 1 18 18 18 18 18 
-		18 18 18 18 18 18 18;
-	setAttr -s 16 ".kix[1:15]"  1 1 0.031429487473092481 0.087145776341814918 
-		1 1 0.30355561194167141 1 1 0.20500286613358454 1 1 1 1 1;
-	setAttr -s 16 ".kiy[1:15]"  0 0 0.99950597162657251 0.99619556998903713 
-		0 0 0.95281372285390464 0 0 0.97876137279574726 0 0 0 0 0;
-	setAttr -s 16 ".kox[1:15]"  1 1 0.031429485055871939 0.087145776341814918 
-		1 1 0.30355561194167135 1 1 0.20500286613358451 1 1 1 1 1;
-	setAttr -s 16 ".koy[1:15]"  0 0 0.99950597170258204 0.99619556998903713 
-		0 0 0.95281372285390464 0 0 0.97876137279574715 0 0 0 0 0;
+		 15 -13.118606432460103 16 4.6772867035811911 17 -9.6090490054968942 20 17.66495949063702
+		 23 21.44884682177436 25 32.077895188366909 29 -19.262721895934142 34 -7.7850309928174175
+		 39 -10.883198246051345 43 2.0671251426793087;
+	setAttr -s 18 ".kit[1:17]"  1 1 1 18 18 18 18 18 
+		18 18 18 18 18 18 18 18 18;
+	setAttr -s 18 ".kot[1:17]"  1 1 1 18 18 18 18 18 
+		18 18 18 18 18 18 18 18 18;
+	setAttr -s 18 ".kix[1:17]"  1 1 0.031429487473092481 0.087145776341814918 
+		1 1 0.60724311250137442 0.27922261390043457 1 1 0.53359357950127895 0.63784276362385273 
+		1 1 1 1 1;
+	setAttr -s 18 ".kiy[1:17]"  0 0 0.99950597162657251 0.99619556998903713 
+		0 0 0.79451608059223255 0.96022639616218053 0 0 0.8457410312353375 0.77016661112559648 
+		0 0 0 0 0;
+	setAttr -s 18 ".kox[1:17]"  1 1 0.031429485055871939 0.087145776341814918 
+		1 1 0.60724311250137453 0.27922261390043457 1 1 0.53359357950127895 0.63784276362385273 
+		1 1 1 1 1;
+	setAttr -s 18 ".koy[1:17]"  0 0 0.99950597170258204 0.99619556998903713 
+		0 0 0.79451608059223267 0.96022639616218053 0 0 0.8457410312353375 0.77016661112559648 
+		0 0 0 0 0;
 createNode animCurveTA -n "tail_01_ctrl_rotateZ";
 	rename -uid "9C49554D-44DC-9ECE-D2AB-EDAE6F63BB18";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 16 ".ktv[0:15]"  1 0 6 0 8 -14.355317837840261 10 -2.4530448411165788
+	setAttr -s 18 ".ktv[0:17]"  1 0 6 0 8 -14.355317837840261 10 -2.4530448411165788
 		 11 -24.798790826395742 12 154.59074140262155 13 197.33521733782612 14 225.73623811862367
-		 17 361.06507759996384 20 296.98613462089133 23 382.10523922052425 25 385.83202498887778
-		 29 363.83857951849416 34 359.56906483273616 39 345.52800707244268 43 360.44240831957381;
-	setAttr -s 16 ".kit[1:15]"  1 1 18 18 18 18 18 18 
-		18 18 18 18 18 18 18;
-	setAttr -s 16 ".kot[1:15]"  1 1 18 18 18 18 18 18 
-		18 18 18 18 18 18 18;
-	setAttr -s 16 ".kix[1:15]"  1 1 1 1 0.021489486204031832 0.066960418405056107 
-		0.058224543193092233 1 1 0.39274224061533031 1 0.68176798491183366 0.79348190246965034 
+		 15 172.0688359304157 16 331.31679183747565 17 340.33479268178519 20 382.60546055726184
+		 23 382.10523922052425 25 385.83202498887778 29 363.83857951849416 34 359.56906483273616
+		 39 345.52800707244268 43 360.44240831957381;
+	setAttr -s 18 ".kit[1:17]"  1 1 18 18 18 18 18 18 
+		18 18 18 18 18 18 18 18 18;
+	setAttr -s 18 ".kot[1:17]"  1 1 18 18 18 18 18 18 
+		18 18 18 18 18 18 18 18 18;
+	setAttr -s 18 ".kix[1:17]"  1 1 1 1 0.021489486204031832 0.066960418405056107 
+		1 1 0.08790134670148668 0.18304165363182553 1 1 1 0.68176798491183366 0.79348190246965034 
 		1 1;
-	setAttr -s 16 ".kiy[1:15]"  0 0 0 0 0.99976907432801043 0.99775563259097644 
-		0.99830351224963432 0 0 0.91964859181996794 0 -0.73156846210676529 -0.6085938468742057 
+	setAttr -s 18 ".kiy[1:17]"  0 0 0 0 0.99976907432801043 0.99775563259097644 
+		0 0 0.99612918501972669 0.98310515868635684 0 0 0 -0.73156846210676529 -0.6085938468742057 
 		0 0;
-	setAttr -s 16 ".kox[1:15]"  1 1 1 1 0.021489486204031828 0.066960418405056121 
-		0.058224543193092233 1 1 0.39274224061533031 1 0.68176798491183377 0.79348190246965045 
+	setAttr -s 18 ".kox[1:17]"  1 1 1 1 0.021489486204031828 0.066960418405056121 
+		1 1 0.087901346701486693 0.18304165363182553 1 1 1 0.68176798491183377 0.79348190246965045 
 		1 1;
-	setAttr -s 16 ".koy[1:15]"  0 0 0 0 0.99976907432801032 0.99775563259097666 
-		0.99830351224963432 0 0 0.91964859181996783 0 -0.73156846210676529 -0.60859384687420581 
+	setAttr -s 18 ".koy[1:17]"  0 0 0 0 0.99976907432801032 0.99775563259097666 
+		0 0 0.9961291850197268 0.98310515868635684 0 0 0 -0.73156846210676529 -0.60859384687420581 
 		0 0;
 createNode animCurveTU -n "tail_01_ctrl_scaleX";
 	rename -uid "1CB80803-4FEE-97C3-6D7E-2BAAB3DFAD51";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 1 6 1 8 1 10 1 12 1 13 1 14 1 39 1;
+	setAttr -s 10 ".ktv[0:9]"  1 1 6 1 8 1 10 1 12 1 13 1 14 1 15 1 16 1
+		 39 1;
 createNode animCurveTU -n "tail_01_ctrl_scaleY";
 	rename -uid "46E488ED-48E2-0A65-6C8A-15ADE8272F5F";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 1 6 1 8 1 10 1 12 1 13 1 14 1 39 1;
+	setAttr -s 10 ".ktv[0:9]"  1 1 6 1 8 1 10 1 12 1 13 1 14 1 15 1 16 1
+		 39 1;
 createNode animCurveTU -n "tail_01_ctrl_scaleZ";
 	rename -uid "2DC1D3ED-450A-EAAB-155F-BBB01DAC0722";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 1 6 1 8 1 10 1 12 1 13 1 14 1 39 1;
+	setAttr -s 10 ".ktv[0:9]"  1 1 6 1 8 1 10 1 12 1 13 1 14 1 15 1 16 1
+		 39 1;
 createNode animCurveTU -n "tail_01_ctrl_follow";
 	rename -uid "8BC51012-4E50-D938-666A-B29475034581";
 	setAttr ".tan" 9;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  1 0 6 0 8 0 10 0 12 0 13 0 14 0 39 0;
-	setAttr -s 8 ".kot[0:7]"  5 5 5 5 5 5 5 5;
-	setAttr -s 8 ".kox[0:7]"  1 1 1 0 1 0 1 0;
-	setAttr -s 8 ".koy[0:7]"  0 0 0 0 0 0 0 0;
-	setAttr -s 8 ".ots[0:7]"  9 9 9 0 9 0 9 0;
+	setAttr -s 10 ".ktv[0:9]"  1 0 6 0 8 0 10 0 12 0 13 0 14 0 15 0 16 0
+		 39 0;
+	setAttr -s 10 ".kot[0:9]"  5 5 5 5 5 5 5 5 
+		5 5;
+	setAttr -s 10 ".kox[0:9]"  1 1 1 0 1 0 1 0 0 0;
+	setAttr -s 10 ".koy[0:9]"  0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 10 ".ots[0:9]"  9 9 9 0 9 0 9 0 
+		0 0;
 createNode animCurveTL -n "tail_02_ctrl_translateX";
 	rename -uid "BA11A658-49A6-2011-7C6D-E29DAF107A31";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  1 0 5 0 8 0 10 0 11 -0.017177200247287881
-		 12 0.09191088534119074 13 0.35121396835339047 14 0 20 0 41 0 50 0;
+	setAttr -s 16 ".ktv[0:15]"  1 0 5 0 8 0 10 0 11 -0.017177200247287881
+		 12 0.09191088534119074 13 0.35121396835339047 14 0.47445983414043119 15 -0.44188564061309038
+		 16 0.40059227998939662 17 0 20 -0.19912253849923561 23 0 25 0 41 0 50 0;
 createNode animCurveTL -n "tail_02_ctrl_translateY";
 	rename -uid "0AFC7744-4D44-FDAD-CFA5-0993C58DEEB6";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  1 0 5 0 8 0 10 0 11 0.57103488735764785
-		 12 0.14188239371240294 13 -0.45731495584683429 14 0 20 0 41 0 50 0;
+	setAttr -s 16 ".ktv[0:15]"  1 0 5 0 8 0 10 0 11 0.57103488735764785
+		 12 0.14188239371240294 13 -0.45731495584683429 14 -0.20269351893929061 15 -0.37384009718254702
+		 16 -0.20556671953251954 17 0 20 -0.23152979635538451 23 0 25 0 41 0 50 0;
 createNode animCurveTL -n "tail_02_ctrl_translateZ";
 	rename -uid "09DAB04F-4022-03B0-979C-6A8710A52DC6";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  1 0 5 0 8 0 10 0 11 -0.66107854379312847
-		 12 0.057836914540849174 13 0.10333912828345958 14 0 20 0 41 0 50 0;
+	setAttr -s 16 ".ktv[0:15]"  1 0 5 0 8 0 10 0 11 -0.66107854379312847
+		 12 0.057836914540849174 13 0.10333912828345958 14 0.080117740075672753 15 -0.13367067567827609
+		 16 -0.16205511233894035 17 0 20 -1.0386047578750928 23 0 25 0 41 0 50 0;
 createNode animCurveTA -n "tail_02_ctrl_rotateX";
 	rename -uid "0F38D78F-4D5E-980C-C0F4-F6898CA79C09";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 20 ".ktv[0:19]"  1 -4.0855243508467272 5 -4.0855243508467272
+	setAttr -s 22 ".ktv[0:21]"  1 -4.0855243508467272 5 -4.0855243508467272
 		 8 -3.2250267147481613 10 -19.94851532112687 11 19.482051525405204 12 -9.031205457928106
-		 13 -22.46373311333511 14 -14.261069033772435 17 -13.107960151212412 20 -6.7263729230559202
-		 23 -2.0744490187394673 25 -2.1325437185864002 29 -2.0833802943391868 34 -7.2154076195507502
-		 41 -7.2154076195507502 43 -19.134643288114432 50 -19.134643288114432 54 11.995476079389709
-		 56 24.631129043992722 61 13.803562476079861;
-	setAttr -s 20 ".kit[1:19]"  1 1 18 18 18 18 18 18 
-		18 18 18 18 18 18 18 18 1 18 18;
-	setAttr -s 20 ".kot[1:19]"  1 1 18 18 18 18 18 18 
-		18 18 18 18 18 18 18 18 1 18 18;
-	setAttr -s 20 ".kix[1:19]"  1 1 1 1 0.11309868306576182 1 0.90046189539962707 
-		0.90046189539962707 0.79222042934384307 1 1 1 1 1 1 1 0.20470627086911397 1 1;
-	setAttr -s 20 ".kiy[1:19]"  0 0 0 0 -0.99358375987572911 0 0.43493490884649749 
-		0.43493490884649755 0.61023502958307541 0 0 0 0 0 0 0 0.97882344815950384 0 0;
-	setAttr -s 20 ".kox[1:19]"  1 1 1 1 0.1130986830657618 1 0.90046189539962707 
-		0.90046189539962707 0.79222042934384307 1 1 1 1 1 1 1 0.20470630472529666 1 1;
-	setAttr -s 20 ".koy[1:19]"  0 0 0 0 -0.993583759875729 0 0.43493490884649755 
-		0.43493490884649755 0.61023502958307541 0 0 0 0 0 0 0 0.97882344107898955 0 0;
+		 13 -22.46373311333511 14 -14.261069033772435 15 -36.783576642332775 16 -13.53503751512353
+		 17 19.027214001237116 20 3.7417166432988704 23 -2.0744490187394673 25 -2.1325437185864002
+		 29 -2.0833802943391868 34 -7.2154076195507502 41 -7.2154076195507502 43 -19.134643288114432
+		 50 -19.134643288114432 54 11.995476079389709 56 24.631129043992722 61 13.803562476079861;
+	setAttr -s 22 ".kit[1:21]"  1 1 18 18 18 18 18 18 
+		18 18 18 18 18 18 18 18 18 18 1 18 18;
+	setAttr -s 22 ".kot[1:21]"  1 1 18 18 18 18 18 18 
+		18 18 18 18 18 18 18 18 18 18 1 18 18;
+	setAttr -s 22 ".kix[1:21]"  1 1 1 1 0.11309868306576182 1 1 1 0.08523926924878239 
+		1 0.56163455409363916 0.99933446784724278 1 1 1 1 1 1 0.20470627086911397 1 1;
+	setAttr -s 22 ".kiy[1:21]"  0 0 0 0 -0.99358375987572911 0 0 0 0.99636051054722841 
+		0 -0.82738541662760712 -0.036477683211358823 0 0 0 0 0 0 0.97882344815950384 0 0;
+	setAttr -s 22 ".kox[1:21]"  1 1 1 1 0.1130986830657618 1 1 1 0.085239269248782404 
+		1 0.56163455409363916 0.99933446784724267 1 1 1 1 1 1 0.20470630472529666 1 1;
+	setAttr -s 22 ".koy[1:21]"  0 0 0 0 -0.993583759875729 0 0 0 0.99636051054722841 
+		0 -0.82738541662760712 -0.036477683211358816 0 0 0 0 0 0 0.97882344107898955 0 0;
 createNode animCurveTA -n "tail_02_ctrl_rotateY";
 	rename -uid "45023BA2-4596-FEF9-D2B2-27A7FD0FBBED";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 16 ".ktv[0:15]"  1 0 5 0 8 0 10 -3.1224486520975074 11 -8.4124986161148598
-		 12 -14.437690616002261 13 -20.404635538986888 14 -22.988323889487411 17 0.52033328138983859
-		 20 0.26016664069491929 23 0 25 13.401429048845879 29 -5.3060359088849705 34 -6.2497158892903419
-		 41 -6.2497158892903419 50 -6.2497158892903419;
-	setAttr -s 16 ".kit[3:15]"  1 18 1 18 18 18 18 18 
-		18 18 18 18 18;
-	setAttr -s 16 ".kot[3:15]"  1 18 1 18 18 18 18 18 
-		18 18 18 18 18;
-	setAttr -s 16 ".kix[3:15]"  0.4450889431580517 0.38877174057207414 
-		0.33271396645505902 0.48753757426049699 1 1 0.99934085892648761 1 1 0.97300811253339081 
+	setAttr -s 18 ".ktv[0:17]"  1 0 5 0 8 0 10 -3.1224486520975074 11 -8.4124986161148598
+		 12 -14.437690616002261 13 -20.404635538986888 14 -22.988323889487411 15 70.333133189501993
+		 16 -6.2275220176582806 17 -23.619649898631476 20 0.26016664069491929 23 0 25 13.401429048845879
+		 29 -5.3060359088849705 34 -6.2497158892903419 41 -6.2497158892903419 50 -6.2497158892903419;
+	setAttr -s 18 ".kit[3:17]"  1 18 1 18 18 18 18 18 
+		18 18 18 18 18 18 18;
+	setAttr -s 18 ".kot[3:17]"  1 18 1 18 18 18 18 18 
+		18 18 18 18 18 18 18;
+	setAttr -s 18 ".kix[3:17]"  0.4450889431580517 0.38877174057207414 
+		0.33271396645505902 0.48753757426049699 1 1 0.050754160332768201 1 1 1 1 0.97300811253339081 
 		1 1 1;
-	setAttr -s 16 ".kiy[3:15]"  -0.89548636655085301 -0.92133410537793492 
-		-0.94302779202192222 -0.87310200645983538 0 0 -0.03630217183682298 0 0 -0.23077091009095654 
+	setAttr -s 18 ".kiy[3:17]"  -0.89548636655085301 -0.92133410537793492 
+		-0.94302779202192222 -0.87310200645983538 0 0 -0.99871117707218815 0 0 0 0 -0.23077091009095654 
 		0 0 0;
-	setAttr -s 16 ".kox[3:15]"  0.4450889325029731 0.3887717405720742 0.33271391271031248 
-		0.48753757426049704 1 1 0.99934085892648761 1 1 0.97300811253339081 1 1 1;
-	setAttr -s 16 ".koy[3:15]"  -0.89548637184681035 -0.92133410537793503 
-		-0.94302781098385147 -0.87310200645983538 0 0 -0.03630217183682298 0 0 -0.23077091009095654 
+	setAttr -s 18 ".kox[3:17]"  0.4450889325029731 0.3887717405720742 0.33271391271031248 
+		0.48753757426049704 1 1 0.050754160332768208 1 1 1 1 0.97300811253339081 1 1 1;
+	setAttr -s 18 ".koy[3:17]"  -0.89548637184681035 -0.92133410537793503 
+		-0.94302781098385147 -0.87310200645983538 0 0 -0.99871117707218815 0 0 0 0 -0.23077091009095654 
 		0 0 0;
 createNode animCurveTA -n "tail_02_ctrl_rotateZ";
 	rename -uid "A2C5B6E5-4A29-1230-4CCF-589AD7AFAA4B";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 16 ".ktv[0:15]"  1 0 5 0 8 0 10 0.51483276967477065 11 1.9664181877056284
-		 12 3.8127133510653892 13 5.2234002594805995 14 5.6689367694737181 17 -0.12115970906224881
-		 20 -0.060579854531124404 23 0 25 -0.49448036462284994 29 0.19274582824005698 34 -6.9309074566182538
-		 41 -6.9309074566182538 50 -6.9309074566182538;
-	setAttr -s 16 ".kit[3:15]"  1 18 1 18 18 18 18 18 
-		18 18 18 18 18;
-	setAttr -s 16 ".kot[3:15]"  1 18 1 18 18 18 18 18 
-		18 18 18 18 18;
-	setAttr -s 16 ".kix[3:15]"  0.92096050734768631 0.8228082896404868 
-		0.7776101653530324 0.9320431924453525 1 1 0.99996422844147981 1 1 1 1 1 1;
-	setAttr -s 16 ".kiy[3:15]"  0.38965593015619843 0.56831902880239449 
-		0.62874671429728346 0.36234719181508196 0 0 0.008458240800299258 0 0 0 0 0 0;
-	setAttr -s 16 ".kox[3:15]"  0.92096049205821295 0.82280828964048669 
-		0.77761030690609656 0.9320431924453525 1 1 0.99996422844147981 1 1 1 1 1 1;
-	setAttr -s 16 ".koy[3:15]"  0.38965596629320892 0.56831902880239438 
-		0.62874653922976498 0.3623471918150819 0 0 0.008458240800299258 0 0 0 0 0 0;
+	setAttr -s 18 ".ktv[0:17]"  1 0 5 0 8 0 10 0.51483276967477065 11 1.9664181877056284
+		 12 3.8127133510653892 13 5.2234002594805995 14 5.6689367694737181 15 -14.024632737298687
+		 16 1.5408124282953022 17 5.8440984485709917 20 -0.060579854531124404 23 0 25 -0.49448036462284994
+		 29 0.19274582824005698 34 -6.9309074566182538 41 -6.9309074566182538 50 -6.9309074566182538;
+	setAttr -s 18 ".kit[3:17]"  1 18 1 18 18 18 18 18 
+		18 18 18 18 18 18 18;
+	setAttr -s 18 ".kot[3:17]"  1 18 1 18 18 18 18 18 
+		18 18 18 18 18 18 18;
+	setAttr -s 18 ".kix[3:17]"  0.92096050734768631 0.8228082896404868 
+		0.7776101653530324 0.9320431924453525 1 1 0.23365764448637949 1 1 1 1 1 1 1 1;
+	setAttr -s 18 ".kiy[3:17]"  0.38965593015619843 0.56831902880239449 
+		0.62874671429728346 0.36234719181508196 0 0 0.97231893181870976 0 0 0 0 0 0 0 0;
+	setAttr -s 18 ".kox[3:17]"  0.92096049205821295 0.82280828964048669 
+		0.77761030690609656 0.9320431924453525 1 1 0.23365764448637949 1 1 1 1 1 1 1 1;
+	setAttr -s 18 ".koy[3:17]"  0.38965596629320892 0.56831902880239438 
+		0.62874653922976498 0.3623471918150819 0 0 0.97231893181870988 0 0 0 0 0 0 0 0;
 createNode animCurveTU -n "tail_02_ctrl_scaleX";
 	rename -uid "5E767469-4368-5FA1-59D0-7BB5BE6DCD69";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  1 1 5 1 8 1 10 1 11 1 13 1 14 1 20 1 41 1
-		 50 1;
+	setAttr -s 12 ".ktv[0:11]"  1 1 5 1 8 1 10 1 11 1 13 1 14 1 15 1 16 1
+		 20 1 41 1 50 1;
 createNode animCurveTU -n "tail_02_ctrl_scaleY";
 	rename -uid "2E9A7584-4915-5BBA-0502-9DABEDFC9DDF";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  1 1 5 1 8 1 10 1 11 1 13 1 14 1 20 1 41 1
-		 50 1;
+	setAttr -s 12 ".ktv[0:11]"  1 1 5 1 8 1 10 1 11 1 13 1 14 1 15 1 16 1
+		 20 1 41 1 50 1;
 createNode animCurveTU -n "tail_02_ctrl_scaleZ";
 	rename -uid "A22210FB-4455-F196-555C-C89EF7132969";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  1 1 5 1 8 1 10 1 11 1 13 1 14 1 20 1 41 1
-		 50 1;
+	setAttr -s 12 ".ktv[0:11]"  1 1 5 1 8 1 10 1 11 1 13 1 14 1 15 1 16 1
+		 20 1 41 1 50 1;
 createNode animCurveTL -n "tail_03_ctrl_translateX";
 	rename -uid "8118FEAD-4D0D-A335-DD82-BEA7E994ACAA";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 8 0 10 0 11 -0.26051292708207691
-		 12 0.30333456246041057 13 0.45447868983045503 14 0 20 0 41 0 43 0 50 0;
+	setAttr -s 15 ".ktv[0:14]"  1 0 5 0 8 0 10 0 11 -0.26051292708207691
+		 12 0.30333456246041057 13 0.45447868983045503 14 0.25537680540405328 15 0.3217505067667959
+		 16 0.34011490226735086 17 -0.025524514273913099 20 0 41 0 43 0 50 0;
 createNode animCurveTL -n "tail_03_ctrl_translateY";
 	rename -uid "F6E36673-445B-88C1-2D2B-00A10A16DA38";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 8 0 10 0 11 0.7578067716148007 12 0.35190585221016657
-		 13 -0.41662897728598386 14 0 20 0 41 0 43 0 50 0;
+	setAttr -s 15 ".ktv[0:14]"  1 0 5 0 8 0 10 0 11 0.7578067716148007 12 0.35190585221016657
+		 13 -0.41662897728598386 14 -0.10707650378877144 15 1.4953606087029581 16 -0.021498326910402279
+		 17 -0.31655060362698073 20 0 41 0 43 0 50 0;
 createNode animCurveTL -n "tail_03_ctrl_translateZ";
 	rename -uid "5421096D-4F87-B9A8-2730-2395BB19D806";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 8 0 10 0 11 -1.2811620839622697
-		 12 -0.53538873328687231 13 -0.5448776140719056 14 0 20 0 41 0 43 0 50 0;
+	setAttr -s 15 ".ktv[0:14]"  1 0 5 0 8 0 10 0 11 -1.2811620839622697
+		 12 -0.53538873328687231 13 -0.5448776140719056 14 -0.24112108547567462 15 -0.56807012105740728
+		 16 -0.10907357179972306 17 -0.44736759263999509 20 0 41 0 43 0 50 0;
 createNode animCurveTA -n "tail_03_ctrl_rotateX";
 	rename -uid "DF2548F3-45A1-8663-A934-5F879FBEA44E";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
 	setAttr -s 23 ".ktv[0:22]"  1 0 5 0 6 0.35311422357941036 8 1.3111880462723675
 		 10 22.210466713977656 11 35.023838313936245 12 41.922733712909036 13 25.207262941551924
-		 14 -4.19828381534158 15 -5.5986122705105759 17 -8.3873815989058009 19 0.7284281611643294
-		 20 6.0640194878529075 23 11.705792988788826 25 12.289296090079494 29 14.040896527173251
+		 14 -4.19828381534158 15 46.85313543720271 16 -7.3420884166718716 17 14.482870828831386
+		 20 1.2789278505257442 23 11.705792988788826 25 12.289296090079494 29 14.040896527173251
 		 34 12.028487120759312 41 12.028487120759312 43 12.028487120759312 50 12.028487120759312
 		 54 -7.2505631504681283 56 5.1166486899184491 60 -6.1547097904829373;
 	setAttr -s 23 ".kit[1:22]"  1 18 1 18 18 18 18 18 
@@ -8409,20 +8627,16 @@ createNode animCurveTA -n "tail_03_ctrl_rotateX";
 	setAttr -s 23 ".kot[1:22]"  1 18 1 18 18 18 18 18 
 		18 18 18 18 18 18 18 18 18 18 18 18 18 18;
 	setAttr -s 23 ".kix[1:22]"  1 0.98365135669154391 1 0.20780418384456817 
-		0.23540988176893674 1 0.10297401786129082 0.49407208683732196 0.86318657549985123 
-		1 0.44404983505034334 0.65632593418810803 0.93888871328033363 0.9869712008219288 
+		0.23540988176893674 1 0.10297401786129082 1 1 1 1 1 0.93888871328033363 0.9869712008219288 
 		1 1 1 1 1 1 1 1;
 	setAttr -s 23 ".kiy[1:22]"  0 0.18008333759369632 0 0.97817044587162461 
-		0.9718961814749224 0 -0.99468404614003059 -0.86942094120639513 -0.50488507194889398 
-		0 0.89600208927868197 0.75447748018884409 0.34422083620083155 0.16089701286263752 
+		0.9718961814749224 0 -0.99468404614003059 0 0 0 0 0 0.34422083620083155 0.16089701286263752 
 		0 0 0 0 0 0 0 0;
 	setAttr -s 23 ".kox[1:22]"  1 0.98365135669154391 1 0.20780418384456814 
-		0.23540988176893674 1 0.1029740178612908 0.49407208683732184 0.86318657549985112 
-		1 0.44404983505034329 0.65632593418810792 0.93888871328033341 0.98697120082192891 
+		0.23540988176893674 1 0.1029740178612908 1 1 1 1 1 0.93888871328033341 0.98697120082192891 
 		1 1 1 1 1 1 1 1;
 	setAttr -s 23 ".koy[1:22]"  0 0.18008333759369632 0 0.97817044587162461 
-		0.9718961814749224 0 -0.99468404614003059 -0.86942094120639501 -0.50488507194889398 
-		0 0.89600208927868175 0.75447748018884397 0.34422083620083149 0.16089701286263755 
+		0.9718961814749224 0 -0.99468404614003059 0 0 0 0 0 0.34422083620083149 0.16089701286263755 
 		0 0 0 0 0 0 0 0;
 createNode animCurveTA -n "tail_03_ctrl_rotateY";
 	rename -uid "1096BEEE-40CE-5A73-E2E3-4EB98F23A0BC";
@@ -8430,8 +8644,8 @@ createNode animCurveTA -n "tail_03_ctrl_rotateY";
 	setAttr ".wgt" no;
 	setAttr -s 20 ".ktv[0:19]"  1 0 5 0 6 -15.736301334799832 8 4.0915844574720426
 		 10 -4.9664291214564207 11 -48.101699267592352 12 -26.73067483840677 13 -15.419675290860244
-		 14 -15.150714871041693 15 -39.469055672278536 17 33.990682742414748 19 6.677256431926649
-		 20 24.139697662918 23 -0.11093535018830301 25 17.598812826246785 29 1.7869985831559627
+		 14 -15.150714871041693 15 47.746616163748826 16 -2.739186464931977 17 -8.4334546038599427
+		 20 24.603421152711327 23 -0.11093535018830301 25 17.598812826246785 29 1.7869985831559627
 		 34 -7.5115756532767213 41 -7.5115756532767213 43 -7.5115756532767213 50 -7.5115756532767213;
 createNode animCurveTA -n "tail_03_ctrl_rotateZ";
 	rename -uid "BB940B75-4896-EE53-46C1-E39010828777";
@@ -8439,52 +8653,55 @@ createNode animCurveTA -n "tail_03_ctrl_rotateZ";
 	setAttr ".wgt" no;
 	setAttr -s 20 ".ktv[0:19]"  1 0 5 0 6 -0.098597127512471669 8 0.093570752127548146
 		 10 0.61576451085838801 11 10.710293247213823 12 -33.137103112414422 13 2.8000118315079918
-		 14 3.4722197085951216 15 6.0133231256598956 17 -4.2618172418852813 19 2.3199757161680941
-		 20 5.0555911233068294 23 -0.29527882465234079 25 3.4959829201003578 29 -33.202357808457201
+		 14 3.4722197085951216 15 10.86689203963595 16 0.87575294188731967 17 -5.2432601805385017
+		 20 3.4260510120524437 23 -0.29527882465234079 25 3.4959829201003578 29 -33.202357808457201
 		 34 5.4352621725256611 41 5.4352621725256611 43 5.4352621725256611 50 5.4352621725256611;
 createNode animCurveTU -n "tail_03_ctrl_scaleX";
 	rename -uid "17F313FF-4F38-72A1-FD82-19A257943A78";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  1 1 5 1 8 1 10 1 11 1 13 1 14 1 20 1 41 1
-		 43 1 50 1;
+	setAttr -s 13 ".ktv[0:12]"  1 1 5 1 8 1 10 1 11 1 13 1 14 1 15 1 16 1
+		 20 1 41 1 43 1 50 1;
 createNode animCurveTU -n "tail_03_ctrl_scaleY";
 	rename -uid "04E3F9E5-4591-9506-2E1A-3DB94A7FD0F5";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  1 1 5 1 8 1 10 1 11 1 13 1 14 1 20 1 41 1
-		 43 1 50 1;
+	setAttr -s 13 ".ktv[0:12]"  1 1 5 1 8 1 10 1 11 1 13 1 14 1 15 1 16 1
+		 20 1 41 1 43 1 50 1;
 createNode animCurveTU -n "tail_03_ctrl_scaleZ";
 	rename -uid "FFF303AB-415D-7059-2AE1-219D74BD65BD";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  1 1 5 1 8 1 10 1 11 1 13 1 14 1 20 1 41 1
-		 43 1 50 1;
+	setAttr -s 13 ".ktv[0:12]"  1 1 5 1 8 1 10 1 11 1 13 1 14 1 15 1 16 1
+		 20 1 41 1 43 1 50 1;
 createNode animCurveTL -n "tail_04_ctrl_translateX";
 	rename -uid "4B09D0A0-4A47-1B47-07A7-EC9E5E6F54E3";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 7 0 10 0 11 -0.048982602442649695
-		 12 0.4781730928381282 13 -0.22663370742475658 14 0 20 0 41 0 43 0 50 0;
+	setAttr -s 15 ".ktv[0:14]"  1 0 5 0 7 0 10 0 11 -0.048982602442649695
+		 12 0.4781730928381282 13 -0.22663370742475658 14 -0.051624862732633864 15 0 16 -0.021261795318032933
+		 17 -0.054373084031923549 20 0 41 0 43 0 50 0;
 createNode animCurveTL -n "tail_04_ctrl_translateY";
 	rename -uid "3B555AE2-4C5B-6E82-33F7-B59997F6BBA6";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 7 0 10 0 11 0.65710052769027261
-		 12 0.74599814396079545 13 -0.7401346430628315 14 0 20 0 41 0 43 0 50 0;
+	setAttr -s 15 ".ktv[0:14]"  1 0 5 0 7 0 10 0 11 0.65710052769027261
+		 12 0.74599814396079545 13 -0.7401346430628315 14 -0.29146801893318625 15 0 16 -0.14493083652685199
+		 17 -0.30000819768729808 20 0 41 0 43 0 50 0;
 createNode animCurveTL -n "tail_04_ctrl_translateZ";
 	rename -uid "2CA4CF43-4286-E522-AEFB-8CA59E20145E";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 0 5 0 7 0 10 0 11 -1.0155558685538619
-		 12 -0.60950595566784804 13 -0.74623193318189551 14 0 20 0 41 0 43 0 50 0;
+	setAttr -s 15 ".ktv[0:14]"  1 0 5 0 7 0 10 0 11 -1.0155558685538619
+		 12 -0.60950595566784804 13 -0.74623193318189551 14 -0.23087432190379337 15 0 16 -0.10058185644168521
+		 17 -0.41196617383089323 20 0 41 0 43 0 50 0;
 createNode animCurveTA -n "tail_04_ctrl_rotateX";
 	rename -uid "FA0ADDD6-47D5-3D34-B850-07A2079DEC40";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
 	setAttr -s 23 ".ktv[0:22]"  1 0 5 0 7 -42.897064403574745 8 -38.94343727193128
-		 10 0 11 3.5199812347544577 12 42.655894574341602 13 14.740184086521152 14 -8.2036553729458728
-		 15 -15.660877402825335 17 -23.106042351060218 19 -30.008646684646081 20 -33.095171103304445
+		 10 0 11 3.5199812347544581 12 42.655894574341602 13 14.740184086521152 14 -30.447484641969986
+		 15 22.590380682855113 16 -18.486724296828974 17 -8.0300638075974913 20 -3.5655957293161662
 		 23 -39.766267734184829 25 -42.358114477435159 29 -36.13891611407751 34 -39.443107932989783
 		 41 -39.443107932989783 43 -57.862159883200498 50 -57.862159883200498 54 -50.444915743002475
 		 57 -27.251044362755955 62 -49.635559113593743;
@@ -8493,8 +8710,8 @@ createNode animCurveTA -n "tail_04_ctrl_rotateY";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
 	setAttr -s 20 ".ktv[0:19]"  1 0 5 0 7 0 8 22.19523144724489 10 -0.29758806448733971
-		 11 20.124817033752599 12 -4.5798073573649303 13 1.9318517364096066 14 -36.017991930217882
-		 15 -48.911058037339586 17 8.6090402947351272 19 2.3179782385979131 20 -0.25936850919839899
+		 11 20.124817033752599 12 -4.5798073573649303 13 1.9318517364096066 14 -24.89645368951188
+		 15 -26.365504198521915 16 -20.151008871302277 17 -0.25225741548349517 20 -0.25936850919839899
 		 23 -5.6322604815358641 25 17.46356679317795 29 -19.564545573726388 34 6.2708769094305801
 		 41 6.2708769094305801 43 6.2708769094305801 50 6.2708769094305801;
 createNode animCurveTA -n "tail_04_ctrl_rotateZ";
@@ -8502,45 +8719,45 @@ createNode animCurveTA -n "tail_04_ctrl_rotateZ";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
 	setAttr -s 20 ".ktv[0:19]"  1 0 5 0 7 0 8 -17.032123876333305 10 0 11 -22.788124405192722
-		 12 4.0738196907191337 13 -14.940215949375917 14 3.2284824956832305 15 11.479316381498556
-		 17 3.6778615285886 19 5.292112660694074 20 5.1047368647836144 23 4.0929075668671357
+		 12 4.0738196907191337 13 -14.940215949375917 14 19.782828861225092 15 62.7425093523592
+		 16 7.5785889550435863 17 -3.4544278106890904 20 5.1047368647836144 23 4.0929075668671357
 		 25 0.42056104549545331 29 1.3652168089622452 34 -11.415566366330333 41 -11.415566366330333
 		 43 -11.415566366330333 50 -11.415566366330333;
 createNode animCurveTU -n "tail_04_ctrl_scaleX";
 	rename -uid "986427D4-467B-4B1A-F86C-03925B944F7C";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 1 5 1 7 1 10 1 11 1 12 1 13 1 14 1 20 1
-		 41 1 43 1 50 1;
+	setAttr -s 15 ".ktv[0:14]"  1 1 5 1 7 1 10 1 11 1 12 1 13 1 14 1 15 1
+		 16 1 17 1 20 1 41 1 43 1 50 1;
 createNode animCurveTU -n "tail_04_ctrl_scaleY";
 	rename -uid "1F9D5BD9-43FE-ED5C-AC0D-D1A2A4E8729D";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 1 5 1 7 1 10 1 11 1 12 1 13 1 14 1 20 1
-		 41 1 43 1 50 1;
+	setAttr -s 15 ".ktv[0:14]"  1 1 5 1 7 1 10 1 11 1 12 1 13 1 14 1 15 1
+		 16 1 17 1 20 1 41 1 43 1 50 1;
 createNode animCurveTU -n "tail_04_ctrl_scaleZ";
 	rename -uid "FB439D90-492B-347F-DCCC-4A8B7FB73F96";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  1 1 5 1 7 1 10 1 11 1 12 1 13 1 14 1 20 1
-		 41 1 43 1 50 1;
+	setAttr -s 15 ".ktv[0:14]"  1 1 5 1 7 1 10 1 11 1 12 1 13 1 14 1 15 1
+		 16 1 17 1 20 1 41 1 43 1 50 1;
 createNode script -n "uiConfigurationScriptNode";
 	rename -uid "9D47F8B8-468A-C358-0BF2-489123317696";
 	setAttr ".b" -type "string" (
 		"// Maya Mel UI Configuration File.\n//\n//  This script is machine generated.  Edit at your own risk.\n//\n//\n\nglobal string $gMainPane;\nif (`paneLayout -exists $gMainPane`) {\n\n\tglobal int $gUseScenePanelConfig;\n\tint    $useSceneConfig = $gUseScenePanelConfig;\n\tint    $nodeEditorPanelVisible = stringArrayContains(\"nodeEditorPanel1\", `getPanel -vis`);\n\tint    $nodeEditorWorkspaceControlOpen = (`workspaceControl -exists nodeEditorPanel1Window` && `workspaceControl -q -visible nodeEditorPanel1Window`);\n\tint    $menusOkayInPanels = `optionVar -q allowMenusInPanels`;\n\tint    $nVisPanes = `paneLayout -q -nvp $gMainPane`;\n\tint    $nPanes = 0;\n\tstring $editorName;\n\tstring $panelName;\n\tstring $itemFilterName;\n\tstring $panelConfig;\n\n\t//\n\t//  get current state of the UI\n\t//\n\tsceneUIReplacement -update $gMainPane;\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Top View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Top View\")) -mbv $menusOkayInPanels  $panelName;\n"
 		+ "\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|ubercam\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n"
 		+ "            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 0\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 0\n            -controlVertices 1\n"
-		+ "            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 0\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 589\n            -height 687\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n"
+		+ "            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 0\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 584\n            -height 672\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n"
 		+ "            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Side View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Side View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|side\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n"
 		+ "            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n"
 		+ "            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 0\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 0\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 0\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n"
-		+ "            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 655\n            -height 319\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Front View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Front View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|front\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n"
+		+ "            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 589\n            -height 686\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Front View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Front View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|front\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n"
 		+ "            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n"
 		+ "            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n"
-		+ "            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 655\n            -height 319\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n"
+		+ "            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 98\n            -height 0\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n"
 		+ "\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n"
 		+ "            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n"
-		+ "            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 590\n            -height 687\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n"
+		+ "            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 686\n            -height 672\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n"
 		+ "        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"ToggledOutliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"ToggledOutliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 1\n            -showReferenceMembers 1\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n"
 		+ "            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -isSet 0\n            -isSetMember 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n"
 		+ "            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n            -longNames 0\n            -niceNames 1\n            -selectCommand \"print(\\\"\\\")\" \n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            -renderFilterIndex 0\n            -selectionOrder \"chronological\" \n            -expandAttribute 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"Outliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"Outliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n"
@@ -8550,34 +8767,34 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "                -showUpstreamCurves 1\n                -showUnitlessCurves 1\n                -showCompounds 0\n                -showLeafs 1\n                -showNumericAttrsOnly 1\n                -highlightActive 0\n                -autoSelectNewObjects 1\n                -doNotSelectNewObjects 0\n                -dropIsParent 1\n                -transmitFilters 1\n                -setFilter \"0\" \n                -showSetMembers 0\n                -allowMultiSelection 1\n                -alwaysToggleSelect 0\n                -directSelect 0\n                -showUfeItems 1\n                -displayMode \"DAG\" \n                -expandObjects 0\n                -setsIgnoreFilters 1\n                -containersIgnoreFilters 0\n                -editAttrName 0\n                -showAttrValues 0\n                -highlightSecondary 0\n                -showUVAttrsOnly 0\n                -showTextureNodesOnly 0\n                -attrAlphaOrder \"default\" \n                -animLayerFilterOptions \"allAffecting\" \n                -sortOrder \"none\" \n"
 		+ "                -longNames 0\n                -niceNames 1\n                -showNamespace 1\n                -showPinIcons 1\n                -mapMotionTrails 1\n                -ignoreHiddenAttribute 0\n                -ignoreOutlinerColor 0\n                -renderFilterVisible 0\n                $editorName;\n\n\t\t\t$editorName = ($panelName+\"GraphEd\");\n            animCurveEditor -e \n                -displayValues 0\n                -snapTime \"integer\" \n                -snapValue \"none\" \n                -showPlayRangeShades \"on\" \n                -lockPlayRangeShades \"off\" \n                -smoothness \"fine\" \n                -resultSamples 1\n                -resultScreenSamples 0\n                -resultUpdate \"delayed\" \n                -showUpstreamCurves 1\n                -showRowButtons 1\n                -tangentScale 1\n                -tangentLineThickness 1\n                -keyMinScale 1\n                -stackedCurvesMin -1\n                -stackedCurvesMax 1\n                -stackedCurvesSpace 0.2\n                -preSelectionHighlight 0\n"
 		+ "                -limitToSelectedCurves 0\n                -constrainDrag 0\n                -valueLinesToggle 0\n                -outliner \"graphEditor1OutlineEd\" \n                -highlightAffectedCurves 0\n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dopeSheetPanel\" (localizedPanelLabel(\"Dope Sheet\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Dope Sheet\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"OutlineEd\");\n            outlinerEditor -e \n                -showShapes 1\n                -showAssignedMaterials 0\n                -showTimeEditor 1\n                -showReferenceNodes 0\n                -showReferenceMembers 0\n                -showAttributes 1\n                -showConnected 1\n                -showAnimCurvesOnly 1\n                -showMuteInfo 0\n                -organizeByLayer 1\n                -organizeByClip 1\n"
-		+ "                -showAnimLayerWeight 1\n                -autoExpandLayers 1\n                -autoExpand 0\n                -showDagOnly 0\n                -showAssets 1\n                -showContainedOnly 0\n                -showPublishedAsConnected 0\n                -showParentContainers 0\n                -showContainerContents 0\n                -ignoreDagHierarchy 0\n                -expandConnections 1\n                -showUpstreamCurves 1\n                -showUnitlessCurves 0\n                -showCompounds 0\n                -showLeafs 1\n                -showNumericAttrsOnly 1\n                -highlightActive 0\n                -autoSelectNewObjects 0\n                -doNotSelectNewObjects 1\n                -dropIsParent 1\n                -transmitFilters 0\n                -setFilter \"0\" \n                -showSetMembers 1\n                -allowMultiSelection 1\n                -alwaysToggleSelect 0\n                -directSelect 0\n                -isSet 0\n                -isSetMember 0\n                -showUfeItems 1\n"
-		+ "                -displayMode \"DAG\" \n                -expandObjects 0\n                -setsIgnoreFilters 1\n                -containersIgnoreFilters 0\n                -editAttrName 0\n                -showAttrValues 0\n                -highlightSecondary 0\n                -showUVAttrsOnly 0\n                -showTextureNodesOnly 0\n                -attrAlphaOrder \"default\" \n                -animLayerFilterOptions \"allAffecting\" \n                -sortOrder \"none\" \n                -longNames 0\n                -niceNames 1\n                -showNamespace 1\n                -showPinIcons 0\n                -mapMotionTrails 1\n                -ignoreHiddenAttribute 0\n                -ignoreOutlinerColor 0\n                -renderFilterVisible 0\n                -selectionOrder \"chronological\" \n                -expandAttribute 0\n                $editorName;\n\n\t\t\t$editorName = ($panelName+\"DopeSheetEd\");\n            dopeSheetEditor -e \n                -displayValues 0\n                -snapTime \"integer\" \n                -snapValue \"none\" \n"
-		+ "                -outliner \"dopeSheetPanel1OutlineEd\" \n                -hierarchyBelow 0\n                -selectionWindow 0 0 0 0 \n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"timeEditorPanel\" (localizedPanelLabel(\"Time Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Time Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"clipEditorPanel\" (localizedPanelLabel(\"Trax Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Trax Editor\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = clipEditorNameFromPanel($panelName);\n            clipEditor -e \n                -displayValues 0\n                -snapTime \"none\" \n                -snapValue \"none\" \n"
-		+ "                -initialized 0\n                -manageSequencer 0 \n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"sequenceEditorPanel\" (localizedPanelLabel(\"Sequencer\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Sequencer\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = sequenceEditorNameFromPanel($panelName);\n            cameraSequencer -e \n                -displayValues 0\n                -snapTime \"none\" \n                -snapValue \"none\" \n                -initialized 0\n                -showThumbnail 1\n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"hyperGraphPanel\" (localizedPanelLabel(\"Hypergraph Hierarchy\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Hypergraph Hierarchy\")) -mbv $menusOkayInPanels  $panelName;\n"
-		+ "\n\t\t\t$editorName = ($panelName+\"HyperGraphEd\");\n            hyperGraph -e \n                -graphLayoutStyle \"hierarchicalLayout\" \n                -orientation \"horiz\" \n                -mergeConnections 0\n                -zoom 1\n                -animateTransition 0\n                -showRelationships 1\n                -showShapes 0\n                -showDeformers 0\n                -showExpressions 0\n                -showConstraints 0\n                -showConnectionFromSelected 0\n                -showConnectionToSelected 0\n                -showConstraintLabels 0\n                -showUnderworld 0\n                -showInvisible 0\n                -showNamespace 1\n                -transitionFrames 1\n                -opaqueContainers 0\n                -freeform 0\n                -imagePosition 0 0 \n                -imageScale 1\n                -imageEnabled 0\n                -graphType \"DAG\" \n                -heatMapDisplay 0\n                -updateSelection 1\n                -updateNodeAdded 1\n                -useDrawOverrideColor 0\n"
-		+ "                -limitGraphTraversal -1\n                -range 0 0 \n                -iconSize \"smallIcons\" \n                -showCachedConnections 0\n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"hyperShadePanel\" (localizedPanelLabel(\"Hypershade\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Hypershade\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"visorPanel\" (localizedPanelLabel(\"Visor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Visor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"nodeEditorPanel\" (localizedPanelLabel(\"Node Editor\")) `;\n"
-		+ "\tif ($nodeEditorPanelVisible || $nodeEditorWorkspaceControlOpen) {\n\t\tif (\"\" == $panelName) {\n\t\t\tif ($useSceneConfig) {\n\t\t\t\t$panelName = `scriptedPanel -unParent  -type \"nodeEditorPanel\" -l (localizedPanelLabel(\"Node Editor\")) -mbv $menusOkayInPanels `;\n\n\t\t\t$editorName = ($panelName+\"NodeEditorEd\");\n            nodeEditor -e \n                -allAttributes 0\n                -allNodes 0\n                -autoSizeNodes 1\n                -consistentNameSize 1\n                -createNodeCommand \"nodeEdCreateNodeCommand\" \n                -connectNodeOnCreation 0\n                -connectOnDrop 0\n                -copyConnectionsOnPaste 0\n                -connectionStyle \"bezier\" \n                -defaultPinnedState 0\n                -additiveGraphingMode 0\n                -connectedGraphingMode 1\n                -settingsChangedCallback \"nodeEdSyncControls\" \n                -traversalDepthLimit -1\n                -keyPressCommand \"nodeEdKeyPressCommand\" \n                -nodeTitleMode \"name\" \n                -gridSnap 0\n"
-		+ "                -gridVisibility 1\n                -crosshairOnEdgeDragging 0\n                -popupMenuScript \"nodeEdBuildPanelMenus\" \n                -showNamespace 1\n                -showShapes 1\n                -showSGShapes 0\n                -showTransforms 1\n                -useAssets 1\n                -syncedSelection 1\n                -extendToShapes 1\n                -showUnitConversions 0\n                -editorMode \"default\" \n                -hasWatchpoint 0\n                $editorName;\n\t\t\t}\n\t\t} else {\n\t\t\t$label = `panel -q -label $panelName`;\n\t\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Node Editor\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"NodeEditorEd\");\n            nodeEditor -e \n                -allAttributes 0\n                -allNodes 0\n                -autoSizeNodes 1\n                -consistentNameSize 1\n                -createNodeCommand \"nodeEdCreateNodeCommand\" \n                -connectNodeOnCreation 0\n                -connectOnDrop 0\n                -copyConnectionsOnPaste 0\n"
-		+ "                -connectionStyle \"bezier\" \n                -defaultPinnedState 0\n                -additiveGraphingMode 0\n                -connectedGraphingMode 1\n                -settingsChangedCallback \"nodeEdSyncControls\" \n                -traversalDepthLimit -1\n                -keyPressCommand \"nodeEdKeyPressCommand\" \n                -nodeTitleMode \"name\" \n                -gridSnap 0\n                -gridVisibility 1\n                -crosshairOnEdgeDragging 0\n                -popupMenuScript \"nodeEdBuildPanelMenus\" \n                -showNamespace 1\n                -showShapes 1\n                -showSGShapes 0\n                -showTransforms 1\n                -useAssets 1\n                -syncedSelection 1\n                -extendToShapes 1\n                -showUnitConversions 0\n                -editorMode \"default\" \n                -hasWatchpoint 0\n                $editorName;\n\t\t\tif (!$useSceneConfig) {\n\t\t\t\tpanel -e -l $label $panelName;\n\t\t\t}\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"createNodePanel\" (localizedPanelLabel(\"Create Node\")) `;\n"
-		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Create Node\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"polyTexturePlacementPanel\" (localizedPanelLabel(\"UV Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"UV Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"renderWindowPanel\" (localizedPanelLabel(\"Render View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Render View\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"shapePanel\" (localizedPanelLabel(\"Shape Editor\")) `;\n"
-		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tshapePanel -edit -l (localizedPanelLabel(\"Shape Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"posePanel\" (localizedPanelLabel(\"Pose Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tposePanel -edit -l (localizedPanelLabel(\"Pose Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynRelEdPanel\" (localizedPanelLabel(\"Dynamic Relationships\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Dynamic Relationships\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"relationshipPanel\" (localizedPanelLabel(\"Relationship Editor\")) `;\n"
-		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Relationship Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"referenceEditorPanel\" (localizedPanelLabel(\"Reference Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Reference Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynPaintScriptedPanelType\" (localizedPanelLabel(\"Paint Effects\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Paint Effects\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"scriptEditorPanel\" (localizedPanelLabel(\"Script Editor\")) `;\n"
-		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Script Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"profilerPanel\" (localizedPanelLabel(\"Profiler Tool\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Profiler Tool\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"motionMakerEditorPanel\" (localizedPanelLabel(\"MotionMaker Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"MotionMaker Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"contentBrowserPanel\" (localizedPanelLabel(\"Content Browser\")) `;\n"
-		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Content Browser\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"Stereo\" (localizedPanelLabel(\"Stereo\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Stereo\")) -mbv $menusOkayInPanels  $panelName;\n{ string $editorName = ($panelName+\"Editor\");\n            stereoCameraView -e \n                -camera \"|ShotCam\" \n                -useInteractiveMode 0\n                -displayLights \"default\" \n                -displayAppearance \"wireframe\" \n                -activeOnly 0\n                -ignorePanZoom 0\n                -wireframeOnShaded 0\n                -headsUpDisplay 1\n                -holdOuts 1\n                -selectionHiliteDisplay 1\n                -useDefaultMaterial 0\n                -bufferMode \"double\" \n                -twoSidedLighting 1\n"
-		+ "                -backfaceCulling 0\n                -xray 0\n                -jointXray 0\n                -activeComponentsXray 0\n                -displayTextures 0\n                -smoothWireframe 0\n                -lineWidth 1\n                -textureAnisotropic 0\n                -textureHilight 1\n                -textureSampling 2\n                -textureDisplay \"modulate\" \n                -textureMaxSize 32768\n                -fogging 0\n                -fogSource \"fragment\" \n                -fogMode \"linear\" \n                -fogStart 0\n                -fogEnd 100\n                -fogDensity 0.1\n                -fogColor 0.5 0.5 0.5 1 \n                -depthOfFieldPreview 1\n                -maxConstantTransparency 1\n                -objectFilterShowInHUD 1\n                -isFiltered 0\n                -colorResolution 4 4 \n                -bumpResolution 4 4 \n                -textureCompression 0\n                -transparencyAlgorithm \"frontAndBackCull\" \n                -transpInShadows 0\n                -cullingOverride \"none\" \n"
-		+ "                -lowQualityLighting 0\n                -maximumNumHardwareLights 0\n                -occlusionCulling 0\n                -shadingModel 0\n                -useBaseRenderer 0\n                -useReducedRenderer 0\n                -smallObjectCulling 0\n                -smallObjectThreshold -1 \n                -interactiveDisableShadows 0\n                -interactiveBackFaceCull 0\n                -sortTransparent 1\n                -controllers 1\n                -nurbsCurves 1\n                -nurbsSurfaces 1\n                -polymeshes 1\n                -subdivSurfaces 1\n                -planes 1\n                -lights 1\n                -cameras 1\n                -controlVertices 1\n                -hulls 1\n                -grid 1\n                -imagePlane 1\n                -joints 1\n                -ikHandles 1\n                -deformers 1\n                -dynamics 1\n                -particleInstancers 1\n                -fluids 1\n                -hairSystems 1\n                -follicles 1\n                -nCloths 1\n"
-		+ "                -nParticles 1\n                -nRigids 1\n                -dynamicConstraints 1\n                -locators 1\n                -manipulators 1\n                -pluginShapes 1\n                -dimensions 1\n                -handles 1\n                -pivots 1\n                -textures 1\n                -strokes 1\n                -motionTrails 1\n                -clipGhosts 1\n                -bluePencil 1\n                -greasePencils 0\n                -excludeObjectPreset \"All\" \n                -shadows 0\n                -captureSequenceNumber -1\n                -width 0\n                -height 0\n                -sceneRenderFilter 0\n                -displayMode \"centerEye\" \n                -viewColor 0 0 0 1 \n                -useCustomBackground 1\n                $editorName;\n            stereoCameraView -e -viewSelected 0 $editorName;\n            stereoCameraView -e \n                -pluginObjects \"gpuCacheDisplayFilter\" 1 \n                -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n                $editorName; };\n"
-		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.png\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"vertical2\\\" -ps 1 50 100 -ps 2 50 100 $gMainPane;\"\n\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 590\\n    -height 687\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 590\\n    -height 687\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "                -showAnimLayerWeight 1\n                -autoExpandLayers 1\n                -autoExpand 0\n                -showDagOnly 0\n                -showAssets 1\n                -showContainedOnly 0\n                -showPublishedAsConnected 0\n                -showParentContainers 0\n                -showContainerContents 0\n                -ignoreDagHierarchy 0\n                -expandConnections 1\n                -showUpstreamCurves 1\n                -showUnitlessCurves 0\n                -showCompounds 0\n                -showLeafs 1\n                -showNumericAttrsOnly 1\n                -highlightActive 0\n                -autoSelectNewObjects 0\n                -doNotSelectNewObjects 1\n                -dropIsParent 1\n                -transmitFilters 0\n                -setFilter \"0\" \n                -showSetMembers 1\n                -allowMultiSelection 1\n                -alwaysToggleSelect 0\n                -directSelect 0\n                -showUfeItems 1\n                -displayMode \"DAG\" \n                -expandObjects 0\n"
+		+ "                -setsIgnoreFilters 1\n                -containersIgnoreFilters 0\n                -editAttrName 0\n                -showAttrValues 0\n                -highlightSecondary 0\n                -showUVAttrsOnly 0\n                -showTextureNodesOnly 0\n                -attrAlphaOrder \"default\" \n                -animLayerFilterOptions \"allAffecting\" \n                -sortOrder \"none\" \n                -longNames 0\n                -niceNames 1\n                -showNamespace 1\n                -showPinIcons 0\n                -mapMotionTrails 1\n                -ignoreHiddenAttribute 0\n                -ignoreOutlinerColor 0\n                -renderFilterVisible 0\n                $editorName;\n\n\t\t\t$editorName = ($panelName+\"DopeSheetEd\");\n            dopeSheetEditor -e \n                -displayValues 0\n                -snapTime \"integer\" \n                -snapValue \"none\" \n                -outliner \"dopeSheetPanel1OutlineEd\" \n                -hierarchyBelow 0\n                -selectionWindow 0 0 0 0 \n                $editorName;\n"
+		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"timeEditorPanel\" (localizedPanelLabel(\"Time Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Time Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"clipEditorPanel\" (localizedPanelLabel(\"Trax Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Trax Editor\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = clipEditorNameFromPanel($panelName);\n            clipEditor -e \n                -displayValues 0\n                -snapTime \"none\" \n                -snapValue \"none\" \n                -initialized 0\n                -manageSequencer 0 \n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n"
+		+ "\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"sequenceEditorPanel\" (localizedPanelLabel(\"Sequencer\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Sequencer\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = sequenceEditorNameFromPanel($panelName);\n            cameraSequencer -e \n                -displayValues 0\n                -snapTime \"none\" \n                -snapValue \"none\" \n                -initialized 0\n                -showThumbnail 1\n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"hyperGraphPanel\" (localizedPanelLabel(\"Hypergraph Hierarchy\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Hypergraph Hierarchy\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"HyperGraphEd\");\n            hyperGraph -e \n                -graphLayoutStyle \"hierarchicalLayout\" \n"
+		+ "                -orientation \"horiz\" \n                -mergeConnections 0\n                -zoom 1\n                -animateTransition 0\n                -showRelationships 1\n                -showShapes 0\n                -showDeformers 0\n                -showExpressions 0\n                -showConstraints 0\n                -showConnectionFromSelected 0\n                -showConnectionToSelected 0\n                -showConstraintLabels 0\n                -showUnderworld 0\n                -showInvisible 0\n                -showNamespace 1\n                -transitionFrames 1\n                -opaqueContainers 0\n                -freeform 0\n                -imagePosition 0 0 \n                -imageScale 1\n                -imageEnabled 0\n                -graphType \"DAG\" \n                -heatMapDisplay 0\n                -updateSelection 1\n                -updateNodeAdded 1\n                -useDrawOverrideColor 0\n                -limitGraphTraversal -1\n                -range 0 0 \n                -iconSize \"smallIcons\" \n                -showCachedConnections 0\n"
+		+ "                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"hyperShadePanel\" (localizedPanelLabel(\"Hypershade\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Hypershade\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"visorPanel\" (localizedPanelLabel(\"Visor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Visor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"nodeEditorPanel\" (localizedPanelLabel(\"Node Editor\")) `;\n\tif ($nodeEditorPanelVisible || $nodeEditorWorkspaceControlOpen) {\n\t\tif (\"\" == $panelName) {\n\t\t\tif ($useSceneConfig) {\n\t\t\t\t$panelName = `scriptedPanel -unParent  -type \"nodeEditorPanel\" -l (localizedPanelLabel(\"Node Editor\")) -mbv $menusOkayInPanels `;\n"
+		+ "\n\t\t\t$editorName = ($panelName+\"NodeEditorEd\");\n            nodeEditor -e \n                -allAttributes 0\n                -allNodes 0\n                -autoSizeNodes 1\n                -consistentNameSize 1\n                -createNodeCommand \"nodeEdCreateNodeCommand\" \n                -connectNodeOnCreation 0\n                -connectOnDrop 0\n                -copyConnectionsOnPaste 0\n                -connectionStyle \"bezier\" \n                -defaultPinnedState 0\n                -additiveGraphingMode 0\n                -connectedGraphingMode 1\n                -settingsChangedCallback \"nodeEdSyncControls\" \n                -traversalDepthLimit -1\n                -keyPressCommand \"nodeEdKeyPressCommand\" \n                -nodeTitleMode \"name\" \n                -gridSnap 0\n                -gridVisibility 1\n                -crosshairOnEdgeDragging 0\n                -popupMenuScript \"nodeEdBuildPanelMenus\" \n                -showNamespace 1\n                -showShapes 1\n                -showSGShapes 0\n                -showTransforms 1\n"
+		+ "                -useAssets 1\n                -syncedSelection 1\n                -extendToShapes 1\n                -showUnitConversions 0\n                -editorMode \"default\" \n                -hasWatchpoint 0\n                $editorName;\n\t\t\t}\n\t\t} else {\n\t\t\t$label = `panel -q -label $panelName`;\n\t\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Node Editor\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"NodeEditorEd\");\n            nodeEditor -e \n                -allAttributes 0\n                -allNodes 0\n                -autoSizeNodes 1\n                -consistentNameSize 1\n                -createNodeCommand \"nodeEdCreateNodeCommand\" \n                -connectNodeOnCreation 0\n                -connectOnDrop 0\n                -copyConnectionsOnPaste 0\n                -connectionStyle \"bezier\" \n                -defaultPinnedState 0\n                -additiveGraphingMode 0\n                -connectedGraphingMode 1\n                -settingsChangedCallback \"nodeEdSyncControls\" \n                -traversalDepthLimit -1\n"
+		+ "                -keyPressCommand \"nodeEdKeyPressCommand\" \n                -nodeTitleMode \"name\" \n                -gridSnap 0\n                -gridVisibility 1\n                -crosshairOnEdgeDragging 0\n                -popupMenuScript \"nodeEdBuildPanelMenus\" \n                -showNamespace 1\n                -showShapes 1\n                -showSGShapes 0\n                -showTransforms 1\n                -useAssets 1\n                -syncedSelection 1\n                -extendToShapes 1\n                -showUnitConversions 0\n                -editorMode \"default\" \n                -hasWatchpoint 0\n                $editorName;\n\t\t\tif (!$useSceneConfig) {\n\t\t\t\tpanel -e -l $label $panelName;\n\t\t\t}\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"createNodePanel\" (localizedPanelLabel(\"Create Node\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Create Node\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n"
+		+ "\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"polyTexturePlacementPanel\" (localizedPanelLabel(\"UV Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"UV Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"renderWindowPanel\" (localizedPanelLabel(\"Render View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Render View\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"shapePanel\" (localizedPanelLabel(\"Shape Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tshapePanel -edit -l (localizedPanelLabel(\"Shape Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n"
+		+ "\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"posePanel\" (localizedPanelLabel(\"Pose Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tposePanel -edit -l (localizedPanelLabel(\"Pose Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynRelEdPanel\" (localizedPanelLabel(\"Dynamic Relationships\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Dynamic Relationships\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"relationshipPanel\" (localizedPanelLabel(\"Relationship Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Relationship Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n"
+		+ "\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"referenceEditorPanel\" (localizedPanelLabel(\"Reference Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Reference Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynPaintScriptedPanelType\" (localizedPanelLabel(\"Paint Effects\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Paint Effects\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"scriptEditorPanel\" (localizedPanelLabel(\"Script Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Script Editor\")) -mbv $menusOkayInPanels  $panelName;\n"
+		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"profilerPanel\" (localizedPanelLabel(\"Profiler Tool\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Profiler Tool\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"motionMakerEditorPanel\" (localizedPanelLabel(\"MotionMaker Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"MotionMaker Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"contentBrowserPanel\" (localizedPanelLabel(\"Content Browser\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Content Browser\")) -mbv $menusOkayInPanels  $panelName;\n"
+		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"Stereo\" (localizedPanelLabel(\"Stereo\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Stereo\")) -mbv $menusOkayInPanels  $panelName;\n{ string $editorName = ($panelName+\"Editor\");\n            stereoCameraView -e \n                -camera \"|ShotCam\" \n                -useInteractiveMode 0\n                -displayLights \"default\" \n                -displayAppearance \"wireframe\" \n                -activeOnly 0\n                -ignorePanZoom 0\n                -wireframeOnShaded 0\n                -headsUpDisplay 1\n                -holdOuts 1\n                -selectionHiliteDisplay 1\n                -useDefaultMaterial 0\n                -bufferMode \"double\" \n                -twoSidedLighting 1\n                -backfaceCulling 0\n                -xray 0\n                -jointXray 0\n                -activeComponentsXray 0\n                -displayTextures 0\n"
+		+ "                -smoothWireframe 0\n                -lineWidth 1\n                -textureAnisotropic 0\n                -textureHilight 1\n                -textureSampling 2\n                -textureDisplay \"modulate\" \n                -textureMaxSize 32768\n                -fogging 0\n                -fogSource \"fragment\" \n                -fogMode \"linear\" \n                -fogStart 0\n                -fogEnd 100\n                -fogDensity 0.1\n                -fogColor 0.5 0.5 0.5 1 \n                -depthOfFieldPreview 1\n                -maxConstantTransparency 1\n                -objectFilterShowInHUD 1\n                -isFiltered 0\n                -colorResolution 4 4 \n                -bumpResolution 4 4 \n                -textureCompression 0\n                -transparencyAlgorithm \"frontAndBackCull\" \n                -transpInShadows 0\n                -cullingOverride \"none\" \n                -lowQualityLighting 0\n                -maximumNumHardwareLights 0\n                -occlusionCulling 0\n                -shadingModel 0\n"
+		+ "                -useBaseRenderer 0\n                -useReducedRenderer 0\n                -smallObjectCulling 0\n                -smallObjectThreshold -1 \n                -interactiveDisableShadows 0\n                -interactiveBackFaceCull 0\n                -sortTransparent 1\n                -controllers 1\n                -nurbsCurves 1\n                -nurbsSurfaces 1\n                -polymeshes 1\n                -subdivSurfaces 1\n                -planes 1\n                -lights 1\n                -cameras 1\n                -controlVertices 1\n                -hulls 1\n                -grid 1\n                -imagePlane 1\n                -joints 1\n                -ikHandles 1\n                -deformers 1\n                -dynamics 1\n                -particleInstancers 1\n                -fluids 1\n                -hairSystems 1\n                -follicles 1\n                -nCloths 1\n                -nParticles 1\n                -nRigids 1\n                -dynamicConstraints 1\n                -locators 1\n                -manipulators 1\n"
+		+ "                -pluginShapes 1\n                -dimensions 1\n                -handles 1\n                -pivots 1\n                -textures 1\n                -strokes 1\n                -motionTrails 1\n                -clipGhosts 1\n                -bluePencil 1\n                -greasePencils 0\n                -excludeObjectPreset \"All\" \n                -shadows 0\n                -captureSequenceNumber -1\n                -width 0\n                -height 0\n                -sceneRenderFilter 0\n                -displayMode \"centerEye\" \n                -viewColor 0 0 0 1 \n                -useCustomBackground 1\n                $editorName;\n            stereoCameraView -e -viewSelected 0 $editorName;\n            stereoCameraView -e \n                -pluginObjects \"gpuCacheDisplayFilter\" 1 \n                -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n                $editorName; };\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n"
+		+ "        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.png\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"vertical2\\\" -ps 1 54 100 -ps 2 46 100 $gMainPane;\"\n\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 686\\n    -height 672\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 686\\n    -height 672\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Top View\")) \n\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Top View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|ubercam\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 0\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 0\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 0\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 589\\n    -height 687\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Top View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|ubercam\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 0\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 0\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 0\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 589\\n    -height 687\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Top View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|ubercam\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 0\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 0\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 0\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 584\\n    -height 672\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Top View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|ubercam\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 0\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 0\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 0\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 584\\n    -height 672\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t$configName;\n\n            setNamedPanelLayout (localizedPanelLabel(\"Current Layout\"));\n        }\n\n        panelHistory -e -clear mainPanelHistory;\n        sceneUIReplacement -clear;\n\t}\n\n\ngrid -spacing 5 -size 12 -divisions 5 -displayAxes yes -displayGridLines yes -displayDivisionLines yes -displayPerspectiveLabels no -displayOrthographicLabels no -displayAxesBold yes -perspectiveLabelPosition axis -orthographicLabelPosition edge;\nviewManip -drawCompass 0 -compassAngle 0 -frontParameters \"\" -homeParameters \"\" -selectionLockParameters \"\";\n}\n");
 	setAttr ".st" 3;
 createNode script -n "sceneConfigurationScriptNode";
 	rename -uid "EDE487C8-4435-A2AB-09D2-EEB51D79BA06";
-	setAttr ".b" -type "string" "playbackOptions -min 1 -max 37 -ast 1 -aet 70 ";
+	setAttr ".b" -type "string" "playbackOptions -min 1 -max 52 -ast 1 -aet 70 ";
 	setAttr ".st" 6;
 createNode animCurveTL -n "eyes_ctrl_translateX";
 	rename -uid "F04C14FC-4435-31CF-C126-DAA43200D319";
@@ -8585,7 +8802,7 @@ createNode animCurveTL -n "eyes_ctrl_translateX";
 	setAttr ".wgt" no;
 	setAttr -s 21 ".ktv[0:20]"  1 -0.21487447111205643 5 -1.2340143558813033
 		 9 -1.2340143558813026 10 -0.55533119737806136 12 0.88576561730264192 14 -0.085083590147850663
-		 16 -2.5974065842384721 17 -1.73311141676873 20 -2.3801396029515414 23 1.7436727781652424
+		 16 -1.392942012068896 17 -1.73311141676873 20 -0.82018017783217412 23 1.7436727781652424
 		 25 1.0350395214664203 27 -0.24371874354315504 29 1.052497629953363 32 0.48883375416563302
 		 34 0.022412992000054172 36 1.4131917275899846 39 -0.097841113076515662 42 0.016227317054836952
 		 43 -0.14186668127149427 46 -0.33150791426536141 50 1.2740527501818288;
@@ -8594,8 +8811,8 @@ createNode animCurveTL -n "eyes_ctrl_translateY";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
 	setAttr -s 17 ".ktv[0:16]"  1 -0.15259050072763714 5 -0.94439553797525022
-		 9 -1.175629696172364 10 -2.6997649946110958 12 0 14 0 15 -3.4694391305089658 16 -1.1425717024499882
-		 17 -1.4874683309375083 20 -1.4874683309375083 23 -0.31630585319445759 27 -0.89113133650913179
+		 9 -1.175629696172364 10 -2.6997649946110958 12 0 14 0 15 -3.4694391305089658 16 0.37660015327957286
+		 17 -1.4874683309375083 20 -1.7802648150416189 23 -0.31630585319445759 27 -0.89113133650913179
 		 29 -0.86630603115613125 32 -1.0723400412794004 34 -1.2070630026381424 36 -0.781729121758588
 		 46 -0.28706894301499597;
 createNode animCurveTL -n "eyes_ctrl_translateZ";
@@ -8604,7 +8821,7 @@ createNode animCurveTL -n "eyes_ctrl_translateZ";
 	setAttr ".wgt" no;
 	setAttr -s 21 ".ktv[0:20]"  1 0.43895087878918038 5 0.43093587142905404
 		 9 0.43093587142905465 10 1.4191196416799949 12 -0.99313439654088087 14 0.095397064761144304
-		 16 -1.1294146206179663 17 -0.86286298022765529 20 -0.13740476117143754 23 1.8075053042904623
+		 16 -0.85811690104088945 17 -0.86286298022765529 20 0.72228491804090689 23 1.8075053042904623
 		 25 1.5892703469107059 27 1.9294733614743387 29 2.685643581840198 32 2.974414699623587
 		 34 2.8555830121856087 36 2.5650029050245173 39 2.4769724474803936 42 2.5415865998092224
 		 43 2.4452369231503024 46 2.1675644739681714 50 2.5585483462630649;
@@ -8654,7 +8871,7 @@ createNode animCurveTL -n "r_eye_ctrl_translateX";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
 	setAttr -s 12 ".ktv[0:11]"  9 0 10 0.1434935466439638 12 2.9528099164146151
-		 14 2.9528099164146151 15 2.5593038756645607 16 0.17315014988296989 17 0 19 0 20 0.41794122595261052
+		 14 2.9528099164146151 15 2.5593038756645607 16 -0.019681576547452857 17 0 19 0 20 0.41794122595261052
 		 21 0.29357793037732094 22 0.29357793037732094 23 0;
 createNode animCurveTL -n "r_eye_ctrl_translateY";
 	rename -uid "C684348D-4744-4D7E-BE76-048D7D07DB40";
@@ -8667,7 +8884,7 @@ createNode animCurveTL -n "r_eye_ctrl_translateZ";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
 	setAttr -s 11 ".ktv[0:10]"  9 0 10 0.91103294208372021 12 3.3107371037595739
-		 14 3.3107371037595739 15 -2.2826149060881407 16 -0.15443070940985201 17 0 19 0 20 -0.37275717092424654
+		 14 3.3107371037595739 15 -2.2826149060881407 16 -0.38437803665860687 17 0 19 0 20 -0.37275717092424654
 		 21 -0.26183891891453126 22 0;
 createNode animCurveTA -n "r_eye_ctrl_rotateX";
 	rename -uid "F33287DD-4C4B-E55F-40B5-5881DA3980C0";
@@ -10528,7 +10745,7 @@ createNode animCurveTL -n "l_eye_ctrl_translateY";
 	rename -uid "20CCCE7C-4A55-480A-E613-CC88FDD05507";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  9 0 10 0 11 0 12 0 15 0 16 -0.25142779441228003
+	setAttr -s 8 ".ktv[0:7]"  9 0 10 0 11 0 12 0 15 0 16 -0.57558994306276423
 		 17 0 50 0;
 createNode animCurveTL -n "l_eye_ctrl_translateZ";
 	rename -uid "0C2084F7-426D-C390-03B1-05A9C3EECDD7";
@@ -10656,19 +10873,19 @@ createNode animCurveTL -n "l_arm_04_bendy_ctrl_translateX";
 	rename -uid "6EABE5C3-4CF8-F74C-C866-2BBA55BF44E4";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 6 ".ktv[0:5]"  10 0 11 -0.11626325344616555 12 0 14 0 15 -0.012360930879922041
+	setAttr -s 6 ".ktv[0:5]"  10 0 11 -0.11626325344616555 12 0 14 0 15 -0.060973471945721801
 		 16 0;
 createNode animCurveTL -n "l_arm_04_bendy_ctrl_translateY";
 	rename -uid "AA152A1A-430A-48C6-63E5-7CBB47E9A6F8";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 6 ".ktv[0:5]"  10 0 11 -0.20779383023970843 12 0 14 0 15 0.31377415956655974
+	setAttr -s 6 ".ktv[0:5]"  10 0 11 -0.20779383023970843 12 0 14 0 15 -0.32231153180646294
 		 16 0;
 createNode animCurveTL -n "l_arm_04_bendy_ctrl_translateZ";
 	rename -uid "F5063F8F-49CF-038E-AE0D-658913FCE89F";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 6 ".ktv[0:5]"  10 0 11 -0.37042733565349623 12 0 14 0 15 -0.25890773026548553
+	setAttr -s 6 ".ktv[0:5]"  10 0 11 -0.37042733565349623 12 0 14 0 15 -0.57659661971527354
 		 16 0;
 createNode animCurveTU -n "l_arm_04_bendy_ctrl_visibility";
 	rename -uid "60A44459-4029-B4DF-DC9C-139E6577172F";
@@ -10852,7 +11069,7 @@ createNode animCurveTU -n "Eye_dupe2_scaleZ";
 	setAttr -s 3 ".ktv[0:2]"  10 1 11 1 12 1;
 createNode motionTrail -n "motionTrail1";
 	rename -uid "D7F4618B-4F06-B187-40BD-F8B228AA56C3";
-	setAttr ".s" 26;
+	setAttr ".s" 1;
 	setAttr ".e" 53;
 createNode shot -n "shot1";
 	rename -uid "F466FFE9-49DF-D9CA-86C1-50BE8D153434";
@@ -11032,13 +11249,133 @@ createNode animCurveTA -n "bend1_curvature";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
 	setAttr -s 4 ".ktv[0:3]"  1 0 13 0 16 20 22 -1;
+createNode trackInfoManager -n "trackInfoManager4";
+	rename -uid "3E11E547-4C67-AF13-1ED9-C6AC07D472DE";
+createNode animCurveTL -n "r_arm_02_bendy_ctrl_translateX";
+	rename -uid "BC85A2E2-4AED-CEC1-08C4-23B46CA8271D";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 0 16 0 17 0;
+createNode animCurveTL -n "r_arm_02_bendy_ctrl_translateY";
+	rename -uid "538CA802-4461-6C5C-FBF7-C48578AB3ECE";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 0 16 0 17 0;
+createNode animCurveTL -n "r_arm_02_bendy_ctrl_translateZ";
+	rename -uid "1EF9AE69-4BE6-2469-EE6F-17862AFC9A33";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 0 16 0 17 0;
+createNode animCurveTU -n "r_arm_02_bendy_ctrl_visibility";
+	rename -uid "D6C08E09-47BA-D169-E946-9BA9B7B879EA";
+	setAttr ".tan" 9;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 1 15 1 16 1 17 1;
+	setAttr -s 4 ".kot[0:3]"  5 5 5 5;
+	setAttr -s 4 ".kox[0:3]"  0 0 0 0;
+	setAttr -s 4 ".koy[0:3]"  0 0 0 0;
+createNode animCurveTA -n "r_arm_02_bendy_ctrl_rotateX";
+	rename -uid "53EA5BE8-40D7-AFCA-EB5E-5093B0BF0BF6";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 0 16 0 17 0;
+createNode animCurveTA -n "r_arm_02_bendy_ctrl_rotateY";
+	rename -uid "916E9BDD-4B0F-DC99-0415-9DB022A470F9";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 0 16 0 17 0;
+createNode animCurveTA -n "r_arm_02_bendy_ctrl_rotateZ";
+	rename -uid "6D7E6486-4460-53B7-8FAB-F59C32FAAF1D";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 0 16 0 17 0;
+createNode animCurveTL -n "r_arm_03_bendy_ctrl_translateX";
+	rename -uid "5FF195B5-4D8C-C9C9-AD3C-3C861D62DC4F";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 -0.091113735022152628 16 0 17 0;
+createNode animCurveTL -n "r_arm_03_bendy_ctrl_translateY";
+	rename -uid "D788FC4D-4C84-67E1-9732-96BBE7B01CB7";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 0.052066062275207804 16 0 17 0;
+createNode animCurveTL -n "r_arm_03_bendy_ctrl_translateZ";
+	rename -uid "678C010A-46D7-4AF4-60D3-51A42A72868D";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 -0.18083128300219906 16 0 17 0;
+createNode animCurveTU -n "r_arm_03_bendy_ctrl_visibility";
+	rename -uid "7DE89BAF-4507-4237-95AB-238CC6E954B8";
+	setAttr ".tan" 9;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 1 15 1 16 1 17 1;
+	setAttr -s 4 ".kot[0:3]"  5 5 5 5;
+	setAttr -s 4 ".kox[0:3]"  0 0 0 0;
+	setAttr -s 4 ".koy[0:3]"  0 0 0 0;
+createNode animCurveTA -n "r_arm_03_bendy_ctrl_rotateX";
+	rename -uid "08E80CB2-4A64-E497-172C-4FB9EE38D140";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 0 16 0 17 0;
+createNode animCurveTA -n "r_arm_03_bendy_ctrl_rotateY";
+	rename -uid "C9757719-4430-0960-7375-09B36B499616";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 0 16 0 17 0;
+createNode animCurveTA -n "r_arm_03_bendy_ctrl_rotateZ";
+	rename -uid "FF1D405B-4D9B-7DBB-529F-A9A9D280EA3F";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 0 16 0 17 0;
+createNode animCurveTL -n "r_arm_04_bendy_ctrl_translateX";
+	rename -uid "1E4DEE8A-42C5-590D-235B-09B3B995111D";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 0 16 0 17 0;
+createNode animCurveTL -n "r_arm_04_bendy_ctrl_translateY";
+	rename -uid "C6C8AC86-42B1-2DCC-4BCF-D89F22426B09";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 0 16 0 17 0;
+createNode animCurveTL -n "r_arm_04_bendy_ctrl_translateZ";
+	rename -uid "4619F219-42A0-47A7-2DBE-4AAB2E41F078";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 0 16 0 17 0;
+createNode animCurveTU -n "r_arm_04_bendy_ctrl_visibility";
+	rename -uid "AB2810E6-4EA0-9083-8F2F-0BA041E5FCF4";
+	setAttr ".tan" 9;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 1 15 1 16 1 17 1;
+	setAttr -s 4 ".kot[0:3]"  5 5 5 5;
+	setAttr -s 4 ".kox[0:3]"  0 0 0 0;
+	setAttr -s 4 ".koy[0:3]"  0 0 0 0;
+createNode animCurveTA -n "r_arm_04_bendy_ctrl_rotateX";
+	rename -uid "397273E3-41F6-5AFC-67D1-609E083144F6";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 0 16 0 17 0;
+createNode animCurveTA -n "r_arm_04_bendy_ctrl_rotateY";
+	rename -uid "9DE77F6D-426B-3916-2A21-9BB5204C4C50";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 0 16 0 17 0;
+createNode animCurveTA -n "r_arm_04_bendy_ctrl_rotateZ";
+	rename -uid "CEF1C380-413C-4FDC-896F-5CA8AD70237F";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 4 ".ktv[0:3]"  14 0 15 0 16 0 17 0;
+createNode displayLayer -n "Squirtle1:Controllers_Layer";
+	rename -uid "A6DC0832-4823-58E6-1B25-F1AA1AD349D1";
+	setAttr ".ufem" -type "stringArray" 0  ;
+	setAttr ".do" 2;
 select -ne :time1;
 	setAttr -av -k on ".cch";
 	setAttr -cb on ".ihi";
 	setAttr -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -k on ".o" 14;
-	setAttr ".unw" 14;
+	setAttr -k on ".o" 29;
+	setAttr ".unw" 29;
 select -ne :sequenceManager1;
 	setAttr ".o" 52;
 	setAttr ".rmin" 1;
@@ -11159,7 +11496,7 @@ select -ne :hardwareRenderGlobals;
 	setAttr -k on ".hwdp";
 	setAttr -k on ".hwql";
 select -ne :ikSystem;
-	setAttr -s 5 ".sol";
+	setAttr -s 6 ".sol";
 connectAttr "l_leg_IK_ctrl_follow.o" "SquirtleRN.phl[1]";
 connectAttr "l_leg_IK_ctrl_toe.o" "SquirtleRN.phl[2]";
 connectAttr "l_leg_IK_ctrl_foot.o" "SquirtleRN.phl[3]";
@@ -11300,425 +11637,446 @@ connectAttr "r_wrist_FK_ctrl_translateZ.o" "SquirtleRN.phl[137]";
 connectAttr "r_wrist_FK_ctrl_rotateX.o" "SquirtleRN.phl[138]";
 connectAttr "r_wrist_FK_ctrl_rotateY.o" "SquirtleRN.phl[139]";
 connectAttr "r_wrist_FK_ctrl_rotateZ.o" "SquirtleRN.phl[140]";
-connectAttr "r_baseArm_ctrl_follow.o" "SquirtleRN.phl[141]";
-connectAttr "r_baseArm_ctrl_translateX.o" "SquirtleRN.phl[142]";
-connectAttr "r_baseArm_ctrl_translateY.o" "SquirtleRN.phl[143]";
-connectAttr "r_baseArm_ctrl_translateZ.o" "SquirtleRN.phl[144]";
-connectAttr "r_baseArm_ctrl_rotateX.o" "SquirtleRN.phl[145]";
-connectAttr "r_baseArm_ctrl_rotateY.o" "SquirtleRN.phl[146]";
-connectAttr "r_baseArm_ctrl_rotateZ.o" "SquirtleRN.phl[147]";
-connectAttr "r_arm_firstFinguer_01_ctrl_translateX.o" "SquirtleRN.phl[148]";
-connectAttr "r_arm_firstFinguer_01_ctrl_translateY.o" "SquirtleRN.phl[149]";
-connectAttr "r_arm_firstFinguer_01_ctrl_translateZ.o" "SquirtleRN.phl[150]";
-connectAttr "r_arm_firstFinguer_01_ctrl_rotateX.o" "SquirtleRN.phl[151]";
-connectAttr "r_arm_firstFinguer_01_ctrl_rotateY.o" "SquirtleRN.phl[152]";
-connectAttr "r_arm_firstFinguer_01_ctrl_rotateZ.o" "SquirtleRN.phl[153]";
-connectAttr "r_arm_firstFinguer_01_ctrl_scaleX.o" "SquirtleRN.phl[154]";
-connectAttr "r_arm_firstFinguer_01_ctrl_scaleY.o" "SquirtleRN.phl[155]";
-connectAttr "r_arm_firstFinguer_01_ctrl_scaleZ.o" "SquirtleRN.phl[156]";
-connectAttr "r_arm_firstFinguer_02_ctrl_translateX.o" "SquirtleRN.phl[157]";
-connectAttr "r_arm_firstFinguer_02_ctrl_translateY.o" "SquirtleRN.phl[158]";
-connectAttr "r_arm_firstFinguer_02_ctrl_translateZ.o" "SquirtleRN.phl[159]";
-connectAttr "r_arm_firstFinguer_02_ctrl_rotateX.o" "SquirtleRN.phl[160]";
-connectAttr "r_arm_firstFinguer_02_ctrl_rotateY.o" "SquirtleRN.phl[161]";
-connectAttr "r_arm_firstFinguer_02_ctrl_rotateZ.o" "SquirtleRN.phl[162]";
-connectAttr "r_arm_firstFinguer_02_ctrl_scaleX.o" "SquirtleRN.phl[163]";
-connectAttr "r_arm_firstFinguer_02_ctrl_scaleY.o" "SquirtleRN.phl[164]";
-connectAttr "r_arm_firstFinguer_02_ctrl_scaleZ.o" "SquirtleRN.phl[165]";
-connectAttr "r_arm_secondFinguer_01_ctrl_translateX.o" "SquirtleRN.phl[166]";
-connectAttr "r_arm_secondFinguer_01_ctrl_translateY.o" "SquirtleRN.phl[167]";
-connectAttr "r_arm_secondFinguer_01_ctrl_translateZ.o" "SquirtleRN.phl[168]";
-connectAttr "r_arm_secondFinguer_01_ctrl_rotateX.o" "SquirtleRN.phl[169]";
-connectAttr "r_arm_secondFinguer_01_ctrl_rotateY.o" "SquirtleRN.phl[170]";
-connectAttr "r_arm_secondFinguer_01_ctrl_rotateZ.o" "SquirtleRN.phl[171]";
-connectAttr "r_arm_secondFinguer_01_ctrl_scaleX.o" "SquirtleRN.phl[172]";
-connectAttr "r_arm_secondFinguer_01_ctrl_scaleY.o" "SquirtleRN.phl[173]";
-connectAttr "r_arm_secondFinguer_01_ctrl_scaleZ.o" "SquirtleRN.phl[174]";
-connectAttr "r_arm_secondFinguer_02_ctrl_translateX.o" "SquirtleRN.phl[175]";
-connectAttr "r_arm_secondFinguer_02_ctrl_translateY.o" "SquirtleRN.phl[176]";
-connectAttr "r_arm_secondFinguer_02_ctrl_translateZ.o" "SquirtleRN.phl[177]";
-connectAttr "r_arm_secondFinguer_02_ctrl_rotateX.o" "SquirtleRN.phl[178]";
-connectAttr "r_arm_secondFinguer_02_ctrl_rotateY.o" "SquirtleRN.phl[179]";
-connectAttr "r_arm_secondFinguer_02_ctrl_rotateZ.o" "SquirtleRN.phl[180]";
-connectAttr "r_arm_secondFinguer_02_ctrl_scaleX.o" "SquirtleRN.phl[181]";
-connectAttr "r_arm_secondFinguer_02_ctrl_scaleY.o" "SquirtleRN.phl[182]";
-connectAttr "r_arm_secondFinguer_02_ctrl_scaleZ.o" "SquirtleRN.phl[183]";
-connectAttr "r_arm_thirdFinguer_01_ctrl_translateX.o" "SquirtleRN.phl[184]";
-connectAttr "r_arm_thirdFinguer_01_ctrl_translateY.o" "SquirtleRN.phl[185]";
-connectAttr "r_arm_thirdFinguer_01_ctrl_translateZ.o" "SquirtleRN.phl[186]";
-connectAttr "r_arm_thirdFinguer_01_ctrl_rotateX.o" "SquirtleRN.phl[187]";
-connectAttr "r_arm_thirdFinguer_01_ctrl_rotateY.o" "SquirtleRN.phl[188]";
-connectAttr "r_arm_thirdFinguer_01_ctrl_rotateZ.o" "SquirtleRN.phl[189]";
-connectAttr "r_arm_thirdFinguer_01_ctrl_scaleX.o" "SquirtleRN.phl[190]";
-connectAttr "r_arm_thirdFinguer_01_ctrl_scaleY.o" "SquirtleRN.phl[191]";
-connectAttr "r_arm_thirdFinguer_01_ctrl_scaleZ.o" "SquirtleRN.phl[192]";
-connectAttr "r_arm_thirdFinguer_02_ctrl_translateX.o" "SquirtleRN.phl[193]";
-connectAttr "r_arm_thirdFinguer_02_ctrl_translateY.o" "SquirtleRN.phl[194]";
-connectAttr "r_arm_thirdFinguer_02_ctrl_translateZ.o" "SquirtleRN.phl[195]";
-connectAttr "r_arm_thirdFinguer_02_ctrl_rotateX.o" "SquirtleRN.phl[196]";
-connectAttr "r_arm_thirdFinguer_02_ctrl_rotateY.o" "SquirtleRN.phl[197]";
-connectAttr "r_arm_thirdFinguer_02_ctrl_rotateZ.o" "SquirtleRN.phl[198]";
-connectAttr "r_arm_thirdFinguer_02_ctrl_scaleX.o" "SquirtleRN.phl[199]";
-connectAttr "r_arm_thirdFinguer_02_ctrl_scaleY.o" "SquirtleRN.phl[200]";
-connectAttr "r_arm_thirdFinguer_02_ctrl_scaleZ.o" "SquirtleRN.phl[201]";
-connectAttr "l_arm_FK_ctrl_translateX.o" "SquirtleRN.phl[202]";
-connectAttr "l_arm_FK_ctrl_translateY.o" "SquirtleRN.phl[203]";
-connectAttr "l_arm_FK_ctrl_translateZ.o" "SquirtleRN.phl[204]";
-connectAttr "l_arm_FK_ctrl_rotateX.o" "SquirtleRN.phl[205]";
-connectAttr "l_arm_FK_ctrl_rotateY.o" "SquirtleRN.phl[206]";
-connectAttr "l_arm_FK_ctrl_rotateZ.o" "SquirtleRN.phl[207]";
-connectAttr "l_elbow_FK_ctrl_translateX.o" "SquirtleRN.phl[208]";
-connectAttr "l_elbow_FK_ctrl_translateY.o" "SquirtleRN.phl[209]";
-connectAttr "l_elbow_FK_ctrl_translateZ.o" "SquirtleRN.phl[210]";
-connectAttr "l_elbow_FK_ctrl_rotateX.o" "SquirtleRN.phl[211]";
-connectAttr "l_elbow_FK_ctrl_rotateY.o" "SquirtleRN.phl[212]";
-connectAttr "l_elbow_FK_ctrl_rotateZ.o" "SquirtleRN.phl[213]";
-connectAttr "l_wrist_FK_ctrl_translateX.o" "SquirtleRN.phl[214]";
-connectAttr "l_wrist_FK_ctrl_translateY.o" "SquirtleRN.phl[215]";
-connectAttr "l_wrist_FK_ctrl_translateZ.o" "SquirtleRN.phl[216]";
-connectAttr "l_wrist_FK_ctrl_rotateX.o" "SquirtleRN.phl[217]";
-connectAttr "l_wrist_FK_ctrl_rotateY.o" "SquirtleRN.phl[218]";
-connectAttr "l_wrist_FK_ctrl_rotateZ.o" "SquirtleRN.phl[219]";
-connectAttr "l_arm_02_bendy_ctrl_visibility.o" "SquirtleRN.phl[220]";
-connectAttr "l_arm_02_bendy_ctrl_translateX.o" "SquirtleRN.phl[221]";
-connectAttr "l_arm_02_bendy_ctrl_translateY.o" "SquirtleRN.phl[222]";
-connectAttr "l_arm_02_bendy_ctrl_translateZ.o" "SquirtleRN.phl[223]";
-connectAttr "l_arm_02_bendy_ctrl_rotateX.o" "SquirtleRN.phl[224]";
-connectAttr "l_arm_02_bendy_ctrl_rotateY.o" "SquirtleRN.phl[225]";
-connectAttr "l_arm_02_bendy_ctrl_rotateZ.o" "SquirtleRN.phl[226]";
-connectAttr "l_arm_03_bendy_ctrl_rotateX.o" "SquirtleRN.phl[227]";
-connectAttr "l_arm_03_bendy_ctrl_rotateY.o" "SquirtleRN.phl[228]";
-connectAttr "l_arm_03_bendy_ctrl_rotateZ.o" "SquirtleRN.phl[229]";
-connectAttr "l_arm_03_bendy_ctrl_translateX.o" "SquirtleRN.phl[230]";
-connectAttr "l_arm_03_bendy_ctrl_translateY.o" "SquirtleRN.phl[231]";
-connectAttr "l_arm_03_bendy_ctrl_translateZ.o" "SquirtleRN.phl[232]";
-connectAttr "l_arm_03_bendy_ctrl_visibility.o" "SquirtleRN.phl[233]";
-connectAttr "l_arm_04_bendy_ctrl_visibility.o" "SquirtleRN.phl[234]";
-connectAttr "l_arm_04_bendy_ctrl_translateX.o" "SquirtleRN.phl[235]";
-connectAttr "l_arm_04_bendy_ctrl_translateY.o" "SquirtleRN.phl[236]";
-connectAttr "l_arm_04_bendy_ctrl_translateZ.o" "SquirtleRN.phl[237]";
-connectAttr "l_arm_04_bendy_ctrl_rotateX.o" "SquirtleRN.phl[238]";
-connectAttr "l_arm_04_bendy_ctrl_rotateY.o" "SquirtleRN.phl[239]";
-connectAttr "l_arm_04_bendy_ctrl_rotateZ.o" "SquirtleRN.phl[240]";
-connectAttr "l_arm_firstFinguer_01_ctrl_translateX.o" "SquirtleRN.phl[241]";
-connectAttr "l_arm_firstFinguer_01_ctrl_translateY.o" "SquirtleRN.phl[242]";
-connectAttr "l_arm_firstFinguer_01_ctrl_translateZ.o" "SquirtleRN.phl[243]";
-connectAttr "l_arm_firstFinguer_01_ctrl_rotateX.o" "SquirtleRN.phl[244]";
-connectAttr "l_arm_firstFinguer_01_ctrl_rotateY.o" "SquirtleRN.phl[245]";
-connectAttr "l_arm_firstFinguer_01_ctrl_rotateZ.o" "SquirtleRN.phl[246]";
-connectAttr "l_arm_firstFinguer_01_ctrl_scaleX.o" "SquirtleRN.phl[247]";
-connectAttr "l_arm_firstFinguer_01_ctrl_scaleY.o" "SquirtleRN.phl[248]";
-connectAttr "l_arm_firstFinguer_01_ctrl_scaleZ.o" "SquirtleRN.phl[249]";
-connectAttr "l_arm_firstFinguer_02_ctrl_translateX.o" "SquirtleRN.phl[250]";
-connectAttr "l_arm_firstFinguer_02_ctrl_translateY.o" "SquirtleRN.phl[251]";
-connectAttr "l_arm_firstFinguer_02_ctrl_translateZ.o" "SquirtleRN.phl[252]";
-connectAttr "l_arm_firstFinguer_02_ctrl_rotateX.o" "SquirtleRN.phl[253]";
-connectAttr "l_arm_firstFinguer_02_ctrl_rotateY.o" "SquirtleRN.phl[254]";
-connectAttr "l_arm_firstFinguer_02_ctrl_rotateZ.o" "SquirtleRN.phl[255]";
-connectAttr "l_arm_firstFinguer_02_ctrl_scaleX.o" "SquirtleRN.phl[256]";
-connectAttr "l_arm_firstFinguer_02_ctrl_scaleY.o" "SquirtleRN.phl[257]";
-connectAttr "l_arm_firstFinguer_02_ctrl_scaleZ.o" "SquirtleRN.phl[258]";
-connectAttr "l_arm_secondFinguer_01_ctrl_translateX.o" "SquirtleRN.phl[259]";
-connectAttr "l_arm_secondFinguer_01_ctrl_translateY.o" "SquirtleRN.phl[260]";
-connectAttr "l_arm_secondFinguer_01_ctrl_translateZ.o" "SquirtleRN.phl[261]";
-connectAttr "l_arm_secondFinguer_01_ctrl_rotateX.o" "SquirtleRN.phl[262]";
-connectAttr "l_arm_secondFinguer_01_ctrl_rotateY.o" "SquirtleRN.phl[263]";
-connectAttr "l_arm_secondFinguer_01_ctrl_rotateZ.o" "SquirtleRN.phl[264]";
-connectAttr "l_arm_secondFinguer_01_ctrl_scaleX.o" "SquirtleRN.phl[265]";
-connectAttr "l_arm_secondFinguer_01_ctrl_scaleY.o" "SquirtleRN.phl[266]";
-connectAttr "l_arm_secondFinguer_01_ctrl_scaleZ.o" "SquirtleRN.phl[267]";
-connectAttr "l_arm_secondFinguer_02_ctrl_translateX.o" "SquirtleRN.phl[268]";
-connectAttr "l_arm_secondFinguer_02_ctrl_translateY.o" "SquirtleRN.phl[269]";
-connectAttr "l_arm_secondFinguer_02_ctrl_translateZ.o" "SquirtleRN.phl[270]";
-connectAttr "l_arm_secondFinguer_02_ctrl_rotateX.o" "SquirtleRN.phl[271]";
-connectAttr "l_arm_secondFinguer_02_ctrl_rotateY.o" "SquirtleRN.phl[272]";
-connectAttr "l_arm_secondFinguer_02_ctrl_rotateZ.o" "SquirtleRN.phl[273]";
-connectAttr "l_arm_secondFinguer_02_ctrl_scaleX.o" "SquirtleRN.phl[274]";
-connectAttr "l_arm_secondFinguer_02_ctrl_scaleY.o" "SquirtleRN.phl[275]";
-connectAttr "l_arm_secondFinguer_02_ctrl_scaleZ.o" "SquirtleRN.phl[276]";
-connectAttr "l_arm_thirdFinguer_01_ctrl_translateX.o" "SquirtleRN.phl[277]";
-connectAttr "l_arm_thirdFinguer_01_ctrl_translateY.o" "SquirtleRN.phl[278]";
-connectAttr "l_arm_thirdFinguer_01_ctrl_translateZ.o" "SquirtleRN.phl[279]";
-connectAttr "l_arm_thirdFinguer_01_ctrl_rotateX.o" "SquirtleRN.phl[280]";
-connectAttr "l_arm_thirdFinguer_01_ctrl_rotateY.o" "SquirtleRN.phl[281]";
-connectAttr "l_arm_thirdFinguer_01_ctrl_rotateZ.o" "SquirtleRN.phl[282]";
-connectAttr "l_arm_thirdFinguer_01_ctrl_scaleX.o" "SquirtleRN.phl[283]";
-connectAttr "l_arm_thirdFinguer_01_ctrl_scaleY.o" "SquirtleRN.phl[284]";
-connectAttr "l_arm_thirdFinguer_01_ctrl_scaleZ.o" "SquirtleRN.phl[285]";
-connectAttr "l_arm_thirdFinguer_02_ctrl_translateX.o" "SquirtleRN.phl[286]";
-connectAttr "l_arm_thirdFinguer_02_ctrl_translateY.o" "SquirtleRN.phl[287]";
-connectAttr "l_arm_thirdFinguer_02_ctrl_translateZ.o" "SquirtleRN.phl[288]";
-connectAttr "l_arm_thirdFinguer_02_ctrl_rotateX.o" "SquirtleRN.phl[289]";
-connectAttr "l_arm_thirdFinguer_02_ctrl_rotateY.o" "SquirtleRN.phl[290]";
-connectAttr "l_arm_thirdFinguer_02_ctrl_rotateZ.o" "SquirtleRN.phl[291]";
-connectAttr "l_arm_thirdFinguer_02_ctrl_scaleX.o" "SquirtleRN.phl[292]";
-connectAttr "l_arm_thirdFinguer_02_ctrl_scaleY.o" "SquirtleRN.phl[293]";
-connectAttr "l_arm_thirdFinguer_02_ctrl_scaleZ.o" "SquirtleRN.phl[294]";
-connectAttr "l_baseArm_ctrl_follow.o" "SquirtleRN.phl[295]";
-connectAttr "l_baseArm_ctrl_translateX.o" "SquirtleRN.phl[296]";
-connectAttr "l_baseArm_ctrl_translateY.o" "SquirtleRN.phl[297]";
-connectAttr "l_baseArm_ctrl_translateZ.o" "SquirtleRN.phl[298]";
-connectAttr "l_baseArm_ctrl_rotateX.o" "SquirtleRN.phl[299]";
-connectAttr "l_baseArm_ctrl_rotateY.o" "SquirtleRN.phl[300]";
-connectAttr "l_baseArm_ctrl_rotateZ.o" "SquirtleRN.phl[301]";
-connectAttr "neck_ctrl_visibility.o" "SquirtleRN.phl[302]";
-connectAttr "neck_ctrl_translateX.o" "SquirtleRN.phl[303]";
-connectAttr "neck_ctrl_translateY.o" "SquirtleRN.phl[304]";
-connectAttr "neck_ctrl_translateZ.o" "SquirtleRN.phl[305]";
-connectAttr "neck_ctrl_rotateX.o" "SquirtleRN.phl[306]";
-connectAttr "neck_ctrl_rotateY.o" "SquirtleRN.phl[307]";
-connectAttr "neck_ctrl_rotateZ.o" "SquirtleRN.phl[308]";
-connectAttr "neck_ctrl_scaleX.o" "SquirtleRN.phl[309]";
-connectAttr "neck_ctrl_scaleY.o" "SquirtleRN.phl[310]";
-connectAttr "neck_ctrl_scaleZ.o" "SquirtleRN.phl[311]";
-connectAttr "head_ctrl_gimballVisibility.o" "SquirtleRN.phl[312]";
-connectAttr "head_ctrl_follow.o" "SquirtleRN.phl[313]";
-connectAttr "SquirtleRN.phl[314]" "waterGun_01_FK_ctrl_parentConstraint1.tg[0].tt"
+connectAttr "r_arm_02_bendy_ctrl_visibility.o" "SquirtleRN.phl[141]";
+connectAttr "r_arm_02_bendy_ctrl_translateX.o" "SquirtleRN.phl[142]";
+connectAttr "r_arm_02_bendy_ctrl_translateY.o" "SquirtleRN.phl[143]";
+connectAttr "r_arm_02_bendy_ctrl_translateZ.o" "SquirtleRN.phl[144]";
+connectAttr "r_arm_02_bendy_ctrl_rotateX.o" "SquirtleRN.phl[145]";
+connectAttr "r_arm_02_bendy_ctrl_rotateY.o" "SquirtleRN.phl[146]";
+connectAttr "r_arm_02_bendy_ctrl_rotateZ.o" "SquirtleRN.phl[147]";
+connectAttr "r_arm_03_bendy_ctrl_rotateX.o" "SquirtleRN.phl[148]";
+connectAttr "r_arm_03_bendy_ctrl_rotateY.o" "SquirtleRN.phl[149]";
+connectAttr "r_arm_03_bendy_ctrl_rotateZ.o" "SquirtleRN.phl[150]";
+connectAttr "r_arm_03_bendy_ctrl_translateX.o" "SquirtleRN.phl[151]";
+connectAttr "r_arm_03_bendy_ctrl_translateY.o" "SquirtleRN.phl[152]";
+connectAttr "r_arm_03_bendy_ctrl_translateZ.o" "SquirtleRN.phl[153]";
+connectAttr "r_arm_03_bendy_ctrl_visibility.o" "SquirtleRN.phl[154]";
+connectAttr "r_arm_04_bendy_ctrl_translateX.o" "SquirtleRN.phl[155]";
+connectAttr "r_arm_04_bendy_ctrl_translateY.o" "SquirtleRN.phl[156]";
+connectAttr "r_arm_04_bendy_ctrl_translateZ.o" "SquirtleRN.phl[157]";
+connectAttr "r_arm_04_bendy_ctrl_visibility.o" "SquirtleRN.phl[158]";
+connectAttr "r_arm_04_bendy_ctrl_rotateX.o" "SquirtleRN.phl[159]";
+connectAttr "r_arm_04_bendy_ctrl_rotateY.o" "SquirtleRN.phl[160]";
+connectAttr "r_arm_04_bendy_ctrl_rotateZ.o" "SquirtleRN.phl[161]";
+connectAttr "r_baseArm_ctrl_follow.o" "SquirtleRN.phl[162]";
+connectAttr "r_baseArm_ctrl_translateX.o" "SquirtleRN.phl[163]";
+connectAttr "r_baseArm_ctrl_translateY.o" "SquirtleRN.phl[164]";
+connectAttr "r_baseArm_ctrl_translateZ.o" "SquirtleRN.phl[165]";
+connectAttr "r_baseArm_ctrl_rotateX.o" "SquirtleRN.phl[166]";
+connectAttr "r_baseArm_ctrl_rotateY.o" "SquirtleRN.phl[167]";
+connectAttr "r_baseArm_ctrl_rotateZ.o" "SquirtleRN.phl[168]";
+connectAttr "r_arm_firstFinguer_01_ctrl_translateX.o" "SquirtleRN.phl[169]";
+connectAttr "r_arm_firstFinguer_01_ctrl_translateY.o" "SquirtleRN.phl[170]";
+connectAttr "r_arm_firstFinguer_01_ctrl_translateZ.o" "SquirtleRN.phl[171]";
+connectAttr "r_arm_firstFinguer_01_ctrl_rotateX.o" "SquirtleRN.phl[172]";
+connectAttr "r_arm_firstFinguer_01_ctrl_rotateY.o" "SquirtleRN.phl[173]";
+connectAttr "r_arm_firstFinguer_01_ctrl_rotateZ.o" "SquirtleRN.phl[174]";
+connectAttr "r_arm_firstFinguer_01_ctrl_scaleX.o" "SquirtleRN.phl[175]";
+connectAttr "r_arm_firstFinguer_01_ctrl_scaleY.o" "SquirtleRN.phl[176]";
+connectAttr "r_arm_firstFinguer_01_ctrl_scaleZ.o" "SquirtleRN.phl[177]";
+connectAttr "r_arm_firstFinguer_02_ctrl_translateX.o" "SquirtleRN.phl[178]";
+connectAttr "r_arm_firstFinguer_02_ctrl_translateY.o" "SquirtleRN.phl[179]";
+connectAttr "r_arm_firstFinguer_02_ctrl_translateZ.o" "SquirtleRN.phl[180]";
+connectAttr "r_arm_firstFinguer_02_ctrl_rotateX.o" "SquirtleRN.phl[181]";
+connectAttr "r_arm_firstFinguer_02_ctrl_rotateY.o" "SquirtleRN.phl[182]";
+connectAttr "r_arm_firstFinguer_02_ctrl_rotateZ.o" "SquirtleRN.phl[183]";
+connectAttr "r_arm_firstFinguer_02_ctrl_scaleX.o" "SquirtleRN.phl[184]";
+connectAttr "r_arm_firstFinguer_02_ctrl_scaleY.o" "SquirtleRN.phl[185]";
+connectAttr "r_arm_firstFinguer_02_ctrl_scaleZ.o" "SquirtleRN.phl[186]";
+connectAttr "r_arm_secondFinguer_01_ctrl_translateX.o" "SquirtleRN.phl[187]";
+connectAttr "r_arm_secondFinguer_01_ctrl_translateY.o" "SquirtleRN.phl[188]";
+connectAttr "r_arm_secondFinguer_01_ctrl_translateZ.o" "SquirtleRN.phl[189]";
+connectAttr "r_arm_secondFinguer_01_ctrl_rotateX.o" "SquirtleRN.phl[190]";
+connectAttr "r_arm_secondFinguer_01_ctrl_rotateY.o" "SquirtleRN.phl[191]";
+connectAttr "r_arm_secondFinguer_01_ctrl_rotateZ.o" "SquirtleRN.phl[192]";
+connectAttr "r_arm_secondFinguer_01_ctrl_scaleX.o" "SquirtleRN.phl[193]";
+connectAttr "r_arm_secondFinguer_01_ctrl_scaleY.o" "SquirtleRN.phl[194]";
+connectAttr "r_arm_secondFinguer_01_ctrl_scaleZ.o" "SquirtleRN.phl[195]";
+connectAttr "r_arm_secondFinguer_02_ctrl_translateX.o" "SquirtleRN.phl[196]";
+connectAttr "r_arm_secondFinguer_02_ctrl_translateY.o" "SquirtleRN.phl[197]";
+connectAttr "r_arm_secondFinguer_02_ctrl_translateZ.o" "SquirtleRN.phl[198]";
+connectAttr "r_arm_secondFinguer_02_ctrl_rotateX.o" "SquirtleRN.phl[199]";
+connectAttr "r_arm_secondFinguer_02_ctrl_rotateY.o" "SquirtleRN.phl[200]";
+connectAttr "r_arm_secondFinguer_02_ctrl_rotateZ.o" "SquirtleRN.phl[201]";
+connectAttr "r_arm_secondFinguer_02_ctrl_scaleX.o" "SquirtleRN.phl[202]";
+connectAttr "r_arm_secondFinguer_02_ctrl_scaleY.o" "SquirtleRN.phl[203]";
+connectAttr "r_arm_secondFinguer_02_ctrl_scaleZ.o" "SquirtleRN.phl[204]";
+connectAttr "r_arm_thirdFinguer_01_ctrl_translateX.o" "SquirtleRN.phl[205]";
+connectAttr "r_arm_thirdFinguer_01_ctrl_translateY.o" "SquirtleRN.phl[206]";
+connectAttr "r_arm_thirdFinguer_01_ctrl_translateZ.o" "SquirtleRN.phl[207]";
+connectAttr "r_arm_thirdFinguer_01_ctrl_rotateX.o" "SquirtleRN.phl[208]";
+connectAttr "r_arm_thirdFinguer_01_ctrl_rotateY.o" "SquirtleRN.phl[209]";
+connectAttr "r_arm_thirdFinguer_01_ctrl_rotateZ.o" "SquirtleRN.phl[210]";
+connectAttr "r_arm_thirdFinguer_01_ctrl_scaleX.o" "SquirtleRN.phl[211]";
+connectAttr "r_arm_thirdFinguer_01_ctrl_scaleY.o" "SquirtleRN.phl[212]";
+connectAttr "r_arm_thirdFinguer_01_ctrl_scaleZ.o" "SquirtleRN.phl[213]";
+connectAttr "r_arm_thirdFinguer_02_ctrl_translateX.o" "SquirtleRN.phl[214]";
+connectAttr "r_arm_thirdFinguer_02_ctrl_translateY.o" "SquirtleRN.phl[215]";
+connectAttr "r_arm_thirdFinguer_02_ctrl_translateZ.o" "SquirtleRN.phl[216]";
+connectAttr "r_arm_thirdFinguer_02_ctrl_rotateX.o" "SquirtleRN.phl[217]";
+connectAttr "r_arm_thirdFinguer_02_ctrl_rotateY.o" "SquirtleRN.phl[218]";
+connectAttr "r_arm_thirdFinguer_02_ctrl_rotateZ.o" "SquirtleRN.phl[219]";
+connectAttr "r_arm_thirdFinguer_02_ctrl_scaleX.o" "SquirtleRN.phl[220]";
+connectAttr "r_arm_thirdFinguer_02_ctrl_scaleY.o" "SquirtleRN.phl[221]";
+connectAttr "r_arm_thirdFinguer_02_ctrl_scaleZ.o" "SquirtleRN.phl[222]";
+connectAttr "l_arm_FK_ctrl_translateX.o" "SquirtleRN.phl[223]";
+connectAttr "l_arm_FK_ctrl_translateY.o" "SquirtleRN.phl[224]";
+connectAttr "l_arm_FK_ctrl_translateZ.o" "SquirtleRN.phl[225]";
+connectAttr "l_arm_FK_ctrl_rotateX.o" "SquirtleRN.phl[226]";
+connectAttr "l_arm_FK_ctrl_rotateY.o" "SquirtleRN.phl[227]";
+connectAttr "l_arm_FK_ctrl_rotateZ.o" "SquirtleRN.phl[228]";
+connectAttr "l_elbow_FK_ctrl_translateX.o" "SquirtleRN.phl[229]";
+connectAttr "l_elbow_FK_ctrl_translateY.o" "SquirtleRN.phl[230]";
+connectAttr "l_elbow_FK_ctrl_translateZ.o" "SquirtleRN.phl[231]";
+connectAttr "l_elbow_FK_ctrl_rotateX.o" "SquirtleRN.phl[232]";
+connectAttr "l_elbow_FK_ctrl_rotateY.o" "SquirtleRN.phl[233]";
+connectAttr "l_elbow_FK_ctrl_rotateZ.o" "SquirtleRN.phl[234]";
+connectAttr "l_wrist_FK_ctrl_translateX.o" "SquirtleRN.phl[235]";
+connectAttr "l_wrist_FK_ctrl_translateY.o" "SquirtleRN.phl[236]";
+connectAttr "l_wrist_FK_ctrl_translateZ.o" "SquirtleRN.phl[237]";
+connectAttr "l_wrist_FK_ctrl_rotateX.o" "SquirtleRN.phl[238]";
+connectAttr "l_wrist_FK_ctrl_rotateY.o" "SquirtleRN.phl[239]";
+connectAttr "l_wrist_FK_ctrl_rotateZ.o" "SquirtleRN.phl[240]";
+connectAttr "l_arm_02_bendy_ctrl_visibility.o" "SquirtleRN.phl[241]";
+connectAttr "l_arm_02_bendy_ctrl_translateX.o" "SquirtleRN.phl[242]";
+connectAttr "l_arm_02_bendy_ctrl_translateY.o" "SquirtleRN.phl[243]";
+connectAttr "l_arm_02_bendy_ctrl_translateZ.o" "SquirtleRN.phl[244]";
+connectAttr "l_arm_02_bendy_ctrl_rotateX.o" "SquirtleRN.phl[245]";
+connectAttr "l_arm_02_bendy_ctrl_rotateY.o" "SquirtleRN.phl[246]";
+connectAttr "l_arm_02_bendy_ctrl_rotateZ.o" "SquirtleRN.phl[247]";
+connectAttr "l_arm_03_bendy_ctrl_rotateX.o" "SquirtleRN.phl[248]";
+connectAttr "l_arm_03_bendy_ctrl_rotateY.o" "SquirtleRN.phl[249]";
+connectAttr "l_arm_03_bendy_ctrl_rotateZ.o" "SquirtleRN.phl[250]";
+connectAttr "l_arm_03_bendy_ctrl_translateX.o" "SquirtleRN.phl[251]";
+connectAttr "l_arm_03_bendy_ctrl_translateY.o" "SquirtleRN.phl[252]";
+connectAttr "l_arm_03_bendy_ctrl_translateZ.o" "SquirtleRN.phl[253]";
+connectAttr "l_arm_03_bendy_ctrl_visibility.o" "SquirtleRN.phl[254]";
+connectAttr "l_arm_04_bendy_ctrl_visibility.o" "SquirtleRN.phl[255]";
+connectAttr "l_arm_04_bendy_ctrl_translateX.o" "SquirtleRN.phl[256]";
+connectAttr "l_arm_04_bendy_ctrl_translateY.o" "SquirtleRN.phl[257]";
+connectAttr "l_arm_04_bendy_ctrl_translateZ.o" "SquirtleRN.phl[258]";
+connectAttr "l_arm_04_bendy_ctrl_rotateX.o" "SquirtleRN.phl[259]";
+connectAttr "l_arm_04_bendy_ctrl_rotateY.o" "SquirtleRN.phl[260]";
+connectAttr "l_arm_04_bendy_ctrl_rotateZ.o" "SquirtleRN.phl[261]";
+connectAttr "l_arm_firstFinguer_01_ctrl_translateX.o" "SquirtleRN.phl[262]";
+connectAttr "l_arm_firstFinguer_01_ctrl_translateY.o" "SquirtleRN.phl[263]";
+connectAttr "l_arm_firstFinguer_01_ctrl_translateZ.o" "SquirtleRN.phl[264]";
+connectAttr "l_arm_firstFinguer_01_ctrl_rotateX.o" "SquirtleRN.phl[265]";
+connectAttr "l_arm_firstFinguer_01_ctrl_rotateY.o" "SquirtleRN.phl[266]";
+connectAttr "l_arm_firstFinguer_01_ctrl_rotateZ.o" "SquirtleRN.phl[267]";
+connectAttr "l_arm_firstFinguer_01_ctrl_scaleX.o" "SquirtleRN.phl[268]";
+connectAttr "l_arm_firstFinguer_01_ctrl_scaleY.o" "SquirtleRN.phl[269]";
+connectAttr "l_arm_firstFinguer_01_ctrl_scaleZ.o" "SquirtleRN.phl[270]";
+connectAttr "l_arm_firstFinguer_02_ctrl_translateX.o" "SquirtleRN.phl[271]";
+connectAttr "l_arm_firstFinguer_02_ctrl_translateY.o" "SquirtleRN.phl[272]";
+connectAttr "l_arm_firstFinguer_02_ctrl_translateZ.o" "SquirtleRN.phl[273]";
+connectAttr "l_arm_firstFinguer_02_ctrl_rotateX.o" "SquirtleRN.phl[274]";
+connectAttr "l_arm_firstFinguer_02_ctrl_rotateY.o" "SquirtleRN.phl[275]";
+connectAttr "l_arm_firstFinguer_02_ctrl_rotateZ.o" "SquirtleRN.phl[276]";
+connectAttr "l_arm_firstFinguer_02_ctrl_scaleX.o" "SquirtleRN.phl[277]";
+connectAttr "l_arm_firstFinguer_02_ctrl_scaleY.o" "SquirtleRN.phl[278]";
+connectAttr "l_arm_firstFinguer_02_ctrl_scaleZ.o" "SquirtleRN.phl[279]";
+connectAttr "l_arm_secondFinguer_01_ctrl_translateX.o" "SquirtleRN.phl[280]";
+connectAttr "l_arm_secondFinguer_01_ctrl_translateY.o" "SquirtleRN.phl[281]";
+connectAttr "l_arm_secondFinguer_01_ctrl_translateZ.o" "SquirtleRN.phl[282]";
+connectAttr "l_arm_secondFinguer_01_ctrl_rotateX.o" "SquirtleRN.phl[283]";
+connectAttr "l_arm_secondFinguer_01_ctrl_rotateY.o" "SquirtleRN.phl[284]";
+connectAttr "l_arm_secondFinguer_01_ctrl_rotateZ.o" "SquirtleRN.phl[285]";
+connectAttr "l_arm_secondFinguer_01_ctrl_scaleX.o" "SquirtleRN.phl[286]";
+connectAttr "l_arm_secondFinguer_01_ctrl_scaleY.o" "SquirtleRN.phl[287]";
+connectAttr "l_arm_secondFinguer_01_ctrl_scaleZ.o" "SquirtleRN.phl[288]";
+connectAttr "l_arm_secondFinguer_02_ctrl_translateX.o" "SquirtleRN.phl[289]";
+connectAttr "l_arm_secondFinguer_02_ctrl_translateY.o" "SquirtleRN.phl[290]";
+connectAttr "l_arm_secondFinguer_02_ctrl_translateZ.o" "SquirtleRN.phl[291]";
+connectAttr "l_arm_secondFinguer_02_ctrl_rotateX.o" "SquirtleRN.phl[292]";
+connectAttr "l_arm_secondFinguer_02_ctrl_rotateY.o" "SquirtleRN.phl[293]";
+connectAttr "l_arm_secondFinguer_02_ctrl_rotateZ.o" "SquirtleRN.phl[294]";
+connectAttr "l_arm_secondFinguer_02_ctrl_scaleX.o" "SquirtleRN.phl[295]";
+connectAttr "l_arm_secondFinguer_02_ctrl_scaleY.o" "SquirtleRN.phl[296]";
+connectAttr "l_arm_secondFinguer_02_ctrl_scaleZ.o" "SquirtleRN.phl[297]";
+connectAttr "l_arm_thirdFinguer_01_ctrl_translateX.o" "SquirtleRN.phl[298]";
+connectAttr "l_arm_thirdFinguer_01_ctrl_translateY.o" "SquirtleRN.phl[299]";
+connectAttr "l_arm_thirdFinguer_01_ctrl_translateZ.o" "SquirtleRN.phl[300]";
+connectAttr "l_arm_thirdFinguer_01_ctrl_rotateX.o" "SquirtleRN.phl[301]";
+connectAttr "l_arm_thirdFinguer_01_ctrl_rotateY.o" "SquirtleRN.phl[302]";
+connectAttr "l_arm_thirdFinguer_01_ctrl_rotateZ.o" "SquirtleRN.phl[303]";
+connectAttr "l_arm_thirdFinguer_01_ctrl_scaleX.o" "SquirtleRN.phl[304]";
+connectAttr "l_arm_thirdFinguer_01_ctrl_scaleY.o" "SquirtleRN.phl[305]";
+connectAttr "l_arm_thirdFinguer_01_ctrl_scaleZ.o" "SquirtleRN.phl[306]";
+connectAttr "l_arm_thirdFinguer_02_ctrl_translateX.o" "SquirtleRN.phl[307]";
+connectAttr "l_arm_thirdFinguer_02_ctrl_translateY.o" "SquirtleRN.phl[308]";
+connectAttr "l_arm_thirdFinguer_02_ctrl_translateZ.o" "SquirtleRN.phl[309]";
+connectAttr "l_arm_thirdFinguer_02_ctrl_rotateX.o" "SquirtleRN.phl[310]";
+connectAttr "l_arm_thirdFinguer_02_ctrl_rotateY.o" "SquirtleRN.phl[311]";
+connectAttr "l_arm_thirdFinguer_02_ctrl_rotateZ.o" "SquirtleRN.phl[312]";
+connectAttr "l_arm_thirdFinguer_02_ctrl_scaleX.o" "SquirtleRN.phl[313]";
+connectAttr "l_arm_thirdFinguer_02_ctrl_scaleY.o" "SquirtleRN.phl[314]";
+connectAttr "l_arm_thirdFinguer_02_ctrl_scaleZ.o" "SquirtleRN.phl[315]";
+connectAttr "l_baseArm_ctrl_follow.o" "SquirtleRN.phl[316]";
+connectAttr "l_baseArm_ctrl_translateX.o" "SquirtleRN.phl[317]";
+connectAttr "l_baseArm_ctrl_translateY.o" "SquirtleRN.phl[318]";
+connectAttr "l_baseArm_ctrl_translateZ.o" "SquirtleRN.phl[319]";
+connectAttr "l_baseArm_ctrl_rotateX.o" "SquirtleRN.phl[320]";
+connectAttr "l_baseArm_ctrl_rotateY.o" "SquirtleRN.phl[321]";
+connectAttr "l_baseArm_ctrl_rotateZ.o" "SquirtleRN.phl[322]";
+connectAttr "neck_ctrl_visibility.o" "SquirtleRN.phl[323]";
+connectAttr "neck_ctrl_translateX.o" "SquirtleRN.phl[324]";
+connectAttr "neck_ctrl_translateY.o" "SquirtleRN.phl[325]";
+connectAttr "neck_ctrl_translateZ.o" "SquirtleRN.phl[326]";
+connectAttr "neck_ctrl_rotateX.o" "SquirtleRN.phl[327]";
+connectAttr "neck_ctrl_rotateY.o" "SquirtleRN.phl[328]";
+connectAttr "neck_ctrl_rotateZ.o" "SquirtleRN.phl[329]";
+connectAttr "neck_ctrl_scaleX.o" "SquirtleRN.phl[330]";
+connectAttr "neck_ctrl_scaleY.o" "SquirtleRN.phl[331]";
+connectAttr "neck_ctrl_scaleZ.o" "SquirtleRN.phl[332]";
+connectAttr "head_ctrl_gimballVisibility.o" "SquirtleRN.phl[333]";
+connectAttr "head_ctrl_follow.o" "SquirtleRN.phl[334]";
+connectAttr "SquirtleRN.phl[335]" "waterGun_01_FK_ctrl_parentConstraint1.tg[0].tt"
 		;
-connectAttr "head_ctrl_translateX.o" "SquirtleRN.phl[315]";
-connectAttr "head_ctrl_translateY.o" "SquirtleRN.phl[316]";
-connectAttr "head_ctrl_translateZ.o" "SquirtleRN.phl[317]";
-connectAttr "SquirtleRN.phl[318]" "waterGun_01_FK_ctrl_parentConstraint1.tg[0].trp"
+connectAttr "head_ctrl_translateX.o" "SquirtleRN.phl[336]";
+connectAttr "head_ctrl_translateY.o" "SquirtleRN.phl[337]";
+connectAttr "head_ctrl_translateZ.o" "SquirtleRN.phl[338]";
+connectAttr "SquirtleRN.phl[339]" "waterGun_01_FK_ctrl_parentConstraint1.tg[0].trp"
 		;
-connectAttr "SquirtleRN.phl[319]" "waterGun_01_FK_ctrl_parentConstraint1.tg[0].trt"
+connectAttr "SquirtleRN.phl[340]" "waterGun_01_FK_ctrl_parentConstraint1.tg[0].trt"
 		;
-connectAttr "SquirtleRN.phl[320]" "waterGun_01_FK_ctrl_parentConstraint1.tg[0].tr"
+connectAttr "SquirtleRN.phl[341]" "waterGun_01_FK_ctrl_parentConstraint1.tg[0].tr"
 		;
-connectAttr "head_ctrl_rotateX.o" "SquirtleRN.phl[321]";
-connectAttr "head_ctrl_rotateY.o" "SquirtleRN.phl[322]";
-connectAttr "head_ctrl_rotateZ.o" "SquirtleRN.phl[323]";
-connectAttr "SquirtleRN.phl[324]" "waterGun_01_FK_ctrl_parentConstraint1.tg[0].tro"
+connectAttr "head_ctrl_rotateX.o" "SquirtleRN.phl[342]";
+connectAttr "head_ctrl_rotateY.o" "SquirtleRN.phl[343]";
+connectAttr "head_ctrl_rotateZ.o" "SquirtleRN.phl[344]";
+connectAttr "SquirtleRN.phl[345]" "waterGun_01_FK_ctrl_parentConstraint1.tg[0].tro"
 		;
-connectAttr "SquirtleRN.phl[325]" "waterGun_01_FK_ctrl_parentConstraint1.tg[0].ts"
+connectAttr "SquirtleRN.phl[346]" "waterGun_01_FK_ctrl_parentConstraint1.tg[0].ts"
 		;
-connectAttr "head_ctrl_scaleX.o" "SquirtleRN.phl[326]";
-connectAttr "head_ctrl_scaleY.o" "SquirtleRN.phl[327]";
-connectAttr "head_ctrl_scaleZ.o" "SquirtleRN.phl[328]";
-connectAttr "SquirtleRN.phl[329]" "waterGun_01_FK_ctrl_parentConstraint1.tg[0].tpm"
+connectAttr "head_ctrl_scaleX.o" "SquirtleRN.phl[347]";
+connectAttr "head_ctrl_scaleY.o" "SquirtleRN.phl[348]";
+connectAttr "head_ctrl_scaleZ.o" "SquirtleRN.phl[349]";
+connectAttr "SquirtleRN.phl[350]" "waterGun_01_FK_ctrl_parentConstraint1.tg[0].tpm"
 		;
-connectAttr "r_BaseEyebrowShape_ctrl_translateX.o" "SquirtleRN.phl[330]";
-connectAttr "r_BaseEyebrowShape_ctrl_translateY.o" "SquirtleRN.phl[331]";
-connectAttr "r_BaseEyebrowShape_ctrl_translateZ.o" "SquirtleRN.phl[332]";
-connectAttr "r_BaseEyebrowShape_ctrl_rotateX.o" "SquirtleRN.phl[333]";
-connectAttr "r_BaseEyebrowShape_ctrl_rotateY.o" "SquirtleRN.phl[334]";
-connectAttr "r_BaseEyebrowShape_ctrl_rotateZ.o" "SquirtleRN.phl[335]";
-connectAttr "r_BaseEyebrowShape_ctrl_scaleX.o" "SquirtleRN.phl[336]";
-connectAttr "r_BaseEyebrowShape_ctrl_scaleY.o" "SquirtleRN.phl[337]";
-connectAttr "r_BaseEyebrowShape_ctrl_scaleZ.o" "SquirtleRN.phl[338]";
-connectAttr "l_baseEye_ctrl_scaleX.o" "SquirtleRN.phl[339]";
-connectAttr "l_baseEye_ctrl_scaleY.o" "SquirtleRN.phl[340]";
-connectAttr "l_baseEye_ctrl_scaleZ.o" "SquirtleRN.phl[341]";
-connectAttr "l_baseEye_ctrl_translateX.o" "SquirtleRN.phl[342]";
-connectAttr "l_baseEye_ctrl_translateY.o" "SquirtleRN.phl[343]";
-connectAttr "l_baseEye_ctrl_translateZ.o" "SquirtleRN.phl[344]";
-connectAttr "l_baseEye_ctrl_rotateX.o" "SquirtleRN.phl[345]";
-connectAttr "l_baseEye_ctrl_rotateY.o" "SquirtleRN.phl[346]";
-connectAttr "l_baseEye_ctrl_rotateZ.o" "SquirtleRN.phl[347]";
-connectAttr "r_baseEye_ctrl_scaleX.o" "SquirtleRN.phl[348]";
-connectAttr "r_baseEye_ctrl_scaleY.o" "SquirtleRN.phl[349]";
-connectAttr "r_baseEye_ctrl_scaleZ.o" "SquirtleRN.phl[350]";
-connectAttr "r_baseEye_ctrl_translateX.o" "SquirtleRN.phl[351]";
-connectAttr "r_baseEye_ctrl_translateY.o" "SquirtleRN.phl[352]";
-connectAttr "r_baseEye_ctrl_translateZ.o" "SquirtleRN.phl[353]";
-connectAttr "r_baseEye_ctrl_rotateX.o" "SquirtleRN.phl[354]";
-connectAttr "r_baseEye_ctrl_rotateY.o" "SquirtleRN.phl[355]";
-connectAttr "r_baseEye_ctrl_rotateZ.o" "SquirtleRN.phl[356]";
-connectAttr "l_cornerLip_ctrl_translateX.o" "SquirtleRN.phl[357]";
-connectAttr "l_cornerLip_ctrl_translateY.o" "SquirtleRN.phl[358]";
-connectAttr "l_cornerLip_ctrl_translateZ.o" "SquirtleRN.phl[359]";
-connectAttr "l_cornerLip_ctrl_rotateX.o" "SquirtleRN.phl[360]";
-connectAttr "l_cornerLip_ctrl_rotateY.o" "SquirtleRN.phl[361]";
-connectAttr "l_cornerLip_ctrl_rotateZ.o" "SquirtleRN.phl[362]";
-connectAttr "l_cornerLip_ctrl_scaleX.o" "SquirtleRN.phl[363]";
-connectAttr "l_cornerLip_ctrl_scaleY.o" "SquirtleRN.phl[364]";
-connectAttr "l_cornerLip_ctrl_scaleZ.o" "SquirtleRN.phl[365]";
-connectAttr "l_upperLip_03_ctrl_translateX.o" "SquirtleRN.phl[366]";
-connectAttr "l_upperLip_03_ctrl_translateY.o" "SquirtleRN.phl[367]";
-connectAttr "l_upperLip_03_ctrl_translateZ.o" "SquirtleRN.phl[368]";
-connectAttr "l_upperLip_03_ctrl_rotateX.o" "SquirtleRN.phl[369]";
-connectAttr "l_upperLip_03_ctrl_rotateY.o" "SquirtleRN.phl[370]";
-connectAttr "l_upperLip_03_ctrl_rotateZ.o" "SquirtleRN.phl[371]";
-connectAttr "l_upperLip_03_ctrl_scaleX.o" "SquirtleRN.phl[372]";
-connectAttr "l_upperLip_03_ctrl_scaleY.o" "SquirtleRN.phl[373]";
-connectAttr "l_upperLip_03_ctrl_scaleZ.o" "SquirtleRN.phl[374]";
-connectAttr "l_lowerLip_03_ctrl_translateX.o" "SquirtleRN.phl[375]";
-connectAttr "l_lowerLip_03_ctrl_translateY.o" "SquirtleRN.phl[376]";
-connectAttr "l_lowerLip_03_ctrl_translateZ.o" "SquirtleRN.phl[377]";
-connectAttr "l_lowerLip_03_ctrl_rotateX.o" "SquirtleRN.phl[378]";
-connectAttr "l_lowerLip_03_ctrl_rotateY.o" "SquirtleRN.phl[379]";
-connectAttr "l_lowerLip_03_ctrl_rotateZ.o" "SquirtleRN.phl[380]";
-connectAttr "l_lowerLip_03_ctrl_scaleX.o" "SquirtleRN.phl[381]";
-connectAttr "l_lowerLip_03_ctrl_scaleY.o" "SquirtleRN.phl[382]";
-connectAttr "l_lowerLip_03_ctrl_scaleZ.o" "SquirtleRN.phl[383]";
-connectAttr "r_lowerLip_03_ctrl_translateX.o" "SquirtleRN.phl[384]";
-connectAttr "r_lowerLip_03_ctrl_translateY.o" "SquirtleRN.phl[385]";
-connectAttr "r_lowerLip_03_ctrl_translateZ.o" "SquirtleRN.phl[386]";
-connectAttr "r_lowerLip_03_ctrl_rotateX.o" "SquirtleRN.phl[387]";
-connectAttr "r_lowerLip_03_ctrl_rotateY.o" "SquirtleRN.phl[388]";
-connectAttr "r_lowerLip_03_ctrl_rotateZ.o" "SquirtleRN.phl[389]";
-connectAttr "r_lowerLip_03_ctrl_scaleX.o" "SquirtleRN.phl[390]";
-connectAttr "r_lowerLip_03_ctrl_scaleY.o" "SquirtleRN.phl[391]";
-connectAttr "r_lowerLip_03_ctrl_scaleZ.o" "SquirtleRN.phl[392]";
-connectAttr "r_upperLip_03_ctrl_translateX.o" "SquirtleRN.phl[393]";
-connectAttr "r_upperLip_03_ctrl_translateY.o" "SquirtleRN.phl[394]";
-connectAttr "r_upperLip_03_ctrl_translateZ.o" "SquirtleRN.phl[395]";
-connectAttr "r_upperLip_03_ctrl_rotateX.o" "SquirtleRN.phl[396]";
-connectAttr "r_upperLip_03_ctrl_rotateY.o" "SquirtleRN.phl[397]";
-connectAttr "r_upperLip_03_ctrl_rotateZ.o" "SquirtleRN.phl[398]";
-connectAttr "r_upperLip_03_ctrl_scaleX.o" "SquirtleRN.phl[399]";
-connectAttr "r_upperLip_03_ctrl_scaleY.o" "SquirtleRN.phl[400]";
-connectAttr "r_upperLip_03_ctrl_scaleZ.o" "SquirtleRN.phl[401]";
-connectAttr "r_cornerLip_ctrl_translateX.o" "SquirtleRN.phl[402]";
-connectAttr "r_cornerLip_ctrl_translateY.o" "SquirtleRN.phl[403]";
-connectAttr "r_cornerLip_ctrl_translateZ.o" "SquirtleRN.phl[404]";
-connectAttr "r_cornerLip_ctrl_rotateX.o" "SquirtleRN.phl[405]";
-connectAttr "r_cornerLip_ctrl_rotateY.o" "SquirtleRN.phl[406]";
-connectAttr "r_cornerLip_ctrl_rotateZ.o" "SquirtleRN.phl[407]";
-connectAttr "r_cornerLip_ctrl_scaleX.o" "SquirtleRN.phl[408]";
-connectAttr "r_cornerLip_ctrl_scaleY.o" "SquirtleRN.phl[409]";
-connectAttr "r_cornerLip_ctrl_scaleZ.o" "SquirtleRN.phl[410]";
-connectAttr "jaw_ctrl_translateX.o" "SquirtleRN.phl[411]";
-connectAttr "jaw_ctrl_translateY.o" "SquirtleRN.phl[412]";
-connectAttr "jaw_ctrl_translateZ.o" "SquirtleRN.phl[413]";
-connectAttr "jaw_ctrl_rotateX.o" "SquirtleRN.phl[414]";
-connectAttr "jaw_ctrl_rotateY.o" "SquirtleRN.phl[415]";
-connectAttr "jaw_ctrl_rotateZ.o" "SquirtleRN.phl[416]";
-connectAttr "jaw_ctrl_scaleX.o" "SquirtleRN.phl[417]";
-connectAttr "jaw_ctrl_scaleY.o" "SquirtleRN.phl[418]";
-connectAttr "jaw_ctrl_scaleZ.o" "SquirtleRN.phl[419]";
-connectAttr "l_cheeck_ctrl_translateX.o" "SquirtleRN.phl[420]";
-connectAttr "l_cheeck_ctrl_translateY.o" "SquirtleRN.phl[421]";
-connectAttr "l_cheeck_ctrl_translateZ.o" "SquirtleRN.phl[422]";
-connectAttr "l_cheeck_ctrl_rotateX.o" "SquirtleRN.phl[423]";
-connectAttr "l_cheeck_ctrl_rotateY.o" "SquirtleRN.phl[424]";
-connectAttr "l_cheeck_ctrl_rotateZ.o" "SquirtleRN.phl[425]";
-connectAttr "l_cheeck_ctrl_scaleX.o" "SquirtleRN.phl[426]";
-connectAttr "l_cheeck_ctrl_scaleY.o" "SquirtleRN.phl[427]";
-connectAttr "l_cheeck_ctrl_scaleZ.o" "SquirtleRN.phl[428]";
-connectAttr "r_cheeck_ctrl_translateX.o" "SquirtleRN.phl[429]";
-connectAttr "r_cheeck_ctrl_translateY.o" "SquirtleRN.phl[430]";
-connectAttr "r_cheeck_ctrl_translateZ.o" "SquirtleRN.phl[431]";
-connectAttr "r_cheeck_ctrl_rotateX.o" "SquirtleRN.phl[432]";
-connectAttr "r_cheeck_ctrl_rotateY.o" "SquirtleRN.phl[433]";
-connectAttr "r_cheeck_ctrl_rotateZ.o" "SquirtleRN.phl[434]";
-connectAttr "r_cheeck_ctrl_scaleX.o" "SquirtleRN.phl[435]";
-connectAttr "r_cheeck_ctrl_scaleY.o" "SquirtleRN.phl[436]";
-connectAttr "r_cheeck_ctrl_scaleZ.o" "SquirtleRN.phl[437]";
-connectAttr "r_corner_ctrl_translateX.o" "SquirtleRN.phl[438]";
-connectAttr "r_corner_ctrl_translateY.o" "SquirtleRN.phl[439]";
-connectAttr "r_corner_ctrl_translateZ.o" "SquirtleRN.phl[440]";
-connectAttr "r_corner_ctrl_rotateX.o" "SquirtleRN.phl[441]";
-connectAttr "r_corner_ctrl_rotateY.o" "SquirtleRN.phl[442]";
-connectAttr "r_corner_ctrl_rotateZ.o" "SquirtleRN.phl[443]";
-connectAttr "r_corner_ctrl_scaleX.o" "SquirtleRN.phl[444]";
-connectAttr "r_corner_ctrl_scaleY.o" "SquirtleRN.phl[445]";
-connectAttr "r_corner_ctrl_scaleZ.o" "SquirtleRN.phl[446]";
-connectAttr "l_corner_ctrl_translateX.o" "SquirtleRN.phl[447]";
-connectAttr "l_corner_ctrl_translateY.o" "SquirtleRN.phl[448]";
-connectAttr "l_corner_ctrl_translateZ.o" "SquirtleRN.phl[449]";
-connectAttr "l_corner_ctrl_rotateX.o" "SquirtleRN.phl[450]";
-connectAttr "l_corner_ctrl_rotateY.o" "SquirtleRN.phl[451]";
-connectAttr "l_corner_ctrl_rotateZ.o" "SquirtleRN.phl[452]";
-connectAttr "l_corner_ctrl_scaleX.o" "SquirtleRN.phl[453]";
-connectAttr "l_corner_ctrl_scaleY.o" "SquirtleRN.phl[454]";
-connectAttr "l_corner_ctrl_scaleZ.o" "SquirtleRN.phl[455]";
-connectAttr "upper_ctrl_translateX.o" "SquirtleRN.phl[456]";
-connectAttr "upper_ctrl_translateY.o" "SquirtleRN.phl[457]";
-connectAttr "upper_ctrl_translateZ.o" "SquirtleRN.phl[458]";
-connectAttr "upper_ctrl_rotateX.o" "SquirtleRN.phl[459]";
-connectAttr "upper_ctrl_rotateY.o" "SquirtleRN.phl[460]";
-connectAttr "upper_ctrl_rotateZ.o" "SquirtleRN.phl[461]";
-connectAttr "upper_ctrl_scaleX.o" "SquirtleRN.phl[462]";
-connectAttr "upper_ctrl_scaleY.o" "SquirtleRN.phl[463]";
-connectAttr "upper_ctrl_scaleZ.o" "SquirtleRN.phl[464]";
-connectAttr "lower_ctrl_translateX.o" "SquirtleRN.phl[465]";
-connectAttr "lower_ctrl_translateY.o" "SquirtleRN.phl[466]";
-connectAttr "lower_ctrl_translateZ.o" "SquirtleRN.phl[467]";
-connectAttr "lower_ctrl_rotateX.o" "SquirtleRN.phl[468]";
-connectAttr "lower_ctrl_rotateY.o" "SquirtleRN.phl[469]";
-connectAttr "lower_ctrl_rotateZ.o" "SquirtleRN.phl[470]";
-connectAttr "lower_ctrl_scaleX.o" "SquirtleRN.phl[471]";
-connectAttr "lower_ctrl_scaleY.o" "SquirtleRN.phl[472]";
-connectAttr "lower_ctrl_scaleZ.o" "SquirtleRN.phl[473]";
-connectAttr "r_leg_IK_ctrl_follow.o" "SquirtleRN.phl[474]";
-connectAttr "r_leg_IK_ctrl_toe.o" "SquirtleRN.phl[475]";
-connectAttr "r_leg_IK_ctrl_foot.o" "SquirtleRN.phl[476]";
-connectAttr "r_leg_IK_ctrl_tipFoot.o" "SquirtleRN.phl[477]";
-connectAttr "r_leg_IK_ctrl_heel.o" "SquirtleRN.phl[478]";
-connectAttr "r_leg_IK_ctrl_outerFoot.o" "SquirtleRN.phl[479]";
-connectAttr "r_leg_IK_ctrl_innerFoot.o" "SquirtleRN.phl[480]";
-connectAttr "r_leg_IK_ctrl_scaleX.o" "SquirtleRN.phl[481]";
-connectAttr "r_leg_IK_ctrl_scaleY.o" "SquirtleRN.phl[482]";
-connectAttr "r_leg_IK_ctrl_scaleZ.o" "SquirtleRN.phl[483]";
-connectAttr "r_leg_IK_ctrl_rotateX.o" "SquirtleRN.phl[484]";
-connectAttr "r_leg_IK_ctrl_rotateY.o" "SquirtleRN.phl[485]";
-connectAttr "r_leg_IK_ctrl_rotateZ.o" "SquirtleRN.phl[486]";
-connectAttr "r_leg_IK_ctrl_translateX.o" "SquirtleRN.phl[487]";
-connectAttr "r_leg_IK_ctrl_translateY.o" "SquirtleRN.phl[488]";
-connectAttr "r_leg_IK_ctrl_translateZ.o" "SquirtleRN.phl[489]";
-connectAttr "r_leg_IK_ctrl_Stretchy.o" "SquirtleRN.phl[490]";
-connectAttr "r_leg_PV_ctrl_follow.o" "SquirtleRN.phl[491]";
-connectAttr "r_leg_PV_ctrl_translateX.o" "SquirtleRN.phl[492]";
-connectAttr "r_leg_PV_ctrl_translateY.o" "SquirtleRN.phl[493]";
-connectAttr "r_leg_PV_ctrl_translateZ.o" "SquirtleRN.phl[494]";
-connectAttr "r_leg_PV_ctrl_rotateX.o" "SquirtleRN.phl[495]";
-connectAttr "r_leg_PV_ctrl_rotateY.o" "SquirtleRN.phl[496]";
-connectAttr "r_leg_PV_ctrl_rotateZ.o" "SquirtleRN.phl[497]";
-connectAttr "waterGun_01_FK_ctrl_scaleX.o" "SquirtleRN.phl[498]";
-connectAttr "waterGun_01_FK_ctrl_scaleY.o" "SquirtleRN.phl[499]";
-connectAttr "waterGun_01_FK_ctrl_scaleZ.o" "SquirtleRN.phl[500]";
-connectAttr "SquirtleRN.phl[501]" "pairBlend1.w";
-connectAttr "waterGun_01_FK_ctrl_blendParent1.o" "SquirtleRN.phl[502]";
-connectAttr "pairBlend1.otx" "SquirtleRN.phl[503]";
-connectAttr "pairBlend1.oty" "SquirtleRN.phl[504]";
-connectAttr "pairBlend1.otz" "SquirtleRN.phl[505]";
-connectAttr "SquirtleRN.phl[506]" "waterGun_01_FK_ctrl_parentConstraint1.cpim";
-connectAttr "pairBlend1.orx" "SquirtleRN.phl[507]";
-connectAttr "pairBlend1.ory" "SquirtleRN.phl[508]";
-connectAttr "pairBlend1.orz" "SquirtleRN.phl[509]";
-connectAttr "SquirtleRN.phl[510]" "waterGun_01_FK_ctrl_parentConstraint1.crp";
-connectAttr "SquirtleRN.phl[511]" "waterGun_01_FK_ctrl_parentConstraint1.crt";
-connectAttr "SquirtleRN.phl[512]" "waterGun_01_FK_ctrl_parentConstraint1.cro";
-connectAttr "waterGun_02_FK_ctrl_scaleX.o" "SquirtleRN.phl[513]";
-connectAttr "waterGun_02_FK_ctrl_scaleY.o" "SquirtleRN.phl[514]";
-connectAttr "waterGun_02_FK_ctrl_scaleZ.o" "SquirtleRN.phl[515]";
-connectAttr "waterGun_02_FK_ctrl_translateX.o" "SquirtleRN.phl[516]";
-connectAttr "waterGun_02_FK_ctrl_translateY.o" "SquirtleRN.phl[517]";
-connectAttr "waterGun_02_FK_ctrl_translateZ.o" "SquirtleRN.phl[518]";
-connectAttr "waterGun_02_FK_ctrl_rotateX.o" "SquirtleRN.phl[519]";
-connectAttr "waterGun_02_FK_ctrl_rotateY.o" "SquirtleRN.phl[520]";
-connectAttr "waterGun_02_FK_ctrl_rotateZ.o" "SquirtleRN.phl[521]";
-connectAttr "waterGun_03_FK_ctrl_scaleX.o" "SquirtleRN.phl[522]";
-connectAttr "waterGun_03_FK_ctrl_scaleY.o" "SquirtleRN.phl[523]";
-connectAttr "waterGun_03_FK_ctrl_scaleZ.o" "SquirtleRN.phl[524]";
-connectAttr "waterGun_03_FK_ctrl_translateX.o" "SquirtleRN.phl[525]";
-connectAttr "waterGun_03_FK_ctrl_translateY.o" "SquirtleRN.phl[526]";
-connectAttr "waterGun_03_FK_ctrl_translateZ.o" "SquirtleRN.phl[527]";
-connectAttr "waterGun_03_FK_ctrl_rotateX.o" "SquirtleRN.phl[528]";
-connectAttr "waterGun_03_FK_ctrl_rotateY.o" "SquirtleRN.phl[529]";
-connectAttr "waterGun_03_FK_ctrl_rotateZ.o" "SquirtleRN.phl[530]";
-connectAttr "waterGun_04_FK_ctrl_scaleX.o" "SquirtleRN.phl[531]";
-connectAttr "waterGun_04_FK_ctrl_scaleY.o" "SquirtleRN.phl[532]";
-connectAttr "waterGun_04_FK_ctrl_scaleZ.o" "SquirtleRN.phl[533]";
-connectAttr "waterGun_04_FK_ctrl_translateX.o" "SquirtleRN.phl[534]";
-connectAttr "waterGun_04_FK_ctrl_translateY.o" "SquirtleRN.phl[535]";
-connectAttr "waterGun_04_FK_ctrl_translateZ.o" "SquirtleRN.phl[536]";
-connectAttr "waterGun_04_FK_ctrl_rotateX.o" "SquirtleRN.phl[537]";
-connectAttr "waterGun_04_FK_ctrl_rotateY.o" "SquirtleRN.phl[538]";
-connectAttr "waterGun_04_FK_ctrl_rotateZ.o" "SquirtleRN.phl[539]";
-connectAttr "waterGun_05_FK_ctrl_scaleX.o" "SquirtleRN.phl[540]";
-connectAttr "waterGun_05_FK_ctrl_scaleY.o" "SquirtleRN.phl[541]";
-connectAttr "waterGun_05_FK_ctrl_scaleZ.o" "SquirtleRN.phl[542]";
-connectAttr "waterGun_05_FK_ctrl_translateX.o" "SquirtleRN.phl[543]";
-connectAttr "waterGun_05_FK_ctrl_translateY.o" "SquirtleRN.phl[544]";
-connectAttr "waterGun_05_FK_ctrl_translateZ.o" "SquirtleRN.phl[545]";
-connectAttr "waterGun_05_FK_ctrl_rotateX.o" "SquirtleRN.phl[546]";
-connectAttr "waterGun_05_FK_ctrl_rotateY.o" "SquirtleRN.phl[547]";
-connectAttr "waterGun_05_FK_ctrl_rotateZ.o" "SquirtleRN.phl[548]";
-connectAttr "waterSettings_ctrl_length.o" "SquirtleRN.phl[549]";
-connectAttr "waterSettings_ctrl_textureSettings.o" "SquirtleRN.phl[550]";
-connectAttr "waterSettings_ctrl_waterOffset.o" "SquirtleRN.phl[551]";
-connectAttr "waterSettings_ctrl_foam.o" "SquirtleRN.phl[552]";
+connectAttr "r_BaseEyebrowShape_ctrl_translateX.o" "SquirtleRN.phl[351]";
+connectAttr "r_BaseEyebrowShape_ctrl_translateY.o" "SquirtleRN.phl[352]";
+connectAttr "r_BaseEyebrowShape_ctrl_translateZ.o" "SquirtleRN.phl[353]";
+connectAttr "r_BaseEyebrowShape_ctrl_rotateX.o" "SquirtleRN.phl[354]";
+connectAttr "r_BaseEyebrowShape_ctrl_rotateY.o" "SquirtleRN.phl[355]";
+connectAttr "r_BaseEyebrowShape_ctrl_rotateZ.o" "SquirtleRN.phl[356]";
+connectAttr "r_BaseEyebrowShape_ctrl_scaleX.o" "SquirtleRN.phl[357]";
+connectAttr "r_BaseEyebrowShape_ctrl_scaleY.o" "SquirtleRN.phl[358]";
+connectAttr "r_BaseEyebrowShape_ctrl_scaleZ.o" "SquirtleRN.phl[359]";
+connectAttr "l_baseEye_ctrl_scaleX.o" "SquirtleRN.phl[360]";
+connectAttr "l_baseEye_ctrl_scaleY.o" "SquirtleRN.phl[361]";
+connectAttr "l_baseEye_ctrl_scaleZ.o" "SquirtleRN.phl[362]";
+connectAttr "l_baseEye_ctrl_translateX.o" "SquirtleRN.phl[363]";
+connectAttr "l_baseEye_ctrl_translateY.o" "SquirtleRN.phl[364]";
+connectAttr "l_baseEye_ctrl_translateZ.o" "SquirtleRN.phl[365]";
+connectAttr "l_baseEye_ctrl_rotateX.o" "SquirtleRN.phl[366]";
+connectAttr "l_baseEye_ctrl_rotateY.o" "SquirtleRN.phl[367]";
+connectAttr "l_baseEye_ctrl_rotateZ.o" "SquirtleRN.phl[368]";
+connectAttr "r_baseEye_ctrl_scaleX.o" "SquirtleRN.phl[369]";
+connectAttr "r_baseEye_ctrl_scaleY.o" "SquirtleRN.phl[370]";
+connectAttr "r_baseEye_ctrl_scaleZ.o" "SquirtleRN.phl[371]";
+connectAttr "r_baseEye_ctrl_translateX.o" "SquirtleRN.phl[372]";
+connectAttr "r_baseEye_ctrl_translateY.o" "SquirtleRN.phl[373]";
+connectAttr "r_baseEye_ctrl_translateZ.o" "SquirtleRN.phl[374]";
+connectAttr "r_baseEye_ctrl_rotateX.o" "SquirtleRN.phl[375]";
+connectAttr "r_baseEye_ctrl_rotateY.o" "SquirtleRN.phl[376]";
+connectAttr "r_baseEye_ctrl_rotateZ.o" "SquirtleRN.phl[377]";
+connectAttr "l_cornerLip_ctrl_translateX.o" "SquirtleRN.phl[378]";
+connectAttr "l_cornerLip_ctrl_translateY.o" "SquirtleRN.phl[379]";
+connectAttr "l_cornerLip_ctrl_translateZ.o" "SquirtleRN.phl[380]";
+connectAttr "l_cornerLip_ctrl_rotateX.o" "SquirtleRN.phl[381]";
+connectAttr "l_cornerLip_ctrl_rotateY.o" "SquirtleRN.phl[382]";
+connectAttr "l_cornerLip_ctrl_rotateZ.o" "SquirtleRN.phl[383]";
+connectAttr "l_cornerLip_ctrl_scaleX.o" "SquirtleRN.phl[384]";
+connectAttr "l_cornerLip_ctrl_scaleY.o" "SquirtleRN.phl[385]";
+connectAttr "l_cornerLip_ctrl_scaleZ.o" "SquirtleRN.phl[386]";
+connectAttr "l_upperLip_03_ctrl_translateX.o" "SquirtleRN.phl[387]";
+connectAttr "l_upperLip_03_ctrl_translateY.o" "SquirtleRN.phl[388]";
+connectAttr "l_upperLip_03_ctrl_translateZ.o" "SquirtleRN.phl[389]";
+connectAttr "l_upperLip_03_ctrl_rotateX.o" "SquirtleRN.phl[390]";
+connectAttr "l_upperLip_03_ctrl_rotateY.o" "SquirtleRN.phl[391]";
+connectAttr "l_upperLip_03_ctrl_rotateZ.o" "SquirtleRN.phl[392]";
+connectAttr "l_upperLip_03_ctrl_scaleX.o" "SquirtleRN.phl[393]";
+connectAttr "l_upperLip_03_ctrl_scaleY.o" "SquirtleRN.phl[394]";
+connectAttr "l_upperLip_03_ctrl_scaleZ.o" "SquirtleRN.phl[395]";
+connectAttr "l_lowerLip_03_ctrl_translateX.o" "SquirtleRN.phl[396]";
+connectAttr "l_lowerLip_03_ctrl_translateY.o" "SquirtleRN.phl[397]";
+connectAttr "l_lowerLip_03_ctrl_translateZ.o" "SquirtleRN.phl[398]";
+connectAttr "l_lowerLip_03_ctrl_rotateX.o" "SquirtleRN.phl[399]";
+connectAttr "l_lowerLip_03_ctrl_rotateY.o" "SquirtleRN.phl[400]";
+connectAttr "l_lowerLip_03_ctrl_rotateZ.o" "SquirtleRN.phl[401]";
+connectAttr "l_lowerLip_03_ctrl_scaleX.o" "SquirtleRN.phl[402]";
+connectAttr "l_lowerLip_03_ctrl_scaleY.o" "SquirtleRN.phl[403]";
+connectAttr "l_lowerLip_03_ctrl_scaleZ.o" "SquirtleRN.phl[404]";
+connectAttr "r_lowerLip_03_ctrl_translateX.o" "SquirtleRN.phl[405]";
+connectAttr "r_lowerLip_03_ctrl_translateY.o" "SquirtleRN.phl[406]";
+connectAttr "r_lowerLip_03_ctrl_translateZ.o" "SquirtleRN.phl[407]";
+connectAttr "r_lowerLip_03_ctrl_rotateX.o" "SquirtleRN.phl[408]";
+connectAttr "r_lowerLip_03_ctrl_rotateY.o" "SquirtleRN.phl[409]";
+connectAttr "r_lowerLip_03_ctrl_rotateZ.o" "SquirtleRN.phl[410]";
+connectAttr "r_lowerLip_03_ctrl_scaleX.o" "SquirtleRN.phl[411]";
+connectAttr "r_lowerLip_03_ctrl_scaleY.o" "SquirtleRN.phl[412]";
+connectAttr "r_lowerLip_03_ctrl_scaleZ.o" "SquirtleRN.phl[413]";
+connectAttr "r_upperLip_03_ctrl_translateX.o" "SquirtleRN.phl[414]";
+connectAttr "r_upperLip_03_ctrl_translateY.o" "SquirtleRN.phl[415]";
+connectAttr "r_upperLip_03_ctrl_translateZ.o" "SquirtleRN.phl[416]";
+connectAttr "r_upperLip_03_ctrl_rotateX.o" "SquirtleRN.phl[417]";
+connectAttr "r_upperLip_03_ctrl_rotateY.o" "SquirtleRN.phl[418]";
+connectAttr "r_upperLip_03_ctrl_rotateZ.o" "SquirtleRN.phl[419]";
+connectAttr "r_upperLip_03_ctrl_scaleX.o" "SquirtleRN.phl[420]";
+connectAttr "r_upperLip_03_ctrl_scaleY.o" "SquirtleRN.phl[421]";
+connectAttr "r_upperLip_03_ctrl_scaleZ.o" "SquirtleRN.phl[422]";
+connectAttr "r_cornerLip_ctrl_translateX.o" "SquirtleRN.phl[423]";
+connectAttr "r_cornerLip_ctrl_translateY.o" "SquirtleRN.phl[424]";
+connectAttr "r_cornerLip_ctrl_translateZ.o" "SquirtleRN.phl[425]";
+connectAttr "r_cornerLip_ctrl_rotateX.o" "SquirtleRN.phl[426]";
+connectAttr "r_cornerLip_ctrl_rotateY.o" "SquirtleRN.phl[427]";
+connectAttr "r_cornerLip_ctrl_rotateZ.o" "SquirtleRN.phl[428]";
+connectAttr "r_cornerLip_ctrl_scaleX.o" "SquirtleRN.phl[429]";
+connectAttr "r_cornerLip_ctrl_scaleY.o" "SquirtleRN.phl[430]";
+connectAttr "r_cornerLip_ctrl_scaleZ.o" "SquirtleRN.phl[431]";
+connectAttr "jaw_ctrl_translateX.o" "SquirtleRN.phl[432]";
+connectAttr "jaw_ctrl_translateY.o" "SquirtleRN.phl[433]";
+connectAttr "jaw_ctrl_translateZ.o" "SquirtleRN.phl[434]";
+connectAttr "jaw_ctrl_rotateX.o" "SquirtleRN.phl[435]";
+connectAttr "jaw_ctrl_rotateY.o" "SquirtleRN.phl[436]";
+connectAttr "jaw_ctrl_rotateZ.o" "SquirtleRN.phl[437]";
+connectAttr "jaw_ctrl_scaleX.o" "SquirtleRN.phl[438]";
+connectAttr "jaw_ctrl_scaleY.o" "SquirtleRN.phl[439]";
+connectAttr "jaw_ctrl_scaleZ.o" "SquirtleRN.phl[440]";
+connectAttr "l_cheeck_ctrl_translateX.o" "SquirtleRN.phl[441]";
+connectAttr "l_cheeck_ctrl_translateY.o" "SquirtleRN.phl[442]";
+connectAttr "l_cheeck_ctrl_translateZ.o" "SquirtleRN.phl[443]";
+connectAttr "l_cheeck_ctrl_rotateX.o" "SquirtleRN.phl[444]";
+connectAttr "l_cheeck_ctrl_rotateY.o" "SquirtleRN.phl[445]";
+connectAttr "l_cheeck_ctrl_rotateZ.o" "SquirtleRN.phl[446]";
+connectAttr "l_cheeck_ctrl_scaleX.o" "SquirtleRN.phl[447]";
+connectAttr "l_cheeck_ctrl_scaleY.o" "SquirtleRN.phl[448]";
+connectAttr "l_cheeck_ctrl_scaleZ.o" "SquirtleRN.phl[449]";
+connectAttr "r_cheeck_ctrl_translateX.o" "SquirtleRN.phl[450]";
+connectAttr "r_cheeck_ctrl_translateY.o" "SquirtleRN.phl[451]";
+connectAttr "r_cheeck_ctrl_translateZ.o" "SquirtleRN.phl[452]";
+connectAttr "r_cheeck_ctrl_rotateX.o" "SquirtleRN.phl[453]";
+connectAttr "r_cheeck_ctrl_rotateY.o" "SquirtleRN.phl[454]";
+connectAttr "r_cheeck_ctrl_rotateZ.o" "SquirtleRN.phl[455]";
+connectAttr "r_cheeck_ctrl_scaleX.o" "SquirtleRN.phl[456]";
+connectAttr "r_cheeck_ctrl_scaleY.o" "SquirtleRN.phl[457]";
+connectAttr "r_cheeck_ctrl_scaleZ.o" "SquirtleRN.phl[458]";
+connectAttr "r_corner_ctrl_translateX.o" "SquirtleRN.phl[459]";
+connectAttr "r_corner_ctrl_translateY.o" "SquirtleRN.phl[460]";
+connectAttr "r_corner_ctrl_translateZ.o" "SquirtleRN.phl[461]";
+connectAttr "r_corner_ctrl_rotateX.o" "SquirtleRN.phl[462]";
+connectAttr "r_corner_ctrl_rotateY.o" "SquirtleRN.phl[463]";
+connectAttr "r_corner_ctrl_rotateZ.o" "SquirtleRN.phl[464]";
+connectAttr "r_corner_ctrl_scaleX.o" "SquirtleRN.phl[465]";
+connectAttr "r_corner_ctrl_scaleY.o" "SquirtleRN.phl[466]";
+connectAttr "r_corner_ctrl_scaleZ.o" "SquirtleRN.phl[467]";
+connectAttr "l_corner_ctrl_translateX.o" "SquirtleRN.phl[468]";
+connectAttr "l_corner_ctrl_translateY.o" "SquirtleRN.phl[469]";
+connectAttr "l_corner_ctrl_translateZ.o" "SquirtleRN.phl[470]";
+connectAttr "l_corner_ctrl_rotateX.o" "SquirtleRN.phl[471]";
+connectAttr "l_corner_ctrl_rotateY.o" "SquirtleRN.phl[472]";
+connectAttr "l_corner_ctrl_rotateZ.o" "SquirtleRN.phl[473]";
+connectAttr "l_corner_ctrl_scaleX.o" "SquirtleRN.phl[474]";
+connectAttr "l_corner_ctrl_scaleY.o" "SquirtleRN.phl[475]";
+connectAttr "l_corner_ctrl_scaleZ.o" "SquirtleRN.phl[476]";
+connectAttr "upper_ctrl_translateX.o" "SquirtleRN.phl[477]";
+connectAttr "upper_ctrl_translateY.o" "SquirtleRN.phl[478]";
+connectAttr "upper_ctrl_translateZ.o" "SquirtleRN.phl[479]";
+connectAttr "upper_ctrl_rotateX.o" "SquirtleRN.phl[480]";
+connectAttr "upper_ctrl_rotateY.o" "SquirtleRN.phl[481]";
+connectAttr "upper_ctrl_rotateZ.o" "SquirtleRN.phl[482]";
+connectAttr "upper_ctrl_scaleX.o" "SquirtleRN.phl[483]";
+connectAttr "upper_ctrl_scaleY.o" "SquirtleRN.phl[484]";
+connectAttr "upper_ctrl_scaleZ.o" "SquirtleRN.phl[485]";
+connectAttr "lower_ctrl_translateX.o" "SquirtleRN.phl[486]";
+connectAttr "lower_ctrl_translateY.o" "SquirtleRN.phl[487]";
+connectAttr "lower_ctrl_translateZ.o" "SquirtleRN.phl[488]";
+connectAttr "lower_ctrl_rotateX.o" "SquirtleRN.phl[489]";
+connectAttr "lower_ctrl_rotateY.o" "SquirtleRN.phl[490]";
+connectAttr "lower_ctrl_rotateZ.o" "SquirtleRN.phl[491]";
+connectAttr "lower_ctrl_scaleX.o" "SquirtleRN.phl[492]";
+connectAttr "lower_ctrl_scaleY.o" "SquirtleRN.phl[493]";
+connectAttr "lower_ctrl_scaleZ.o" "SquirtleRN.phl[494]";
+connectAttr "r_leg_IK_ctrl_follow.o" "SquirtleRN.phl[495]";
+connectAttr "r_leg_IK_ctrl_toe.o" "SquirtleRN.phl[496]";
+connectAttr "r_leg_IK_ctrl_foot.o" "SquirtleRN.phl[497]";
+connectAttr "r_leg_IK_ctrl_tipFoot.o" "SquirtleRN.phl[498]";
+connectAttr "r_leg_IK_ctrl_heel.o" "SquirtleRN.phl[499]";
+connectAttr "r_leg_IK_ctrl_outerFoot.o" "SquirtleRN.phl[500]";
+connectAttr "r_leg_IK_ctrl_innerFoot.o" "SquirtleRN.phl[501]";
+connectAttr "r_leg_IK_ctrl_scaleX.o" "SquirtleRN.phl[502]";
+connectAttr "r_leg_IK_ctrl_scaleY.o" "SquirtleRN.phl[503]";
+connectAttr "r_leg_IK_ctrl_scaleZ.o" "SquirtleRN.phl[504]";
+connectAttr "r_leg_IK_ctrl_rotateX.o" "SquirtleRN.phl[505]";
+connectAttr "r_leg_IK_ctrl_rotateY.o" "SquirtleRN.phl[506]";
+connectAttr "r_leg_IK_ctrl_rotateZ.o" "SquirtleRN.phl[507]";
+connectAttr "r_leg_IK_ctrl_translateX.o" "SquirtleRN.phl[508]";
+connectAttr "r_leg_IK_ctrl_translateY.o" "SquirtleRN.phl[509]";
+connectAttr "r_leg_IK_ctrl_translateZ.o" "SquirtleRN.phl[510]";
+connectAttr "r_leg_IK_ctrl_Stretchy.o" "SquirtleRN.phl[511]";
+connectAttr "r_leg_PV_ctrl_follow.o" "SquirtleRN.phl[512]";
+connectAttr "r_leg_PV_ctrl_translateX.o" "SquirtleRN.phl[513]";
+connectAttr "r_leg_PV_ctrl_translateY.o" "SquirtleRN.phl[514]";
+connectAttr "r_leg_PV_ctrl_translateZ.o" "SquirtleRN.phl[515]";
+connectAttr "r_leg_PV_ctrl_rotateX.o" "SquirtleRN.phl[516]";
+connectAttr "r_leg_PV_ctrl_rotateY.o" "SquirtleRN.phl[517]";
+connectAttr "r_leg_PV_ctrl_rotateZ.o" "SquirtleRN.phl[518]";
+connectAttr "waterGun_01_FK_ctrl_scaleX.o" "SquirtleRN.phl[519]";
+connectAttr "waterGun_01_FK_ctrl_scaleY.o" "SquirtleRN.phl[520]";
+connectAttr "waterGun_01_FK_ctrl_scaleZ.o" "SquirtleRN.phl[521]";
+connectAttr "SquirtleRN.phl[522]" "pairBlend1.w";
+connectAttr "waterGun_01_FK_ctrl_blendParent1.o" "SquirtleRN.phl[523]";
+connectAttr "pairBlend1.otx" "SquirtleRN.phl[524]";
+connectAttr "pairBlend1.oty" "SquirtleRN.phl[525]";
+connectAttr "pairBlend1.otz" "SquirtleRN.phl[526]";
+connectAttr "SquirtleRN.phl[527]" "waterGun_01_FK_ctrl_parentConstraint1.cpim";
+connectAttr "pairBlend1.orx" "SquirtleRN.phl[528]";
+connectAttr "pairBlend1.ory" "SquirtleRN.phl[529]";
+connectAttr "pairBlend1.orz" "SquirtleRN.phl[530]";
+connectAttr "SquirtleRN.phl[531]" "waterGun_01_FK_ctrl_parentConstraint1.crp";
+connectAttr "SquirtleRN.phl[532]" "waterGun_01_FK_ctrl_parentConstraint1.crt";
+connectAttr "SquirtleRN.phl[533]" "waterGun_01_FK_ctrl_parentConstraint1.cro";
+connectAttr "waterGun_02_FK_ctrl_scaleX.o" "SquirtleRN.phl[534]";
+connectAttr "waterGun_02_FK_ctrl_scaleY.o" "SquirtleRN.phl[535]";
+connectAttr "waterGun_02_FK_ctrl_scaleZ.o" "SquirtleRN.phl[536]";
+connectAttr "waterGun_02_FK_ctrl_translateX.o" "SquirtleRN.phl[537]";
+connectAttr "waterGun_02_FK_ctrl_translateY.o" "SquirtleRN.phl[538]";
+connectAttr "waterGun_02_FK_ctrl_translateZ.o" "SquirtleRN.phl[539]";
+connectAttr "waterGun_02_FK_ctrl_rotateX.o" "SquirtleRN.phl[540]";
+connectAttr "waterGun_02_FK_ctrl_rotateY.o" "SquirtleRN.phl[541]";
+connectAttr "waterGun_02_FK_ctrl_rotateZ.o" "SquirtleRN.phl[542]";
+connectAttr "waterGun_03_FK_ctrl_scaleX.o" "SquirtleRN.phl[543]";
+connectAttr "waterGun_03_FK_ctrl_scaleY.o" "SquirtleRN.phl[544]";
+connectAttr "waterGun_03_FK_ctrl_scaleZ.o" "SquirtleRN.phl[545]";
+connectAttr "waterGun_03_FK_ctrl_translateX.o" "SquirtleRN.phl[546]";
+connectAttr "waterGun_03_FK_ctrl_translateY.o" "SquirtleRN.phl[547]";
+connectAttr "waterGun_03_FK_ctrl_translateZ.o" "SquirtleRN.phl[548]";
+connectAttr "waterGun_03_FK_ctrl_rotateX.o" "SquirtleRN.phl[549]";
+connectAttr "waterGun_03_FK_ctrl_rotateY.o" "SquirtleRN.phl[550]";
+connectAttr "waterGun_03_FK_ctrl_rotateZ.o" "SquirtleRN.phl[551]";
+connectAttr "waterGun_04_FK_ctrl_scaleX.o" "SquirtleRN.phl[552]";
+connectAttr "waterGun_04_FK_ctrl_scaleY.o" "SquirtleRN.phl[553]";
+connectAttr "waterGun_04_FK_ctrl_scaleZ.o" "SquirtleRN.phl[554]";
+connectAttr "waterGun_04_FK_ctrl_translateX.o" "SquirtleRN.phl[555]";
+connectAttr "waterGun_04_FK_ctrl_translateY.o" "SquirtleRN.phl[556]";
+connectAttr "waterGun_04_FK_ctrl_translateZ.o" "SquirtleRN.phl[557]";
+connectAttr "waterGun_04_FK_ctrl_rotateX.o" "SquirtleRN.phl[558]";
+connectAttr "waterGun_04_FK_ctrl_rotateY.o" "SquirtleRN.phl[559]";
+connectAttr "waterGun_04_FK_ctrl_rotateZ.o" "SquirtleRN.phl[560]";
+connectAttr "waterGun_05_FK_ctrl_scaleX.o" "SquirtleRN.phl[561]";
+connectAttr "waterGun_05_FK_ctrl_scaleY.o" "SquirtleRN.phl[562]";
+connectAttr "waterGun_05_FK_ctrl_scaleZ.o" "SquirtleRN.phl[563]";
+connectAttr "waterGun_05_FK_ctrl_translateX.o" "SquirtleRN.phl[564]";
+connectAttr "waterGun_05_FK_ctrl_translateY.o" "SquirtleRN.phl[565]";
+connectAttr "waterGun_05_FK_ctrl_translateZ.o" "SquirtleRN.phl[566]";
+connectAttr "waterGun_05_FK_ctrl_rotateX.o" "SquirtleRN.phl[567]";
+connectAttr "waterGun_05_FK_ctrl_rotateY.o" "SquirtleRN.phl[568]";
+connectAttr "waterGun_05_FK_ctrl_rotateZ.o" "SquirtleRN.phl[569]";
+connectAttr "waterSettings_ctrl_length.o" "SquirtleRN.phl[570]";
+connectAttr "waterSettings_ctrl_textureSettings.o" "SquirtleRN.phl[571]";
+connectAttr "waterSettings_ctrl_waterOffset.o" "SquirtleRN.phl[572]";
+connectAttr "waterSettings_ctrl_foam.o" "SquirtleRN.phl[573]";
 connectAttr "BG.di" "Floor.do";
 connectAttr "polyPlane1.out" "FloorShape.i";
 connectAttr "BG.di" "pPlane1.do";
@@ -11781,16 +12139,16 @@ connectAttr "motionTrail1.fk" "Squirtle:COG_ctrl_motionTrailShape.fk";
 connectAttr "motionTrail1.ekt" "Squirtle:COG_ctrl_motionTrailShape.ekt";
 connectAttr "motionTrail1.s" "Squirtle:COG_ctrl_motionTrailShape.s";
 connectAttr "motionTrail1.b" "Squirtle:COG_ctrl_motionTrailShape.b";
-connectAttr "ubercam_translateX.o" "ubercam.tx";
-connectAttr "ubercam_translateY.o" "ubercam.ty";
-connectAttr "ubercam_translateZ.o" "ubercam.tz";
-connectAttr "ubercam_rotateX.o" "ubercam.rx";
-connectAttr "ubercam_rotateY.o" "ubercam.ry";
-connectAttr "ubercam_rotateZ.o" "ubercam.rz";
+connectAttr "ubercam_translateX.o" "ubercam.tx" -l on;
+connectAttr "ubercam_translateY.o" "ubercam.ty" -l on;
+connectAttr "ubercam_translateZ.o" "ubercam.tz" -l on;
+connectAttr "ubercam_rotateX.o" "ubercam.rx" -l on;
+connectAttr "ubercam_rotateY.o" "ubercam.ry" -l on;
+connectAttr "ubercam_rotateZ.o" "ubercam.rz" -l on;
 connectAttr "ubercamShape_filmFit.o" "ubercamShape.ff";
 connectAttr "ubercamShape_focalLength.o" "ubercamShape.fl";
-connectAttr "ubercamShape_centerOfInterest.o" "ubercamShape.coi";
-connectAttr "ubercamShape_orthographicWidth.o" "ubercamShape.ow";
+connectAttr "ubercamShape_centerOfInterest.o" "ubercamShape.coi" -l on;
+connectAttr "ubercamShape_orthographicWidth.o" "ubercamShape.ow" -l on;
 connectAttr "waterGun_01_FK_ctrl_parentConstraint1.w0" "waterGun_01_FK_ctrl_parentConstraint1.tg[0].tw"
 		;
 relationship "link" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
@@ -11827,13 +12185,14 @@ connectAttr "ShotCamShape.msg" "shot1.ccm";
 connectAttr "ShotCamShape2.msg" "shot2.ccm";
 connectAttr "PunchingBagShapeOrig.w" "groupParts1.ig";
 connectAttr "groupId1.id" "groupParts1.gi";
+connectAttr "bend1_curvature.o" "bend1.cur";
 connectAttr "PunchingBagCtrlShapeOrig.ws" "bend1.ip[0].ig";
 connectAttr "groupParts1.og" "bend1.ip[1].ig";
 connectAttr "PunchingBagCtrlShapeOrig.l" "bend1.orggeom[0]";
 connectAttr "PunchingBagShapeOrig.o" "bend1.orggeom[1]";
-connectAttr "bend1_curvature.o" "bend1.cur";
 connectAttr "bend1HandleShape.dd" "bend1.dd";
 connectAttr "bend1Handle.wm" "bend1.ma";
+connectAttr "layerManager.dli[3]" "Squirtle1:Controllers_Layer.id";
 connectAttr "trackInfoManager1.msg" ":sequenceManager1.tim";
 connectAttr "sequencer1.msg" ":sequenceManager1.seqts" -na;
 connectAttr "lambert2SG.pa" ":renderPartition.st" -na;
