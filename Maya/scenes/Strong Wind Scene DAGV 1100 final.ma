@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Strong Wind Scene DAGV 1100 final.ma
-//Last modified: Tue, Dec 08, 2026 12:01:58 AM
+//Last modified: Tue, Dec 08, 2026 09:16:20 PM
 //Codeset: 1252
 file -rdi 1 -ns "Amanda" -rfn "AmandaRN" -op "v=0;" -typ "mayaAscii" "C:/GitHub/UVU-AGD-Portfolio/Maya//scenes/Amanda.ma";
 file -r -ns "Amanda" -dr 1 -rfn "AmandaRN" -op "v=0;" -typ "mayaAscii" "C:/GitHub/UVU-AGD-Portfolio/Maya//scenes/Amanda.ma";
@@ -8,19 +8,18 @@ requires maya "2027";
 requires "stereoCamera" "10.0";
 requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" "mtoa" "5.6.2";
 requires -nodeType "UsdDefaultSettings" -dataType "pxrUsdStageData" "mayaUsdPlugin" "0.37.0";
-requires "stereoCamera" "10.0";
 currentUnit -l foot -a degree -t film;
 fileInfo "application" "maya";
 fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "48483388-4788-0F74-C67B-D9B45EBDB332";
+fileInfo "UUID" "18C4A8DA-449F-3306-5FA0-1FB74E9E2E18";
 createNode transform -s -n "persp";
 	rename -uid "D172BA08-40F9-CEBA-374C-57B366502ABE";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 9.1179438041694336 5.4648049606352274 2.4252146681710323 ;
-	setAttr ".r" -type "double3" 0.86164732301318026 408.5999999996082 0 ;
+	setAttr ".t" -type "double3" 7.6290402260579651 4.4644988277868602 1.38049832444884 ;
+	setAttr ".r" -type "double3" -10.53835267853044 421.79999999980959 1.682652382503894e-15 ;
 	setAttr ".rp" -type "double3" -2.3311769545935045e-16 0 9.3247078183740181e-16 ;
 	setAttr ".rpt" -type "double3" 1.1455327370639256e-15 1.8013356945453313e-16 -6.8978516642926726e-16 ;
 createNode camera -s -n "perspShape" -p "persp";
@@ -30,7 +29,7 @@ createNode camera -s -n "perspShape" -p "persp";
 	setAttr ".ncp" 0.0032808398950131233;
 	setAttr ".fcp" 328.08398950131232;
 	setAttr ".fd" 0.16404199475065617;
-	setAttr ".coi" 7.2007965925217263;
+	setAttr ".coi" 2.3940873639494598;
 	setAttr ".ow" 0.32808398950131235;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
@@ -309,17 +308,16 @@ createNode UsdDefaultSettings -n "UsdDefaultRenderSettings";
 	setAttr ".asp" -type "string" "UsdDefaultRenderSettings,/Render/SceneRenderSettings";
 lockNode -l 1 ;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "31BB4A0B-4813-F4A6-A347-568454E4B1C5";
-	setAttr -s 192 ".lnk";
-	setAttr -s 192 ".slnk";
+	rename -uid "61FE297A-4B59-D483-C6F5-DCBC97B324AA";
+	setAttr -s 97 ".lnk";
+	setAttr -s 97 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "322B5FE7-4793-9063-128A-C488FC403C08";
-	setAttr -s 3 ".bsdt";
+	rename -uid "C19A7558-4B45-06D5-6DF6-9AA89CFC97D6";
 	setAttr ".bsdt[0].bscd" -type "Int32Array" 1 0 ;
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "BDA5DEA7-4B13-2488-6495-7D952D86DDEE";
+	rename -uid "E3CAD250-4BEC-F73E-4ABD-7185BAAD3168";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "44EBCEF5-4B75-F132-B001-118402A1FD46";
+	rename -uid "A76BAA51-4784-C9E0-2A08-4FBB3C10D3BB";
 	setAttr ".cdl" 1;
 	setAttr -s 2 ".dli[1]"  1;
 	setAttr -s 2 ".dli";
@@ -327,14 +325,14 @@ createNode displayLayer -n "defaultLayer";
 	rename -uid "65C67291-49A9-53F1-B3D5-EA90CCA48329";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "891DA068-4BD6-6814-6BF2-F9B9DF21555C";
+	rename -uid "5294F127-47F1-5661-2D08-C486E3DA2CA5";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "BF1032B0-4EC9-3859-7CF7-5F957A577747";
 	setAttr ".g" yes;
 createNode reference -n "AmandaRN";
 	rename -uid "D330CA2F-4276-FB09-F02E-F5A701A68DE9";
 	setAttr ".fn[0]" -type "string" "C:/GitHub/UVU-AGD-Portfolio/Maya//scenes/Amanda.ma";
-	setAttr -s 803 ".phl";
+	setAttr -s 785 ".phl";
 	setAttr ".phl[1]" 0;
 	setAttr ".phl[2]" 0;
 	setAttr ".phl[3]" 0;
@@ -1120,29 +1118,25 @@ createNode reference -n "AmandaRN";
 	setAttr ".phl[783]" 0;
 	setAttr ".phl[784]" 0;
 	setAttr ".phl[785]" 0;
-	setAttr ".phl[786]" 0;
-	setAttr ".phl[787]" 0;
-	setAttr ".phl[788]" 0;
-	setAttr ".phl[789]" 0;
-	setAttr ".phl[790]" 0;
-	setAttr ".phl[791]" 0;
-	setAttr ".phl[792]" 0;
-	setAttr ".phl[793]" 0;
-	setAttr ".phl[794]" 0;
-	setAttr ".phl[795]" 0;
-	setAttr ".phl[796]" 0;
-	setAttr ".phl[797]" 0;
-	setAttr ".phl[798]" 0;
-	setAttr ".phl[799]" 0;
-	setAttr ".phl[800]" 0;
-	setAttr ".phl[801]" 0;
-	setAttr ".phl[802]" 0;
-	setAttr ".phl[803]" 0;
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"AmandaRN"
 		"AmandaRN" 0
-		"AmandaRN" 834
+		"AmandaRN" 823
 		2 "|Amanda:character|Amanda:main_control" "shuse" " -cb 1 1"
+		2 "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control" 
+		"translate" " -type \"double3\" 0 0 0"
+		2 "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control" 
+		"rotate" " -type \"double3\" 0 0 0"
+		2 "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control" 
+		"scale" " -type \"double3\" 1 1 1"
+		2 "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control" 
+		"rotate" " -type \"double3\" 0 0 0"
+		2 "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control" 
+		"translate" " -type \"double3\" 0 0 0"
+		2 "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control" 
+		"rotate" " -type \"double3\" 0 0 0"
+		2 "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control" 
+		"scale" " -type \"double3\" 1 1 1"
 		2 "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_leg_1_joint|Amanda:L_leg_2_joint|Amanda:L_leg_3_joint|Amanda:L_leg_4_joint|Amanda:L_foot_4_group|Amanda:L_foot_4_transform|Amanda:L_foot_4_control" 
 		"translate" " -type \"double3\" 0 0 0"
 		2 "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_leg_1_joint|Amanda:R_leg_2_joint|Amanda:R_leg_3_joint|Amanda:R_leg_4_joint|Amanda:R_foot_4_group|Amanda:R_foot_4_transform|Amanda:R_foot_4_control" 
@@ -1177,13 +1171,13 @@ createNode reference -n "AmandaRN";
 		2 "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control" 
 		"bendControls" " -cb 1 1"
 		2 "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control" 
-		"fingerAttribute" " -k 1 0"
+		"fingerAttribute" " -k 1"
 		2 "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control" 
 		"bendControls" " -cb 1 1"
 		2 "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control" 
 		"fingers" " -cb 1 0"
 		2 "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control" 
-		"fingerAttribute" " -k 1 0"
+		"fingerAttribute" " -k 1"
 		2 "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control" 
 		"bendControls" " -cb 1 1"
 		2 "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control" 
@@ -1195,15 +1189,15 @@ createNode reference -n "AmandaRN";
 		2 "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control" 
 		"fingers" " -cb 1 1"
 		2 "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_control_group|Amanda:R_arm_ik_control_transform|Amanda:R_arm_ik_control" 
-		"____" " -k 1 0"
+		"____" " -k 1"
 		2 "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_control_group|Amanda:L_arm_ik_control_transform|Amanda:L_arm_ik_control" 
-		"____" " -k 1 0"
+		"____" " -k 1"
 		2 "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control" 
-		"____" " -k 1 0"
+		"____" " -k 1"
 		2 "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control|Amanda:L_leg_foot_aux_1_joint|Amanda:L_leg_foot_aux_2_joint|Amanda:L_leg_foot_aux_3_joint|Amanda:L_leg_foot_aux_4_joint|Amanda:L_leg_foot_aux_5_joint|Amanda:L_leg_foot_aux_6_joint|Amanda:L_leg_foot_aux_7_joint|Amanda:L_leg_foot_toes_control_group|Amanda:L_leg_foot_toes_control_transform|Amanda:L_leg_foot_toes_control" 
 		"rotate" " -type \"double3\" 0 0 0"
 		2 "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control" 
-		"____" " -k 1 0"
+		"____" " -k 1"
 		5 4 "AmandaRN" "|Amanda:character|Amanda:main_control.translateX" "AmandaRN.placeHolderList[1]" 
 		""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:main_control.translateY" "AmandaRN.placeHolderList[2]" 
@@ -1272,1544 +1266,1508 @@ createNode reference -n "AmandaRN";
 		"AmandaRN.placeHolderList[33]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_thumb_1_control_group|Amanda:R_thumb_1_control_transform|Amanda:R_thumb_1_cb_control|Amanda:R_thumb_1_control|Amanda:R_thumb_1_joint|Amanda:R_thumb_1_inverse_joint|Amanda:R_thumb_2_control_group|Amanda:R_thumb_2_control_transform|Amanda:R_thumb_2_cb_control|Amanda:R_thumb_2_control|Amanda:R_thumb_3_control_group|Amanda:R_thumb_3_control_transform|Amanda:R_thumb_3_cb_control|Amanda:R_thumb_3_control.scaleZ" 
 		"AmandaRN.placeHolderList[34]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control.scaleX" 
-		"AmandaRN.placeHolderList[35]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control.scaleY" 
-		"AmandaRN.placeHolderList[36]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control.scaleZ" 
-		"AmandaRN.placeHolderList[37]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control.rotateX" 
-		"AmandaRN.placeHolderList[38]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control.rotateY" 
-		"AmandaRN.placeHolderList[39]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control.rotateZ" 
-		"AmandaRN.placeHolderList[40]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control.translateX" 
-		"AmandaRN.placeHolderList[41]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control.translateY" 
-		"AmandaRN.placeHolderList[42]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control.translateZ" 
-		"AmandaRN.placeHolderList[43]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control.scaleX" 
-		"AmandaRN.placeHolderList[44]" ""
+		"AmandaRN.placeHolderList[35]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control.scaleY" 
-		"AmandaRN.placeHolderList[45]" ""
+		"AmandaRN.placeHolderList[36]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[46]" ""
+		"AmandaRN.placeHolderList[37]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control.translateX" 
-		"AmandaRN.placeHolderList[47]" ""
+		"AmandaRN.placeHolderList[38]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control.translateY" 
-		"AmandaRN.placeHolderList[48]" ""
+		"AmandaRN.placeHolderList[39]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control.translateZ" 
-		"AmandaRN.placeHolderList[49]" ""
+		"AmandaRN.placeHolderList[40]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control.rotateX" 
-		"AmandaRN.placeHolderList[50]" ""
+		"AmandaRN.placeHolderList[41]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control.rotateY" 
-		"AmandaRN.placeHolderList[51]" ""
+		"AmandaRN.placeHolderList[42]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[52]" ""
+		"AmandaRN.placeHolderList[43]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control.translateX" 
-		"AmandaRN.placeHolderList[53]" ""
+		"AmandaRN.placeHolderList[44]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control.translateY" 
-		"AmandaRN.placeHolderList[54]" ""
+		"AmandaRN.placeHolderList[45]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control.translateZ" 
-		"AmandaRN.placeHolderList[55]" ""
+		"AmandaRN.placeHolderList[46]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control.rotateX" 
-		"AmandaRN.placeHolderList[56]" ""
+		"AmandaRN.placeHolderList[47]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control.rotateY" 
-		"AmandaRN.placeHolderList[57]" ""
+		"AmandaRN.placeHolderList[48]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[58]" ""
+		"AmandaRN.placeHolderList[49]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control.scaleX" 
-		"AmandaRN.placeHolderList[59]" ""
+		"AmandaRN.placeHolderList[50]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control.scaleY" 
-		"AmandaRN.placeHolderList[60]" ""
+		"AmandaRN.placeHolderList[51]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control.scaleZ" 
-		"AmandaRN.placeHolderList[61]" ""
+		"AmandaRN.placeHolderList[52]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control|Amanda:R_index_4_control_group|Amanda:R_index_4_control_transform|Amanda:R_index_4_cb_control|Amanda:R_index_4_control.translateX" 
-		"AmandaRN.placeHolderList[62]" ""
+		"AmandaRN.placeHolderList[53]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control|Amanda:R_index_4_control_group|Amanda:R_index_4_control_transform|Amanda:R_index_4_cb_control|Amanda:R_index_4_control.translateY" 
-		"AmandaRN.placeHolderList[63]" ""
+		"AmandaRN.placeHolderList[54]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control|Amanda:R_index_4_control_group|Amanda:R_index_4_control_transform|Amanda:R_index_4_cb_control|Amanda:R_index_4_control.translateZ" 
-		"AmandaRN.placeHolderList[64]" ""
+		"AmandaRN.placeHolderList[55]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control|Amanda:R_index_4_control_group|Amanda:R_index_4_control_transform|Amanda:R_index_4_cb_control|Amanda:R_index_4_control.rotateX" 
-		"AmandaRN.placeHolderList[65]" ""
+		"AmandaRN.placeHolderList[56]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control|Amanda:R_index_4_control_group|Amanda:R_index_4_control_transform|Amanda:R_index_4_cb_control|Amanda:R_index_4_control.rotateY" 
-		"AmandaRN.placeHolderList[66]" ""
+		"AmandaRN.placeHolderList[57]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control|Amanda:R_index_4_control_group|Amanda:R_index_4_control_transform|Amanda:R_index_4_cb_control|Amanda:R_index_4_control.rotateZ" 
-		"AmandaRN.placeHolderList[67]" ""
+		"AmandaRN.placeHolderList[58]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control|Amanda:R_index_4_control_group|Amanda:R_index_4_control_transform|Amanda:R_index_4_cb_control|Amanda:R_index_4_control.scaleX" 
-		"AmandaRN.placeHolderList[68]" ""
+		"AmandaRN.placeHolderList[59]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control|Amanda:R_index_4_control_group|Amanda:R_index_4_control_transform|Amanda:R_index_4_cb_control|Amanda:R_index_4_control.scaleY" 
-		"AmandaRN.placeHolderList[69]" ""
+		"AmandaRN.placeHolderList[60]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_index_1_control_group|Amanda:R_index_1_control_transform|Amanda:R_index_1_cb_control|Amanda:R_index_1_control|Amanda:R_index_1_joint|Amanda:R_index_1_inverse_joint|Amanda:R_index_2_control_group|Amanda:R_index_2_control_transform|Amanda:R_index_2_cb_control|Amanda:R_index_2_control|Amanda:R_index_2_joint|Amanda:R_index_2_inverse_joint|Amanda:R_index_3_control_group|Amanda:R_index_3_control_transform|Amanda:R_index_3_cb_control|Amanda:R_index_3_control|Amanda:R_index_4_control_group|Amanda:R_index_4_control_transform|Amanda:R_index_4_cb_control|Amanda:R_index_4_control.scaleZ" 
-		"AmandaRN.placeHolderList[70]" ""
+		"AmandaRN.placeHolderList[61]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control.scaleX" 
-		"AmandaRN.placeHolderList[71]" ""
+		"AmandaRN.placeHolderList[62]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control.scaleY" 
-		"AmandaRN.placeHolderList[72]" ""
+		"AmandaRN.placeHolderList[63]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[73]" ""
+		"AmandaRN.placeHolderList[64]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control.translateX" 
-		"AmandaRN.placeHolderList[74]" ""
+		"AmandaRN.placeHolderList[65]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control.translateY" 
-		"AmandaRN.placeHolderList[75]" ""
+		"AmandaRN.placeHolderList[66]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control.translateZ" 
-		"AmandaRN.placeHolderList[76]" ""
+		"AmandaRN.placeHolderList[67]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control.rotateX" 
-		"AmandaRN.placeHolderList[77]" ""
+		"AmandaRN.placeHolderList[68]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control.rotateY" 
-		"AmandaRN.placeHolderList[78]" ""
+		"AmandaRN.placeHolderList[69]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[79]" ""
+		"AmandaRN.placeHolderList[70]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control.translateX" 
-		"AmandaRN.placeHolderList[80]" ""
+		"AmandaRN.placeHolderList[71]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control.translateY" 
-		"AmandaRN.placeHolderList[81]" ""
+		"AmandaRN.placeHolderList[72]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control.translateZ" 
-		"AmandaRN.placeHolderList[82]" ""
+		"AmandaRN.placeHolderList[73]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control.rotateX" 
-		"AmandaRN.placeHolderList[83]" ""
+		"AmandaRN.placeHolderList[74]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control.rotateY" 
-		"AmandaRN.placeHolderList[84]" ""
+		"AmandaRN.placeHolderList[75]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[85]" ""
+		"AmandaRN.placeHolderList[76]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control.scaleX" 
-		"AmandaRN.placeHolderList[86]" ""
+		"AmandaRN.placeHolderList[77]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control.scaleY" 
-		"AmandaRN.placeHolderList[87]" ""
+		"AmandaRN.placeHolderList[78]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control.scaleZ" 
-		"AmandaRN.placeHolderList[88]" ""
+		"AmandaRN.placeHolderList[79]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control|Amanda:R_mid_4_control_group|Amanda:R_mid_4_control_transform|Amanda:R_mid_4_cb_control|Amanda:R_mid_4_control.translateX" 
-		"AmandaRN.placeHolderList[89]" ""
+		"AmandaRN.placeHolderList[80]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control|Amanda:R_mid_4_control_group|Amanda:R_mid_4_control_transform|Amanda:R_mid_4_cb_control|Amanda:R_mid_4_control.translateY" 
-		"AmandaRN.placeHolderList[90]" ""
+		"AmandaRN.placeHolderList[81]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control|Amanda:R_mid_4_control_group|Amanda:R_mid_4_control_transform|Amanda:R_mid_4_cb_control|Amanda:R_mid_4_control.translateZ" 
-		"AmandaRN.placeHolderList[91]" ""
+		"AmandaRN.placeHolderList[82]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control|Amanda:R_mid_4_control_group|Amanda:R_mid_4_control_transform|Amanda:R_mid_4_cb_control|Amanda:R_mid_4_control.rotateX" 
-		"AmandaRN.placeHolderList[92]" ""
+		"AmandaRN.placeHolderList[83]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control|Amanda:R_mid_4_control_group|Amanda:R_mid_4_control_transform|Amanda:R_mid_4_cb_control|Amanda:R_mid_4_control.rotateY" 
-		"AmandaRN.placeHolderList[93]" ""
+		"AmandaRN.placeHolderList[84]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control|Amanda:R_mid_4_control_group|Amanda:R_mid_4_control_transform|Amanda:R_mid_4_cb_control|Amanda:R_mid_4_control.rotateZ" 
-		"AmandaRN.placeHolderList[94]" ""
+		"AmandaRN.placeHolderList[85]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control|Amanda:R_mid_4_control_group|Amanda:R_mid_4_control_transform|Amanda:R_mid_4_cb_control|Amanda:R_mid_4_control.scaleX" 
-		"AmandaRN.placeHolderList[95]" ""
+		"AmandaRN.placeHolderList[86]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control|Amanda:R_mid_4_control_group|Amanda:R_mid_4_control_transform|Amanda:R_mid_4_cb_control|Amanda:R_mid_4_control.scaleY" 
-		"AmandaRN.placeHolderList[96]" ""
+		"AmandaRN.placeHolderList[87]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_mid_1_control_group|Amanda:R_mid_1_control_transform|Amanda:R_mid_1_cb_control|Amanda:R_mid_1_control|Amanda:R_mid_1_joint|Amanda:R_mid_1_inverse_joint|Amanda:R_mid_2_control_group|Amanda:R_mid_2_control_transform|Amanda:R_mid_2_cb_control|Amanda:R_mid_2_control|Amanda:R_mid_2_joint|Amanda:R_mid_2_inverse_joint|Amanda:R_mid_3_control_group|Amanda:R_mid_3_control_transform|Amanda:R_mid_3_cb_control|Amanda:R_mid_3_control|Amanda:R_mid_4_control_group|Amanda:R_mid_4_control_transform|Amanda:R_mid_4_cb_control|Amanda:R_mid_4_control.scaleZ" 
-		"AmandaRN.placeHolderList[97]" ""
+		"AmandaRN.placeHolderList[88]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control.scaleX" 
-		"AmandaRN.placeHolderList[98]" ""
+		"AmandaRN.placeHolderList[89]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control.scaleY" 
-		"AmandaRN.placeHolderList[99]" ""
+		"AmandaRN.placeHolderList[90]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[100]" ""
+		"AmandaRN.placeHolderList[91]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control.translateX" 
-		"AmandaRN.placeHolderList[101]" ""
+		"AmandaRN.placeHolderList[92]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control.translateY" 
-		"AmandaRN.placeHolderList[102]" ""
+		"AmandaRN.placeHolderList[93]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control.translateZ" 
-		"AmandaRN.placeHolderList[103]" ""
+		"AmandaRN.placeHolderList[94]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control.rotateX" 
-		"AmandaRN.placeHolderList[104]" ""
+		"AmandaRN.placeHolderList[95]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control.rotateY" 
-		"AmandaRN.placeHolderList[105]" ""
+		"AmandaRN.placeHolderList[96]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[106]" ""
+		"AmandaRN.placeHolderList[97]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control.translateX" 
-		"AmandaRN.placeHolderList[107]" ""
+		"AmandaRN.placeHolderList[98]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control.translateY" 
-		"AmandaRN.placeHolderList[108]" ""
+		"AmandaRN.placeHolderList[99]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control.translateZ" 
-		"AmandaRN.placeHolderList[109]" ""
+		"AmandaRN.placeHolderList[100]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control.rotateX" 
-		"AmandaRN.placeHolderList[110]" ""
+		"AmandaRN.placeHolderList[101]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control.rotateY" 
-		"AmandaRN.placeHolderList[111]" ""
+		"AmandaRN.placeHolderList[102]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[112]" ""
+		"AmandaRN.placeHolderList[103]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control.scaleX" 
-		"AmandaRN.placeHolderList[113]" ""
+		"AmandaRN.placeHolderList[104]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control.scaleY" 
-		"AmandaRN.placeHolderList[114]" ""
+		"AmandaRN.placeHolderList[105]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control.scaleZ" 
-		"AmandaRN.placeHolderList[115]" ""
+		"AmandaRN.placeHolderList[106]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control|Amanda:R_ring_4_control_group|Amanda:R_ring_4_control_transform|Amanda:R_ring_4_cb_control|Amanda:R_ring_4_control.translateX" 
-		"AmandaRN.placeHolderList[116]" ""
+		"AmandaRN.placeHolderList[107]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control|Amanda:R_ring_4_control_group|Amanda:R_ring_4_control_transform|Amanda:R_ring_4_cb_control|Amanda:R_ring_4_control.translateY" 
-		"AmandaRN.placeHolderList[117]" ""
+		"AmandaRN.placeHolderList[108]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control|Amanda:R_ring_4_control_group|Amanda:R_ring_4_control_transform|Amanda:R_ring_4_cb_control|Amanda:R_ring_4_control.translateZ" 
-		"AmandaRN.placeHolderList[118]" ""
+		"AmandaRN.placeHolderList[109]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control|Amanda:R_ring_4_control_group|Amanda:R_ring_4_control_transform|Amanda:R_ring_4_cb_control|Amanda:R_ring_4_control.rotateX" 
-		"AmandaRN.placeHolderList[119]" ""
+		"AmandaRN.placeHolderList[110]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control|Amanda:R_ring_4_control_group|Amanda:R_ring_4_control_transform|Amanda:R_ring_4_cb_control|Amanda:R_ring_4_control.rotateY" 
-		"AmandaRN.placeHolderList[120]" ""
+		"AmandaRN.placeHolderList[111]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control|Amanda:R_ring_4_control_group|Amanda:R_ring_4_control_transform|Amanda:R_ring_4_cb_control|Amanda:R_ring_4_control.rotateZ" 
-		"AmandaRN.placeHolderList[121]" ""
+		"AmandaRN.placeHolderList[112]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control|Amanda:R_ring_4_control_group|Amanda:R_ring_4_control_transform|Amanda:R_ring_4_cb_control|Amanda:R_ring_4_control.scaleX" 
-		"AmandaRN.placeHolderList[122]" ""
+		"AmandaRN.placeHolderList[113]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control|Amanda:R_ring_4_control_group|Amanda:R_ring_4_control_transform|Amanda:R_ring_4_cb_control|Amanda:R_ring_4_control.scaleY" 
-		"AmandaRN.placeHolderList[123]" ""
+		"AmandaRN.placeHolderList[114]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_ring_1_control_group|Amanda:R_ring_1_control_transform|Amanda:R_ring_1_cb_control|Amanda:R_ring_1_control|Amanda:R_ring_1_joint|Amanda:R_ring_1_inverse_joint|Amanda:R_ring_2_control_group|Amanda:R_ring_2_control_transform|Amanda:R_ring_2_cb_control|Amanda:R_ring_2_control|Amanda:R_ring_2_joint|Amanda:R_ring_2_inverse_joint|Amanda:R_ring_3_control_group|Amanda:R_ring_3_control_transform|Amanda:R_ring_3_cb_control|Amanda:R_ring_3_control|Amanda:R_ring_4_control_group|Amanda:R_ring_4_control_transform|Amanda:R_ring_4_cb_control|Amanda:R_ring_4_control.scaleZ" 
-		"AmandaRN.placeHolderList[124]" ""
+		"AmandaRN.placeHolderList[115]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control.scaleX" 
-		"AmandaRN.placeHolderList[125]" ""
+		"AmandaRN.placeHolderList[116]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control.scaleY" 
-		"AmandaRN.placeHolderList[126]" ""
+		"AmandaRN.placeHolderList[117]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[127]" ""
+		"AmandaRN.placeHolderList[118]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control.translateX" 
-		"AmandaRN.placeHolderList[128]" ""
+		"AmandaRN.placeHolderList[119]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control.translateY" 
-		"AmandaRN.placeHolderList[129]" ""
+		"AmandaRN.placeHolderList[120]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control.translateZ" 
-		"AmandaRN.placeHolderList[130]" ""
+		"AmandaRN.placeHolderList[121]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control.rotateX" 
-		"AmandaRN.placeHolderList[131]" ""
+		"AmandaRN.placeHolderList[122]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control.rotateY" 
-		"AmandaRN.placeHolderList[132]" ""
+		"AmandaRN.placeHolderList[123]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[133]" ""
+		"AmandaRN.placeHolderList[124]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control.translateX" 
-		"AmandaRN.placeHolderList[134]" ""
+		"AmandaRN.placeHolderList[125]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control.translateY" 
-		"AmandaRN.placeHolderList[135]" ""
+		"AmandaRN.placeHolderList[126]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control.translateZ" 
-		"AmandaRN.placeHolderList[136]" ""
+		"AmandaRN.placeHolderList[127]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control.rotateX" 
-		"AmandaRN.placeHolderList[137]" ""
+		"AmandaRN.placeHolderList[128]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control.rotateY" 
-		"AmandaRN.placeHolderList[138]" ""
+		"AmandaRN.placeHolderList[129]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[139]" ""
+		"AmandaRN.placeHolderList[130]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control.scaleX" 
-		"AmandaRN.placeHolderList[140]" ""
+		"AmandaRN.placeHolderList[131]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control.scaleY" 
-		"AmandaRN.placeHolderList[141]" ""
+		"AmandaRN.placeHolderList[132]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control.scaleZ" 
-		"AmandaRN.placeHolderList[142]" ""
+		"AmandaRN.placeHolderList[133]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control|Amanda:R_pinky_4_control_group|Amanda:R_pinky_4_control_transform|Amanda:R_pinky_4_cb_control|Amanda:R_pinky_4_control.translateX" 
-		"AmandaRN.placeHolderList[143]" ""
+		"AmandaRN.placeHolderList[134]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control|Amanda:R_pinky_4_control_group|Amanda:R_pinky_4_control_transform|Amanda:R_pinky_4_cb_control|Amanda:R_pinky_4_control.translateY" 
-		"AmandaRN.placeHolderList[144]" ""
+		"AmandaRN.placeHolderList[135]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control|Amanda:R_pinky_4_control_group|Amanda:R_pinky_4_control_transform|Amanda:R_pinky_4_cb_control|Amanda:R_pinky_4_control.translateZ" 
-		"AmandaRN.placeHolderList[145]" ""
+		"AmandaRN.placeHolderList[136]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control|Amanda:R_pinky_4_control_group|Amanda:R_pinky_4_control_transform|Amanda:R_pinky_4_cb_control|Amanda:R_pinky_4_control.rotateX" 
-		"AmandaRN.placeHolderList[146]" ""
+		"AmandaRN.placeHolderList[137]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control|Amanda:R_pinky_4_control_group|Amanda:R_pinky_4_control_transform|Amanda:R_pinky_4_cb_control|Amanda:R_pinky_4_control.rotateY" 
-		"AmandaRN.placeHolderList[147]" ""
+		"AmandaRN.placeHolderList[138]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control|Amanda:R_pinky_4_control_group|Amanda:R_pinky_4_control_transform|Amanda:R_pinky_4_cb_control|Amanda:R_pinky_4_control.rotateZ" 
-		"AmandaRN.placeHolderList[148]" ""
+		"AmandaRN.placeHolderList[139]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control|Amanda:R_pinky_4_control_group|Amanda:R_pinky_4_control_transform|Amanda:R_pinky_4_cb_control|Amanda:R_pinky_4_control.scaleX" 
-		"AmandaRN.placeHolderList[149]" ""
+		"AmandaRN.placeHolderList[140]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control|Amanda:R_pinky_4_control_group|Amanda:R_pinky_4_control_transform|Amanda:R_pinky_4_cb_control|Amanda:R_pinky_4_control.scaleY" 
-		"AmandaRN.placeHolderList[150]" ""
+		"AmandaRN.placeHolderList[141]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:R_arm_1_joint|Amanda:R_arm_2_joint|Amanda:R_arm_3_joint|Amanda:R_fingers_group|Amanda:R_pinky_1_control_group|Amanda:R_pinky_1_control_transform|Amanda:R_pinky_1_cb_control|Amanda:R_pinky_1_control|Amanda:R_pinky_1_joint|Amanda:R_pinky_1_inverse_joint|Amanda:R_pinky_2_control_group|Amanda:R_pinky_2_control_transform|Amanda:R_pinky_2_cb_control|Amanda:R_pinky_2_control|Amanda:R_pinky_2_joint|Amanda:R_pinky_2_inverse_joint|Amanda:R_pinky_3_control_group|Amanda:R_pinky_3_control_transform|Amanda:R_pinky_3_cb_control|Amanda:R_pinky_3_control|Amanda:R_pinky_4_control_group|Amanda:R_pinky_4_control_transform|Amanda:R_pinky_4_cb_control|Amanda:R_pinky_4_control.scaleZ" 
-		"AmandaRN.placeHolderList[151]" ""
+		"AmandaRN.placeHolderList[142]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control.scaleX" 
-		"AmandaRN.placeHolderList[152]" ""
+		"AmandaRN.placeHolderList[143]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control.scaleY" 
-		"AmandaRN.placeHolderList[153]" ""
+		"AmandaRN.placeHolderList[144]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[154]" ""
+		"AmandaRN.placeHolderList[145]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control.translateX" 
-		"AmandaRN.placeHolderList[155]" ""
+		"AmandaRN.placeHolderList[146]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control.translateY" 
-		"AmandaRN.placeHolderList[156]" ""
+		"AmandaRN.placeHolderList[147]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control.translateZ" 
-		"AmandaRN.placeHolderList[157]" ""
+		"AmandaRN.placeHolderList[148]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control.rotateX" 
-		"AmandaRN.placeHolderList[158]" ""
+		"AmandaRN.placeHolderList[149]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control.rotateY" 
-		"AmandaRN.placeHolderList[159]" ""
+		"AmandaRN.placeHolderList[150]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[160]" ""
+		"AmandaRN.placeHolderList[151]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control|Amanda:L_thumb_2_joint|Amanda:L_thumb_2_inverse_joint|Amanda:L_thumb_3_control_group|Amanda:L_thumb_3_control_transform|Amanda:L_thumb_3_cb_control|Amanda:L_thumb_3_control.translateX" 
-		"AmandaRN.placeHolderList[161]" ""
+		"AmandaRN.placeHolderList[152]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control|Amanda:L_thumb_2_joint|Amanda:L_thumb_2_inverse_joint|Amanda:L_thumb_3_control_group|Amanda:L_thumb_3_control_transform|Amanda:L_thumb_3_cb_control|Amanda:L_thumb_3_control.translateY" 
-		"AmandaRN.placeHolderList[162]" ""
+		"AmandaRN.placeHolderList[153]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control|Amanda:L_thumb_2_joint|Amanda:L_thumb_2_inverse_joint|Amanda:L_thumb_3_control_group|Amanda:L_thumb_3_control_transform|Amanda:L_thumb_3_cb_control|Amanda:L_thumb_3_control.translateZ" 
-		"AmandaRN.placeHolderList[163]" ""
+		"AmandaRN.placeHolderList[154]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control|Amanda:L_thumb_2_joint|Amanda:L_thumb_2_inverse_joint|Amanda:L_thumb_3_control_group|Amanda:L_thumb_3_control_transform|Amanda:L_thumb_3_cb_control|Amanda:L_thumb_3_control.rotateX" 
-		"AmandaRN.placeHolderList[164]" ""
+		"AmandaRN.placeHolderList[155]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control|Amanda:L_thumb_2_joint|Amanda:L_thumb_2_inverse_joint|Amanda:L_thumb_3_control_group|Amanda:L_thumb_3_control_transform|Amanda:L_thumb_3_cb_control|Amanda:L_thumb_3_control.rotateY" 
-		"AmandaRN.placeHolderList[165]" ""
+		"AmandaRN.placeHolderList[156]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control|Amanda:L_thumb_2_joint|Amanda:L_thumb_2_inverse_joint|Amanda:L_thumb_3_control_group|Amanda:L_thumb_3_control_transform|Amanda:L_thumb_3_cb_control|Amanda:L_thumb_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[166]" ""
+		"AmandaRN.placeHolderList[157]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control|Amanda:L_thumb_2_joint|Amanda:L_thumb_2_inverse_joint|Amanda:L_thumb_3_control_group|Amanda:L_thumb_3_control_transform|Amanda:L_thumb_3_cb_control|Amanda:L_thumb_3_control.scaleX" 
-		"AmandaRN.placeHolderList[167]" ""
+		"AmandaRN.placeHolderList[158]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control|Amanda:L_thumb_2_joint|Amanda:L_thumb_2_inverse_joint|Amanda:L_thumb_3_control_group|Amanda:L_thumb_3_control_transform|Amanda:L_thumb_3_cb_control|Amanda:L_thumb_3_control.scaleY" 
-		"AmandaRN.placeHolderList[168]" ""
+		"AmandaRN.placeHolderList[159]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_thumb_1_control_group|Amanda:L_thumb_1_control_transform|Amanda:L_thumb_1_cb_control|Amanda:L_thumb_1_control|Amanda:L_thumb_1_joint|Amanda:L_thumb_1_inverse_joint|Amanda:L_thumb_2_control_group|Amanda:L_thumb_2_control_transform|Amanda:L_thumb_2_cb_control|Amanda:L_thumb_2_control|Amanda:L_thumb_2_joint|Amanda:L_thumb_2_inverse_joint|Amanda:L_thumb_3_control_group|Amanda:L_thumb_3_control_transform|Amanda:L_thumb_3_cb_control|Amanda:L_thumb_3_control.scaleZ" 
-		"AmandaRN.placeHolderList[169]" ""
+		"AmandaRN.placeHolderList[160]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control.scaleX" 
-		"AmandaRN.placeHolderList[170]" ""
+		"AmandaRN.placeHolderList[161]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control.scaleY" 
-		"AmandaRN.placeHolderList[171]" ""
+		"AmandaRN.placeHolderList[162]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[172]" ""
+		"AmandaRN.placeHolderList[163]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control.translateX" 
-		"AmandaRN.placeHolderList[173]" ""
+		"AmandaRN.placeHolderList[164]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control.translateY" 
-		"AmandaRN.placeHolderList[174]" ""
+		"AmandaRN.placeHolderList[165]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control.translateZ" 
-		"AmandaRN.placeHolderList[175]" ""
+		"AmandaRN.placeHolderList[166]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control.rotateX" 
-		"AmandaRN.placeHolderList[176]" ""
+		"AmandaRN.placeHolderList[167]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control.rotateY" 
-		"AmandaRN.placeHolderList[177]" ""
+		"AmandaRN.placeHolderList[168]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[178]" ""
+		"AmandaRN.placeHolderList[169]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control.translateX" 
-		"AmandaRN.placeHolderList[179]" ""
+		"AmandaRN.placeHolderList[170]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control.translateY" 
-		"AmandaRN.placeHolderList[180]" ""
+		"AmandaRN.placeHolderList[171]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control.translateZ" 
-		"AmandaRN.placeHolderList[181]" ""
+		"AmandaRN.placeHolderList[172]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control.rotateX" 
-		"AmandaRN.placeHolderList[182]" ""
+		"AmandaRN.placeHolderList[173]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control.rotateY" 
-		"AmandaRN.placeHolderList[183]" ""
+		"AmandaRN.placeHolderList[174]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[184]" ""
+		"AmandaRN.placeHolderList[175]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control.scaleX" 
-		"AmandaRN.placeHolderList[185]" ""
+		"AmandaRN.placeHolderList[176]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control.scaleY" 
-		"AmandaRN.placeHolderList[186]" ""
+		"AmandaRN.placeHolderList[177]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control.scaleZ" 
-		"AmandaRN.placeHolderList[187]" ""
+		"AmandaRN.placeHolderList[178]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control|Amanda:L_index_4_control_group|Amanda:L_index_4_control_transform|Amanda:L_index_4_cb_control|Amanda:L_index_4_control.translateX" 
-		"AmandaRN.placeHolderList[188]" ""
+		"AmandaRN.placeHolderList[179]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control|Amanda:L_index_4_control_group|Amanda:L_index_4_control_transform|Amanda:L_index_4_cb_control|Amanda:L_index_4_control.translateY" 
-		"AmandaRN.placeHolderList[189]" ""
+		"AmandaRN.placeHolderList[180]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control|Amanda:L_index_4_control_group|Amanda:L_index_4_control_transform|Amanda:L_index_4_cb_control|Amanda:L_index_4_control.translateZ" 
-		"AmandaRN.placeHolderList[190]" ""
+		"AmandaRN.placeHolderList[181]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control|Amanda:L_index_4_control_group|Amanda:L_index_4_control_transform|Amanda:L_index_4_cb_control|Amanda:L_index_4_control.rotateX" 
-		"AmandaRN.placeHolderList[191]" ""
+		"AmandaRN.placeHolderList[182]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control|Amanda:L_index_4_control_group|Amanda:L_index_4_control_transform|Amanda:L_index_4_cb_control|Amanda:L_index_4_control.rotateY" 
-		"AmandaRN.placeHolderList[192]" ""
+		"AmandaRN.placeHolderList[183]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control|Amanda:L_index_4_control_group|Amanda:L_index_4_control_transform|Amanda:L_index_4_cb_control|Amanda:L_index_4_control.rotateZ" 
-		"AmandaRN.placeHolderList[193]" ""
+		"AmandaRN.placeHolderList[184]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control|Amanda:L_index_4_control_group|Amanda:L_index_4_control_transform|Amanda:L_index_4_cb_control|Amanda:L_index_4_control.scaleX" 
-		"AmandaRN.placeHolderList[194]" ""
+		"AmandaRN.placeHolderList[185]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control|Amanda:L_index_4_control_group|Amanda:L_index_4_control_transform|Amanda:L_index_4_cb_control|Amanda:L_index_4_control.scaleY" 
-		"AmandaRN.placeHolderList[195]" ""
+		"AmandaRN.placeHolderList[186]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_index_1_control_group|Amanda:L_index_1_control_transform|Amanda:L_index_1_cb_control|Amanda:L_index_1_control|Amanda:L_index_1_joint|Amanda:L_index_1_inverse_joint|Amanda:L_index_2_control_group|Amanda:L_index_2_control_transform|Amanda:L_index_2_cb_control|Amanda:L_index_2_control|Amanda:L_index_2_joint|Amanda:L_index_2_inverse_joint|Amanda:L_index_3_control_group|Amanda:L_index_3_control_transform|Amanda:L_index_3_cb_control|Amanda:L_index_3_control|Amanda:L_index_4_control_group|Amanda:L_index_4_control_transform|Amanda:L_index_4_cb_control|Amanda:L_index_4_control.scaleZ" 
-		"AmandaRN.placeHolderList[196]" ""
+		"AmandaRN.placeHolderList[187]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control.scaleX" 
-		"AmandaRN.placeHolderList[197]" ""
+		"AmandaRN.placeHolderList[188]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control.scaleY" 
-		"AmandaRN.placeHolderList[198]" ""
+		"AmandaRN.placeHolderList[189]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[199]" ""
+		"AmandaRN.placeHolderList[190]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control.translateX" 
-		"AmandaRN.placeHolderList[200]" ""
+		"AmandaRN.placeHolderList[191]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control.translateY" 
-		"AmandaRN.placeHolderList[201]" ""
+		"AmandaRN.placeHolderList[192]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control.translateZ" 
-		"AmandaRN.placeHolderList[202]" ""
+		"AmandaRN.placeHolderList[193]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control.rotateX" 
-		"AmandaRN.placeHolderList[203]" ""
+		"AmandaRN.placeHolderList[194]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control.rotateY" 
-		"AmandaRN.placeHolderList[204]" ""
+		"AmandaRN.placeHolderList[195]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[205]" ""
+		"AmandaRN.placeHolderList[196]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control.translateX" 
-		"AmandaRN.placeHolderList[206]" ""
+		"AmandaRN.placeHolderList[197]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control.translateY" 
-		"AmandaRN.placeHolderList[207]" ""
+		"AmandaRN.placeHolderList[198]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control.translateZ" 
-		"AmandaRN.placeHolderList[208]" ""
+		"AmandaRN.placeHolderList[199]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control.rotateX" 
-		"AmandaRN.placeHolderList[209]" ""
+		"AmandaRN.placeHolderList[200]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control.rotateY" 
-		"AmandaRN.placeHolderList[210]" ""
+		"AmandaRN.placeHolderList[201]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[211]" ""
+		"AmandaRN.placeHolderList[202]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control.scaleX" 
-		"AmandaRN.placeHolderList[212]" ""
+		"AmandaRN.placeHolderList[203]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control.scaleY" 
-		"AmandaRN.placeHolderList[213]" ""
+		"AmandaRN.placeHolderList[204]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control.scaleZ" 
-		"AmandaRN.placeHolderList[214]" ""
+		"AmandaRN.placeHolderList[205]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control|Amanda:L_mid_4_control_group|Amanda:L_mid_4_control_transform|Amanda:L_mid_4_cb_control|Amanda:L_mid_4_control.translateX" 
-		"AmandaRN.placeHolderList[215]" ""
+		"AmandaRN.placeHolderList[206]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control|Amanda:L_mid_4_control_group|Amanda:L_mid_4_control_transform|Amanda:L_mid_4_cb_control|Amanda:L_mid_4_control.translateY" 
-		"AmandaRN.placeHolderList[216]" ""
+		"AmandaRN.placeHolderList[207]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control|Amanda:L_mid_4_control_group|Amanda:L_mid_4_control_transform|Amanda:L_mid_4_cb_control|Amanda:L_mid_4_control.translateZ" 
-		"AmandaRN.placeHolderList[217]" ""
+		"AmandaRN.placeHolderList[208]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control|Amanda:L_mid_4_control_group|Amanda:L_mid_4_control_transform|Amanda:L_mid_4_cb_control|Amanda:L_mid_4_control.rotateX" 
-		"AmandaRN.placeHolderList[218]" ""
+		"AmandaRN.placeHolderList[209]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control|Amanda:L_mid_4_control_group|Amanda:L_mid_4_control_transform|Amanda:L_mid_4_cb_control|Amanda:L_mid_4_control.rotateY" 
-		"AmandaRN.placeHolderList[219]" ""
+		"AmandaRN.placeHolderList[210]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control|Amanda:L_mid_4_control_group|Amanda:L_mid_4_control_transform|Amanda:L_mid_4_cb_control|Amanda:L_mid_4_control.rotateZ" 
-		"AmandaRN.placeHolderList[220]" ""
+		"AmandaRN.placeHolderList[211]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control|Amanda:L_mid_4_control_group|Amanda:L_mid_4_control_transform|Amanda:L_mid_4_cb_control|Amanda:L_mid_4_control.scaleX" 
-		"AmandaRN.placeHolderList[221]" ""
+		"AmandaRN.placeHolderList[212]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control|Amanda:L_mid_4_control_group|Amanda:L_mid_4_control_transform|Amanda:L_mid_4_cb_control|Amanda:L_mid_4_control.scaleY" 
-		"AmandaRN.placeHolderList[222]" ""
+		"AmandaRN.placeHolderList[213]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_mid_1_control_group|Amanda:L_mid_1_control_transform|Amanda:L_mid_1_cb_control|Amanda:L_mid_1_control|Amanda:L_mid_1_joint|Amanda:L_mid_1_inverse_joint|Amanda:L_mid_2_control_group|Amanda:L_mid_2_control_transform|Amanda:L_mid_2_cb_control|Amanda:L_mid_2_control|Amanda:L_mid_2_joint|Amanda:L_mid_2_inverse_joint|Amanda:L_mid_3_control_group|Amanda:L_mid_3_control_transform|Amanda:L_mid_3_cb_control|Amanda:L_mid_3_control|Amanda:L_mid_4_control_group|Amanda:L_mid_4_control_transform|Amanda:L_mid_4_cb_control|Amanda:L_mid_4_control.scaleZ" 
-		"AmandaRN.placeHolderList[223]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control.scaleX" 
-		"AmandaRN.placeHolderList[224]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control.scaleY" 
-		"AmandaRN.placeHolderList[225]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control.scaleZ" 
-		"AmandaRN.placeHolderList[226]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control.rotateX" 
-		"AmandaRN.placeHolderList[227]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control.rotateY" 
-		"AmandaRN.placeHolderList[228]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control.rotateZ" 
-		"AmandaRN.placeHolderList[229]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control.translateX" 
-		"AmandaRN.placeHolderList[230]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control.translateY" 
-		"AmandaRN.placeHolderList[231]" ""
-		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control.translateZ" 
-		"AmandaRN.placeHolderList[232]" ""
+		"AmandaRN.placeHolderList[214]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control.scaleX" 
-		"AmandaRN.placeHolderList[233]" ""
+		"AmandaRN.placeHolderList[215]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control.scaleY" 
-		"AmandaRN.placeHolderList[234]" ""
+		"AmandaRN.placeHolderList[216]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[235]" ""
+		"AmandaRN.placeHolderList[217]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control.translateX" 
-		"AmandaRN.placeHolderList[236]" ""
+		"AmandaRN.placeHolderList[218]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control.translateY" 
-		"AmandaRN.placeHolderList[237]" ""
+		"AmandaRN.placeHolderList[219]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control.translateZ" 
-		"AmandaRN.placeHolderList[238]" ""
+		"AmandaRN.placeHolderList[220]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control.rotateX" 
-		"AmandaRN.placeHolderList[239]" ""
+		"AmandaRN.placeHolderList[221]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control.rotateY" 
-		"AmandaRN.placeHolderList[240]" ""
+		"AmandaRN.placeHolderList[222]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[241]" ""
+		"AmandaRN.placeHolderList[223]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control.translateX" 
-		"AmandaRN.placeHolderList[242]" ""
+		"AmandaRN.placeHolderList[224]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control.translateY" 
-		"AmandaRN.placeHolderList[243]" ""
+		"AmandaRN.placeHolderList[225]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control.translateZ" 
-		"AmandaRN.placeHolderList[244]" ""
+		"AmandaRN.placeHolderList[226]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control.rotateX" 
-		"AmandaRN.placeHolderList[245]" ""
+		"AmandaRN.placeHolderList[227]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control.rotateY" 
-		"AmandaRN.placeHolderList[246]" ""
+		"AmandaRN.placeHolderList[228]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[247]" ""
+		"AmandaRN.placeHolderList[229]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control.scaleX" 
-		"AmandaRN.placeHolderList[248]" ""
+		"AmandaRN.placeHolderList[230]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control.scaleY" 
-		"AmandaRN.placeHolderList[249]" ""
+		"AmandaRN.placeHolderList[231]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control.scaleZ" 
-		"AmandaRN.placeHolderList[250]" ""
+		"AmandaRN.placeHolderList[232]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control|Amanda:L_ring_4_control_group|Amanda:L_ring_4_control_transform|Amanda:L_ring_4_cb_control|Amanda:L_ring_4_control.translateX" 
-		"AmandaRN.placeHolderList[251]" ""
+		"AmandaRN.placeHolderList[233]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control|Amanda:L_ring_4_control_group|Amanda:L_ring_4_control_transform|Amanda:L_ring_4_cb_control|Amanda:L_ring_4_control.translateY" 
-		"AmandaRN.placeHolderList[252]" ""
+		"AmandaRN.placeHolderList[234]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control|Amanda:L_ring_4_control_group|Amanda:L_ring_4_control_transform|Amanda:L_ring_4_cb_control|Amanda:L_ring_4_control.translateZ" 
-		"AmandaRN.placeHolderList[253]" ""
+		"AmandaRN.placeHolderList[235]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control|Amanda:L_ring_4_control_group|Amanda:L_ring_4_control_transform|Amanda:L_ring_4_cb_control|Amanda:L_ring_4_control.rotateX" 
-		"AmandaRN.placeHolderList[254]" ""
+		"AmandaRN.placeHolderList[236]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control|Amanda:L_ring_4_control_group|Amanda:L_ring_4_control_transform|Amanda:L_ring_4_cb_control|Amanda:L_ring_4_control.rotateY" 
-		"AmandaRN.placeHolderList[255]" ""
+		"AmandaRN.placeHolderList[237]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control|Amanda:L_ring_4_control_group|Amanda:L_ring_4_control_transform|Amanda:L_ring_4_cb_control|Amanda:L_ring_4_control.rotateZ" 
-		"AmandaRN.placeHolderList[256]" ""
+		"AmandaRN.placeHolderList[238]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control|Amanda:L_ring_4_control_group|Amanda:L_ring_4_control_transform|Amanda:L_ring_4_cb_control|Amanda:L_ring_4_control.scaleX" 
-		"AmandaRN.placeHolderList[257]" ""
+		"AmandaRN.placeHolderList[239]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control|Amanda:L_ring_4_control_group|Amanda:L_ring_4_control_transform|Amanda:L_ring_4_cb_control|Amanda:L_ring_4_control.scaleY" 
-		"AmandaRN.placeHolderList[258]" ""
+		"AmandaRN.placeHolderList[240]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_ring_1_control_group|Amanda:L_ring_1_control_transform|Amanda:L_ring_1_cb_control|Amanda:L_ring_1_control|Amanda:L_ring_1_joint|Amanda:L_ring_1_inverse_joint|Amanda:L_ring_2_control_group|Amanda:L_ring_2_control_transform|Amanda:L_ring_2_cb_control|Amanda:L_ring_2_control|Amanda:L_ring_2_joint|Amanda:L_ring_2_inverse_joint|Amanda:L_ring_3_control_group|Amanda:L_ring_3_control_transform|Amanda:L_ring_3_cb_control|Amanda:L_ring_3_control|Amanda:L_ring_4_control_group|Amanda:L_ring_4_control_transform|Amanda:L_ring_4_cb_control|Amanda:L_ring_4_control.scaleZ" 
-		"AmandaRN.placeHolderList[259]" ""
+		"AmandaRN.placeHolderList[241]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control.scaleX" 
-		"AmandaRN.placeHolderList[260]" ""
+		"AmandaRN.placeHolderList[242]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control.scaleY" 
-		"AmandaRN.placeHolderList[261]" ""
+		"AmandaRN.placeHolderList[243]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[262]" ""
+		"AmandaRN.placeHolderList[244]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control.translateX" 
-		"AmandaRN.placeHolderList[263]" ""
+		"AmandaRN.placeHolderList[245]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control.translateY" 
-		"AmandaRN.placeHolderList[264]" ""
+		"AmandaRN.placeHolderList[246]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control.translateZ" 
-		"AmandaRN.placeHolderList[265]" ""
+		"AmandaRN.placeHolderList[247]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control.rotateX" 
-		"AmandaRN.placeHolderList[266]" ""
+		"AmandaRN.placeHolderList[248]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control.rotateY" 
-		"AmandaRN.placeHolderList[267]" ""
+		"AmandaRN.placeHolderList[249]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[268]" ""
+		"AmandaRN.placeHolderList[250]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control.translateX" 
-		"AmandaRN.placeHolderList[269]" ""
+		"AmandaRN.placeHolderList[251]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control.translateY" 
-		"AmandaRN.placeHolderList[270]" ""
+		"AmandaRN.placeHolderList[252]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control.translateZ" 
-		"AmandaRN.placeHolderList[271]" ""
+		"AmandaRN.placeHolderList[253]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control.rotateX" 
-		"AmandaRN.placeHolderList[272]" ""
+		"AmandaRN.placeHolderList[254]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control.rotateY" 
-		"AmandaRN.placeHolderList[273]" ""
+		"AmandaRN.placeHolderList[255]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[274]" ""
+		"AmandaRN.placeHolderList[256]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control.scaleX" 
-		"AmandaRN.placeHolderList[275]" ""
+		"AmandaRN.placeHolderList[257]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control.scaleY" 
-		"AmandaRN.placeHolderList[276]" ""
+		"AmandaRN.placeHolderList[258]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control.scaleZ" 
-		"AmandaRN.placeHolderList[277]" ""
+		"AmandaRN.placeHolderList[259]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control|Amanda:L_pinky_4_control_group|Amanda:L_pinky_4_control_transform|Amanda:L_pinky_4_cb_control|Amanda:L_pinky_4_control.translateX" 
-		"AmandaRN.placeHolderList[278]" ""
+		"AmandaRN.placeHolderList[260]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control|Amanda:L_pinky_4_control_group|Amanda:L_pinky_4_control_transform|Amanda:L_pinky_4_cb_control|Amanda:L_pinky_4_control.translateY" 
-		"AmandaRN.placeHolderList[279]" ""
+		"AmandaRN.placeHolderList[261]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control|Amanda:L_pinky_4_control_group|Amanda:L_pinky_4_control_transform|Amanda:L_pinky_4_cb_control|Amanda:L_pinky_4_control.translateZ" 
-		"AmandaRN.placeHolderList[280]" ""
+		"AmandaRN.placeHolderList[262]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control|Amanda:L_pinky_4_control_group|Amanda:L_pinky_4_control_transform|Amanda:L_pinky_4_cb_control|Amanda:L_pinky_4_control.rotateX" 
-		"AmandaRN.placeHolderList[281]" ""
+		"AmandaRN.placeHolderList[263]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control|Amanda:L_pinky_4_control_group|Amanda:L_pinky_4_control_transform|Amanda:L_pinky_4_cb_control|Amanda:L_pinky_4_control.rotateY" 
-		"AmandaRN.placeHolderList[282]" ""
+		"AmandaRN.placeHolderList[264]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control|Amanda:L_pinky_4_control_group|Amanda:L_pinky_4_control_transform|Amanda:L_pinky_4_cb_control|Amanda:L_pinky_4_control.rotateZ" 
-		"AmandaRN.placeHolderList[283]" ""
+		"AmandaRN.placeHolderList[265]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control|Amanda:L_pinky_4_control_group|Amanda:L_pinky_4_control_transform|Amanda:L_pinky_4_cb_control|Amanda:L_pinky_4_control.scaleX" 
-		"AmandaRN.placeHolderList[284]" ""
+		"AmandaRN.placeHolderList[266]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control|Amanda:L_pinky_4_control_group|Amanda:L_pinky_4_control_transform|Amanda:L_pinky_4_cb_control|Amanda:L_pinky_4_control.scaleY" 
-		"AmandaRN.placeHolderList[285]" ""
+		"AmandaRN.placeHolderList[267]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_arm_1_joint|Amanda:L_arm_2_joint|Amanda:L_arm_3_joint|Amanda:L_fingers_group|Amanda:L_pinky_1_control_group|Amanda:L_pinky_1_control_transform|Amanda:L_pinky_1_cb_control|Amanda:L_pinky_1_control|Amanda:L_pinky_1_joint|Amanda:L_pinky_1_inverse_joint|Amanda:L_pinky_2_control_group|Amanda:L_pinky_2_control_transform|Amanda:L_pinky_2_cb_control|Amanda:L_pinky_2_control|Amanda:L_pinky_2_joint|Amanda:L_pinky_2_inverse_joint|Amanda:L_pinky_3_control_group|Amanda:L_pinky_3_control_transform|Amanda:L_pinky_3_cb_control|Amanda:L_pinky_3_control|Amanda:L_pinky_4_control_group|Amanda:L_pinky_4_control_transform|Amanda:L_pinky_4_cb_control|Amanda:L_pinky_4_control.scaleZ" 
-		"AmandaRN.placeHolderList[286]" ""
+		"AmandaRN.placeHolderList[268]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_leg_1_joint|Amanda:L_leg_2_joint|Amanda:L_leg_3_joint|Amanda:L_foot_1_group|Amanda:L_foot_1_transform|Amanda:L_foot_1_control.translateX" 
-		"AmandaRN.placeHolderList[287]" ""
+		"AmandaRN.placeHolderList[269]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_leg_1_joint|Amanda:L_leg_2_joint|Amanda:L_leg_3_joint|Amanda:L_foot_1_group|Amanda:L_foot_1_transform|Amanda:L_foot_1_control.translateY" 
-		"AmandaRN.placeHolderList[288]" ""
+		"AmandaRN.placeHolderList[270]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_leg_1_joint|Amanda:L_leg_2_joint|Amanda:L_leg_3_joint|Amanda:L_foot_1_group|Amanda:L_foot_1_transform|Amanda:L_foot_1_control.translateZ" 
-		"AmandaRN.placeHolderList[289]" ""
+		"AmandaRN.placeHolderList[271]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_leg_1_joint|Amanda:L_leg_2_joint|Amanda:L_leg_3_joint|Amanda:L_foot_1_group|Amanda:L_foot_1_transform|Amanda:L_foot_1_control.rotateX" 
-		"AmandaRN.placeHolderList[290]" ""
+		"AmandaRN.placeHolderList[272]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_leg_1_joint|Amanda:L_leg_2_joint|Amanda:L_leg_3_joint|Amanda:L_foot_1_group|Amanda:L_foot_1_transform|Amanda:L_foot_1_control.rotateY" 
-		"AmandaRN.placeHolderList[291]" ""
+		"AmandaRN.placeHolderList[273]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_leg_1_joint|Amanda:L_leg_2_joint|Amanda:L_leg_3_joint|Amanda:L_foot_1_group|Amanda:L_foot_1_transform|Amanda:L_foot_1_control.rotateZ" 
-		"AmandaRN.placeHolderList[292]" ""
+		"AmandaRN.placeHolderList[274]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_leg_1_joint|Amanda:L_leg_2_joint|Amanda:L_leg_3_joint|Amanda:L_foot_2_group|Amanda:L_foot_2_transform|Amanda:L_foot_2_control.translateX" 
-		"AmandaRN.placeHolderList[293]" ""
+		"AmandaRN.placeHolderList[275]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_leg_1_joint|Amanda:L_leg_2_joint|Amanda:L_leg_3_joint|Amanda:L_foot_2_group|Amanda:L_foot_2_transform|Amanda:L_foot_2_control.translateY" 
-		"AmandaRN.placeHolderList[294]" ""
+		"AmandaRN.placeHolderList[276]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_leg_1_joint|Amanda:L_leg_2_joint|Amanda:L_leg_3_joint|Amanda:L_foot_2_group|Amanda:L_foot_2_transform|Amanda:L_foot_2_control.translateZ" 
-		"AmandaRN.placeHolderList[295]" ""
+		"AmandaRN.placeHolderList[277]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_leg_1_joint|Amanda:L_leg_2_joint|Amanda:L_leg_3_joint|Amanda:L_foot_2_group|Amanda:L_foot_2_transform|Amanda:L_foot_2_control.rotateX" 
-		"AmandaRN.placeHolderList[296]" ""
+		"AmandaRN.placeHolderList[278]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_leg_1_joint|Amanda:L_leg_2_joint|Amanda:L_leg_3_joint|Amanda:L_foot_2_group|Amanda:L_foot_2_transform|Amanda:L_foot_2_control.rotateY" 
-		"AmandaRN.placeHolderList[297]" ""
+		"AmandaRN.placeHolderList[279]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:base|Amanda:L_leg_1_joint|Amanda:L_leg_2_joint|Amanda:L_leg_3_joint|Amanda:L_foot_2_group|Amanda:L_foot_2_transform|Amanda:L_foot_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[298]" ""
+		"AmandaRN.placeHolderList[280]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_2_pos_loc|Amanda:M_spine_ik_2_control_group|Amanda:M_spine_ik_2_control_transform|Amanda:M_spine_ik_2_control.scaleX" 
-		"AmandaRN.placeHolderList[299]" ""
+		"AmandaRN.placeHolderList[281]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_2_pos_loc|Amanda:M_spine_ik_2_control_group|Amanda:M_spine_ik_2_control_transform|Amanda:M_spine_ik_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[300]" ""
+		"AmandaRN.placeHolderList[282]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_2_pos_loc|Amanda:M_spine_ik_2_control_group|Amanda:M_spine_ik_2_control_transform|Amanda:M_spine_ik_2_control.translateX" 
-		"AmandaRN.placeHolderList[301]" ""
+		"AmandaRN.placeHolderList[283]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_2_pos_loc|Amanda:M_spine_ik_2_control_group|Amanda:M_spine_ik_2_control_transform|Amanda:M_spine_ik_2_control.translateY" 
-		"AmandaRN.placeHolderList[302]" ""
+		"AmandaRN.placeHolderList[284]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_2_pos_loc|Amanda:M_spine_ik_2_control_group|Amanda:M_spine_ik_2_control_transform|Amanda:M_spine_ik_2_control.translateZ" 
-		"AmandaRN.placeHolderList[303]" ""
+		"AmandaRN.placeHolderList[285]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_2_pos_loc|Amanda:M_spine_ik_2_control_group|Amanda:M_spine_ik_2_control_transform|Amanda:M_spine_ik_2_control.rotateX" 
-		"AmandaRN.placeHolderList[304]" ""
+		"AmandaRN.placeHolderList[286]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_2_pos_loc|Amanda:M_spine_ik_2_control_group|Amanda:M_spine_ik_2_control_transform|Amanda:M_spine_ik_2_control.rotateY" 
-		"AmandaRN.placeHolderList[305]" ""
+		"AmandaRN.placeHolderList[287]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_2_pos_loc|Amanda:M_spine_ik_2_control_group|Amanda:M_spine_ik_2_control_transform|Amanda:M_spine_ik_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[306]" ""
+		"AmandaRN.placeHolderList[288]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control.scaleX" 
-		"AmandaRN.placeHolderList[307]" ""
+		"AmandaRN.placeHolderList[289]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control.scaleZ" 
-		"AmandaRN.placeHolderList[308]" ""
+		"AmandaRN.placeHolderList[290]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control.translateX" 
-		"AmandaRN.placeHolderList[309]" ""
+		"AmandaRN.placeHolderList[291]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control.translateY" 
-		"AmandaRN.placeHolderList[310]" ""
+		"AmandaRN.placeHolderList[292]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control.translateZ" 
-		"AmandaRN.placeHolderList[311]" ""
+		"AmandaRN.placeHolderList[293]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control.rotateX" 
-		"AmandaRN.placeHolderList[312]" ""
+		"AmandaRN.placeHolderList[294]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[313]" ""
+		"AmandaRN.placeHolderList[295]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control.rotateY" 
-		"AmandaRN.placeHolderList[314]" ""
+		"AmandaRN.placeHolderList[296]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control.translateX" 
-		"AmandaRN.placeHolderList[315]" ""
+		"AmandaRN.placeHolderList[297]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control.translateY" 
-		"AmandaRN.placeHolderList[316]" ""
+		"AmandaRN.placeHolderList[298]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control.translateZ" 
-		"AmandaRN.placeHolderList[317]" ""
+		"AmandaRN.placeHolderList[299]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control.rotateZ" 
-		"AmandaRN.placeHolderList[318]" ""
+		"AmandaRN.placeHolderList[300]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control.rotateX" 
-		"AmandaRN.placeHolderList[319]" ""
+		"AmandaRN.placeHolderList[301]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control.rotateY" 
-		"AmandaRN.placeHolderList[320]" ""
+		"AmandaRN.placeHolderList[302]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control.scaleX" 
-		"AmandaRN.placeHolderList[321]" ""
+		"AmandaRN.placeHolderList[303]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control.scaleY" 
-		"AmandaRN.placeHolderList[322]" ""
+		"AmandaRN.placeHolderList[304]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control.scaleZ" 
-		"AmandaRN.placeHolderList[323]" ""
+		"AmandaRN.placeHolderList[305]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control|Amanda:M_neck_joint|Amanda:M_neck_inverse_joint|Amanda:M_head_control_group|Amanda:M_head_control_transform|Amanda:M_head_control.parent" 
-		"AmandaRN.placeHolderList[324]" ""
+		"AmandaRN.placeHolderList[306]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control|Amanda:M_neck_joint|Amanda:M_neck_inverse_joint|Amanda:M_head_control_group|Amanda:M_head_control_transform|Amanda:M_head_control.translateX" 
-		"AmandaRN.placeHolderList[325]" ""
+		"AmandaRN.placeHolderList[307]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control|Amanda:M_neck_joint|Amanda:M_neck_inverse_joint|Amanda:M_head_control_group|Amanda:M_head_control_transform|Amanda:M_head_control.translateY" 
-		"AmandaRN.placeHolderList[326]" ""
+		"AmandaRN.placeHolderList[308]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control|Amanda:M_neck_joint|Amanda:M_neck_inverse_joint|Amanda:M_head_control_group|Amanda:M_head_control_transform|Amanda:M_head_control.translateZ" 
-		"AmandaRN.placeHolderList[327]" ""
+		"AmandaRN.placeHolderList[309]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control|Amanda:M_neck_joint|Amanda:M_neck_inverse_joint|Amanda:M_head_control_group|Amanda:M_head_control_transform|Amanda:M_head_control.rotateX" 
-		"AmandaRN.placeHolderList[328]" ""
+		"AmandaRN.placeHolderList[310]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control|Amanda:M_neck_joint|Amanda:M_neck_inverse_joint|Amanda:M_head_control_group|Amanda:M_head_control_transform|Amanda:M_head_control.rotateY" 
-		"AmandaRN.placeHolderList[329]" ""
+		"AmandaRN.placeHolderList[311]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control|Amanda:M_neck_joint|Amanda:M_neck_inverse_joint|Amanda:M_head_control_group|Amanda:M_head_control_transform|Amanda:M_head_control.rotateZ" 
-		"AmandaRN.placeHolderList[330]" ""
+		"AmandaRN.placeHolderList[312]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control|Amanda:M_neck_joint|Amanda:M_neck_inverse_joint|Amanda:M_head_control_group|Amanda:M_head_control_transform|Amanda:M_head_control.scaleX" 
-		"AmandaRN.placeHolderList[331]" ""
+		"AmandaRN.placeHolderList[313]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control|Amanda:M_neck_joint|Amanda:M_neck_inverse_joint|Amanda:M_head_control_group|Amanda:M_head_control_transform|Amanda:M_head_control.scaleY" 
-		"AmandaRN.placeHolderList[332]" ""
+		"AmandaRN.placeHolderList[314]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:M_neck_control_group|Amanda:M_neck_control_transform|Amanda:M_neck_control|Amanda:M_neck_joint|Amanda:M_neck_inverse_joint|Amanda:M_head_control_group|Amanda:M_head_control_transform|Amanda:M_head_control.scaleZ" 
-		"AmandaRN.placeHolderList[333]" ""
+		"AmandaRN.placeHolderList[315]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:L_shoulder_control_group|Amanda:L_shoulder_control_transform|Amanda:L_shoulder_control.rotateY" 
-		"AmandaRN.placeHolderList[334]" ""
+		"AmandaRN.placeHolderList[316]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:L_shoulder_control_group|Amanda:L_shoulder_control_transform|Amanda:L_shoulder_control.rotateX" 
-		"AmandaRN.placeHolderList[335]" ""
+		"AmandaRN.placeHolderList[317]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:L_shoulder_control_group|Amanda:L_shoulder_control_transform|Amanda:L_shoulder_control.rotateZ" 
-		"AmandaRN.placeHolderList[336]" ""
+		"AmandaRN.placeHolderList[318]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:L_shoulder_control_group|Amanda:L_shoulder_control_transform|Amanda:L_shoulder_control.translateX" 
-		"AmandaRN.placeHolderList[337]" ""
+		"AmandaRN.placeHolderList[319]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:L_shoulder_control_group|Amanda:L_shoulder_control_transform|Amanda:L_shoulder_control.translateY" 
-		"AmandaRN.placeHolderList[338]" ""
+		"AmandaRN.placeHolderList[320]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:L_shoulder_control_group|Amanda:L_shoulder_control_transform|Amanda:L_shoulder_control.translateZ" 
-		"AmandaRN.placeHolderList[339]" ""
+		"AmandaRN.placeHolderList[321]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:R_shoulder_control_group|Amanda:R_shoulder_control_transform|Amanda:R_shoulder_control.rotateX" 
-		"AmandaRN.placeHolderList[340]" ""
+		"AmandaRN.placeHolderList[322]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:R_shoulder_control_group|Amanda:R_shoulder_control_transform|Amanda:R_shoulder_control.rotateY" 
-		"AmandaRN.placeHolderList[341]" ""
+		"AmandaRN.placeHolderList[323]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:R_shoulder_control_group|Amanda:R_shoulder_control_transform|Amanda:R_shoulder_control.rotateZ" 
-		"AmandaRN.placeHolderList[342]" ""
+		"AmandaRN.placeHolderList[324]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:R_shoulder_control_group|Amanda:R_shoulder_control_transform|Amanda:R_shoulder_control.translateX" 
-		"AmandaRN.placeHolderList[343]" ""
+		"AmandaRN.placeHolderList[325]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:R_shoulder_control_group|Amanda:R_shoulder_control_transform|Amanda:R_shoulder_control.translateY" 
-		"AmandaRN.placeHolderList[344]" ""
+		"AmandaRN.placeHolderList[326]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_ik_3_pos_loc|Amanda:M_spine_ik_3_control_group|Amanda:M_spine_ik_3_control_transform|Amanda:M_spine_ik_3_control|Amanda:chest_inverseScale_joint|Amanda:R_shoulder_control_group|Amanda:R_shoulder_control_transform|Amanda:R_shoulder_control.translateZ" 
-		"AmandaRN.placeHolderList[345]" ""
+		"AmandaRN.placeHolderList[327]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control.translateY" 
-		"AmandaRN.placeHolderList[346]" ""
+		"AmandaRN.placeHolderList[328]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control.translateZ" 
-		"AmandaRN.placeHolderList[347]" ""
+		"AmandaRN.placeHolderList[329]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control.translateX" 
-		"AmandaRN.placeHolderList[348]" ""
+		"AmandaRN.placeHolderList[330]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control.rotateY" 
-		"AmandaRN.placeHolderList[349]" ""
+		"AmandaRN.placeHolderList[331]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control.rotateX" 
-		"AmandaRN.placeHolderList[350]" ""
+		"AmandaRN.placeHolderList[332]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control.rotateZ" 
-		"AmandaRN.placeHolderList[351]" ""
+		"AmandaRN.placeHolderList[333]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control.saveVolume" 
-		"AmandaRN.placeHolderList[352]" ""
+		"AmandaRN.placeHolderList[334]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control.rotateY" 
-		"AmandaRN.placeHolderList[353]" ""
+		"AmandaRN.placeHolderList[335]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control.rotateX" 
-		"AmandaRN.placeHolderList[354]" ""
+		"AmandaRN.placeHolderList[336]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control.rotateZ" 
-		"AmandaRN.placeHolderList[355]" ""
+		"AmandaRN.placeHolderList[337]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control.translateX" 
-		"AmandaRN.placeHolderList[356]" ""
+		"AmandaRN.placeHolderList[338]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control.translateY" 
-		"AmandaRN.placeHolderList[357]" ""
+		"AmandaRN.placeHolderList[339]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control.translateZ" 
-		"AmandaRN.placeHolderList[358]" ""
+		"AmandaRN.placeHolderList[340]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control|Amanda:M_spine_fk_2_joint|Amanda:M_spine_fk_2_inverse_joint|Amanda:M_spine_fk_3_control_group|Amanda:M_spine_fk_3_control_transform|Amanda:M_spine_fk_2_control.rotateY" 
-		"AmandaRN.placeHolderList[359]" ""
+		"AmandaRN.placeHolderList[341]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control|Amanda:M_spine_fk_2_joint|Amanda:M_spine_fk_2_inverse_joint|Amanda:M_spine_fk_3_control_group|Amanda:M_spine_fk_3_control_transform|Amanda:M_spine_fk_2_control.rotateX" 
-		"AmandaRN.placeHolderList[360]" ""
+		"AmandaRN.placeHolderList[342]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control|Amanda:M_spine_fk_2_joint|Amanda:M_spine_fk_2_inverse_joint|Amanda:M_spine_fk_3_control_group|Amanda:M_spine_fk_3_control_transform|Amanda:M_spine_fk_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[361]" ""
+		"AmandaRN.placeHolderList[343]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control|Amanda:M_spine_fk_2_joint|Amanda:M_spine_fk_2_inverse_joint|Amanda:M_spine_fk_3_control_group|Amanda:M_spine_fk_3_control_transform|Amanda:M_spine_fk_2_control.translateX" 
-		"AmandaRN.placeHolderList[362]" ""
+		"AmandaRN.placeHolderList[344]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control|Amanda:M_spine_fk_2_joint|Amanda:M_spine_fk_2_inverse_joint|Amanda:M_spine_fk_3_control_group|Amanda:M_spine_fk_3_control_transform|Amanda:M_spine_fk_2_control.translateY" 
-		"AmandaRN.placeHolderList[363]" ""
+		"AmandaRN.placeHolderList[345]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control|Amanda:M_spine_fk_2_joint|Amanda:M_spine_fk_2_inverse_joint|Amanda:M_spine_fk_3_control_group|Amanda:M_spine_fk_3_control_transform|Amanda:M_spine_fk_2_control.translateZ" 
-		"AmandaRN.placeHolderList[364]" ""
+		"AmandaRN.placeHolderList[346]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control|Amanda:M_spine_fk_2_joint|Amanda:M_spine_fk_2_inverse_joint|Amanda:M_spine_fk_3_control_group|Amanda:M_spine_fk_3_control_transform|Amanda:M_spine_fk_2_control|Amanda:M_spine_fk_3_joint|Amanda:M_spine_fk_3_inverse_joint|Amanda:M_spine_fk_4_control_group|Amanda:M_spine_fk_4_control_transform|Amanda:M_spine_fk_3_control.rotateY" 
-		"AmandaRN.placeHolderList[365]" ""
+		"AmandaRN.placeHolderList[347]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control|Amanda:M_spine_fk_2_joint|Amanda:M_spine_fk_2_inverse_joint|Amanda:M_spine_fk_3_control_group|Amanda:M_spine_fk_3_control_transform|Amanda:M_spine_fk_2_control|Amanda:M_spine_fk_3_joint|Amanda:M_spine_fk_3_inverse_joint|Amanda:M_spine_fk_4_control_group|Amanda:M_spine_fk_4_control_transform|Amanda:M_spine_fk_3_control.rotateX" 
-		"AmandaRN.placeHolderList[366]" ""
+		"AmandaRN.placeHolderList[348]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control|Amanda:M_spine_fk_2_joint|Amanda:M_spine_fk_2_inverse_joint|Amanda:M_spine_fk_3_control_group|Amanda:M_spine_fk_3_control_transform|Amanda:M_spine_fk_2_control|Amanda:M_spine_fk_3_joint|Amanda:M_spine_fk_3_inverse_joint|Amanda:M_spine_fk_4_control_group|Amanda:M_spine_fk_4_control_transform|Amanda:M_spine_fk_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[367]" ""
+		"AmandaRN.placeHolderList[349]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control|Amanda:M_spine_fk_2_joint|Amanda:M_spine_fk_2_inverse_joint|Amanda:M_spine_fk_3_control_group|Amanda:M_spine_fk_3_control_transform|Amanda:M_spine_fk_2_control|Amanda:M_spine_fk_3_joint|Amanda:M_spine_fk_3_inverse_joint|Amanda:M_spine_fk_4_control_group|Amanda:M_spine_fk_4_control_transform|Amanda:M_spine_fk_3_control.translateX" 
-		"AmandaRN.placeHolderList[368]" ""
+		"AmandaRN.placeHolderList[350]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control|Amanda:M_spine_fk_2_joint|Amanda:M_spine_fk_2_inverse_joint|Amanda:M_spine_fk_3_control_group|Amanda:M_spine_fk_3_control_transform|Amanda:M_spine_fk_2_control|Amanda:M_spine_fk_3_joint|Amanda:M_spine_fk_3_inverse_joint|Amanda:M_spine_fk_4_control_group|Amanda:M_spine_fk_4_control_transform|Amanda:M_spine_fk_3_control.translateY" 
-		"AmandaRN.placeHolderList[369]" ""
+		"AmandaRN.placeHolderList[351]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_spine_fk_2_control_group|Amanda:M_spine_fk_2_control_transform|Amanda:M_spine_fk_1_control|Amanda:M_spine_fk_2_joint|Amanda:M_spine_fk_2_inverse_joint|Amanda:M_spine_fk_3_control_group|Amanda:M_spine_fk_3_control_transform|Amanda:M_spine_fk_2_control|Amanda:M_spine_fk_3_joint|Amanda:M_spine_fk_3_inverse_joint|Amanda:M_spine_fk_4_control_group|Amanda:M_spine_fk_4_control_transform|Amanda:M_spine_fk_3_control.translateZ" 
-		"AmandaRN.placeHolderList[370]" ""
+		"AmandaRN.placeHolderList[352]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_hip_control_group|Amanda:M_hip_control_transform|Amanda:M_hip_control.rotateZ" 
-		"AmandaRN.placeHolderList[371]" ""
+		"AmandaRN.placeHolderList[353]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_hip_control_group|Amanda:M_hip_control_transform|Amanda:M_hip_control.rotateX" 
-		"AmandaRN.placeHolderList[372]" ""
+		"AmandaRN.placeHolderList[354]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_hip_control_group|Amanda:M_hip_control_transform|Amanda:M_hip_control.rotateY" 
-		"AmandaRN.placeHolderList[373]" ""
+		"AmandaRN.placeHolderList[355]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_hip_control_group|Amanda:M_hip_control_transform|Amanda:M_hip_control.translateX" 
-		"AmandaRN.placeHolderList[374]" ""
+		"AmandaRN.placeHolderList[356]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_hip_control_group|Amanda:M_hip_control_transform|Amanda:M_hip_control.translateY" 
-		"AmandaRN.placeHolderList[375]" ""
+		"AmandaRN.placeHolderList[357]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:M_hip_control_group|Amanda:M_hip_control_transform|Amanda:M_hip_control.translateZ" 
-		"AmandaRN.placeHolderList[376]" ""
+		"AmandaRN.placeHolderList[358]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.fingerAttribute" 
-		"AmandaRN.placeHolderList[377]" ""
+		"AmandaRN.placeHolderList[359]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.scale1X" 
-		"AmandaRN.placeHolderList[378]" ""
+		"AmandaRN.placeHolderList[360]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.scale1YZ" 
-		"AmandaRN.placeHolderList[379]" ""
+		"AmandaRN.placeHolderList[361]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.scale2X" 
-		"AmandaRN.placeHolderList[380]" ""
+		"AmandaRN.placeHolderList[362]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.scale2YZ" 
-		"AmandaRN.placeHolderList[381]" ""
+		"AmandaRN.placeHolderList[363]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.ikfk" 
-		"AmandaRN.placeHolderList[382]" ""
+		"AmandaRN.placeHolderList[364]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.thumb_1" 
-		"AmandaRN.placeHolderList[383]" ""
+		"AmandaRN.placeHolderList[365]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.thumb_2" 
-		"AmandaRN.placeHolderList[384]" ""
+		"AmandaRN.placeHolderList[366]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.thumb_spread" 
-		"AmandaRN.placeHolderList[385]" ""
+		"AmandaRN.placeHolderList[367]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.thumb_twist" 
-		"AmandaRN.placeHolderList[386]" ""
+		"AmandaRN.placeHolderList[368]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.index_1" 
-		"AmandaRN.placeHolderList[387]" ""
+		"AmandaRN.placeHolderList[369]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.index_2" 
-		"AmandaRN.placeHolderList[388]" ""
+		"AmandaRN.placeHolderList[370]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.index_spread" 
-		"AmandaRN.placeHolderList[389]" ""
+		"AmandaRN.placeHolderList[371]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.index_twist" 
-		"AmandaRN.placeHolderList[390]" ""
+		"AmandaRN.placeHolderList[372]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.mid_1" 
-		"AmandaRN.placeHolderList[391]" ""
+		"AmandaRN.placeHolderList[373]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.mid_2" 
-		"AmandaRN.placeHolderList[392]" ""
+		"AmandaRN.placeHolderList[374]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.mid_spread" 
-		"AmandaRN.placeHolderList[393]" ""
+		"AmandaRN.placeHolderList[375]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.mid_twist" 
-		"AmandaRN.placeHolderList[394]" ""
+		"AmandaRN.placeHolderList[376]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.ring_1" 
-		"AmandaRN.placeHolderList[395]" ""
+		"AmandaRN.placeHolderList[377]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.ring_2" 
-		"AmandaRN.placeHolderList[396]" ""
+		"AmandaRN.placeHolderList[378]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.ring_spread" 
-		"AmandaRN.placeHolderList[397]" ""
+		"AmandaRN.placeHolderList[379]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.ring_twist" 
-		"AmandaRN.placeHolderList[398]" ""
+		"AmandaRN.placeHolderList[380]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.pinky_1" 
-		"AmandaRN.placeHolderList[399]" ""
+		"AmandaRN.placeHolderList[381]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.pinky_2" 
-		"AmandaRN.placeHolderList[400]" ""
+		"AmandaRN.placeHolderList[382]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.pinky_spread" 
-		"AmandaRN.placeHolderList[401]" ""
+		"AmandaRN.placeHolderList[383]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_leg_option_control_group|Amanda:R_leg_option_control_transform|Amanda:R_leg_option_control.pinky_twist" 
-		"AmandaRN.placeHolderList[402]" ""
+		"AmandaRN.placeHolderList[384]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.fingerAttribute" 
-		"AmandaRN.placeHolderList[403]" ""
+		"AmandaRN.placeHolderList[385]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.scale1X" 
-		"AmandaRN.placeHolderList[404]" ""
+		"AmandaRN.placeHolderList[386]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.scale1YZ" 
-		"AmandaRN.placeHolderList[405]" ""
+		"AmandaRN.placeHolderList[387]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.scale2X" 
-		"AmandaRN.placeHolderList[406]" ""
+		"AmandaRN.placeHolderList[388]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.scale2YZ" 
-		"AmandaRN.placeHolderList[407]" ""
+		"AmandaRN.placeHolderList[389]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.ikfk" 
-		"AmandaRN.placeHolderList[408]" ""
+		"AmandaRN.placeHolderList[390]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.thumb_1" 
-		"AmandaRN.placeHolderList[409]" ""
+		"AmandaRN.placeHolderList[391]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.thumb_2" 
-		"AmandaRN.placeHolderList[410]" ""
+		"AmandaRN.placeHolderList[392]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.thumb_spread" 
-		"AmandaRN.placeHolderList[411]" ""
+		"AmandaRN.placeHolderList[393]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.thumb_twist" 
-		"AmandaRN.placeHolderList[412]" ""
+		"AmandaRN.placeHolderList[394]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.index_1" 
-		"AmandaRN.placeHolderList[413]" ""
+		"AmandaRN.placeHolderList[395]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.index_2" 
-		"AmandaRN.placeHolderList[414]" ""
+		"AmandaRN.placeHolderList[396]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.index_spread" 
-		"AmandaRN.placeHolderList[415]" ""
+		"AmandaRN.placeHolderList[397]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.index_twist" 
-		"AmandaRN.placeHolderList[416]" ""
+		"AmandaRN.placeHolderList[398]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.mid_1" 
-		"AmandaRN.placeHolderList[417]" ""
+		"AmandaRN.placeHolderList[399]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.mid_2" 
-		"AmandaRN.placeHolderList[418]" ""
+		"AmandaRN.placeHolderList[400]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.mid_spread" 
-		"AmandaRN.placeHolderList[419]" ""
+		"AmandaRN.placeHolderList[401]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.mid_twist" 
-		"AmandaRN.placeHolderList[420]" ""
+		"AmandaRN.placeHolderList[402]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.ring_1" 
-		"AmandaRN.placeHolderList[421]" ""
+		"AmandaRN.placeHolderList[403]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.ring_2" 
-		"AmandaRN.placeHolderList[422]" ""
+		"AmandaRN.placeHolderList[404]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.ring_spread" 
-		"AmandaRN.placeHolderList[423]" ""
+		"AmandaRN.placeHolderList[405]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.ring_twist" 
-		"AmandaRN.placeHolderList[424]" ""
+		"AmandaRN.placeHolderList[406]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.pinky_1" 
-		"AmandaRN.placeHolderList[425]" ""
+		"AmandaRN.placeHolderList[407]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.pinky_2" 
-		"AmandaRN.placeHolderList[426]" ""
+		"AmandaRN.placeHolderList[408]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.pinky_spread" 
-		"AmandaRN.placeHolderList[427]" ""
+		"AmandaRN.placeHolderList[409]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_leg_option_control_group|Amanda:L_leg_option_control_transform|Amanda:L_leg_option_control.pinky_twist" 
-		"AmandaRN.placeHolderList[428]" ""
+		"AmandaRN.placeHolderList[410]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.curl" 
-		"AmandaRN.placeHolderList[429]" ""
+		"AmandaRN.placeHolderList[411]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.spread" 
-		"AmandaRN.placeHolderList[430]" ""
+		"AmandaRN.placeHolderList[412]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.scale3X" 
-		"AmandaRN.placeHolderList[431]" ""
+		"AmandaRN.placeHolderList[413]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.scale3YZ" 
-		"AmandaRN.placeHolderList[432]" ""
+		"AmandaRN.placeHolderList[414]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.scale1X" 
-		"AmandaRN.placeHolderList[433]" ""
+		"AmandaRN.placeHolderList[415]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.scale1YZ" 
-		"AmandaRN.placeHolderList[434]" ""
+		"AmandaRN.placeHolderList[416]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.scale2X" 
-		"AmandaRN.placeHolderList[435]" ""
+		"AmandaRN.placeHolderList[417]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.scale2YZ" 
-		"AmandaRN.placeHolderList[436]" ""
+		"AmandaRN.placeHolderList[418]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.ikfk" 
-		"AmandaRN.placeHolderList[437]" ""
+		"AmandaRN.placeHolderList[419]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.index_1" 
-		"AmandaRN.placeHolderList[438]" ""
+		"AmandaRN.placeHolderList[420]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.index_2" 
-		"AmandaRN.placeHolderList[439]" ""
+		"AmandaRN.placeHolderList[421]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.index_3" 
-		"AmandaRN.placeHolderList[440]" ""
+		"AmandaRN.placeHolderList[422]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.index_4" 
-		"AmandaRN.placeHolderList[441]" ""
+		"AmandaRN.placeHolderList[423]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.index_spread" 
-		"AmandaRN.placeHolderList[442]" ""
+		"AmandaRN.placeHolderList[424]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.index_twist" 
-		"AmandaRN.placeHolderList[443]" ""
+		"AmandaRN.placeHolderList[425]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.mid_1" 
-		"AmandaRN.placeHolderList[444]" ""
+		"AmandaRN.placeHolderList[426]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.mid_2" 
-		"AmandaRN.placeHolderList[445]" ""
+		"AmandaRN.placeHolderList[427]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.mid_3" 
-		"AmandaRN.placeHolderList[446]" ""
+		"AmandaRN.placeHolderList[428]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.mid_4" 
-		"AmandaRN.placeHolderList[447]" ""
+		"AmandaRN.placeHolderList[429]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.mid_spread" 
-		"AmandaRN.placeHolderList[448]" ""
+		"AmandaRN.placeHolderList[430]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.mid_twist" 
-		"AmandaRN.placeHolderList[449]" ""
+		"AmandaRN.placeHolderList[431]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.ring_1" 
-		"AmandaRN.placeHolderList[450]" ""
+		"AmandaRN.placeHolderList[432]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.ring_2" 
-		"AmandaRN.placeHolderList[451]" ""
+		"AmandaRN.placeHolderList[433]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.ring_3" 
-		"AmandaRN.placeHolderList[452]" ""
+		"AmandaRN.placeHolderList[434]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.ring_4" 
-		"AmandaRN.placeHolderList[453]" ""
+		"AmandaRN.placeHolderList[435]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.ring_spread" 
-		"AmandaRN.placeHolderList[454]" ""
+		"AmandaRN.placeHolderList[436]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.ring_twist" 
-		"AmandaRN.placeHolderList[455]" ""
+		"AmandaRN.placeHolderList[437]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.pinky_1" 
-		"AmandaRN.placeHolderList[456]" ""
+		"AmandaRN.placeHolderList[438]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.pinky_2" 
-		"AmandaRN.placeHolderList[457]" ""
+		"AmandaRN.placeHolderList[439]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.pinky_3" 
-		"AmandaRN.placeHolderList[458]" ""
+		"AmandaRN.placeHolderList[440]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.pinky_4" 
-		"AmandaRN.placeHolderList[459]" ""
+		"AmandaRN.placeHolderList[441]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.pinky_spread" 
-		"AmandaRN.placeHolderList[460]" ""
+		"AmandaRN.placeHolderList[442]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.pinky_twist" 
-		"AmandaRN.placeHolderList[461]" ""
+		"AmandaRN.placeHolderList[443]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.thumb_1" 
-		"AmandaRN.placeHolderList[462]" ""
+		"AmandaRN.placeHolderList[444]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.thumb_spread" 
-		"AmandaRN.placeHolderList[463]" ""
+		"AmandaRN.placeHolderList[445]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.thumb_twist" 
-		"AmandaRN.placeHolderList[464]" ""
+		"AmandaRN.placeHolderList[446]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.thumb_2" 
-		"AmandaRN.placeHolderList[465]" ""
+		"AmandaRN.placeHolderList[447]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:R_arm_option_control_group|Amanda:R_arm_option_control_transform|Amanda:R_arm_option_control.thumb_3" 
-		"AmandaRN.placeHolderList[466]" ""
+		"AmandaRN.placeHolderList[448]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.curl" 
-		"AmandaRN.placeHolderList[467]" ""
+		"AmandaRN.placeHolderList[449]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.spread" 
-		"AmandaRN.placeHolderList[468]" ""
+		"AmandaRN.placeHolderList[450]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.scale3X" 
-		"AmandaRN.placeHolderList[469]" ""
+		"AmandaRN.placeHolderList[451]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.scale3YZ" 
-		"AmandaRN.placeHolderList[470]" ""
+		"AmandaRN.placeHolderList[452]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.scale1X" 
-		"AmandaRN.placeHolderList[471]" ""
+		"AmandaRN.placeHolderList[453]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.scale1YZ" 
-		"AmandaRN.placeHolderList[472]" ""
+		"AmandaRN.placeHolderList[454]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.scale2X" 
-		"AmandaRN.placeHolderList[473]" ""
+		"AmandaRN.placeHolderList[455]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.scale2YZ" 
-		"AmandaRN.placeHolderList[474]" ""
+		"AmandaRN.placeHolderList[456]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.ikfk" 
-		"AmandaRN.placeHolderList[475]" ""
+		"AmandaRN.placeHolderList[457]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.thumb_twist" 
-		"AmandaRN.placeHolderList[476]" ""
+		"AmandaRN.placeHolderList[458]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.thumb_spread" 
-		"AmandaRN.placeHolderList[477]" ""
+		"AmandaRN.placeHolderList[459]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.thumb_1" 
-		"AmandaRN.placeHolderList[478]" ""
+		"AmandaRN.placeHolderList[460]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.index_1" 
-		"AmandaRN.placeHolderList[479]" ""
+		"AmandaRN.placeHolderList[461]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.index_2" 
-		"AmandaRN.placeHolderList[480]" ""
+		"AmandaRN.placeHolderList[462]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.thumb_2" 
-		"AmandaRN.placeHolderList[481]" ""
+		"AmandaRN.placeHolderList[463]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.thumb_3" 
-		"AmandaRN.placeHolderList[482]" ""
+		"AmandaRN.placeHolderList[464]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.index_spread" 
-		"AmandaRN.placeHolderList[483]" ""
+		"AmandaRN.placeHolderList[465]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.index_twist" 
-		"AmandaRN.placeHolderList[484]" ""
+		"AmandaRN.placeHolderList[466]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.index_3" 
-		"AmandaRN.placeHolderList[485]" ""
+		"AmandaRN.placeHolderList[467]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.index_4" 
-		"AmandaRN.placeHolderList[486]" ""
+		"AmandaRN.placeHolderList[468]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.mid_1" 
-		"AmandaRN.placeHolderList[487]" ""
+		"AmandaRN.placeHolderList[469]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.ring_1" 
-		"AmandaRN.placeHolderList[488]" ""
+		"AmandaRN.placeHolderList[470]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.pinky_1" 
-		"AmandaRN.placeHolderList[489]" ""
+		"AmandaRN.placeHolderList[471]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.mid_2" 
-		"AmandaRN.placeHolderList[490]" ""
+		"AmandaRN.placeHolderList[472]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.mid_3" 
-		"AmandaRN.placeHolderList[491]" ""
+		"AmandaRN.placeHolderList[473]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.mid_4" 
-		"AmandaRN.placeHolderList[492]" ""
+		"AmandaRN.placeHolderList[474]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.mid_spread" 
-		"AmandaRN.placeHolderList[493]" ""
+		"AmandaRN.placeHolderList[475]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.mid_twist" 
-		"AmandaRN.placeHolderList[494]" ""
+		"AmandaRN.placeHolderList[476]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.ring_2" 
-		"AmandaRN.placeHolderList[495]" ""
+		"AmandaRN.placeHolderList[477]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.ring_3" 
-		"AmandaRN.placeHolderList[496]" ""
+		"AmandaRN.placeHolderList[478]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.ring_4" 
-		"AmandaRN.placeHolderList[497]" ""
+		"AmandaRN.placeHolderList[479]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.ring_spread" 
-		"AmandaRN.placeHolderList[498]" ""
+		"AmandaRN.placeHolderList[480]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.ring_twist" 
-		"AmandaRN.placeHolderList[499]" ""
+		"AmandaRN.placeHolderList[481]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.pinky_2" 
-		"AmandaRN.placeHolderList[500]" ""
+		"AmandaRN.placeHolderList[482]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.pinky_3" 
-		"AmandaRN.placeHolderList[501]" ""
+		"AmandaRN.placeHolderList[483]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.pinky_4" 
-		"AmandaRN.placeHolderList[502]" ""
+		"AmandaRN.placeHolderList[484]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.pinky_spread" 
-		"AmandaRN.placeHolderList[503]" ""
+		"AmandaRN.placeHolderList[485]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:M_spine_rigs|Amanda:M_spine_fk_1_control_group|Amanda:M_spine_fk_1_control_transform|Amanda:M_SOG_control|Amanda:L_arm_option_control_group|Amanda:L_arm_option_control_transform|Amanda:L_arm_option_control.pinky_twist" 
-		"AmandaRN.placeHolderList[504]" ""
+		"AmandaRN.placeHolderList[486]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_control_group|Amanda:R_arm_ik_control_transform|Amanda:R_arm_ik_control.____" 
-		"AmandaRN.placeHolderList[505]" ""
+		"AmandaRN.placeHolderList[487]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_control_group|Amanda:R_arm_ik_control_transform|Amanda:R_arm_ik_control.parent" 
-		"AmandaRN.placeHolderList[506]" ""
+		"AmandaRN.placeHolderList[488]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_control_group|Amanda:R_arm_ik_control_transform|Amanda:R_arm_ik_control.stretch" 
-		"AmandaRN.placeHolderList[507]" ""
+		"AmandaRN.placeHolderList[489]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_control_group|Amanda:R_arm_ik_control_transform|Amanda:R_arm_ik_control.squash" 
-		"AmandaRN.placeHolderList[508]" ""
+		"AmandaRN.placeHolderList[490]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_control_group|Amanda:R_arm_ik_control_transform|Amanda:R_arm_ik_control.saveVolume" 
-		"AmandaRN.placeHolderList[509]" ""
+		"AmandaRN.placeHolderList[491]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_control_group|Amanda:R_arm_ik_control_transform|Amanda:R_arm_ik_control.translateX" 
-		"AmandaRN.placeHolderList[510]" ""
+		"AmandaRN.placeHolderList[492]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_control_group|Amanda:R_arm_ik_control_transform|Amanda:R_arm_ik_control.translateY" 
-		"AmandaRN.placeHolderList[511]" ""
+		"AmandaRN.placeHolderList[493]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_control_group|Amanda:R_arm_ik_control_transform|Amanda:R_arm_ik_control.translateZ" 
-		"AmandaRN.placeHolderList[512]" ""
+		"AmandaRN.placeHolderList[494]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_control_group|Amanda:R_arm_ik_control_transform|Amanda:R_arm_ik_control.rotateX" 
-		"AmandaRN.placeHolderList[513]" ""
+		"AmandaRN.placeHolderList[495]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_control_group|Amanda:R_arm_ik_control_transform|Amanda:R_arm_ik_control.rotateY" 
-		"AmandaRN.placeHolderList[514]" ""
+		"AmandaRN.placeHolderList[496]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_control_group|Amanda:R_arm_ik_control_transform|Amanda:R_arm_ik_control.rotateZ" 
-		"AmandaRN.placeHolderList[515]" ""
+		"AmandaRN.placeHolderList[497]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_polevector_control_group|Amanda:R_arm_ik_polevector_control_transform|Amanda:R_arm_ik_polevector_control.parent" 
-		"AmandaRN.placeHolderList[516]" ""
+		"AmandaRN.placeHolderList[498]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_polevector_control_group|Amanda:R_arm_ik_polevector_control_transform|Amanda:R_arm_ik_polevector_control.snap" 
-		"AmandaRN.placeHolderList[517]" ""
+		"AmandaRN.placeHolderList[499]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_polevector_control_group|Amanda:R_arm_ik_polevector_control_transform|Amanda:R_arm_ik_polevector_control.squash" 
-		"AmandaRN.placeHolderList[518]" ""
+		"AmandaRN.placeHolderList[500]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_polevector_control_group|Amanda:R_arm_ik_polevector_control_transform|Amanda:R_arm_ik_polevector_control.stretch" 
-		"AmandaRN.placeHolderList[519]" ""
+		"AmandaRN.placeHolderList[501]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_polevector_control_group|Amanda:R_arm_ik_polevector_control_transform|Amanda:R_arm_ik_polevector_control.saveVolume" 
-		"AmandaRN.placeHolderList[520]" ""
+		"AmandaRN.placeHolderList[502]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_polevector_control_group|Amanda:R_arm_ik_polevector_control_transform|Amanda:R_arm_ik_polevector_control.translateX" 
-		"AmandaRN.placeHolderList[521]" ""
+		"AmandaRN.placeHolderList[503]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_polevector_control_group|Amanda:R_arm_ik_polevector_control_transform|Amanda:R_arm_ik_polevector_control.translateY" 
-		"AmandaRN.placeHolderList[522]" ""
+		"AmandaRN.placeHolderList[504]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_ik_controls|Amanda:R_arm_ik_polevector_control_group|Amanda:R_arm_ik_polevector_control_transform|Amanda:R_arm_ik_polevector_control.translateZ" 
-		"AmandaRN.placeHolderList[523]" ""
+		"AmandaRN.placeHolderList[505]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_fk_controls|Amanda:R_arm_fk_1_control_group|Amanda:R_arm_fk_1_control_transform|Amanda:R_arm_fk_1_control.parent" 
-		"AmandaRN.placeHolderList[524]" ""
+		"AmandaRN.placeHolderList[506]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_fk_controls|Amanda:R_arm_fk_1_control_group|Amanda:R_arm_fk_1_control_transform|Amanda:R_arm_fk_1_control.rotate_order" 
-		"AmandaRN.placeHolderList[525]" ""
+		"AmandaRN.placeHolderList[507]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_fk_controls|Amanda:R_arm_fk_1_control_group|Amanda:R_arm_fk_1_control_transform|Amanda:R_arm_fk_1_control.rotateZ" 
-		"AmandaRN.placeHolderList[526]" ""
+		"AmandaRN.placeHolderList[508]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_fk_controls|Amanda:R_arm_fk_1_control_group|Amanda:R_arm_fk_1_control_transform|Amanda:R_arm_fk_1_control.rotateX" 
-		"AmandaRN.placeHolderList[527]" ""
+		"AmandaRN.placeHolderList[509]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_fk_controls|Amanda:R_arm_fk_1_control_group|Amanda:R_arm_fk_1_control_transform|Amanda:R_arm_fk_1_control.rotateY" 
-		"AmandaRN.placeHolderList[528]" ""
+		"AmandaRN.placeHolderList[510]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_fk_controls|Amanda:R_arm_fk_1_control_group|Amanda:R_arm_fk_1_control_transform|Amanda:R_arm_fk_1_control|Amanda:R_arm_fk_1_joint|Amanda:R_arm_fk_2_inverseScale_joint|Amanda:R_arm_fk_2_control_group|Amanda:R_arm_fk_2_control_transform|Amanda:R_arm_fk_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[529]" ""
+		"AmandaRN.placeHolderList[511]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_fk_controls|Amanda:R_arm_fk_1_control_group|Amanda:R_arm_fk_1_control_transform|Amanda:R_arm_fk_1_control|Amanda:R_arm_fk_1_joint|Amanda:R_arm_fk_2_inverseScale_joint|Amanda:R_arm_fk_2_control_group|Amanda:R_arm_fk_2_control_transform|Amanda:R_arm_fk_2_control|Amanda:R_arm_fk_2_joint|Amanda:R_arm_fk_3_inverseScale_joint|Amanda:R_arm_fk_3_control_group|Amanda:R_arm_fk_3_control_transform|Amanda:R_arm_fk_3_control.rotate_order" 
-		"AmandaRN.placeHolderList[530]" ""
+		"AmandaRN.placeHolderList[512]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_fk_controls|Amanda:R_arm_fk_1_control_group|Amanda:R_arm_fk_1_control_transform|Amanda:R_arm_fk_1_control|Amanda:R_arm_fk_1_joint|Amanda:R_arm_fk_2_inverseScale_joint|Amanda:R_arm_fk_2_control_group|Amanda:R_arm_fk_2_control_transform|Amanda:R_arm_fk_2_control|Amanda:R_arm_fk_2_joint|Amanda:R_arm_fk_3_inverseScale_joint|Amanda:R_arm_fk_3_control_group|Amanda:R_arm_fk_3_control_transform|Amanda:R_arm_fk_3_control.rotateX" 
-		"AmandaRN.placeHolderList[531]" ""
+		"AmandaRN.placeHolderList[513]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_fk_controls|Amanda:R_arm_fk_1_control_group|Amanda:R_arm_fk_1_control_transform|Amanda:R_arm_fk_1_control|Amanda:R_arm_fk_1_joint|Amanda:R_arm_fk_2_inverseScale_joint|Amanda:R_arm_fk_2_control_group|Amanda:R_arm_fk_2_control_transform|Amanda:R_arm_fk_2_control|Amanda:R_arm_fk_2_joint|Amanda:R_arm_fk_3_inverseScale_joint|Amanda:R_arm_fk_3_control_group|Amanda:R_arm_fk_3_control_transform|Amanda:R_arm_fk_3_control.rotateY" 
-		"AmandaRN.placeHolderList[532]" ""
+		"AmandaRN.placeHolderList[514]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_arm_rigs|Amanda:R_arm_controls|Amanda:R_arm_fk_controls|Amanda:R_arm_fk_1_control_group|Amanda:R_arm_fk_1_control_transform|Amanda:R_arm_fk_1_control|Amanda:R_arm_fk_1_joint|Amanda:R_arm_fk_2_inverseScale_joint|Amanda:R_arm_fk_2_control_group|Amanda:R_arm_fk_2_control_transform|Amanda:R_arm_fk_2_control|Amanda:R_arm_fk_2_joint|Amanda:R_arm_fk_3_inverseScale_joint|Amanda:R_arm_fk_3_control_group|Amanda:R_arm_fk_3_control_transform|Amanda:R_arm_fk_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[533]" ""
+		"AmandaRN.placeHolderList[515]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_control_group|Amanda:L_arm_ik_control_transform|Amanda:L_arm_ik_control.____" 
-		"AmandaRN.placeHolderList[534]" ""
+		"AmandaRN.placeHolderList[516]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_control_group|Amanda:L_arm_ik_control_transform|Amanda:L_arm_ik_control.parent" 
-		"AmandaRN.placeHolderList[535]" ""
+		"AmandaRN.placeHolderList[517]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_control_group|Amanda:L_arm_ik_control_transform|Amanda:L_arm_ik_control.stretch" 
-		"AmandaRN.placeHolderList[536]" ""
+		"AmandaRN.placeHolderList[518]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_control_group|Amanda:L_arm_ik_control_transform|Amanda:L_arm_ik_control.squash" 
-		"AmandaRN.placeHolderList[537]" ""
+		"AmandaRN.placeHolderList[519]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_control_group|Amanda:L_arm_ik_control_transform|Amanda:L_arm_ik_control.saveVolume" 
-		"AmandaRN.placeHolderList[538]" ""
+		"AmandaRN.placeHolderList[520]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_control_group|Amanda:L_arm_ik_control_transform|Amanda:L_arm_ik_control.translateX" 
-		"AmandaRN.placeHolderList[539]" ""
+		"AmandaRN.placeHolderList[521]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_control_group|Amanda:L_arm_ik_control_transform|Amanda:L_arm_ik_control.translateY" 
-		"AmandaRN.placeHolderList[540]" ""
+		"AmandaRN.placeHolderList[522]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_control_group|Amanda:L_arm_ik_control_transform|Amanda:L_arm_ik_control.translateZ" 
-		"AmandaRN.placeHolderList[541]" ""
+		"AmandaRN.placeHolderList[523]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_control_group|Amanda:L_arm_ik_control_transform|Amanda:L_arm_ik_control.rotateX" 
-		"AmandaRN.placeHolderList[542]" ""
+		"AmandaRN.placeHolderList[524]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_control_group|Amanda:L_arm_ik_control_transform|Amanda:L_arm_ik_control.rotateY" 
-		"AmandaRN.placeHolderList[543]" ""
+		"AmandaRN.placeHolderList[525]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_control_group|Amanda:L_arm_ik_control_transform|Amanda:L_arm_ik_control.rotateZ" 
-		"AmandaRN.placeHolderList[544]" ""
+		"AmandaRN.placeHolderList[526]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_polevector_control_group|Amanda:L_arm_ik_polevector_control_transform|Amanda:L_arm_ik_polevector_control.parent" 
-		"AmandaRN.placeHolderList[545]" ""
+		"AmandaRN.placeHolderList[527]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_polevector_control_group|Amanda:L_arm_ik_polevector_control_transform|Amanda:L_arm_ik_polevector_control.snap" 
-		"AmandaRN.placeHolderList[546]" ""
+		"AmandaRN.placeHolderList[528]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_polevector_control_group|Amanda:L_arm_ik_polevector_control_transform|Amanda:L_arm_ik_polevector_control.squash" 
-		"AmandaRN.placeHolderList[547]" ""
+		"AmandaRN.placeHolderList[529]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_polevector_control_group|Amanda:L_arm_ik_polevector_control_transform|Amanda:L_arm_ik_polevector_control.stretch" 
-		"AmandaRN.placeHolderList[548]" ""
+		"AmandaRN.placeHolderList[530]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_polevector_control_group|Amanda:L_arm_ik_polevector_control_transform|Amanda:L_arm_ik_polevector_control.saveVolume" 
-		"AmandaRN.placeHolderList[549]" ""
+		"AmandaRN.placeHolderList[531]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_polevector_control_group|Amanda:L_arm_ik_polevector_control_transform|Amanda:L_arm_ik_polevector_control.translateX" 
-		"AmandaRN.placeHolderList[550]" ""
+		"AmandaRN.placeHolderList[532]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_polevector_control_group|Amanda:L_arm_ik_polevector_control_transform|Amanda:L_arm_ik_polevector_control.translateY" 
-		"AmandaRN.placeHolderList[551]" ""
+		"AmandaRN.placeHolderList[533]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_ik_controls|Amanda:L_arm_ik_polevector_control_group|Amanda:L_arm_ik_polevector_control_transform|Amanda:L_arm_ik_polevector_control.translateZ" 
-		"AmandaRN.placeHolderList[552]" ""
+		"AmandaRN.placeHolderList[534]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_fk_controls|Amanda:L_arm_fk_1_control_group|Amanda:L_arm_fk_1_control_transform|Amanda:L_arm_fk_1_control.parent" 
-		"AmandaRN.placeHolderList[553]" ""
+		"AmandaRN.placeHolderList[535]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_fk_controls|Amanda:L_arm_fk_1_control_group|Amanda:L_arm_fk_1_control_transform|Amanda:L_arm_fk_1_control.rotate_order" 
-		"AmandaRN.placeHolderList[554]" ""
+		"AmandaRN.placeHolderList[536]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_fk_controls|Amanda:L_arm_fk_1_control_group|Amanda:L_arm_fk_1_control_transform|Amanda:L_arm_fk_1_control.rotateX" 
-		"AmandaRN.placeHolderList[555]" ""
+		"AmandaRN.placeHolderList[537]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_fk_controls|Amanda:L_arm_fk_1_control_group|Amanda:L_arm_fk_1_control_transform|Amanda:L_arm_fk_1_control.rotateY" 
-		"AmandaRN.placeHolderList[556]" ""
+		"AmandaRN.placeHolderList[538]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_fk_controls|Amanda:L_arm_fk_1_control_group|Amanda:L_arm_fk_1_control_transform|Amanda:L_arm_fk_1_control.rotateZ" 
-		"AmandaRN.placeHolderList[557]" ""
+		"AmandaRN.placeHolderList[539]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_fk_controls|Amanda:L_arm_fk_1_control_group|Amanda:L_arm_fk_1_control_transform|Amanda:L_arm_fk_1_control|Amanda:L_arm_fk_1_joint|Amanda:L_arm_fk_2_inverseScale_joint|Amanda:L_arm_fk_2_control_group|Amanda:L_arm_fk_2_control_transform|Amanda:L_arm_fk_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[558]" ""
+		"AmandaRN.placeHolderList[540]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_fk_controls|Amanda:L_arm_fk_1_control_group|Amanda:L_arm_fk_1_control_transform|Amanda:L_arm_fk_1_control|Amanda:L_arm_fk_1_joint|Amanda:L_arm_fk_2_inverseScale_joint|Amanda:L_arm_fk_2_control_group|Amanda:L_arm_fk_2_control_transform|Amanda:L_arm_fk_2_control|Amanda:L_arm_fk_2_joint|Amanda:L_arm_fk_3_inverseScale_joint|Amanda:L_arm_fk_3_control_group|Amanda:L_arm_fk_3_control_transform|Amanda:L_arm_fk_3_control.rotate_order" 
-		"AmandaRN.placeHolderList[559]" ""
+		"AmandaRN.placeHolderList[541]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_fk_controls|Amanda:L_arm_fk_1_control_group|Amanda:L_arm_fk_1_control_transform|Amanda:L_arm_fk_1_control|Amanda:L_arm_fk_1_joint|Amanda:L_arm_fk_2_inverseScale_joint|Amanda:L_arm_fk_2_control_group|Amanda:L_arm_fk_2_control_transform|Amanda:L_arm_fk_2_control|Amanda:L_arm_fk_2_joint|Amanda:L_arm_fk_3_inverseScale_joint|Amanda:L_arm_fk_3_control_group|Amanda:L_arm_fk_3_control_transform|Amanda:L_arm_fk_3_control.rotateX" 
-		"AmandaRN.placeHolderList[560]" ""
+		"AmandaRN.placeHolderList[542]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_fk_controls|Amanda:L_arm_fk_1_control_group|Amanda:L_arm_fk_1_control_transform|Amanda:L_arm_fk_1_control|Amanda:L_arm_fk_1_joint|Amanda:L_arm_fk_2_inverseScale_joint|Amanda:L_arm_fk_2_control_group|Amanda:L_arm_fk_2_control_transform|Amanda:L_arm_fk_2_control|Amanda:L_arm_fk_2_joint|Amanda:L_arm_fk_3_inverseScale_joint|Amanda:L_arm_fk_3_control_group|Amanda:L_arm_fk_3_control_transform|Amanda:L_arm_fk_3_control.rotateY" 
-		"AmandaRN.placeHolderList[561]" ""
+		"AmandaRN.placeHolderList[543]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_arm_rigs|Amanda:L_arm_controls|Amanda:L_arm_fk_controls|Amanda:L_arm_fk_1_control_group|Amanda:L_arm_fk_1_control_transform|Amanda:L_arm_fk_1_control|Amanda:L_arm_fk_1_joint|Amanda:L_arm_fk_2_inverseScale_joint|Amanda:L_arm_fk_2_control_group|Amanda:L_arm_fk_2_control_transform|Amanda:L_arm_fk_2_control|Amanda:L_arm_fk_2_joint|Amanda:L_arm_fk_3_inverseScale_joint|Amanda:L_arm_fk_3_control_group|Amanda:L_arm_fk_3_control_transform|Amanda:L_arm_fk_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[562]" ""
+		"AmandaRN.placeHolderList[544]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.____" 
-		"AmandaRN.placeHolderList[563]" ""
+		"AmandaRN.placeHolderList[545]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.parent" 
-		"AmandaRN.placeHolderList[564]" ""
+		"AmandaRN.placeHolderList[546]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.stretch" 
-		"AmandaRN.placeHolderList[565]" ""
+		"AmandaRN.placeHolderList[547]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.squash" 
-		"AmandaRN.placeHolderList[566]" ""
+		"AmandaRN.placeHolderList[548]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.saveVolume" 
-		"AmandaRN.placeHolderList[567]" ""
+		"AmandaRN.placeHolderList[549]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.footRoll" 
-		"AmandaRN.placeHolderList[568]" ""
+		"AmandaRN.placeHolderList[550]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.side" 
-		"AmandaRN.placeHolderList[569]" ""
+		"AmandaRN.placeHolderList[551]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.footRollWeight" 
-		"AmandaRN.placeHolderList[570]" ""
+		"AmandaRN.placeHolderList[552]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.heelPivot" 
-		"AmandaRN.placeHolderList[571]" ""
+		"AmandaRN.placeHolderList[553]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.tipPivot" 
-		"AmandaRN.placeHolderList[572]" ""
+		"AmandaRN.placeHolderList[554]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.toesPivot" 
-		"AmandaRN.placeHolderList[573]" ""
+		"AmandaRN.placeHolderList[555]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.translateY" 
-		"AmandaRN.placeHolderList[574]" ""
+		"AmandaRN.placeHolderList[556]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.translateZ" 
-		"AmandaRN.placeHolderList[575]" ""
+		"AmandaRN.placeHolderList[557]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.translateX" 
-		"AmandaRN.placeHolderList[576]" ""
+		"AmandaRN.placeHolderList[558]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.rotateX" 
-		"AmandaRN.placeHolderList[577]" ""
+		"AmandaRN.placeHolderList[559]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.rotateY" 
-		"AmandaRN.placeHolderList[578]" ""
+		"AmandaRN.placeHolderList[560]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_control_group|Amanda:L_leg_ik_control_transform|Amanda:L_leg_ik_control.rotateZ" 
-		"AmandaRN.placeHolderList[579]" ""
+		"AmandaRN.placeHolderList[561]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_polevector_control_group|Amanda:L_leg_ik_polevector_control_transform|Amanda:L_leg_ik_polevector_control.parent" 
-		"AmandaRN.placeHolderList[580]" ""
+		"AmandaRN.placeHolderList[562]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_polevector_control_group|Amanda:L_leg_ik_polevector_control_transform|Amanda:L_leg_ik_polevector_control.snap" 
-		"AmandaRN.placeHolderList[581]" ""
+		"AmandaRN.placeHolderList[563]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_polevector_control_group|Amanda:L_leg_ik_polevector_control_transform|Amanda:L_leg_ik_polevector_control.squash" 
-		"AmandaRN.placeHolderList[582]" ""
+		"AmandaRN.placeHolderList[564]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_polevector_control_group|Amanda:L_leg_ik_polevector_control_transform|Amanda:L_leg_ik_polevector_control.stretch" 
-		"AmandaRN.placeHolderList[583]" ""
+		"AmandaRN.placeHolderList[565]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_polevector_control_group|Amanda:L_leg_ik_polevector_control_transform|Amanda:L_leg_ik_polevector_control.saveVolume" 
-		"AmandaRN.placeHolderList[584]" ""
+		"AmandaRN.placeHolderList[566]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_polevector_control_group|Amanda:L_leg_ik_polevector_control_transform|Amanda:L_leg_ik_polevector_control.translateY" 
-		"AmandaRN.placeHolderList[585]" ""
+		"AmandaRN.placeHolderList[567]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_polevector_control_group|Amanda:L_leg_ik_polevector_control_transform|Amanda:L_leg_ik_polevector_control.translateZ" 
-		"AmandaRN.placeHolderList[586]" ""
+		"AmandaRN.placeHolderList[568]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_ik_controls|Amanda:L_leg_ik_polevector_control_group|Amanda:L_leg_ik_polevector_control_transform|Amanda:L_leg_ik_polevector_control.translateX" 
-		"AmandaRN.placeHolderList[587]" ""
+		"AmandaRN.placeHolderList[569]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_fk_controls|Amanda:L_leg_fk_1_control_group|Amanda:L_leg_fk_1_control_transform|Amanda:L_leg_fk_1_control.parent" 
-		"AmandaRN.placeHolderList[588]" ""
+		"AmandaRN.placeHolderList[570]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_fk_controls|Amanda:L_leg_fk_1_control_group|Amanda:L_leg_fk_1_control_transform|Amanda:L_leg_fk_1_control.rotate_order" 
-		"AmandaRN.placeHolderList[589]" ""
+		"AmandaRN.placeHolderList[571]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_fk_controls|Amanda:L_leg_fk_1_control_group|Amanda:L_leg_fk_1_control_transform|Amanda:L_leg_fk_1_control.rotateX" 
-		"AmandaRN.placeHolderList[590]" ""
+		"AmandaRN.placeHolderList[572]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_fk_controls|Amanda:L_leg_fk_1_control_group|Amanda:L_leg_fk_1_control_transform|Amanda:L_leg_fk_1_control.rotateY" 
-		"AmandaRN.placeHolderList[591]" ""
+		"AmandaRN.placeHolderList[573]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_fk_controls|Amanda:L_leg_fk_1_control_group|Amanda:L_leg_fk_1_control_transform|Amanda:L_leg_fk_1_control.rotateZ" 
-		"AmandaRN.placeHolderList[592]" ""
+		"AmandaRN.placeHolderList[574]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_fk_controls|Amanda:L_leg_fk_1_control_group|Amanda:L_leg_fk_1_control_transform|Amanda:L_leg_fk_1_control|Amanda:L_leg_fk_1_joint|Amanda:L_leg_fk_2_inverseScale_joint|Amanda:L_leg_fk_2_control_group|Amanda:L_leg_fk_2_control_transform|Amanda:L_leg_fk_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[593]" ""
+		"AmandaRN.placeHolderList[575]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_fk_controls|Amanda:L_leg_fk_1_control_group|Amanda:L_leg_fk_1_control_transform|Amanda:L_leg_fk_1_control|Amanda:L_leg_fk_1_joint|Amanda:L_leg_fk_2_inverseScale_joint|Amanda:L_leg_fk_2_control_group|Amanda:L_leg_fk_2_control_transform|Amanda:L_leg_fk_2_control|Amanda:L_leg_fk_2_joint|Amanda:L_leg_fk_3_inverseScale_joint|Amanda:L_leg_fk_3_control_group|Amanda:L_leg_fk_3_control_transform|Amanda:L_leg_fk_3_control.rotate_order" 
-		"AmandaRN.placeHolderList[594]" ""
+		"AmandaRN.placeHolderList[576]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_fk_controls|Amanda:L_leg_fk_1_control_group|Amanda:L_leg_fk_1_control_transform|Amanda:L_leg_fk_1_control|Amanda:L_leg_fk_1_joint|Amanda:L_leg_fk_2_inverseScale_joint|Amanda:L_leg_fk_2_control_group|Amanda:L_leg_fk_2_control_transform|Amanda:L_leg_fk_2_control|Amanda:L_leg_fk_2_joint|Amanda:L_leg_fk_3_inverseScale_joint|Amanda:L_leg_fk_3_control_group|Amanda:L_leg_fk_3_control_transform|Amanda:L_leg_fk_3_control.rotateX" 
-		"AmandaRN.placeHolderList[595]" ""
+		"AmandaRN.placeHolderList[577]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_fk_controls|Amanda:L_leg_fk_1_control_group|Amanda:L_leg_fk_1_control_transform|Amanda:L_leg_fk_1_control|Amanda:L_leg_fk_1_joint|Amanda:L_leg_fk_2_inverseScale_joint|Amanda:L_leg_fk_2_control_group|Amanda:L_leg_fk_2_control_transform|Amanda:L_leg_fk_2_control|Amanda:L_leg_fk_2_joint|Amanda:L_leg_fk_3_inverseScale_joint|Amanda:L_leg_fk_3_control_group|Amanda:L_leg_fk_3_control_transform|Amanda:L_leg_fk_3_control.rotateY" 
-		"AmandaRN.placeHolderList[596]" ""
+		"AmandaRN.placeHolderList[578]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:L_leg_rigs|Amanda:L_leg_controls|Amanda:L_leg_fk_controls|Amanda:L_leg_fk_1_control_group|Amanda:L_leg_fk_1_control_transform|Amanda:L_leg_fk_1_control|Amanda:L_leg_fk_1_joint|Amanda:L_leg_fk_2_inverseScale_joint|Amanda:L_leg_fk_2_control_group|Amanda:L_leg_fk_2_control_transform|Amanda:L_leg_fk_2_control|Amanda:L_leg_fk_2_joint|Amanda:L_leg_fk_3_inverseScale_joint|Amanda:L_leg_fk_3_control_group|Amanda:L_leg_fk_3_control_transform|Amanda:L_leg_fk_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[597]" ""
+		"AmandaRN.placeHolderList[579]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.____" 
-		"AmandaRN.placeHolderList[598]" ""
+		"AmandaRN.placeHolderList[580]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.parent" 
-		"AmandaRN.placeHolderList[599]" ""
+		"AmandaRN.placeHolderList[581]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.stretch" 
-		"AmandaRN.placeHolderList[600]" ""
+		"AmandaRN.placeHolderList[582]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.squash" 
-		"AmandaRN.placeHolderList[601]" ""
+		"AmandaRN.placeHolderList[583]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.saveVolume" 
-		"AmandaRN.placeHolderList[602]" ""
+		"AmandaRN.placeHolderList[584]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.footRoll" 
-		"AmandaRN.placeHolderList[603]" ""
+		"AmandaRN.placeHolderList[585]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.side" 
-		"AmandaRN.placeHolderList[604]" ""
+		"AmandaRN.placeHolderList[586]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.footRollWeight" 
-		"AmandaRN.placeHolderList[605]" ""
+		"AmandaRN.placeHolderList[587]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.heelPivot" 
-		"AmandaRN.placeHolderList[606]" ""
+		"AmandaRN.placeHolderList[588]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.tipPivot" 
-		"AmandaRN.placeHolderList[607]" ""
+		"AmandaRN.placeHolderList[589]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.toesPivot" 
-		"AmandaRN.placeHolderList[608]" ""
+		"AmandaRN.placeHolderList[590]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.translateZ" 
-		"AmandaRN.placeHolderList[609]" ""
+		"AmandaRN.placeHolderList[591]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.translateX" 
-		"AmandaRN.placeHolderList[610]" ""
+		"AmandaRN.placeHolderList[592]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.translateY" 
-		"AmandaRN.placeHolderList[611]" ""
+		"AmandaRN.placeHolderList[593]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.rotateY" 
-		"AmandaRN.placeHolderList[612]" ""
+		"AmandaRN.placeHolderList[594]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.rotateX" 
-		"AmandaRN.placeHolderList[613]" ""
+		"AmandaRN.placeHolderList[595]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_control_group|Amanda:R_leg_ik_control_transform|Amanda:R_leg_ik_control.rotateZ" 
-		"AmandaRN.placeHolderList[614]" ""
+		"AmandaRN.placeHolderList[596]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_polevector_control_group|Amanda:R_leg_ik_polevector_control_transform|Amanda:R_leg_ik_polevector_control.parent" 
-		"AmandaRN.placeHolderList[615]" ""
+		"AmandaRN.placeHolderList[597]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_polevector_control_group|Amanda:R_leg_ik_polevector_control_transform|Amanda:R_leg_ik_polevector_control.snap" 
-		"AmandaRN.placeHolderList[616]" ""
+		"AmandaRN.placeHolderList[598]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_polevector_control_group|Amanda:R_leg_ik_polevector_control_transform|Amanda:R_leg_ik_polevector_control.squash" 
-		"AmandaRN.placeHolderList[617]" ""
+		"AmandaRN.placeHolderList[599]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_polevector_control_group|Amanda:R_leg_ik_polevector_control_transform|Amanda:R_leg_ik_polevector_control.stretch" 
-		"AmandaRN.placeHolderList[618]" ""
+		"AmandaRN.placeHolderList[600]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_polevector_control_group|Amanda:R_leg_ik_polevector_control_transform|Amanda:R_leg_ik_polevector_control.saveVolume" 
-		"AmandaRN.placeHolderList[619]" ""
+		"AmandaRN.placeHolderList[601]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_polevector_control_group|Amanda:R_leg_ik_polevector_control_transform|Amanda:R_leg_ik_polevector_control.translateZ" 
-		"AmandaRN.placeHolderList[620]" ""
+		"AmandaRN.placeHolderList[602]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_polevector_control_group|Amanda:R_leg_ik_polevector_control_transform|Amanda:R_leg_ik_polevector_control.translateX" 
-		"AmandaRN.placeHolderList[621]" ""
+		"AmandaRN.placeHolderList[603]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_ik_controls|Amanda:R_leg_ik_polevector_control_group|Amanda:R_leg_ik_polevector_control_transform|Amanda:R_leg_ik_polevector_control.translateY" 
-		"AmandaRN.placeHolderList[622]" ""
+		"AmandaRN.placeHolderList[604]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_fk_controls|Amanda:R_leg_fk_1_control_group|Amanda:R_leg_fk_1_control_transform|Amanda:R_leg_fk_1_control.parent" 
-		"AmandaRN.placeHolderList[623]" ""
+		"AmandaRN.placeHolderList[605]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_fk_controls|Amanda:R_leg_fk_1_control_group|Amanda:R_leg_fk_1_control_transform|Amanda:R_leg_fk_1_control.rotate_order" 
-		"AmandaRN.placeHolderList[624]" ""
+		"AmandaRN.placeHolderList[606]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_fk_controls|Amanda:R_leg_fk_1_control_group|Amanda:R_leg_fk_1_control_transform|Amanda:R_leg_fk_1_control.rotateX" 
-		"AmandaRN.placeHolderList[625]" ""
+		"AmandaRN.placeHolderList[607]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_fk_controls|Amanda:R_leg_fk_1_control_group|Amanda:R_leg_fk_1_control_transform|Amanda:R_leg_fk_1_control.rotateY" 
-		"AmandaRN.placeHolderList[626]" ""
+		"AmandaRN.placeHolderList[608]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_fk_controls|Amanda:R_leg_fk_1_control_group|Amanda:R_leg_fk_1_control_transform|Amanda:R_leg_fk_1_control.rotateZ" 
-		"AmandaRN.placeHolderList[627]" ""
+		"AmandaRN.placeHolderList[609]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_fk_controls|Amanda:R_leg_fk_1_control_group|Amanda:R_leg_fk_1_control_transform|Amanda:R_leg_fk_1_control|Amanda:R_leg_fk_1_joint|Amanda:R_leg_fk_2_inverseScale_joint|Amanda:R_leg_fk_2_control_group|Amanda:R_leg_fk_2_control_transform|Amanda:R_leg_fk_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[628]" ""
+		"AmandaRN.placeHolderList[610]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_fk_controls|Amanda:R_leg_fk_1_control_group|Amanda:R_leg_fk_1_control_transform|Amanda:R_leg_fk_1_control|Amanda:R_leg_fk_1_joint|Amanda:R_leg_fk_2_inverseScale_joint|Amanda:R_leg_fk_2_control_group|Amanda:R_leg_fk_2_control_transform|Amanda:R_leg_fk_2_control|Amanda:R_leg_fk_2_joint|Amanda:R_leg_fk_3_inverseScale_joint|Amanda:R_leg_fk_3_control_group|Amanda:R_leg_fk_3_control_transform|Amanda:R_leg_fk_3_control.rotate_order" 
-		"AmandaRN.placeHolderList[629]" ""
+		"AmandaRN.placeHolderList[611]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_fk_controls|Amanda:R_leg_fk_1_control_group|Amanda:R_leg_fk_1_control_transform|Amanda:R_leg_fk_1_control|Amanda:R_leg_fk_1_joint|Amanda:R_leg_fk_2_inverseScale_joint|Amanda:R_leg_fk_2_control_group|Amanda:R_leg_fk_2_control_transform|Amanda:R_leg_fk_2_control|Amanda:R_leg_fk_2_joint|Amanda:R_leg_fk_3_inverseScale_joint|Amanda:R_leg_fk_3_control_group|Amanda:R_leg_fk_3_control_transform|Amanda:R_leg_fk_3_control.rotateX" 
-		"AmandaRN.placeHolderList[630]" ""
+		"AmandaRN.placeHolderList[612]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_fk_controls|Amanda:R_leg_fk_1_control_group|Amanda:R_leg_fk_1_control_transform|Amanda:R_leg_fk_1_control|Amanda:R_leg_fk_1_joint|Amanda:R_leg_fk_2_inverseScale_joint|Amanda:R_leg_fk_2_control_group|Amanda:R_leg_fk_2_control_transform|Amanda:R_leg_fk_2_control|Amanda:R_leg_fk_2_joint|Amanda:R_leg_fk_3_inverseScale_joint|Amanda:R_leg_fk_3_control_group|Amanda:R_leg_fk_3_control_transform|Amanda:R_leg_fk_3_control.rotateY" 
-		"AmandaRN.placeHolderList[631]" ""
+		"AmandaRN.placeHolderList[613]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:rigs|Amanda:R_leg_rigs|Amanda:R_leg_controls|Amanda:R_leg_fk_controls|Amanda:R_leg_fk_1_control_group|Amanda:R_leg_fk_1_control_transform|Amanda:R_leg_fk_1_control|Amanda:R_leg_fk_1_joint|Amanda:R_leg_fk_2_inverseScale_joint|Amanda:R_leg_fk_2_control_group|Amanda:R_leg_fk_2_control_transform|Amanda:R_leg_fk_2_control|Amanda:R_leg_fk_2_joint|Amanda:R_leg_fk_3_inverseScale_joint|Amanda:R_leg_fk_3_control_group|Amanda:R_leg_fk_3_control_transform|Amanda:R_leg_fk_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[632]" ""
+		"AmandaRN.placeHolderList[614]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_1_control_group|Amanda:R_arm_1_stretchRig_1_control_transform|Amanda:R_arm_1_stretchRig_1_control.scaleX" 
-		"AmandaRN.placeHolderList[633]" ""
+		"AmandaRN.placeHolderList[615]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_1_control_group|Amanda:R_arm_1_stretchRig_1_control_transform|Amanda:R_arm_1_stretchRig_1_control.scaleY" 
-		"AmandaRN.placeHolderList[634]" ""
+		"AmandaRN.placeHolderList[616]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_1_control_group|Amanda:R_arm_1_stretchRig_1_control_transform|Amanda:R_arm_1_stretchRig_1_control.scaleZ" 
-		"AmandaRN.placeHolderList[635]" ""
+		"AmandaRN.placeHolderList[617]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_1_control_group|Amanda:R_arm_1_stretchRig_1_control_transform|Amanda:R_arm_1_stretchRig_1_control.translateX" 
-		"AmandaRN.placeHolderList[636]" ""
+		"AmandaRN.placeHolderList[618]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_1_control_group|Amanda:R_arm_1_stretchRig_1_control_transform|Amanda:R_arm_1_stretchRig_1_control.translateY" 
-		"AmandaRN.placeHolderList[637]" ""
+		"AmandaRN.placeHolderList[619]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_1_control_group|Amanda:R_arm_1_stretchRig_1_control_transform|Amanda:R_arm_1_stretchRig_1_control.translateZ" 
-		"AmandaRN.placeHolderList[638]" ""
+		"AmandaRN.placeHolderList[620]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_1_control_group|Amanda:R_arm_1_stretchRig_1_control_transform|Amanda:R_arm_1_stretchRig_1_control.rotateX" 
-		"AmandaRN.placeHolderList[639]" ""
+		"AmandaRN.placeHolderList[621]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_1_control_group|Amanda:R_arm_1_stretchRig_1_control_transform|Amanda:R_arm_1_stretchRig_1_control.rotateY" 
-		"AmandaRN.placeHolderList[640]" ""
+		"AmandaRN.placeHolderList[622]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_1_control_group|Amanda:R_arm_1_stretchRig_1_control_transform|Amanda:R_arm_1_stretchRig_1_control.rotateZ" 
-		"AmandaRN.placeHolderList[641]" ""
+		"AmandaRN.placeHolderList[623]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_2_control_group|Amanda:R_arm_1_stretchRig_2_control_transform|Amanda:R_arm_1_stretchRig_2_control.scaleX" 
-		"AmandaRN.placeHolderList[642]" ""
+		"AmandaRN.placeHolderList[624]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_2_control_group|Amanda:R_arm_1_stretchRig_2_control_transform|Amanda:R_arm_1_stretchRig_2_control.scaleY" 
-		"AmandaRN.placeHolderList[643]" ""
+		"AmandaRN.placeHolderList[625]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_2_control_group|Amanda:R_arm_1_stretchRig_2_control_transform|Amanda:R_arm_1_stretchRig_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[644]" ""
+		"AmandaRN.placeHolderList[626]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_2_control_group|Amanda:R_arm_1_stretchRig_2_control_transform|Amanda:R_arm_1_stretchRig_2_control.translateX" 
-		"AmandaRN.placeHolderList[645]" ""
+		"AmandaRN.placeHolderList[627]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_2_control_group|Amanda:R_arm_1_stretchRig_2_control_transform|Amanda:R_arm_1_stretchRig_2_control.translateY" 
-		"AmandaRN.placeHolderList[646]" ""
+		"AmandaRN.placeHolderList[628]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_2_control_group|Amanda:R_arm_1_stretchRig_2_control_transform|Amanda:R_arm_1_stretchRig_2_control.translateZ" 
-		"AmandaRN.placeHolderList[647]" ""
+		"AmandaRN.placeHolderList[629]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_2_control_group|Amanda:R_arm_1_stretchRig_2_control_transform|Amanda:R_arm_1_stretchRig_2_control.rotateX" 
-		"AmandaRN.placeHolderList[648]" ""
+		"AmandaRN.placeHolderList[630]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_2_control_group|Amanda:R_arm_1_stretchRig_2_control_transform|Amanda:R_arm_1_stretchRig_2_control.rotateY" 
-		"AmandaRN.placeHolderList[649]" ""
+		"AmandaRN.placeHolderList[631]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_1_stretchRig|Amanda:R_arm_1_stretchRigs_controls|Amanda:R_arm_1_stretchRig_2_control_group|Amanda:R_arm_1_stretchRig_2_control_transform|Amanda:R_arm_1_stretchRig_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[650]" ""
+		"AmandaRN.placeHolderList[632]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_1_control_group|Amanda:R_arm_2_stretchRig_1_control_transform|Amanda:R_arm_2_stretchRig_1_control.scaleX" 
-		"AmandaRN.placeHolderList[651]" ""
+		"AmandaRN.placeHolderList[633]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_1_control_group|Amanda:R_arm_2_stretchRig_1_control_transform|Amanda:R_arm_2_stretchRig_1_control.scaleY" 
-		"AmandaRN.placeHolderList[652]" ""
+		"AmandaRN.placeHolderList[634]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_1_control_group|Amanda:R_arm_2_stretchRig_1_control_transform|Amanda:R_arm_2_stretchRig_1_control.scaleZ" 
-		"AmandaRN.placeHolderList[653]" ""
+		"AmandaRN.placeHolderList[635]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_1_control_group|Amanda:R_arm_2_stretchRig_1_control_transform|Amanda:R_arm_2_stretchRig_1_control.translateX" 
-		"AmandaRN.placeHolderList[654]" ""
+		"AmandaRN.placeHolderList[636]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_1_control_group|Amanda:R_arm_2_stretchRig_1_control_transform|Amanda:R_arm_2_stretchRig_1_control.translateY" 
-		"AmandaRN.placeHolderList[655]" ""
+		"AmandaRN.placeHolderList[637]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_1_control_group|Amanda:R_arm_2_stretchRig_1_control_transform|Amanda:R_arm_2_stretchRig_1_control.translateZ" 
-		"AmandaRN.placeHolderList[656]" ""
+		"AmandaRN.placeHolderList[638]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_1_control_group|Amanda:R_arm_2_stretchRig_1_control_transform|Amanda:R_arm_2_stretchRig_1_control.rotateX" 
-		"AmandaRN.placeHolderList[657]" ""
+		"AmandaRN.placeHolderList[639]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_1_control_group|Amanda:R_arm_2_stretchRig_1_control_transform|Amanda:R_arm_2_stretchRig_1_control.rotateY" 
-		"AmandaRN.placeHolderList[658]" ""
+		"AmandaRN.placeHolderList[640]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_1_control_group|Amanda:R_arm_2_stretchRig_1_control_transform|Amanda:R_arm_2_stretchRig_1_control.rotateZ" 
-		"AmandaRN.placeHolderList[659]" ""
+		"AmandaRN.placeHolderList[641]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_2_control_group|Amanda:R_arm_2_stretchRig_2_control_transform|Amanda:R_arm_2_stretchRig_2_control.scaleX" 
-		"AmandaRN.placeHolderList[660]" ""
+		"AmandaRN.placeHolderList[642]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_2_control_group|Amanda:R_arm_2_stretchRig_2_control_transform|Amanda:R_arm_2_stretchRig_2_control.scaleY" 
-		"AmandaRN.placeHolderList[661]" ""
+		"AmandaRN.placeHolderList[643]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_2_control_group|Amanda:R_arm_2_stretchRig_2_control_transform|Amanda:R_arm_2_stretchRig_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[662]" ""
+		"AmandaRN.placeHolderList[644]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_2_control_group|Amanda:R_arm_2_stretchRig_2_control_transform|Amanda:R_arm_2_stretchRig_2_control.translateX" 
-		"AmandaRN.placeHolderList[663]" ""
+		"AmandaRN.placeHolderList[645]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_2_control_group|Amanda:R_arm_2_stretchRig_2_control_transform|Amanda:R_arm_2_stretchRig_2_control.translateY" 
-		"AmandaRN.placeHolderList[664]" ""
+		"AmandaRN.placeHolderList[646]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_2_control_group|Amanda:R_arm_2_stretchRig_2_control_transform|Amanda:R_arm_2_stretchRig_2_control.translateZ" 
-		"AmandaRN.placeHolderList[665]" ""
+		"AmandaRN.placeHolderList[647]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_2_control_group|Amanda:R_arm_2_stretchRig_2_control_transform|Amanda:R_arm_2_stretchRig_2_control.rotateX" 
-		"AmandaRN.placeHolderList[666]" ""
+		"AmandaRN.placeHolderList[648]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_2_control_group|Amanda:R_arm_2_stretchRig_2_control_transform|Amanda:R_arm_2_stretchRig_2_control.rotateY" 
-		"AmandaRN.placeHolderList[667]" ""
+		"AmandaRN.placeHolderList[649]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_2_control_group|Amanda:R_arm_2_stretchRig_2_control_transform|Amanda:R_arm_2_stretchRig_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[668]" ""
+		"AmandaRN.placeHolderList[650]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_3_control_group|Amanda:R_arm_2_stretchRig_3_control_transform|Amanda:R_arm_2_stretchRig_3_control.translateX" 
-		"AmandaRN.placeHolderList[669]" ""
+		"AmandaRN.placeHolderList[651]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_3_control_group|Amanda:R_arm_2_stretchRig_3_control_transform|Amanda:R_arm_2_stretchRig_3_control.translateY" 
-		"AmandaRN.placeHolderList[670]" ""
+		"AmandaRN.placeHolderList[652]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_3_control_group|Amanda:R_arm_2_stretchRig_3_control_transform|Amanda:R_arm_2_stretchRig_3_control.translateZ" 
-		"AmandaRN.placeHolderList[671]" ""
+		"AmandaRN.placeHolderList[653]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_3_control_group|Amanda:R_arm_2_stretchRig_3_control_transform|Amanda:R_arm_2_stretchRig_3_control.rotateX" 
-		"AmandaRN.placeHolderList[672]" ""
+		"AmandaRN.placeHolderList[654]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_3_control_group|Amanda:R_arm_2_stretchRig_3_control_transform|Amanda:R_arm_2_stretchRig_3_control.rotateY" 
-		"AmandaRN.placeHolderList[673]" ""
+		"AmandaRN.placeHolderList[655]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_3_control_group|Amanda:R_arm_2_stretchRig_3_control_transform|Amanda:R_arm_2_stretchRig_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[674]" ""
+		"AmandaRN.placeHolderList[656]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_3_control_group|Amanda:R_arm_2_stretchRig_3_control_transform|Amanda:R_arm_2_stretchRig_3_control.scaleX" 
-		"AmandaRN.placeHolderList[675]" ""
+		"AmandaRN.placeHolderList[657]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_3_control_group|Amanda:R_arm_2_stretchRig_3_control_transform|Amanda:R_arm_2_stretchRig_3_control.scaleY" 
-		"AmandaRN.placeHolderList[676]" ""
+		"AmandaRN.placeHolderList[658]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_arm_2_stretchRig|Amanda:R_arm_2_stretchRigs_controls|Amanda:R_arm_2_stretchRig_3_control_group|Amanda:R_arm_2_stretchRig_3_control_transform|Amanda:R_arm_2_stretchRig_3_control.scaleZ" 
-		"AmandaRN.placeHolderList[677]" ""
+		"AmandaRN.placeHolderList[659]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_1_control_group|Amanda:L_arm_1_stretchRig_1_control_transform|Amanda:L_arm_1_stretchRig_1_control.scaleX" 
-		"AmandaRN.placeHolderList[678]" ""
+		"AmandaRN.placeHolderList[660]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_1_control_group|Amanda:L_arm_1_stretchRig_1_control_transform|Amanda:L_arm_1_stretchRig_1_control.scaleY" 
-		"AmandaRN.placeHolderList[679]" ""
+		"AmandaRN.placeHolderList[661]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_1_control_group|Amanda:L_arm_1_stretchRig_1_control_transform|Amanda:L_arm_1_stretchRig_1_control.scaleZ" 
-		"AmandaRN.placeHolderList[680]" ""
+		"AmandaRN.placeHolderList[662]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_1_control_group|Amanda:L_arm_1_stretchRig_1_control_transform|Amanda:L_arm_1_stretchRig_1_control.translateX" 
-		"AmandaRN.placeHolderList[681]" ""
+		"AmandaRN.placeHolderList[663]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_1_control_group|Amanda:L_arm_1_stretchRig_1_control_transform|Amanda:L_arm_1_stretchRig_1_control.translateY" 
-		"AmandaRN.placeHolderList[682]" ""
+		"AmandaRN.placeHolderList[664]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_1_control_group|Amanda:L_arm_1_stretchRig_1_control_transform|Amanda:L_arm_1_stretchRig_1_control.translateZ" 
-		"AmandaRN.placeHolderList[683]" ""
+		"AmandaRN.placeHolderList[665]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_1_control_group|Amanda:L_arm_1_stretchRig_1_control_transform|Amanda:L_arm_1_stretchRig_1_control.rotateX" 
-		"AmandaRN.placeHolderList[684]" ""
+		"AmandaRN.placeHolderList[666]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_1_control_group|Amanda:L_arm_1_stretchRig_1_control_transform|Amanda:L_arm_1_stretchRig_1_control.rotateY" 
-		"AmandaRN.placeHolderList[685]" ""
+		"AmandaRN.placeHolderList[667]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_1_control_group|Amanda:L_arm_1_stretchRig_1_control_transform|Amanda:L_arm_1_stretchRig_1_control.rotateZ" 
-		"AmandaRN.placeHolderList[686]" ""
+		"AmandaRN.placeHolderList[668]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_2_control_group|Amanda:L_arm_1_stretchRig_2_control_transform|Amanda:L_arm_1_stretchRig_2_control.scaleX" 
-		"AmandaRN.placeHolderList[687]" ""
+		"AmandaRN.placeHolderList[669]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_2_control_group|Amanda:L_arm_1_stretchRig_2_control_transform|Amanda:L_arm_1_stretchRig_2_control.scaleY" 
-		"AmandaRN.placeHolderList[688]" ""
+		"AmandaRN.placeHolderList[670]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_2_control_group|Amanda:L_arm_1_stretchRig_2_control_transform|Amanda:L_arm_1_stretchRig_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[689]" ""
+		"AmandaRN.placeHolderList[671]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_2_control_group|Amanda:L_arm_1_stretchRig_2_control_transform|Amanda:L_arm_1_stretchRig_2_control.translateX" 
-		"AmandaRN.placeHolderList[690]" ""
+		"AmandaRN.placeHolderList[672]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_2_control_group|Amanda:L_arm_1_stretchRig_2_control_transform|Amanda:L_arm_1_stretchRig_2_control.translateY" 
-		"AmandaRN.placeHolderList[691]" ""
+		"AmandaRN.placeHolderList[673]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_2_control_group|Amanda:L_arm_1_stretchRig_2_control_transform|Amanda:L_arm_1_stretchRig_2_control.translateZ" 
-		"AmandaRN.placeHolderList[692]" ""
+		"AmandaRN.placeHolderList[674]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_2_control_group|Amanda:L_arm_1_stretchRig_2_control_transform|Amanda:L_arm_1_stretchRig_2_control.rotateX" 
-		"AmandaRN.placeHolderList[693]" ""
+		"AmandaRN.placeHolderList[675]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_2_control_group|Amanda:L_arm_1_stretchRig_2_control_transform|Amanda:L_arm_1_stretchRig_2_control.rotateY" 
-		"AmandaRN.placeHolderList[694]" ""
+		"AmandaRN.placeHolderList[676]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_1_stretchRig|Amanda:L_arm_1_stretchRigs_controls|Amanda:L_arm_1_stretchRig_2_control_group|Amanda:L_arm_1_stretchRig_2_control_transform|Amanda:L_arm_1_stretchRig_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[695]" ""
+		"AmandaRN.placeHolderList[677]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_1_control_group|Amanda:L_arm_2_stretchRig_1_control_transform|Amanda:L_arm_2_stretchRig_1_control.scaleX" 
-		"AmandaRN.placeHolderList[696]" ""
+		"AmandaRN.placeHolderList[678]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_1_control_group|Amanda:L_arm_2_stretchRig_1_control_transform|Amanda:L_arm_2_stretchRig_1_control.scaleY" 
-		"AmandaRN.placeHolderList[697]" ""
+		"AmandaRN.placeHolderList[679]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_1_control_group|Amanda:L_arm_2_stretchRig_1_control_transform|Amanda:L_arm_2_stretchRig_1_control.scaleZ" 
-		"AmandaRN.placeHolderList[698]" ""
+		"AmandaRN.placeHolderList[680]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_1_control_group|Amanda:L_arm_2_stretchRig_1_control_transform|Amanda:L_arm_2_stretchRig_1_control.translateX" 
-		"AmandaRN.placeHolderList[699]" ""
+		"AmandaRN.placeHolderList[681]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_1_control_group|Amanda:L_arm_2_stretchRig_1_control_transform|Amanda:L_arm_2_stretchRig_1_control.translateY" 
-		"AmandaRN.placeHolderList[700]" ""
+		"AmandaRN.placeHolderList[682]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_1_control_group|Amanda:L_arm_2_stretchRig_1_control_transform|Amanda:L_arm_2_stretchRig_1_control.translateZ" 
-		"AmandaRN.placeHolderList[701]" ""
+		"AmandaRN.placeHolderList[683]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_1_control_group|Amanda:L_arm_2_stretchRig_1_control_transform|Amanda:L_arm_2_stretchRig_1_control.rotateX" 
-		"AmandaRN.placeHolderList[702]" ""
+		"AmandaRN.placeHolderList[684]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_1_control_group|Amanda:L_arm_2_stretchRig_1_control_transform|Amanda:L_arm_2_stretchRig_1_control.rotateY" 
-		"AmandaRN.placeHolderList[703]" ""
+		"AmandaRN.placeHolderList[685]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_1_control_group|Amanda:L_arm_2_stretchRig_1_control_transform|Amanda:L_arm_2_stretchRig_1_control.rotateZ" 
-		"AmandaRN.placeHolderList[704]" ""
+		"AmandaRN.placeHolderList[686]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_2_control_group|Amanda:L_arm_2_stretchRig_2_control_transform|Amanda:L_arm_2_stretchRig_2_control.scaleX" 
-		"AmandaRN.placeHolderList[705]" ""
+		"AmandaRN.placeHolderList[687]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_2_control_group|Amanda:L_arm_2_stretchRig_2_control_transform|Amanda:L_arm_2_stretchRig_2_control.scaleY" 
-		"AmandaRN.placeHolderList[706]" ""
+		"AmandaRN.placeHolderList[688]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_2_control_group|Amanda:L_arm_2_stretchRig_2_control_transform|Amanda:L_arm_2_stretchRig_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[707]" ""
+		"AmandaRN.placeHolderList[689]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_2_control_group|Amanda:L_arm_2_stretchRig_2_control_transform|Amanda:L_arm_2_stretchRig_2_control.translateX" 
-		"AmandaRN.placeHolderList[708]" ""
+		"AmandaRN.placeHolderList[690]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_2_control_group|Amanda:L_arm_2_stretchRig_2_control_transform|Amanda:L_arm_2_stretchRig_2_control.translateY" 
-		"AmandaRN.placeHolderList[709]" ""
+		"AmandaRN.placeHolderList[691]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_2_control_group|Amanda:L_arm_2_stretchRig_2_control_transform|Amanda:L_arm_2_stretchRig_2_control.translateZ" 
-		"AmandaRN.placeHolderList[710]" ""
+		"AmandaRN.placeHolderList[692]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_2_control_group|Amanda:L_arm_2_stretchRig_2_control_transform|Amanda:L_arm_2_stretchRig_2_control.rotateX" 
-		"AmandaRN.placeHolderList[711]" ""
+		"AmandaRN.placeHolderList[693]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_2_control_group|Amanda:L_arm_2_stretchRig_2_control_transform|Amanda:L_arm_2_stretchRig_2_control.rotateY" 
-		"AmandaRN.placeHolderList[712]" ""
+		"AmandaRN.placeHolderList[694]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_arm_2_stretchRig|Amanda:L_arm_2_stretchRigs_controls|Amanda:L_arm_2_stretchRig_2_control_group|Amanda:L_arm_2_stretchRig_2_control_transform|Amanda:L_arm_2_stretchRig_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[713]" ""
+		"AmandaRN.placeHolderList[695]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_1_control_group|Amanda:R_leg_1_stretchRig_1_control_transform|Amanda:R_leg_1_stretchRig_1_control.scaleX" 
-		"AmandaRN.placeHolderList[714]" ""
+		"AmandaRN.placeHolderList[696]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_1_control_group|Amanda:R_leg_1_stretchRig_1_control_transform|Amanda:R_leg_1_stretchRig_1_control.scaleY" 
-		"AmandaRN.placeHolderList[715]" ""
+		"AmandaRN.placeHolderList[697]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_1_control_group|Amanda:R_leg_1_stretchRig_1_control_transform|Amanda:R_leg_1_stretchRig_1_control.scaleZ" 
-		"AmandaRN.placeHolderList[716]" ""
+		"AmandaRN.placeHolderList[698]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_1_control_group|Amanda:R_leg_1_stretchRig_1_control_transform|Amanda:R_leg_1_stretchRig_1_control.translateX" 
-		"AmandaRN.placeHolderList[717]" ""
+		"AmandaRN.placeHolderList[699]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_1_control_group|Amanda:R_leg_1_stretchRig_1_control_transform|Amanda:R_leg_1_stretchRig_1_control.translateY" 
-		"AmandaRN.placeHolderList[718]" ""
+		"AmandaRN.placeHolderList[700]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_1_control_group|Amanda:R_leg_1_stretchRig_1_control_transform|Amanda:R_leg_1_stretchRig_1_control.translateZ" 
-		"AmandaRN.placeHolderList[719]" ""
+		"AmandaRN.placeHolderList[701]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_1_control_group|Amanda:R_leg_1_stretchRig_1_control_transform|Amanda:R_leg_1_stretchRig_1_control.rotateX" 
-		"AmandaRN.placeHolderList[720]" ""
+		"AmandaRN.placeHolderList[702]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_1_control_group|Amanda:R_leg_1_stretchRig_1_control_transform|Amanda:R_leg_1_stretchRig_1_control.rotateY" 
-		"AmandaRN.placeHolderList[721]" ""
+		"AmandaRN.placeHolderList[703]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_1_control_group|Amanda:R_leg_1_stretchRig_1_control_transform|Amanda:R_leg_1_stretchRig_1_control.rotateZ" 
-		"AmandaRN.placeHolderList[722]" ""
+		"AmandaRN.placeHolderList[704]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_2_control_group|Amanda:R_leg_1_stretchRig_2_control_transform|Amanda:R_leg_1_stretchRig_2_control.scaleX" 
-		"AmandaRN.placeHolderList[723]" ""
+		"AmandaRN.placeHolderList[705]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_2_control_group|Amanda:R_leg_1_stretchRig_2_control_transform|Amanda:R_leg_1_stretchRig_2_control.scaleY" 
-		"AmandaRN.placeHolderList[724]" ""
+		"AmandaRN.placeHolderList[706]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_2_control_group|Amanda:R_leg_1_stretchRig_2_control_transform|Amanda:R_leg_1_stretchRig_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[725]" ""
+		"AmandaRN.placeHolderList[707]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_2_control_group|Amanda:R_leg_1_stretchRig_2_control_transform|Amanda:R_leg_1_stretchRig_2_control.translateX" 
-		"AmandaRN.placeHolderList[726]" ""
+		"AmandaRN.placeHolderList[708]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_2_control_group|Amanda:R_leg_1_stretchRig_2_control_transform|Amanda:R_leg_1_stretchRig_2_control.translateY" 
-		"AmandaRN.placeHolderList[727]" ""
+		"AmandaRN.placeHolderList[709]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_2_control_group|Amanda:R_leg_1_stretchRig_2_control_transform|Amanda:R_leg_1_stretchRig_2_control.translateZ" 
-		"AmandaRN.placeHolderList[728]" ""
+		"AmandaRN.placeHolderList[710]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_2_control_group|Amanda:R_leg_1_stretchRig_2_control_transform|Amanda:R_leg_1_stretchRig_2_control.rotateX" 
-		"AmandaRN.placeHolderList[729]" ""
+		"AmandaRN.placeHolderList[711]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_2_control_group|Amanda:R_leg_1_stretchRig_2_control_transform|Amanda:R_leg_1_stretchRig_2_control.rotateY" 
-		"AmandaRN.placeHolderList[730]" ""
+		"AmandaRN.placeHolderList[712]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_1_stretchRig|Amanda:R_leg_1_stretchRigs_controls|Amanda:R_leg_1_stretchRig_2_control_group|Amanda:R_leg_1_stretchRig_2_control_transform|Amanda:R_leg_1_stretchRig_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[731]" ""
+		"AmandaRN.placeHolderList[713]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_1_control_group|Amanda:R_leg_2_stretchRig_1_control_transform|Amanda:R_leg_2_stretchRig_1_control.scaleX" 
-		"AmandaRN.placeHolderList[732]" ""
+		"AmandaRN.placeHolderList[714]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_1_control_group|Amanda:R_leg_2_stretchRig_1_control_transform|Amanda:R_leg_2_stretchRig_1_control.scaleY" 
-		"AmandaRN.placeHolderList[733]" ""
+		"AmandaRN.placeHolderList[715]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_1_control_group|Amanda:R_leg_2_stretchRig_1_control_transform|Amanda:R_leg_2_stretchRig_1_control.scaleZ" 
-		"AmandaRN.placeHolderList[734]" ""
+		"AmandaRN.placeHolderList[716]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_1_control_group|Amanda:R_leg_2_stretchRig_1_control_transform|Amanda:R_leg_2_stretchRig_1_control.translateX" 
-		"AmandaRN.placeHolderList[735]" ""
+		"AmandaRN.placeHolderList[717]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_1_control_group|Amanda:R_leg_2_stretchRig_1_control_transform|Amanda:R_leg_2_stretchRig_1_control.translateY" 
-		"AmandaRN.placeHolderList[736]" ""
+		"AmandaRN.placeHolderList[718]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_1_control_group|Amanda:R_leg_2_stretchRig_1_control_transform|Amanda:R_leg_2_stretchRig_1_control.translateZ" 
-		"AmandaRN.placeHolderList[737]" ""
+		"AmandaRN.placeHolderList[719]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_1_control_group|Amanda:R_leg_2_stretchRig_1_control_transform|Amanda:R_leg_2_stretchRig_1_control.rotateX" 
-		"AmandaRN.placeHolderList[738]" ""
+		"AmandaRN.placeHolderList[720]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_1_control_group|Amanda:R_leg_2_stretchRig_1_control_transform|Amanda:R_leg_2_stretchRig_1_control.rotateY" 
-		"AmandaRN.placeHolderList[739]" ""
+		"AmandaRN.placeHolderList[721]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_1_control_group|Amanda:R_leg_2_stretchRig_1_control_transform|Amanda:R_leg_2_stretchRig_1_control.rotateZ" 
-		"AmandaRN.placeHolderList[740]" ""
+		"AmandaRN.placeHolderList[722]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_2_control_group|Amanda:R_leg_2_stretchRig_2_control_transform|Amanda:R_leg_2_stretchRig_2_control.scaleX" 
-		"AmandaRN.placeHolderList[741]" ""
+		"AmandaRN.placeHolderList[723]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_2_control_group|Amanda:R_leg_2_stretchRig_2_control_transform|Amanda:R_leg_2_stretchRig_2_control.scaleY" 
-		"AmandaRN.placeHolderList[742]" ""
+		"AmandaRN.placeHolderList[724]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_2_control_group|Amanda:R_leg_2_stretchRig_2_control_transform|Amanda:R_leg_2_stretchRig_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[743]" ""
+		"AmandaRN.placeHolderList[725]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_2_control_group|Amanda:R_leg_2_stretchRig_2_control_transform|Amanda:R_leg_2_stretchRig_2_control.translateX" 
-		"AmandaRN.placeHolderList[744]" ""
+		"AmandaRN.placeHolderList[726]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_2_control_group|Amanda:R_leg_2_stretchRig_2_control_transform|Amanda:R_leg_2_stretchRig_2_control.translateY" 
-		"AmandaRN.placeHolderList[745]" ""
+		"AmandaRN.placeHolderList[727]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_2_control_group|Amanda:R_leg_2_stretchRig_2_control_transform|Amanda:R_leg_2_stretchRig_2_control.translateZ" 
-		"AmandaRN.placeHolderList[746]" ""
+		"AmandaRN.placeHolderList[728]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_2_control_group|Amanda:R_leg_2_stretchRig_2_control_transform|Amanda:R_leg_2_stretchRig_2_control.rotateX" 
-		"AmandaRN.placeHolderList[747]" ""
+		"AmandaRN.placeHolderList[729]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_2_control_group|Amanda:R_leg_2_stretchRig_2_control_transform|Amanda:R_leg_2_stretchRig_2_control.rotateY" 
-		"AmandaRN.placeHolderList[748]" ""
+		"AmandaRN.placeHolderList[730]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_2_control_group|Amanda:R_leg_2_stretchRig_2_control_transform|Amanda:R_leg_2_stretchRig_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[749]" ""
+		"AmandaRN.placeHolderList[731]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_3_control_group|Amanda:R_leg_2_stretchRig_3_control_transform|Amanda:R_leg_2_stretchRig_3_control.translateX" 
-		"AmandaRN.placeHolderList[750]" ""
+		"AmandaRN.placeHolderList[732]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_3_control_group|Amanda:R_leg_2_stretchRig_3_control_transform|Amanda:R_leg_2_stretchRig_3_control.translateY" 
-		"AmandaRN.placeHolderList[751]" ""
+		"AmandaRN.placeHolderList[733]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_3_control_group|Amanda:R_leg_2_stretchRig_3_control_transform|Amanda:R_leg_2_stretchRig_3_control.translateZ" 
-		"AmandaRN.placeHolderList[752]" ""
+		"AmandaRN.placeHolderList[734]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_3_control_group|Amanda:R_leg_2_stretchRig_3_control_transform|Amanda:R_leg_2_stretchRig_3_control.rotateX" 
-		"AmandaRN.placeHolderList[753]" ""
+		"AmandaRN.placeHolderList[735]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_3_control_group|Amanda:R_leg_2_stretchRig_3_control_transform|Amanda:R_leg_2_stretchRig_3_control.rotateY" 
-		"AmandaRN.placeHolderList[754]" ""
+		"AmandaRN.placeHolderList[736]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_3_control_group|Amanda:R_leg_2_stretchRig_3_control_transform|Amanda:R_leg_2_stretchRig_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[755]" ""
+		"AmandaRN.placeHolderList[737]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_3_control_group|Amanda:R_leg_2_stretchRig_3_control_transform|Amanda:R_leg_2_stretchRig_3_control.scaleX" 
-		"AmandaRN.placeHolderList[756]" ""
+		"AmandaRN.placeHolderList[738]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_3_control_group|Amanda:R_leg_2_stretchRig_3_control_transform|Amanda:R_leg_2_stretchRig_3_control.scaleY" 
-		"AmandaRN.placeHolderList[757]" ""
+		"AmandaRN.placeHolderList[739]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:R_leg_2_stretchRig|Amanda:R_leg_2_stretchRigs_controls|Amanda:R_leg_2_stretchRig_3_control_group|Amanda:R_leg_2_stretchRig_3_control_transform|Amanda:R_leg_2_stretchRig_3_control.scaleZ" 
-		"AmandaRN.placeHolderList[758]" ""
+		"AmandaRN.placeHolderList[740]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_1_control_group|Amanda:L_leg_1_stretchRig_1_control_transform|Amanda:L_leg_1_stretchRig_1_control.scaleX" 
-		"AmandaRN.placeHolderList[759]" ""
+		"AmandaRN.placeHolderList[741]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_1_control_group|Amanda:L_leg_1_stretchRig_1_control_transform|Amanda:L_leg_1_stretchRig_1_control.scaleY" 
-		"AmandaRN.placeHolderList[760]" ""
+		"AmandaRN.placeHolderList[742]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_1_control_group|Amanda:L_leg_1_stretchRig_1_control_transform|Amanda:L_leg_1_stretchRig_1_control.scaleZ" 
-		"AmandaRN.placeHolderList[761]" ""
+		"AmandaRN.placeHolderList[743]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_1_control_group|Amanda:L_leg_1_stretchRig_1_control_transform|Amanda:L_leg_1_stretchRig_1_control.translateX" 
-		"AmandaRN.placeHolderList[762]" ""
+		"AmandaRN.placeHolderList[744]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_1_control_group|Amanda:L_leg_1_stretchRig_1_control_transform|Amanda:L_leg_1_stretchRig_1_control.translateY" 
-		"AmandaRN.placeHolderList[763]" ""
+		"AmandaRN.placeHolderList[745]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_1_control_group|Amanda:L_leg_1_stretchRig_1_control_transform|Amanda:L_leg_1_stretchRig_1_control.translateZ" 
-		"AmandaRN.placeHolderList[764]" ""
+		"AmandaRN.placeHolderList[746]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_1_control_group|Amanda:L_leg_1_stretchRig_1_control_transform|Amanda:L_leg_1_stretchRig_1_control.rotateX" 
-		"AmandaRN.placeHolderList[765]" ""
+		"AmandaRN.placeHolderList[747]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_1_control_group|Amanda:L_leg_1_stretchRig_1_control_transform|Amanda:L_leg_1_stretchRig_1_control.rotateY" 
-		"AmandaRN.placeHolderList[766]" ""
+		"AmandaRN.placeHolderList[748]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_1_control_group|Amanda:L_leg_1_stretchRig_1_control_transform|Amanda:L_leg_1_stretchRig_1_control.rotateZ" 
-		"AmandaRN.placeHolderList[767]" ""
+		"AmandaRN.placeHolderList[749]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_2_control_group|Amanda:L_leg_1_stretchRig_2_control_transform|Amanda:L_leg_1_stretchRig_2_control.scaleX" 
-		"AmandaRN.placeHolderList[768]" ""
+		"AmandaRN.placeHolderList[750]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_2_control_group|Amanda:L_leg_1_stretchRig_2_control_transform|Amanda:L_leg_1_stretchRig_2_control.scaleY" 
-		"AmandaRN.placeHolderList[769]" ""
+		"AmandaRN.placeHolderList[751]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_2_control_group|Amanda:L_leg_1_stretchRig_2_control_transform|Amanda:L_leg_1_stretchRig_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[770]" ""
+		"AmandaRN.placeHolderList[752]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_2_control_group|Amanda:L_leg_1_stretchRig_2_control_transform|Amanda:L_leg_1_stretchRig_2_control.rotateX" 
-		"AmandaRN.placeHolderList[771]" ""
+		"AmandaRN.placeHolderList[753]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_2_control_group|Amanda:L_leg_1_stretchRig_2_control_transform|Amanda:L_leg_1_stretchRig_2_control.rotateY" 
-		"AmandaRN.placeHolderList[772]" ""
+		"AmandaRN.placeHolderList[754]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_2_control_group|Amanda:L_leg_1_stretchRig_2_control_transform|Amanda:L_leg_1_stretchRig_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[773]" ""
+		"AmandaRN.placeHolderList[755]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_2_control_group|Amanda:L_leg_1_stretchRig_2_control_transform|Amanda:L_leg_1_stretchRig_2_control.translateX" 
-		"AmandaRN.placeHolderList[774]" ""
+		"AmandaRN.placeHolderList[756]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_2_control_group|Amanda:L_leg_1_stretchRig_2_control_transform|Amanda:L_leg_1_stretchRig_2_control.translateY" 
-		"AmandaRN.placeHolderList[775]" ""
+		"AmandaRN.placeHolderList[757]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_1_stretchRig|Amanda:L_leg_1_stretchRigs_controls|Amanda:L_leg_1_stretchRig_2_control_group|Amanda:L_leg_1_stretchRig_2_control_transform|Amanda:L_leg_1_stretchRig_2_control.translateZ" 
-		"AmandaRN.placeHolderList[776]" ""
+		"AmandaRN.placeHolderList[758]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_1_control_group|Amanda:L_leg_2_stretchRig_1_control_transform|Amanda:L_leg_2_stretchRig_1_control.scaleX" 
-		"AmandaRN.placeHolderList[777]" ""
+		"AmandaRN.placeHolderList[759]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_1_control_group|Amanda:L_leg_2_stretchRig_1_control_transform|Amanda:L_leg_2_stretchRig_1_control.scaleY" 
-		"AmandaRN.placeHolderList[778]" ""
+		"AmandaRN.placeHolderList[760]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_1_control_group|Amanda:L_leg_2_stretchRig_1_control_transform|Amanda:L_leg_2_stretchRig_1_control.scaleZ" 
-		"AmandaRN.placeHolderList[779]" ""
+		"AmandaRN.placeHolderList[761]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_1_control_group|Amanda:L_leg_2_stretchRig_1_control_transform|Amanda:L_leg_2_stretchRig_1_control.rotateX" 
-		"AmandaRN.placeHolderList[780]" ""
+		"AmandaRN.placeHolderList[762]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_1_control_group|Amanda:L_leg_2_stretchRig_1_control_transform|Amanda:L_leg_2_stretchRig_1_control.rotateY" 
-		"AmandaRN.placeHolderList[781]" ""
+		"AmandaRN.placeHolderList[763]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_1_control_group|Amanda:L_leg_2_stretchRig_1_control_transform|Amanda:L_leg_2_stretchRig_1_control.rotateZ" 
-		"AmandaRN.placeHolderList[782]" ""
+		"AmandaRN.placeHolderList[764]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_1_control_group|Amanda:L_leg_2_stretchRig_1_control_transform|Amanda:L_leg_2_stretchRig_1_control.translateX" 
-		"AmandaRN.placeHolderList[783]" ""
+		"AmandaRN.placeHolderList[765]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_1_control_group|Amanda:L_leg_2_stretchRig_1_control_transform|Amanda:L_leg_2_stretchRig_1_control.translateY" 
-		"AmandaRN.placeHolderList[784]" ""
+		"AmandaRN.placeHolderList[766]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_1_control_group|Amanda:L_leg_2_stretchRig_1_control_transform|Amanda:L_leg_2_stretchRig_1_control.translateZ" 
-		"AmandaRN.placeHolderList[785]" ""
+		"AmandaRN.placeHolderList[767]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_2_control_group|Amanda:L_leg_2_stretchRig_2_control_transform|Amanda:L_leg_2_stretchRig_2_control.scaleX" 
-		"AmandaRN.placeHolderList[786]" ""
+		"AmandaRN.placeHolderList[768]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_2_control_group|Amanda:L_leg_2_stretchRig_2_control_transform|Amanda:L_leg_2_stretchRig_2_control.scaleY" 
-		"AmandaRN.placeHolderList[787]" ""
+		"AmandaRN.placeHolderList[769]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_2_control_group|Amanda:L_leg_2_stretchRig_2_control_transform|Amanda:L_leg_2_stretchRig_2_control.scaleZ" 
-		"AmandaRN.placeHolderList[788]" ""
+		"AmandaRN.placeHolderList[770]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_2_control_group|Amanda:L_leg_2_stretchRig_2_control_transform|Amanda:L_leg_2_stretchRig_2_control.rotateX" 
-		"AmandaRN.placeHolderList[789]" ""
+		"AmandaRN.placeHolderList[771]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_2_control_group|Amanda:L_leg_2_stretchRig_2_control_transform|Amanda:L_leg_2_stretchRig_2_control.rotateY" 
-		"AmandaRN.placeHolderList[790]" ""
+		"AmandaRN.placeHolderList[772]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_2_control_group|Amanda:L_leg_2_stretchRig_2_control_transform|Amanda:L_leg_2_stretchRig_2_control.rotateZ" 
-		"AmandaRN.placeHolderList[791]" ""
+		"AmandaRN.placeHolderList[773]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_2_control_group|Amanda:L_leg_2_stretchRig_2_control_transform|Amanda:L_leg_2_stretchRig_2_control.translateX" 
-		"AmandaRN.placeHolderList[792]" ""
+		"AmandaRN.placeHolderList[774]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_2_control_group|Amanda:L_leg_2_stretchRig_2_control_transform|Amanda:L_leg_2_stretchRig_2_control.translateY" 
-		"AmandaRN.placeHolderList[793]" ""
+		"AmandaRN.placeHolderList[775]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_2_control_group|Amanda:L_leg_2_stretchRig_2_control_transform|Amanda:L_leg_2_stretchRig_2_control.translateZ" 
-		"AmandaRN.placeHolderList[794]" ""
+		"AmandaRN.placeHolderList[776]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_3_control_group|Amanda:L_leg_2_stretchRig_3_control_transform|Amanda:L_leg_2_stretchRig_3_control.rotateX" 
-		"AmandaRN.placeHolderList[795]" ""
+		"AmandaRN.placeHolderList[777]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_3_control_group|Amanda:L_leg_2_stretchRig_3_control_transform|Amanda:L_leg_2_stretchRig_3_control.rotateY" 
-		"AmandaRN.placeHolderList[796]" ""
+		"AmandaRN.placeHolderList[778]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_3_control_group|Amanda:L_leg_2_stretchRig_3_control_transform|Amanda:L_leg_2_stretchRig_3_control.rotateZ" 
-		"AmandaRN.placeHolderList[797]" ""
+		"AmandaRN.placeHolderList[779]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_3_control_group|Amanda:L_leg_2_stretchRig_3_control_transform|Amanda:L_leg_2_stretchRig_3_control.translateX" 
-		"AmandaRN.placeHolderList[798]" ""
+		"AmandaRN.placeHolderList[780]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_3_control_group|Amanda:L_leg_2_stretchRig_3_control_transform|Amanda:L_leg_2_stretchRig_3_control.translateY" 
-		"AmandaRN.placeHolderList[799]" ""
+		"AmandaRN.placeHolderList[781]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_3_control_group|Amanda:L_leg_2_stretchRig_3_control_transform|Amanda:L_leg_2_stretchRig_3_control.translateZ" 
-		"AmandaRN.placeHolderList[800]" ""
+		"AmandaRN.placeHolderList[782]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_3_control_group|Amanda:L_leg_2_stretchRig_3_control_transform|Amanda:L_leg_2_stretchRig_3_control.scaleX" 
-		"AmandaRN.placeHolderList[801]" ""
+		"AmandaRN.placeHolderList[783]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_3_control_group|Amanda:L_leg_2_stretchRig_3_control_transform|Amanda:L_leg_2_stretchRig_3_control.scaleY" 
-		"AmandaRN.placeHolderList[802]" ""
+		"AmandaRN.placeHolderList[784]" ""
 		5 4 "AmandaRN" "|Amanda:character|Amanda:transform|Amanda:stretchRigs|Amanda:L_leg_2_stretchRig|Amanda:L_leg_2_stretchRigs_controls|Amanda:L_leg_2_stretchRig_3_control_group|Amanda:L_leg_2_stretchRig_3_control_transform|Amanda:L_leg_2_stretchRig_3_control.scaleZ" 
-		"AmandaRN.placeHolderList[803]" "";
+		"AmandaRN.placeHolderList[785]" "";
 lockNode -l 1 ;
 createNode aiOptions -s -n "defaultArnoldRenderOptions";
 	rename -uid "3E089629-4036-87E3-D9C4-A6B11E13BC4B";
@@ -2859,17 +2817,17 @@ createNode script -n "uiConfigurationScriptNode";
 		"// Maya Mel UI Configuration File.\n//\n//  This script is machine generated.  Edit at your own risk.\n//\n//\n\nglobal string $gMainPane;\nif (`paneLayout -exists $gMainPane`) {\n\n\tglobal int $gUseScenePanelConfig;\n\tint    $useSceneConfig = $gUseScenePanelConfig;\n\tint    $nodeEditorPanelVisible = stringArrayContains(\"nodeEditorPanel1\", `getPanel -vis`);\n\tint    $nodeEditorWorkspaceControlOpen = (`workspaceControl -exists nodeEditorPanel1Window` && `workspaceControl -q -visible nodeEditorPanel1Window`);\n\tint    $menusOkayInPanels = `optionVar -q allowMenusInPanels`;\n\tint    $nVisPanes = `paneLayout -q -nvp $gMainPane`;\n\tint    $nPanes = 0;\n\tstring $editorName;\n\tstring $panelName;\n\tstring $itemFilterName;\n\tstring $panelConfig;\n\n\t//\n\t//  get current state of the UI\n\t//\n\tsceneUIReplacement -update $gMainPane;\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Top View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Top View\")) -mbv $menusOkayInPanels  $panelName;\n"
 		+ "\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|top\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n"
 		+ "            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n"
-		+ "            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n"
+		+ "            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 529\n            -height 686\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n"
 		+ "            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Side View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Side View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|ShotCam\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n"
 		+ "            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n"
 		+ "            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 0\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 0\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n"
-		+ "            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 608\n            -height 686\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Front View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Front View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|front\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n"
+		+ "            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 575\n            -height 686\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Front View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Front View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|front\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n"
 		+ "            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n"
 		+ "            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n"
-		+ "            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n"
+		+ "            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 98\n            -height 0\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n"
 		+ "\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n"
 		+ "            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n"
-		+ "            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 609\n            -height 686\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n"
+		+ "            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 575\n            -height 686\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n"
 		+ "        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"ToggledOutliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"ToggledOutliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 1\n            -showReferenceMembers 1\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n"
 		+ "            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -isSet 0\n            -isSetMember 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n"
 		+ "            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n            -longNames 0\n            -niceNames 1\n            -selectCommand \"print(\\\"\\\")\" \n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            -renderFilterIndex 0\n            -selectionOrder \"chronological\" \n            -expandAttribute 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"Outliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"Outliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n"
@@ -2897,11 +2855,11 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "                -useBaseRenderer 0\n                -useReducedRenderer 0\n                -smallObjectCulling 0\n                -smallObjectThreshold -1 \n                -interactiveDisableShadows 0\n                -interactiveBackFaceCull 0\n                -sortTransparent 1\n                -controllers 1\n                -nurbsCurves 1\n                -nurbsSurfaces 1\n                -polymeshes 1\n                -subdivSurfaces 1\n                -planes 1\n                -lights 1\n                -cameras 1\n                -controlVertices 1\n                -hulls 1\n                -grid 1\n                -imagePlane 1\n                -joints 1\n                -ikHandles 1\n                -deformers 1\n                -dynamics 1\n                -particleInstancers 1\n                -fluids 1\n                -hairSystems 1\n                -follicles 1\n                -nCloths 1\n                -nParticles 1\n                -nRigids 1\n                -dynamicConstraints 1\n                -locators 1\n                -manipulators 1\n"
 		+ "                -pluginShapes 1\n                -dimensions 1\n                -handles 1\n                -pivots 1\n                -textures 1\n                -strokes 1\n                -motionTrails 1\n                -clipGhosts 1\n                -bluePencil 1\n                -greasePencils 0\n                -excludeObjectPreset \"All\" \n                -shadows 0\n                -captureSequenceNumber -1\n                -width 0\n                -height 0\n                -sceneRenderFilter 0\n                -displayMode \"centerEye\" \n                -viewColor 0 0 0 1 \n                -useCustomBackground 1\n                $editorName;\n            stereoCameraView -e -viewSelected 0 $editorName;\n            stereoCameraView -e \n                -pluginObjects \"gpuCacheDisplayFilter\" 1 \n                -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n                $editorName; };\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n"
 		+ "        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.png\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"vertical2\\\" -ps 1 50 100 -ps 2 50 100 $gMainPane;\"\n\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 609\\n    -height 686\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 609\\n    -height 686\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 575\\n    -height 686\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 575\\n    -height 686\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Side View\")) \n\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Side View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|ShotCam\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 0\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 0\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 608\\n    -height 686\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Side View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|ShotCam\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 0\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 0\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 608\\n    -height 686\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Side View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|ShotCam\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 0\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 0\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 575\\n    -height 686\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Side View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|ShotCam\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 0\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 0\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 575\\n    -height 686\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t$configName;\n\n            setNamedPanelLayout (localizedPanelLabel(\"Current Layout\"));\n        }\n\n        panelHistory -e -clear mainPanelHistory;\n        sceneUIReplacement -clear;\n\t}\n\n\ngrid -spacing 5 -size 12 -divisions 5 -displayAxes yes -displayGridLines yes -displayDivisionLines yes -displayPerspectiveLabels no -displayOrthographicLabels no -displayAxesBold yes -perspectiveLabelPosition axis -orthographicLabelPosition edge;\nviewManip -drawCompass 0 -compassAngle 0 -frontParameters \"\" -homeParameters \"\" -selectionLockParameters \"\";\n}\n");
 	setAttr ".st" 3;
 createNode script -n "sceneConfigurationScriptNode";
@@ -5064,17 +5022,17 @@ createNode animCurveTL -n "R_index_2_control_translateX";
 	rename -uid "F62F1276-4F21-717F-945D-F88F9FC7BFE6";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  96 0 97 0;
+	setAttr -s 3 ".ktv[0:2]"  96 0 97 0 122 0;
 createNode animCurveTL -n "R_index_2_control_translateY";
 	rename -uid "252786AA-4143-5A37-10C4-40A640F6C893";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  96 0 97 0;
+	setAttr -s 3 ".ktv[0:2]"  96 0 97 0 122 0;
 createNode animCurveTL -n "R_index_2_control_translateZ";
 	rename -uid "49D6C7E9-4241-F881-AD1A-048F5BA3FB8B";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  96 0 97 0;
+	setAttr -s 3 ".ktv[0:2]"  96 0 97 0 122 0;
 createNode animCurveTA -n "R_index_2_control_rotateX";
 	rename -uid "8BF61A8C-4ADA-4121-03DC-F2AFFAA0E5ED";
 	setAttr ".tan" 18;
@@ -6210,114 +6168,6 @@ createNode animCurveTU -n "L_index_4_control_scaleZ";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
 	setAttr ".ktv[0]"  113 1;
-createNode animCurveTL -n "L_index_2_control_translateX";
-	rename -uid "00522CED-4B14-7CAD-003D-5AA7371CFF24";
-	setAttr ".tan" 18;
-	setAttr ".wgt" no;
-	setAttr -s 3 ".ktv[0:2]"  113 0 245 0 254 0;
-	setAttr -s 3 ".kit[1:2]"  1 1;
-	setAttr -s 3 ".kot[1:2]"  5 5;
-	setAttr -s 3 ".kix[1:2]"  1 1;
-	setAttr -s 3 ".kiy[1:2]"  0 0;
-	setAttr -s 3 ".kox[1:2]"  0 0;
-	setAttr -s 3 ".koy[1:2]"  0 0;
-	setAttr -s 3 ".ots[1:2]"  18 18;
-createNode animCurveTL -n "L_index_2_control_translateY";
-	rename -uid "CA8F04BC-4E45-B6E3-E88D-9395F7C571F8";
-	setAttr ".tan" 18;
-	setAttr ".wgt" no;
-	setAttr -s 3 ".ktv[0:2]"  113 0 245 0 254 0;
-	setAttr -s 3 ".kit[1:2]"  1 1;
-	setAttr -s 3 ".kot[1:2]"  5 5;
-	setAttr -s 3 ".kix[1:2]"  1 1;
-	setAttr -s 3 ".kiy[1:2]"  0 0;
-	setAttr -s 3 ".kox[1:2]"  0 0;
-	setAttr -s 3 ".koy[1:2]"  0 0;
-	setAttr -s 3 ".ots[1:2]"  18 18;
-createNode animCurveTL -n "L_index_2_control_translateZ";
-	rename -uid "D09B5929-48EB-E686-817E-B0B3FF03BCB6";
-	setAttr ".tan" 18;
-	setAttr ".wgt" no;
-	setAttr -s 3 ".ktv[0:2]"  113 0 245 0 254 0;
-	setAttr -s 3 ".kit[1:2]"  1 1;
-	setAttr -s 3 ".kot[1:2]"  5 5;
-	setAttr -s 3 ".kix[1:2]"  1 1;
-	setAttr -s 3 ".kiy[1:2]"  0 0;
-	setAttr -s 3 ".kox[1:2]"  0 0;
-	setAttr -s 3 ".koy[1:2]"  0 0;
-	setAttr -s 3 ".ots[1:2]"  18 18;
-createNode animCurveTA -n "L_index_2_control_rotateX";
-	rename -uid "1EC7E875-4F2F-8BC8-B1F6-B78430DDA04B";
-	setAttr ".tan" 18;
-	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  113 0 122 -14.52512943966892 245 0 254 0;
-	setAttr -s 4 ".kit[2:3]"  1 1;
-	setAttr -s 4 ".kot[2:3]"  5 5;
-	setAttr -s 4 ".kix[2:3]"  1 1;
-	setAttr -s 4 ".kiy[2:3]"  0 0;
-	setAttr -s 4 ".kox[2:3]"  0 0;
-	setAttr -s 4 ".koy[2:3]"  0 0;
-	setAttr -s 4 ".ots[2:3]"  18 18;
-createNode animCurveTA -n "L_index_2_control_rotateY";
-	rename -uid "E08E0B06-4EA9-9F26-F9F4-D7A3A1F0154E";
-	setAttr ".tan" 18;
-	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  113 0 122 -1.043266034293054 245 0 254 0;
-	setAttr -s 4 ".kit[2:3]"  1 1;
-	setAttr -s 4 ".kot[2:3]"  5 5;
-	setAttr -s 4 ".kix[2:3]"  1 1;
-	setAttr -s 4 ".kiy[2:3]"  0 0;
-	setAttr -s 4 ".kox[2:3]"  0 0;
-	setAttr -s 4 ".koy[2:3]"  0 0;
-	setAttr -s 4 ".ots[2:3]"  18 18;
-createNode animCurveTA -n "L_index_2_control_rotateZ";
-	rename -uid "0806C39D-43AC-D091-3B4F-34BF8E3D74DD";
-	setAttr ".tan" 18;
-	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  113 0 122 8.298405267304199 245 0 254 0;
-	setAttr -s 4 ".kit[2:3]"  1 1;
-	setAttr -s 4 ".kot[2:3]"  5 5;
-	setAttr -s 4 ".kix[2:3]"  1 1;
-	setAttr -s 4 ".kiy[2:3]"  0 0;
-	setAttr -s 4 ".kox[2:3]"  0 0;
-	setAttr -s 4 ".koy[2:3]"  0 0;
-	setAttr -s 4 ".ots[2:3]"  18 18;
-createNode animCurveTU -n "L_index_2_control_scaleX";
-	rename -uid "7B854C77-48C6-DC9D-8892-A5A228EF40DE";
-	setAttr ".tan" 18;
-	setAttr ".wgt" no;
-	setAttr -s 3 ".ktv[0:2]"  113 1 245 0 254 0;
-	setAttr -s 3 ".kit[1:2]"  1 1;
-	setAttr -s 3 ".kot[1:2]"  5 5;
-	setAttr -s 3 ".kix[1:2]"  1 1;
-	setAttr -s 3 ".kiy[1:2]"  0 0;
-	setAttr -s 3 ".kox[1:2]"  0 0;
-	setAttr -s 3 ".koy[1:2]"  0 0;
-	setAttr -s 3 ".ots[1:2]"  18 18;
-createNode animCurveTU -n "L_index_2_control_scaleY";
-	rename -uid "FCA46EC3-4698-9484-4F64-339D8360805F";
-	setAttr ".tan" 18;
-	setAttr ".wgt" no;
-	setAttr -s 3 ".ktv[0:2]"  113 1 245 0 254 0;
-	setAttr -s 3 ".kit[1:2]"  1 1;
-	setAttr -s 3 ".kot[1:2]"  5 5;
-	setAttr -s 3 ".kix[1:2]"  1 1;
-	setAttr -s 3 ".kiy[1:2]"  0 0;
-	setAttr -s 3 ".kox[1:2]"  0 0;
-	setAttr -s 3 ".koy[1:2]"  0 0;
-	setAttr -s 3 ".ots[1:2]"  18 18;
-createNode animCurveTU -n "L_index_2_control_scaleZ";
-	rename -uid "21BDA163-4457-FE14-60AB-AAA84F8B39DF";
-	setAttr ".tan" 18;
-	setAttr ".wgt" no;
-	setAttr -s 3 ".ktv[0:2]"  113 1 245 0 254 0;
-	setAttr -s 3 ".kit[1:2]"  1 1;
-	setAttr -s 3 ".kot[1:2]"  5 5;
-	setAttr -s 3 ".kix[1:2]"  1 1;
-	setAttr -s 3 ".kiy[1:2]"  0 0;
-	setAttr -s 3 ".kox[1:2]"  0 0;
-	setAttr -s 3 ".koy[1:2]"  0 0;
-	setAttr -s 3 ".ots[1:2]"  18 18;
 createNode animCurveTL -n "L_thumb_2_control_translateX";
 	rename -uid "B539111E-4A4A-604F-C88D-AAA11561D112";
 	setAttr ".tan" 18;
@@ -6412,131 +6262,136 @@ createNode animCurveTA -n "L_arm_ik_control_rotateX";
 	rename -uid "CEFD8F13-4B22-F439-E0F5-68919A2A7063";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  114 73.228975022920267 120 -56.596488114991708
+	setAttr -s 11 ".ktv[0:10]"  114 73.228975022920267 120 -56.596488114991708
 		 122 -116.55942522221983 210 -116.55942522221983 215 -116.55942522221983 218 -116.55942522221983
-		 227 -116.55942522221983 236 -116.55942522221983 245 -116.55942522221983 254 -116.55942522221983;
-	setAttr -s 10 ".kit[6:9]"  1 1 1 1;
-	setAttr -s 10 ".kot[6:9]"  1 1 1 1;
-	setAttr -s 10 ".kix[6:9]"  1 1 1 1;
-	setAttr -s 10 ".kiy[6:9]"  0 0 0 0;
-	setAttr -s 10 ".kox[6:9]"  1 1 1 1;
-	setAttr -s 10 ".koy[6:9]"  0 0 0 0;
+		 227 -116.55942522221983 236 -116.55942522221983 245 -116.55942522221983 250 -116.55942522221983
+		 254 -116.55942522221983;
+	setAttr -s 11 ".kit[6:10]"  1 1 1 18 1;
+	setAttr -s 11 ".kot[6:10]"  1 1 1 18 1;
+	setAttr -s 11 ".kix[6:10]"  1 1 1 1 1;
+	setAttr -s 11 ".kiy[6:10]"  0 0 0 0 0;
+	setAttr -s 11 ".kox[6:10]"  1 1 1 1 1;
+	setAttr -s 11 ".koy[6:10]"  0 0 0 0 0;
 createNode animCurveTA -n "L_arm_ik_control_rotateY";
 	rename -uid "47F269A1-43CD-C4D3-350E-A08F025A5550";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  114 52.148427946007388 120 38.723129695510956
+	setAttr -s 11 ".ktv[0:10]"  114 52.148427946007388 120 38.723129695510956
 		 122 -58.34438997308105 210 -58.34438997308105 215 -58.34438997308105 218 -58.34438997308105
-		 227 -58.34438997308105 236 -58.34438997308105 245 -58.34438997308105 254 -58.34438997308105;
-	setAttr -s 10 ".kit[6:9]"  1 1 1 1;
-	setAttr -s 10 ".kot[6:9]"  1 1 1 1;
-	setAttr -s 10 ".kix[6:9]"  1 1 1 1;
-	setAttr -s 10 ".kiy[6:9]"  0 0 0 0;
-	setAttr -s 10 ".kox[6:9]"  1 1 1 1;
-	setAttr -s 10 ".koy[6:9]"  0 0 0 0;
+		 227 -58.34438997308105 236 -58.34438997308105 245 -58.34438997308105 250 -58.34438997308105
+		 254 -58.34438997308105;
+	setAttr -s 11 ".kit[6:10]"  1 1 1 18 1;
+	setAttr -s 11 ".kot[6:10]"  1 1 1 18 1;
+	setAttr -s 11 ".kix[6:10]"  1 1 1 1 1;
+	setAttr -s 11 ".kiy[6:10]"  0 0 0 0 0;
+	setAttr -s 11 ".kox[6:10]"  1 1 1 1 1;
+	setAttr -s 11 ".koy[6:10]"  0 0 0 0 0;
 createNode animCurveTA -n "L_arm_ik_control_rotateZ";
 	rename -uid "1AB40869-4492-2538-9821-3B9A7C74805E";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  114 221.36868197444551 120 -22.777457252094901
+	setAttr -s 11 ".ktv[0:10]"  114 221.36868197444551 120 -22.777457252094901
 		 122 30.650052344161693 210 30.650052344161693 215 30.650052344161693 218 30.650052344161693
-		 227 30.650052344161693 236 30.650052344161693 245 30.650052344161693 254 30.650052344161693;
-	setAttr -s 10 ".kit[6:9]"  1 1 1 1;
-	setAttr -s 10 ".kot[6:9]"  1 1 1 1;
-	setAttr -s 10 ".kix[6:9]"  1 1 1 1;
-	setAttr -s 10 ".kiy[6:9]"  0 0 0 0;
-	setAttr -s 10 ".kox[6:9]"  1 1 1 1;
-	setAttr -s 10 ".koy[6:9]"  0 0 0 0;
+		 227 30.650052344161693 236 30.650052344161693 245 30.650052344161693 250 30.650052344161693
+		 254 30.650052344161693;
+	setAttr -s 11 ".kit[6:10]"  1 1 1 18 1;
+	setAttr -s 11 ".kot[6:10]"  1 1 1 18 1;
+	setAttr -s 11 ".kix[6:10]"  1 1 1 1 1;
+	setAttr -s 11 ".kiy[6:10]"  0 0 0 0 0;
+	setAttr -s 11 ".kox[6:10]"  1 1 1 1 1;
+	setAttr -s 11 ".koy[6:10]"  0 0 0 0 0;
 createNode animCurveTL -n "L_arm_ik_control_translateX";
 	rename -uid "300B89DF-4110-34DB-C507-1C9CED382346";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  114 -0.15171622176288493 116 -0.1810771355344265
+	setAttr -s 12 ".ktv[0:11]"  114 -0.15171622176288493 116 -0.1810771355344265
 		 120 -0.027959695002693144 122 -0.61292649350735195 210 -0.61292649350735195 215 -0.61292649350735195
 		 218 -0.61292649350735195 227 -0.61292649350735195 236 -0.61292649350735195 245 -0.61292649350735195
-		 254 -0.61292649350735195;
-	setAttr -s 11 ".kit[7:10]"  1 1 1 1;
-	setAttr -s 11 ".kot[7:10]"  1 1 1 1;
-	setAttr -s 11 ".kix[7:10]"  1 1 1 1;
-	setAttr -s 11 ".kiy[7:10]"  0 0 0 0;
-	setAttr -s 11 ".kox[7:10]"  1 1 1 1;
-	setAttr -s 11 ".koy[7:10]"  0 0 0 0;
+		 250 -0.61292649350735195 254 -0.61292649350735195;
+	setAttr -s 12 ".kit[7:11]"  1 1 1 18 1;
+	setAttr -s 12 ".kot[7:11]"  1 1 1 18 1;
+	setAttr -s 12 ".kix[7:11]"  1 1 1 1 1;
+	setAttr -s 12 ".kiy[7:11]"  0 0 0 0 0;
+	setAttr -s 12 ".kox[7:11]"  1 1 1 1 1;
+	setAttr -s 12 ".koy[7:11]"  0 0 0 0 0;
 createNode animCurveTL -n "L_arm_ik_control_translateY";
 	rename -uid "16F5DEDA-41A9-E3B3-A92A-7A889C020C3E";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 12 ".ktv[0:11]"  114 0.33148286042729469 116 0.35665549723961121
+	setAttr -s 13 ".ktv[0:12]"  114 0.33148286042729469 116 0.35665549723961121
 		 120 -0.33887091947942738 122 -0.19282869395986094 125 -0.16977085956122046 210 -0.16977085956122046
 		 215 -0.14051391101707347 218 -0.10900094346745021 227 -0.10900094346745021 236 -0.10900094346745021
-		 245 -0.10900094346745021 254 -0.10900094346745021;
-	setAttr -s 12 ".kit[8:11]"  1 1 1 1;
-	setAttr -s 12 ".kot[8:11]"  1 1 1 1;
-	setAttr -s 12 ".kix[8:11]"  1 1 1 1;
-	setAttr -s 12 ".kiy[8:11]"  0 0 0 0;
-	setAttr -s 12 ".kox[8:11]"  1 1 1 1;
-	setAttr -s 12 ".koy[8:11]"  0 0 0 0;
+		 245 -0.10900094346745021 250 -0.10900094346745021 254 -0.10900094346745021;
+	setAttr -s 13 ".kit[8:12]"  1 1 1 18 1;
+	setAttr -s 13 ".kot[8:12]"  1 1 1 18 1;
+	setAttr -s 13 ".kix[8:12]"  1 1 1 1 1;
+	setAttr -s 13 ".kiy[8:12]"  0 0 0 0 0;
+	setAttr -s 13 ".kox[8:12]"  1 1 1 1 1;
+	setAttr -s 13 ".koy[8:12]"  0 0 0 0 0;
 createNode animCurveTL -n "L_arm_ik_control_translateZ";
 	rename -uid "7A0E43B0-4A95-5ED5-A969-BDAEF85D8F4F";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  114 4.069129231346035 116 4.008095325653338
+	setAttr -s 12 ".ktv[0:11]"  114 4.069129231346035 116 4.008095325653338
 		 120 4.5495017729782559 122 4.9493752866208771 210 4.9493752866208771 215 4.9493752866208771
 		 218 4.9493752866208771 227 4.9493752866208771 236 4.9493752866208771 245 4.9493752866208771
-		 254 4.9493752866208771;
-	setAttr -s 11 ".kit[7:10]"  1 1 1 1;
-	setAttr -s 11 ".kot[7:10]"  1 1 1 1;
-	setAttr -s 11 ".kix[7:10]"  1 1 1 1;
-	setAttr -s 11 ".kiy[7:10]"  0 0 0 0;
-	setAttr -s 11 ".kox[7:10]"  1 1 1 1;
-	setAttr -s 11 ".koy[7:10]"  0 0 0 0;
+		 250 4.9493752866208771 254 4.9493752866208771;
+	setAttr -s 12 ".kit[7:11]"  1 1 1 18 1;
+	setAttr -s 12 ".kot[7:11]"  1 1 1 18 1;
+	setAttr -s 12 ".kix[7:11]"  1 1 1 1 1;
+	setAttr -s 12 ".kiy[7:11]"  0 0 0 0 0;
+	setAttr -s 12 ".kox[7:11]"  1 1 1 1 1;
+	setAttr -s 12 ".koy[7:11]"  0 0 0 0 0;
 createNode animCurveTU -n "L_arm_ik_control_____";
 	rename -uid "DA82CD4B-428B-FE4A-D855-8CA27D7308E8";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  114 0 210 0 215 0 218 0 227 0 236 0 245 0
-		 254 0;
-	setAttr -s 8 ".kit[0:7]"  9 9 9 9 1 1 1 1;
-	setAttr -s 8 ".kix[4:7]"  1 1 1 1;
-	setAttr -s 8 ".kiy[4:7]"  0 0 0 0;
-	setAttr -s 8 ".kox[0:7]"  0 0 0 0 0 0 0 0;
-	setAttr -s 8 ".koy[0:7]"  0 0 0 0 0 0 0 0;
-	setAttr -s 8 ".ots[0:7]"  9 0 0 0 0 0 0 0;
+	setAttr -s 9 ".ktv[0:8]"  114 0 210 0 215 0 218 0 227 0 236 0 245 0
+		 250 0 254 0;
+	setAttr -s 9 ".kit[0:8]"  9 9 9 9 1 1 1 9 
+		1;
+	setAttr -s 9 ".kix[4:8]"  1 1 1 1 1;
+	setAttr -s 9 ".kiy[4:8]"  0 0 0 0 0;
+	setAttr -s 9 ".kox[0:8]"  0 0 0 0 0 0 0 0 0;
+	setAttr -s 9 ".koy[0:8]"  0 0 0 0 0 0 0 0 0;
+	setAttr -s 9 ".ots[0:8]"  9 0 0 0 0 0 0 0 
+		0;
 createNode animCurveTU -n "L_arm_ik_control_stretch";
 	rename -uid "35F471AA-419C-D930-C2F3-FDA32060D692";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  114 0 210 0 215 0 218 1 227 1 236 1 245 1
-		 254 1;
-	setAttr -s 8 ".kit[4:7]"  1 1 1 1;
-	setAttr -s 8 ".kot[4:7]"  1 1 1 1;
-	setAttr -s 8 ".kix[4:7]"  1 1 1 1;
-	setAttr -s 8 ".kiy[4:7]"  0 0 0 0;
-	setAttr -s 8 ".kox[4:7]"  1 1 1 1;
-	setAttr -s 8 ".koy[4:7]"  0 0 0 0;
+	setAttr -s 9 ".ktv[0:8]"  114 0 210 0 215 0 218 1 227 1 236 1 245 1
+		 250 1 254 1;
+	setAttr -s 9 ".kit[4:8]"  1 1 1 18 1;
+	setAttr -s 9 ".kot[4:8]"  1 1 1 18 1;
+	setAttr -s 9 ".kix[4:8]"  1 1 1 1 1;
+	setAttr -s 9 ".kiy[4:8]"  0 0 0 0 0;
+	setAttr -s 9 ".kox[4:8]"  1 1 1 1 1;
+	setAttr -s 9 ".koy[4:8]"  0 0 0 0 0;
 createNode animCurveTU -n "L_arm_ik_control_squash";
 	rename -uid "FE0E9BF1-4FBD-54D5-53A5-56BC67CC4998";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  114 0 210 0 215 0 218 0 227 0 236 0 245 0
-		 254 0;
-	setAttr -s 8 ".kit[4:7]"  1 1 1 1;
-	setAttr -s 8 ".kot[4:7]"  1 1 1 1;
-	setAttr -s 8 ".kix[4:7]"  1 1 1 1;
-	setAttr -s 8 ".kiy[4:7]"  0 0 0 0;
-	setAttr -s 8 ".kox[4:7]"  1 1 1 1;
-	setAttr -s 8 ".koy[4:7]"  0 0 0 0;
+	setAttr -s 9 ".ktv[0:8]"  114 0 210 0 215 0 218 0 227 0 236 0 245 0
+		 250 0 254 0;
+	setAttr -s 9 ".kit[4:8]"  1 1 1 18 1;
+	setAttr -s 9 ".kot[4:8]"  1 1 1 18 1;
+	setAttr -s 9 ".kix[4:8]"  1 1 1 1 1;
+	setAttr -s 9 ".kiy[4:8]"  0 0 0 0 0;
+	setAttr -s 9 ".kox[4:8]"  1 1 1 1 1;
+	setAttr -s 9 ".koy[4:8]"  0 0 0 0 0;
 createNode animCurveTU -n "L_arm_ik_control_saveVolume";
 	rename -uid "02A1F91D-4434-41F9-C706-C1815AF63C46";
 	setAttr ".tan" 18;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  114 0 210 0 215 0 218 0 227 0 236 0 245 0
-		 254 0;
-	setAttr -s 8 ".kit[4:7]"  1 1 1 1;
-	setAttr -s 8 ".kot[4:7]"  1 1 1 1;
-	setAttr -s 8 ".kix[4:7]"  1 1 1 1;
-	setAttr -s 8 ".kiy[4:7]"  0 0 0 0;
-	setAttr -s 8 ".kox[4:7]"  1 1 1 1;
-	setAttr -s 8 ".koy[4:7]"  0 0 0 0;
+	setAttr -s 9 ".ktv[0:8]"  114 0 210 0 215 0 218 0 227 0 236 0 245 0
+		 250 0 254 0;
+	setAttr -s 9 ".kit[4:8]"  1 1 1 18 1;
+	setAttr -s 9 ".kot[4:8]"  1 1 1 18 1;
+	setAttr -s 9 ".kix[4:8]"  1 1 1 1 1;
+	setAttr -s 9 ".kiy[4:8]"  0 0 0 0 0;
+	setAttr -s 9 ".kox[4:8]"  1 1 1 1 1;
+	setAttr -s 9 ".koy[4:8]"  0 0 0 0 0;
 createNode animCurveTU -n "L_arm_ik_control_parent";
 	rename -uid "7D8FD434-4217-57E5-C08E-39A96C6B3EA3";
 	setAttr ".tan" 5;
@@ -9126,105 +8981,6 @@ createNode animCurveTU -n "R_leg_1_stretchRig_1_control_scaleZ";
 	setAttr -s 5 ".kiy[2:4]"  0 0 0;
 	setAttr -s 5 ".kox[2:4]"  1 1 1;
 	setAttr -s 5 ".koy[2:4]"  0 0 0;
-createNode animCurveTA -n "R_index_1_control_rotateX";
-	rename -uid "FCCB3435-4D66-11F7-7E5F-0B8C86688ED5";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  245 0 254 0;
-	setAttr -s 2 ".kot[0:1]"  5 5;
-	setAttr -s 2 ".kix[0:1]"  1 1;
-	setAttr -s 2 ".kiy[0:1]"  0 0;
-	setAttr -s 2 ".kox[0:1]"  0 0;
-	setAttr -s 2 ".koy[0:1]"  0 0;
-	setAttr -s 2 ".ots[0:1]"  1 1;
-createNode animCurveTA -n "R_index_1_control_rotateY";
-	rename -uid "0BBC8E56-4167-1781-811F-72870C26401B";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  245 0 254 0;
-	setAttr -s 2 ".kot[0:1]"  5 5;
-	setAttr -s 2 ".kix[0:1]"  1 1;
-	setAttr -s 2 ".kiy[0:1]"  0 0;
-	setAttr -s 2 ".kox[0:1]"  0 0;
-	setAttr -s 2 ".koy[0:1]"  0 0;
-	setAttr -s 2 ".ots[0:1]"  1 1;
-createNode animCurveTA -n "R_index_1_control_rotateZ";
-	rename -uid "F9ABD42D-47D9-B914-8E41-9DB6BEC2F950";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  245 0 254 0;
-	setAttr -s 2 ".kot[0:1]"  5 5;
-	setAttr -s 2 ".kix[0:1]"  1 1;
-	setAttr -s 2 ".kiy[0:1]"  0 0;
-	setAttr -s 2 ".kox[0:1]"  0 0;
-	setAttr -s 2 ".koy[0:1]"  0 0;
-	setAttr -s 2 ".ots[0:1]"  1 1;
-createNode animCurveTU -n "R_index_1_control_scaleX";
-	rename -uid "FE178EDE-4A1A-0A8F-DE77-D2AFF8C68646";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  245 0 254 0;
-	setAttr -s 2 ".kot[0:1]"  5 5;
-	setAttr -s 2 ".kix[0:1]"  1 1;
-	setAttr -s 2 ".kiy[0:1]"  0 0;
-	setAttr -s 2 ".kox[0:1]"  0 0;
-	setAttr -s 2 ".koy[0:1]"  0 0;
-	setAttr -s 2 ".ots[0:1]"  1 1;
-createNode animCurveTU -n "R_index_1_control_scaleY";
-	rename -uid "54123110-4325-D395-FAEF-59AB7FADB196";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  245 0 254 0;
-	setAttr -s 2 ".kot[0:1]"  5 5;
-	setAttr -s 2 ".kix[0:1]"  1 1;
-	setAttr -s 2 ".kiy[0:1]"  0 0;
-	setAttr -s 2 ".kox[0:1]"  0 0;
-	setAttr -s 2 ".koy[0:1]"  0 0;
-	setAttr -s 2 ".ots[0:1]"  1 1;
-createNode animCurveTU -n "R_index_1_control_scaleZ";
-	rename -uid "F83C93DA-4A98-903E-A0FB-B6B018C72FA1";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  245 0 254 0;
-	setAttr -s 2 ".kot[0:1]"  5 5;
-	setAttr -s 2 ".kix[0:1]"  1 1;
-	setAttr -s 2 ".kiy[0:1]"  0 0;
-	setAttr -s 2 ".kox[0:1]"  0 0;
-	setAttr -s 2 ".koy[0:1]"  0 0;
-	setAttr -s 2 ".ots[0:1]"  1 1;
-createNode animCurveTL -n "R_index_1_control_translateX";
-	rename -uid "94C14839-4BE9-08DF-B64E-9385EB0D3714";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  245 0 254 0;
-	setAttr -s 2 ".kot[0:1]"  5 5;
-	setAttr -s 2 ".kix[0:1]"  1 1;
-	setAttr -s 2 ".kiy[0:1]"  0 0;
-	setAttr -s 2 ".kox[0:1]"  0 0;
-	setAttr -s 2 ".koy[0:1]"  0 0;
-	setAttr -s 2 ".ots[0:1]"  1 1;
-createNode animCurveTL -n "R_index_1_control_translateY";
-	rename -uid "EF1FF61F-4A86-B09A-B49F-F38F9B69E7F8";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  245 0 254 0;
-	setAttr -s 2 ".kot[0:1]"  5 5;
-	setAttr -s 2 ".kix[0:1]"  1 1;
-	setAttr -s 2 ".kiy[0:1]"  0 0;
-	setAttr -s 2 ".kox[0:1]"  0 0;
-	setAttr -s 2 ".koy[0:1]"  0 0;
-	setAttr -s 2 ".ots[0:1]"  1 1;
-createNode animCurveTL -n "R_index_1_control_translateZ";
-	rename -uid "47D0B4D4-4BF0-97A5-BD2C-33899270D38E";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  245 0 254 0;
-	setAttr -s 2 ".kot[0:1]"  5 5;
-	setAttr -s 2 ".kix[0:1]"  1 1;
-	setAttr -s 2 ".kiy[0:1]"  0 0;
-	setAttr -s 2 ".kox[0:1]"  0 0;
-	setAttr -s 2 ".koy[0:1]"  0 0;
-	setAttr -s 2 ".ots[0:1]"  1 1;
 createNode animCurveTA -n "L_foot_2_control_rotateX";
 	rename -uid "D65B4E81-407D-A9F4-ABD7-C59F723E2338";
 	setAttr ".tan" 1;
@@ -9357,116 +9113,67 @@ createNode animCurveTL -n "L_foot_1_control_translateZ";
 	setAttr ".kox[0]"  0;
 	setAttr ".koy[0]"  0;
 	setAttr ".ots[0]"  1;
-createNode animCurveTA -n "L_ring_1_control_rotateX";
-	rename -uid "2918965D-422C-48FB-634B-DAA8EFD5D579";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  250 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kix[0]"  1;
-	setAttr ".kiy[0]"  0;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  1;
-createNode animCurveTA -n "L_ring_1_control_rotateY";
-	rename -uid "5C860CAD-4515-7AF2-C696-95B95CC6644E";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  250 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kix[0]"  1;
-	setAttr ".kiy[0]"  0;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  1;
-createNode animCurveTA -n "L_ring_1_control_rotateZ";
-	rename -uid "84420F37-45F8-278B-84CF-AE913BF625E7";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  250 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kix[0]"  1;
-	setAttr ".kiy[0]"  0;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  1;
-createNode animCurveTU -n "L_ring_1_control_scaleX";
-	rename -uid "6B7527DF-432E-7BA3-2F13-FCB7F95EE009";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  250 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kix[0]"  1;
-	setAttr ".kiy[0]"  0;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  1;
-createNode animCurveTU -n "L_ring_1_control_scaleY";
-	rename -uid "2E75F48E-47D0-5844-834B-E7AA74AD2887";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  250 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kix[0]"  1;
-	setAttr ".kiy[0]"  0;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  1;
-createNode animCurveTU -n "L_ring_1_control_scaleZ";
-	rename -uid "F652657E-406F-C2AB-8D6B-98A016C3A468";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  250 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kix[0]"  1;
-	setAttr ".kiy[0]"  0;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  1;
-createNode animCurveTL -n "L_ring_1_control_translateX";
-	rename -uid "FBC2E787-4CCE-F2CA-943F-6E9041D4F2D8";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  250 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kix[0]"  1;
-	setAttr ".kiy[0]"  0;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  1;
-createNode animCurveTL -n "L_ring_1_control_translateY";
-	rename -uid "5874C906-4D4C-CD14-EC2B-75BEAAE6B5E8";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  250 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kix[0]"  1;
-	setAttr ".kiy[0]"  0;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  1;
-createNode animCurveTL -n "L_ring_1_control_translateZ";
-	rename -uid "FC25E537-4BAA-AB5D-4A1A-8FB7B653F88A";
-	setAttr ".tan" 1;
-	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  250 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kix[0]"  1;
-	setAttr ".kiy[0]"  0;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  1;
 createNode reference -n "sharedReferenceNode";
 	rename -uid "9FE49B9A-4D0E-7457-86B4-32927769AE43";
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"sharedReferenceNode";
+createNode animCurveTU -n "L_index_2_control_scaleZ";
+	rename -uid "21BDA163-4457-FE14-60AB-AAA84F8B39DF";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  113 1;
+createNode animCurveTU -n "L_index_2_control_scaleY";
+	rename -uid "FCA46EC3-4698-9484-4F64-339D8360805F";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  113 1;
+createNode animCurveTU -n "L_index_2_control_scaleX";
+	rename -uid "7B854C77-48C6-DC9D-8892-A5A228EF40DE";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  113 1;
+createNode animCurveTA -n "L_index_2_control_rotateZ";
+	rename -uid "0806C39D-43AC-D091-3B4F-34BF8E3D74DD";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  113 0 122 8.298405267304199;
+createNode animCurveTA -n "L_index_2_control_rotateY";
+	rename -uid "E08E0B06-4EA9-9F26-F9F4-D7A3A1F0154E";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  113 0 122 -1.043266034293054;
+createNode animCurveTA -n "L_index_2_control_rotateX";
+	rename -uid "1EC7E875-4F2F-8BC8-B1F6-B78430DDA04B";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 2 ".ktv[0:1]"  113 0 122 -14.52512943966892;
+createNode animCurveTL -n "L_index_2_control_translateZ";
+	rename -uid "D09B5929-48EB-E686-817E-B0B3FF03BCB6";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  113 0;
+createNode animCurveTL -n "L_index_2_control_translateY";
+	rename -uid "CA8F04BC-4E45-B6E3-E88D-9395F7C571F8";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  113 0;
+createNode animCurveTL -n "L_index_2_control_translateX";
+	rename -uid "00522CED-4B14-7CAD-003D-5AA7371CFF24";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr ".ktv[0]"  113 0;
+createNode nodeGraphEditorInfo -n "MayaNodeEditorSavedTabsInfo";
+	rename -uid "15C5403A-4D9F-332E-D864-C08C12A41960";
+	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
+	setAttr ".tgi[0].vl" -type "double2" -1076.2732184954627 -567.37323972683237 ;
+	setAttr ".tgi[0].vh" -type "double2" 1329.9427380343286 638.07541553857891 ;
 select -ne :time1;
 	setAttr -av -k on ".cch";
 	setAttr -cb on ".ihi";
 	setAttr -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -k on ".o" 360;
-	setAttr ".unw" 360;
+	setAttr -k on ".o" 227;
+	setAttr ".unw" 227;
 select -ne :sequenceManager1;
 select -ne :hardwareRenderingGlobals;
 	setAttr ".otfna" -type "stringArray" 22 "NURBS Curves" "NURBS Surfaces" "Polygons" "Subdiv Surface" "Particles" "Particle Instance" "Fluids" "Strokes" "Image Planes" "UI" "Lights" "Cameras" "Locators" "Joints" "IK Handles" "Deformers" "Motion Trails" "Components" "Hair Systems" "Follicles" "Misc. UI" "Ornaments"  ;
@@ -9584,7 +9291,7 @@ select -ne :hardwareRenderGlobals;
 	setAttr -k on ".hwdp";
 	setAttr -k on ".hwql";
 select -ne :ikSystem;
-	setAttr -s 4 ".sol";
+	setAttr -s 2 ".sol";
 connectAttr "main_control_translateX.o" "AmandaRN.phl[1]";
 connectAttr "main_control_translateY.o" "AmandaRN.phl[2]";
 connectAttr "main_control_translateZ.o" "AmandaRN.phl[3]";
@@ -9619,775 +9326,757 @@ connectAttr "R_thumb_3_control_translateZ.o" "AmandaRN.phl[31]";
 connectAttr "R_thumb_3_control_scaleX.o" "AmandaRN.phl[32]";
 connectAttr "R_thumb_3_control_scaleY.o" "AmandaRN.phl[33]";
 connectAttr "R_thumb_3_control_scaleZ.o" "AmandaRN.phl[34]";
-connectAttr "R_index_1_control_scaleX.o" "AmandaRN.phl[35]";
-connectAttr "R_index_1_control_scaleY.o" "AmandaRN.phl[36]";
-connectAttr "R_index_1_control_scaleZ.o" "AmandaRN.phl[37]";
-connectAttr "R_index_1_control_rotateX.o" "AmandaRN.phl[38]";
-connectAttr "R_index_1_control_rotateY.o" "AmandaRN.phl[39]";
-connectAttr "R_index_1_control_rotateZ.o" "AmandaRN.phl[40]";
-connectAttr "R_index_1_control_translateX.o" "AmandaRN.phl[41]";
-connectAttr "R_index_1_control_translateY.o" "AmandaRN.phl[42]";
-connectAttr "R_index_1_control_translateZ.o" "AmandaRN.phl[43]";
-connectAttr "R_index_2_control_scaleX.o" "AmandaRN.phl[44]";
-connectAttr "R_index_2_control_scaleY.o" "AmandaRN.phl[45]";
-connectAttr "R_index_2_control_scaleZ.o" "AmandaRN.phl[46]";
-connectAttr "R_index_2_control_translateX.o" "AmandaRN.phl[47]";
-connectAttr "R_index_2_control_translateY.o" "AmandaRN.phl[48]";
-connectAttr "R_index_2_control_translateZ.o" "AmandaRN.phl[49]";
-connectAttr "R_index_2_control_rotateX.o" "AmandaRN.phl[50]";
-connectAttr "R_index_2_control_rotateY.o" "AmandaRN.phl[51]";
-connectAttr "R_index_2_control_rotateZ.o" "AmandaRN.phl[52]";
-connectAttr "R_index_3_control_translateX.o" "AmandaRN.phl[53]";
-connectAttr "R_index_3_control_translateY.o" "AmandaRN.phl[54]";
-connectAttr "R_index_3_control_translateZ.o" "AmandaRN.phl[55]";
-connectAttr "R_index_3_control_rotateX.o" "AmandaRN.phl[56]";
-connectAttr "R_index_3_control_rotateY.o" "AmandaRN.phl[57]";
-connectAttr "R_index_3_control_rotateZ.o" "AmandaRN.phl[58]";
-connectAttr "R_index_3_control_scaleX.o" "AmandaRN.phl[59]";
-connectAttr "R_index_3_control_scaleY.o" "AmandaRN.phl[60]";
-connectAttr "R_index_3_control_scaleZ.o" "AmandaRN.phl[61]";
-connectAttr "R_index_4_control_translateX.o" "AmandaRN.phl[62]";
-connectAttr "R_index_4_control_translateY.o" "AmandaRN.phl[63]";
-connectAttr "R_index_4_control_translateZ.o" "AmandaRN.phl[64]";
-connectAttr "R_index_4_control_rotateX.o" "AmandaRN.phl[65]";
-connectAttr "R_index_4_control_rotateY.o" "AmandaRN.phl[66]";
-connectAttr "R_index_4_control_rotateZ.o" "AmandaRN.phl[67]";
-connectAttr "R_index_4_control_scaleX.o" "AmandaRN.phl[68]";
-connectAttr "R_index_4_control_scaleY.o" "AmandaRN.phl[69]";
-connectAttr "R_index_4_control_scaleZ.o" "AmandaRN.phl[70]";
-connectAttr "R_mid_2_control_scaleX.o" "AmandaRN.phl[71]";
-connectAttr "R_mid_2_control_scaleY.o" "AmandaRN.phl[72]";
-connectAttr "R_mid_2_control_scaleZ.o" "AmandaRN.phl[73]";
-connectAttr "R_mid_2_control_translateX.o" "AmandaRN.phl[74]";
-connectAttr "R_mid_2_control_translateY.o" "AmandaRN.phl[75]";
-connectAttr "R_mid_2_control_translateZ.o" "AmandaRN.phl[76]";
-connectAttr "R_mid_2_control_rotateX.o" "AmandaRN.phl[77]";
-connectAttr "R_mid_2_control_rotateY.o" "AmandaRN.phl[78]";
-connectAttr "R_mid_2_control_rotateZ.o" "AmandaRN.phl[79]";
-connectAttr "R_mid_3_control_translateX.o" "AmandaRN.phl[80]";
-connectAttr "R_mid_3_control_translateY.o" "AmandaRN.phl[81]";
-connectAttr "R_mid_3_control_translateZ.o" "AmandaRN.phl[82]";
-connectAttr "R_mid_3_control_rotateX.o" "AmandaRN.phl[83]";
-connectAttr "R_mid_3_control_rotateY.o" "AmandaRN.phl[84]";
-connectAttr "R_mid_3_control_rotateZ.o" "AmandaRN.phl[85]";
-connectAttr "R_mid_3_control_scaleX.o" "AmandaRN.phl[86]";
-connectAttr "R_mid_3_control_scaleY.o" "AmandaRN.phl[87]";
-connectAttr "R_mid_3_control_scaleZ.o" "AmandaRN.phl[88]";
-connectAttr "R_mid_4_control_translateX.o" "AmandaRN.phl[89]";
-connectAttr "R_mid_4_control_translateY.o" "AmandaRN.phl[90]";
-connectAttr "R_mid_4_control_translateZ.o" "AmandaRN.phl[91]";
-connectAttr "R_mid_4_control_rotateX.o" "AmandaRN.phl[92]";
-connectAttr "R_mid_4_control_rotateY.o" "AmandaRN.phl[93]";
-connectAttr "R_mid_4_control_rotateZ.o" "AmandaRN.phl[94]";
-connectAttr "R_mid_4_control_scaleX.o" "AmandaRN.phl[95]";
-connectAttr "R_mid_4_control_scaleY.o" "AmandaRN.phl[96]";
-connectAttr "R_mid_4_control_scaleZ.o" "AmandaRN.phl[97]";
-connectAttr "R_ring_2_control_scaleX.o" "AmandaRN.phl[98]";
-connectAttr "R_ring_2_control_scaleY.o" "AmandaRN.phl[99]";
-connectAttr "R_ring_2_control_scaleZ.o" "AmandaRN.phl[100]";
-connectAttr "R_ring_2_control_translateX.o" "AmandaRN.phl[101]";
-connectAttr "R_ring_2_control_translateY.o" "AmandaRN.phl[102]";
-connectAttr "R_ring_2_control_translateZ.o" "AmandaRN.phl[103]";
-connectAttr "R_ring_2_control_rotateX.o" "AmandaRN.phl[104]";
-connectAttr "R_ring_2_control_rotateY.o" "AmandaRN.phl[105]";
-connectAttr "R_ring_2_control_rotateZ.o" "AmandaRN.phl[106]";
-connectAttr "R_ring_3_control_translateX.o" "AmandaRN.phl[107]";
-connectAttr "R_ring_3_control_translateY.o" "AmandaRN.phl[108]";
-connectAttr "R_ring_3_control_translateZ.o" "AmandaRN.phl[109]";
-connectAttr "R_ring_3_control_rotateX.o" "AmandaRN.phl[110]";
-connectAttr "R_ring_3_control_rotateY.o" "AmandaRN.phl[111]";
-connectAttr "R_ring_3_control_rotateZ.o" "AmandaRN.phl[112]";
-connectAttr "R_ring_3_control_scaleX.o" "AmandaRN.phl[113]";
-connectAttr "R_ring_3_control_scaleY.o" "AmandaRN.phl[114]";
-connectAttr "R_ring_3_control_scaleZ.o" "AmandaRN.phl[115]";
-connectAttr "R_ring_4_control_translateX.o" "AmandaRN.phl[116]";
-connectAttr "R_ring_4_control_translateY.o" "AmandaRN.phl[117]";
-connectAttr "R_ring_4_control_translateZ.o" "AmandaRN.phl[118]";
-connectAttr "R_ring_4_control_rotateX.o" "AmandaRN.phl[119]";
-connectAttr "R_ring_4_control_rotateY.o" "AmandaRN.phl[120]";
-connectAttr "R_ring_4_control_rotateZ.o" "AmandaRN.phl[121]";
-connectAttr "R_ring_4_control_scaleX.o" "AmandaRN.phl[122]";
-connectAttr "R_ring_4_control_scaleY.o" "AmandaRN.phl[123]";
-connectAttr "R_ring_4_control_scaleZ.o" "AmandaRN.phl[124]";
-connectAttr "R_pinky_2_control_scaleX.o" "AmandaRN.phl[125]";
-connectAttr "R_pinky_2_control_scaleY.o" "AmandaRN.phl[126]";
-connectAttr "R_pinky_2_control_scaleZ.o" "AmandaRN.phl[127]";
-connectAttr "R_pinky_2_control_translateX.o" "AmandaRN.phl[128]";
-connectAttr "R_pinky_2_control_translateY.o" "AmandaRN.phl[129]";
-connectAttr "R_pinky_2_control_translateZ.o" "AmandaRN.phl[130]";
-connectAttr "R_pinky_2_control_rotateX.o" "AmandaRN.phl[131]";
-connectAttr "R_pinky_2_control_rotateY.o" "AmandaRN.phl[132]";
-connectAttr "R_pinky_2_control_rotateZ.o" "AmandaRN.phl[133]";
-connectAttr "R_pinky_3_control_translateX.o" "AmandaRN.phl[134]";
-connectAttr "R_pinky_3_control_translateY.o" "AmandaRN.phl[135]";
-connectAttr "R_pinky_3_control_translateZ.o" "AmandaRN.phl[136]";
-connectAttr "R_pinky_3_control_rotateX.o" "AmandaRN.phl[137]";
-connectAttr "R_pinky_3_control_rotateY.o" "AmandaRN.phl[138]";
-connectAttr "R_pinky_3_control_rotateZ.o" "AmandaRN.phl[139]";
-connectAttr "R_pinky_3_control_scaleX.o" "AmandaRN.phl[140]";
-connectAttr "R_pinky_3_control_scaleY.o" "AmandaRN.phl[141]";
-connectAttr "R_pinky_3_control_scaleZ.o" "AmandaRN.phl[142]";
-connectAttr "R_pinky_4_control_translateX.o" "AmandaRN.phl[143]";
-connectAttr "R_pinky_4_control_translateY.o" "AmandaRN.phl[144]";
-connectAttr "R_pinky_4_control_translateZ.o" "AmandaRN.phl[145]";
-connectAttr "R_pinky_4_control_rotateX.o" "AmandaRN.phl[146]";
-connectAttr "R_pinky_4_control_rotateY.o" "AmandaRN.phl[147]";
-connectAttr "R_pinky_4_control_rotateZ.o" "AmandaRN.phl[148]";
-connectAttr "R_pinky_4_control_scaleX.o" "AmandaRN.phl[149]";
-connectAttr "R_pinky_4_control_scaleY.o" "AmandaRN.phl[150]";
-connectAttr "R_pinky_4_control_scaleZ.o" "AmandaRN.phl[151]";
-connectAttr "L_thumb_2_control_scaleX.o" "AmandaRN.phl[152]";
-connectAttr "L_thumb_2_control_scaleY.o" "AmandaRN.phl[153]";
-connectAttr "L_thumb_2_control_scaleZ.o" "AmandaRN.phl[154]";
-connectAttr "L_thumb_2_control_translateX.o" "AmandaRN.phl[155]";
-connectAttr "L_thumb_2_control_translateY.o" "AmandaRN.phl[156]";
-connectAttr "L_thumb_2_control_translateZ.o" "AmandaRN.phl[157]";
-connectAttr "L_thumb_2_control_rotateX.o" "AmandaRN.phl[158]";
-connectAttr "L_thumb_2_control_rotateY.o" "AmandaRN.phl[159]";
-connectAttr "L_thumb_2_control_rotateZ.o" "AmandaRN.phl[160]";
-connectAttr "L_thumb_3_control_translateX.o" "AmandaRN.phl[161]";
-connectAttr "L_thumb_3_control_translateY.o" "AmandaRN.phl[162]";
-connectAttr "L_thumb_3_control_translateZ.o" "AmandaRN.phl[163]";
-connectAttr "L_thumb_3_control_rotateX.o" "AmandaRN.phl[164]";
-connectAttr "L_thumb_3_control_rotateY.o" "AmandaRN.phl[165]";
-connectAttr "L_thumb_3_control_rotateZ.o" "AmandaRN.phl[166]";
-connectAttr "L_thumb_3_control_scaleX.o" "AmandaRN.phl[167]";
-connectAttr "L_thumb_3_control_scaleY.o" "AmandaRN.phl[168]";
-connectAttr "L_thumb_3_control_scaleZ.o" "AmandaRN.phl[169]";
-connectAttr "L_index_2_control_scaleX.o" "AmandaRN.phl[170]";
-connectAttr "L_index_2_control_scaleY.o" "AmandaRN.phl[171]";
-connectAttr "L_index_2_control_scaleZ.o" "AmandaRN.phl[172]";
-connectAttr "L_index_2_control_translateX.o" "AmandaRN.phl[173]";
-connectAttr "L_index_2_control_translateY.o" "AmandaRN.phl[174]";
-connectAttr "L_index_2_control_translateZ.o" "AmandaRN.phl[175]";
-connectAttr "L_index_2_control_rotateX.o" "AmandaRN.phl[176]";
-connectAttr "L_index_2_control_rotateY.o" "AmandaRN.phl[177]";
-connectAttr "L_index_2_control_rotateZ.o" "AmandaRN.phl[178]";
-connectAttr "L_index_3_control_translateX.o" "AmandaRN.phl[179]";
-connectAttr "L_index_3_control_translateY.o" "AmandaRN.phl[180]";
-connectAttr "L_index_3_control_translateZ.o" "AmandaRN.phl[181]";
-connectAttr "L_index_3_control_rotateX.o" "AmandaRN.phl[182]";
-connectAttr "L_index_3_control_rotateY.o" "AmandaRN.phl[183]";
-connectAttr "L_index_3_control_rotateZ.o" "AmandaRN.phl[184]";
-connectAttr "L_index_3_control_scaleX.o" "AmandaRN.phl[185]";
-connectAttr "L_index_3_control_scaleY.o" "AmandaRN.phl[186]";
-connectAttr "L_index_3_control_scaleZ.o" "AmandaRN.phl[187]";
-connectAttr "L_index_4_control_translateX.o" "AmandaRN.phl[188]";
-connectAttr "L_index_4_control_translateY.o" "AmandaRN.phl[189]";
-connectAttr "L_index_4_control_translateZ.o" "AmandaRN.phl[190]";
-connectAttr "L_index_4_control_rotateX.o" "AmandaRN.phl[191]";
-connectAttr "L_index_4_control_rotateY.o" "AmandaRN.phl[192]";
-connectAttr "L_index_4_control_rotateZ.o" "AmandaRN.phl[193]";
-connectAttr "L_index_4_control_scaleX.o" "AmandaRN.phl[194]";
-connectAttr "L_index_4_control_scaleY.o" "AmandaRN.phl[195]";
-connectAttr "L_index_4_control_scaleZ.o" "AmandaRN.phl[196]";
-connectAttr "L_mid_2_control_scaleX.o" "AmandaRN.phl[197]";
-connectAttr "L_mid_2_control_scaleY.o" "AmandaRN.phl[198]";
-connectAttr "L_mid_2_control_scaleZ.o" "AmandaRN.phl[199]";
-connectAttr "L_mid_2_control_translateX.o" "AmandaRN.phl[200]";
-connectAttr "L_mid_2_control_translateY.o" "AmandaRN.phl[201]";
-connectAttr "L_mid_2_control_translateZ.o" "AmandaRN.phl[202]";
-connectAttr "L_mid_2_control_rotateX.o" "AmandaRN.phl[203]";
-connectAttr "L_mid_2_control_rotateY.o" "AmandaRN.phl[204]";
-connectAttr "L_mid_2_control_rotateZ.o" "AmandaRN.phl[205]";
-connectAttr "L_mid_3_control_translateX.o" "AmandaRN.phl[206]";
-connectAttr "L_mid_3_control_translateY.o" "AmandaRN.phl[207]";
-connectAttr "L_mid_3_control_translateZ.o" "AmandaRN.phl[208]";
-connectAttr "L_mid_3_control_rotateX.o" "AmandaRN.phl[209]";
-connectAttr "L_mid_3_control_rotateY.o" "AmandaRN.phl[210]";
-connectAttr "L_mid_3_control_rotateZ.o" "AmandaRN.phl[211]";
-connectAttr "L_mid_3_control_scaleX.o" "AmandaRN.phl[212]";
-connectAttr "L_mid_3_control_scaleY.o" "AmandaRN.phl[213]";
-connectAttr "L_mid_3_control_scaleZ.o" "AmandaRN.phl[214]";
-connectAttr "L_mid_4_control_translateX.o" "AmandaRN.phl[215]";
-connectAttr "L_mid_4_control_translateY.o" "AmandaRN.phl[216]";
-connectAttr "L_mid_4_control_translateZ.o" "AmandaRN.phl[217]";
-connectAttr "L_mid_4_control_rotateX.o" "AmandaRN.phl[218]";
-connectAttr "L_mid_4_control_rotateY.o" "AmandaRN.phl[219]";
-connectAttr "L_mid_4_control_rotateZ.o" "AmandaRN.phl[220]";
-connectAttr "L_mid_4_control_scaleX.o" "AmandaRN.phl[221]";
-connectAttr "L_mid_4_control_scaleY.o" "AmandaRN.phl[222]";
-connectAttr "L_mid_4_control_scaleZ.o" "AmandaRN.phl[223]";
-connectAttr "L_ring_1_control_scaleX.o" "AmandaRN.phl[224]";
-connectAttr "L_ring_1_control_scaleY.o" "AmandaRN.phl[225]";
-connectAttr "L_ring_1_control_scaleZ.o" "AmandaRN.phl[226]";
-connectAttr "L_ring_1_control_rotateX.o" "AmandaRN.phl[227]";
-connectAttr "L_ring_1_control_rotateY.o" "AmandaRN.phl[228]";
-connectAttr "L_ring_1_control_rotateZ.o" "AmandaRN.phl[229]";
-connectAttr "L_ring_1_control_translateX.o" "AmandaRN.phl[230]";
-connectAttr "L_ring_1_control_translateY.o" "AmandaRN.phl[231]";
-connectAttr "L_ring_1_control_translateZ.o" "AmandaRN.phl[232]";
-connectAttr "L_ring_2_control_scaleX.o" "AmandaRN.phl[233]";
-connectAttr "L_ring_2_control_scaleY.o" "AmandaRN.phl[234]";
-connectAttr "L_ring_2_control_scaleZ.o" "AmandaRN.phl[235]";
-connectAttr "L_ring_2_control_translateX.o" "AmandaRN.phl[236]";
-connectAttr "L_ring_2_control_translateY.o" "AmandaRN.phl[237]";
-connectAttr "L_ring_2_control_translateZ.o" "AmandaRN.phl[238]";
-connectAttr "L_ring_2_control_rotateX.o" "AmandaRN.phl[239]";
-connectAttr "L_ring_2_control_rotateY.o" "AmandaRN.phl[240]";
-connectAttr "L_ring_2_control_rotateZ.o" "AmandaRN.phl[241]";
-connectAttr "L_ring_3_control_translateX.o" "AmandaRN.phl[242]";
-connectAttr "L_ring_3_control_translateY.o" "AmandaRN.phl[243]";
-connectAttr "L_ring_3_control_translateZ.o" "AmandaRN.phl[244]";
-connectAttr "L_ring_3_control_rotateX.o" "AmandaRN.phl[245]";
-connectAttr "L_ring_3_control_rotateY.o" "AmandaRN.phl[246]";
-connectAttr "L_ring_3_control_rotateZ.o" "AmandaRN.phl[247]";
-connectAttr "L_ring_3_control_scaleX.o" "AmandaRN.phl[248]";
-connectAttr "L_ring_3_control_scaleY.o" "AmandaRN.phl[249]";
-connectAttr "L_ring_3_control_scaleZ.o" "AmandaRN.phl[250]";
-connectAttr "L_ring_4_control_translateX.o" "AmandaRN.phl[251]";
-connectAttr "L_ring_4_control_translateY.o" "AmandaRN.phl[252]";
-connectAttr "L_ring_4_control_translateZ.o" "AmandaRN.phl[253]";
-connectAttr "L_ring_4_control_rotateX.o" "AmandaRN.phl[254]";
-connectAttr "L_ring_4_control_rotateY.o" "AmandaRN.phl[255]";
-connectAttr "L_ring_4_control_rotateZ.o" "AmandaRN.phl[256]";
-connectAttr "L_ring_4_control_scaleX.o" "AmandaRN.phl[257]";
-connectAttr "L_ring_4_control_scaleY.o" "AmandaRN.phl[258]";
-connectAttr "L_ring_4_control_scaleZ.o" "AmandaRN.phl[259]";
-connectAttr "L_pinky_2_control_scaleX.o" "AmandaRN.phl[260]";
-connectAttr "L_pinky_2_control_scaleY.o" "AmandaRN.phl[261]";
-connectAttr "L_pinky_2_control_scaleZ.o" "AmandaRN.phl[262]";
-connectAttr "L_pinky_2_control_translateX.o" "AmandaRN.phl[263]";
-connectAttr "L_pinky_2_control_translateY.o" "AmandaRN.phl[264]";
-connectAttr "L_pinky_2_control_translateZ.o" "AmandaRN.phl[265]";
-connectAttr "L_pinky_2_control_rotateX.o" "AmandaRN.phl[266]";
-connectAttr "L_pinky_2_control_rotateY.o" "AmandaRN.phl[267]";
-connectAttr "L_pinky_2_control_rotateZ.o" "AmandaRN.phl[268]";
-connectAttr "L_pinky_3_control_translateX.o" "AmandaRN.phl[269]";
-connectAttr "L_pinky_3_control_translateY.o" "AmandaRN.phl[270]";
-connectAttr "L_pinky_3_control_translateZ.o" "AmandaRN.phl[271]";
-connectAttr "L_pinky_3_control_rotateX.o" "AmandaRN.phl[272]";
-connectAttr "L_pinky_3_control_rotateY.o" "AmandaRN.phl[273]";
-connectAttr "L_pinky_3_control_rotateZ.o" "AmandaRN.phl[274]";
-connectAttr "L_pinky_3_control_scaleX.o" "AmandaRN.phl[275]";
-connectAttr "L_pinky_3_control_scaleY.o" "AmandaRN.phl[276]";
-connectAttr "L_pinky_3_control_scaleZ.o" "AmandaRN.phl[277]";
-connectAttr "L_pinky_4_control_translateX.o" "AmandaRN.phl[278]";
-connectAttr "L_pinky_4_control_translateY.o" "AmandaRN.phl[279]";
-connectAttr "L_pinky_4_control_translateZ.o" "AmandaRN.phl[280]";
-connectAttr "L_pinky_4_control_rotateX.o" "AmandaRN.phl[281]";
-connectAttr "L_pinky_4_control_rotateY.o" "AmandaRN.phl[282]";
-connectAttr "L_pinky_4_control_rotateZ.o" "AmandaRN.phl[283]";
-connectAttr "L_pinky_4_control_scaleX.o" "AmandaRN.phl[284]";
-connectAttr "L_pinky_4_control_scaleY.o" "AmandaRN.phl[285]";
-connectAttr "L_pinky_4_control_scaleZ.o" "AmandaRN.phl[286]";
-connectAttr "L_foot_1_control_translateX.o" "AmandaRN.phl[287]";
-connectAttr "L_foot_1_control_translateY.o" "AmandaRN.phl[288]";
-connectAttr "L_foot_1_control_translateZ.o" "AmandaRN.phl[289]";
-connectAttr "L_foot_1_control_rotateX.o" "AmandaRN.phl[290]";
-connectAttr "L_foot_1_control_rotateY.o" "AmandaRN.phl[291]";
-connectAttr "L_foot_1_control_rotateZ.o" "AmandaRN.phl[292]";
-connectAttr "L_foot_2_control_translateX.o" "AmandaRN.phl[293]";
-connectAttr "L_foot_2_control_translateY.o" "AmandaRN.phl[294]";
-connectAttr "L_foot_2_control_translateZ.o" "AmandaRN.phl[295]";
-connectAttr "L_foot_2_control_rotateX.o" "AmandaRN.phl[296]";
-connectAttr "L_foot_2_control_rotateY.o" "AmandaRN.phl[297]";
-connectAttr "L_foot_2_control_rotateZ.o" "AmandaRN.phl[298]";
-connectAttr "M_spine_ik_2_control_scaleX.o" "AmandaRN.phl[299]";
-connectAttr "M_spine_ik_2_control_scaleZ.o" "AmandaRN.phl[300]";
-connectAttr "M_spine_ik_2_control_translateX.o" "AmandaRN.phl[301]";
-connectAttr "M_spine_ik_2_control_translateY.o" "AmandaRN.phl[302]";
-connectAttr "M_spine_ik_2_control_translateZ.o" "AmandaRN.phl[303]";
-connectAttr "M_spine_ik_2_control_rotateX.o" "AmandaRN.phl[304]";
-connectAttr "M_spine_ik_2_control_rotateY.o" "AmandaRN.phl[305]";
-connectAttr "M_spine_ik_2_control_rotateZ.o" "AmandaRN.phl[306]";
-connectAttr "M_spine_ik_3_control_scaleX.o" "AmandaRN.phl[307]";
-connectAttr "M_spine_ik_3_control_scaleZ.o" "AmandaRN.phl[308]";
-connectAttr "M_spine_ik_3_control_translateX.o" "AmandaRN.phl[309]";
-connectAttr "M_spine_ik_3_control_translateY.o" "AmandaRN.phl[310]";
-connectAttr "M_spine_ik_3_control_translateZ.o" "AmandaRN.phl[311]";
-connectAttr "M_spine_ik_3_control_rotateX.o" "AmandaRN.phl[312]";
-connectAttr "M_spine_ik_3_control_rotateZ.o" "AmandaRN.phl[313]";
-connectAttr "M_spine_ik_3_control_rotateY.o" "AmandaRN.phl[314]";
-connectAttr "M_neck_control_translateX.o" "AmandaRN.phl[315]";
-connectAttr "M_neck_control_translateY.o" "AmandaRN.phl[316]";
-connectAttr "M_neck_control_translateZ.o" "AmandaRN.phl[317]";
-connectAttr "M_neck_control_rotateZ.o" "AmandaRN.phl[318]";
-connectAttr "M_neck_control_rotateX.o" "AmandaRN.phl[319]";
-connectAttr "M_neck_control_rotateY.o" "AmandaRN.phl[320]";
-connectAttr "M_neck_control_scaleX.o" "AmandaRN.phl[321]";
-connectAttr "M_neck_control_scaleY.o" "AmandaRN.phl[322]";
-connectAttr "M_neck_control_scaleZ.o" "AmandaRN.phl[323]";
-connectAttr "M_head_control_parent.o" "AmandaRN.phl[324]";
-connectAttr "M_head_control_translateX.o" "AmandaRN.phl[325]";
-connectAttr "M_head_control_translateY.o" "AmandaRN.phl[326]";
-connectAttr "M_head_control_translateZ.o" "AmandaRN.phl[327]";
-connectAttr "M_head_control_rotateX.o" "AmandaRN.phl[328]";
-connectAttr "M_head_control_rotateY.o" "AmandaRN.phl[329]";
-connectAttr "M_head_control_rotateZ.o" "AmandaRN.phl[330]";
-connectAttr "M_head_control_scaleX.o" "AmandaRN.phl[331]";
-connectAttr "M_head_control_scaleY.o" "AmandaRN.phl[332]";
-connectAttr "M_head_control_scaleZ.o" "AmandaRN.phl[333]";
-connectAttr "L_shoulder_control_rotateY.o" "AmandaRN.phl[334]";
-connectAttr "L_shoulder_control_rotateX.o" "AmandaRN.phl[335]";
-connectAttr "L_shoulder_control_rotateZ.o" "AmandaRN.phl[336]";
-connectAttr "L_shoulder_control_translateX.o" "AmandaRN.phl[337]";
-connectAttr "L_shoulder_control_translateY.o" "AmandaRN.phl[338]";
-connectAttr "L_shoulder_control_translateZ.o" "AmandaRN.phl[339]";
-connectAttr "R_shoulder_control_rotateX.o" "AmandaRN.phl[340]";
-connectAttr "R_shoulder_control_rotateY.o" "AmandaRN.phl[341]";
-connectAttr "R_shoulder_control_rotateZ.o" "AmandaRN.phl[342]";
-connectAttr "R_shoulder_control_translateX.o" "AmandaRN.phl[343]";
-connectAttr "R_shoulder_control_translateY.o" "AmandaRN.phl[344]";
-connectAttr "R_shoulder_control_translateZ.o" "AmandaRN.phl[345]";
-connectAttr "M_SOG_control_translateY.o" "AmandaRN.phl[346]";
-connectAttr "M_SOG_control_translateZ.o" "AmandaRN.phl[347]";
-connectAttr "M_SOG_control_translateX.o" "AmandaRN.phl[348]";
-connectAttr "M_SOG_control_rotateY.o" "AmandaRN.phl[349]";
-connectAttr "M_SOG_control_rotateX.o" "AmandaRN.phl[350]";
-connectAttr "M_SOG_control_rotateZ.o" "AmandaRN.phl[351]";
-connectAttr "M_SOG_control_saveVolume.o" "AmandaRN.phl[352]";
-connectAttr "M_spine_fk_1_control_rotateY.o" "AmandaRN.phl[353]";
-connectAttr "M_spine_fk_1_control_rotateX.o" "AmandaRN.phl[354]";
-connectAttr "M_spine_fk_1_control_rotateZ.o" "AmandaRN.phl[355]";
-connectAttr "M_spine_fk_1_control_translateX.o" "AmandaRN.phl[356]";
-connectAttr "M_spine_fk_1_control_translateY.o" "AmandaRN.phl[357]";
-connectAttr "M_spine_fk_1_control_translateZ.o" "AmandaRN.phl[358]";
-connectAttr "M_spine_fk_2_control_rotateY.o" "AmandaRN.phl[359]";
-connectAttr "M_spine_fk_2_control_rotateX.o" "AmandaRN.phl[360]";
-connectAttr "M_spine_fk_2_control_rotateZ.o" "AmandaRN.phl[361]";
-connectAttr "M_spine_fk_2_control_translateX.o" "AmandaRN.phl[362]";
-connectAttr "M_spine_fk_2_control_translateY.o" "AmandaRN.phl[363]";
-connectAttr "M_spine_fk_2_control_translateZ.o" "AmandaRN.phl[364]";
-connectAttr "M_spine_fk_3_control_rotateY.o" "AmandaRN.phl[365]";
-connectAttr "M_spine_fk_3_control_rotateX.o" "AmandaRN.phl[366]";
-connectAttr "M_spine_fk_3_control_rotateZ.o" "AmandaRN.phl[367]";
-connectAttr "M_spine_fk_3_control_translateX.o" "AmandaRN.phl[368]";
-connectAttr "M_spine_fk_3_control_translateY.o" "AmandaRN.phl[369]";
-connectAttr "M_spine_fk_3_control_translateZ.o" "AmandaRN.phl[370]";
-connectAttr "M_hip_control_rotateZ.o" "AmandaRN.phl[371]";
-connectAttr "M_hip_control_rotateX.o" "AmandaRN.phl[372]";
-connectAttr "M_hip_control_rotateY.o" "AmandaRN.phl[373]";
-connectAttr "M_hip_control_translateX.o" "AmandaRN.phl[374]";
-connectAttr "M_hip_control_translateY.o" "AmandaRN.phl[375]";
-connectAttr "M_hip_control_translateZ.o" "AmandaRN.phl[376]";
-connectAttr "R_leg_option_control_fingerAttribute.o" "AmandaRN.phl[377]";
-connectAttr "R_leg_option_control_scale1X.o" "AmandaRN.phl[378]";
-connectAttr "R_leg_option_control_scale1YZ.o" "AmandaRN.phl[379]";
-connectAttr "R_leg_option_control_scale2X.o" "AmandaRN.phl[380]";
-connectAttr "R_leg_option_control_scale2YZ.o" "AmandaRN.phl[381]";
-connectAttr "R_leg_option_control_ikfk.o" "AmandaRN.phl[382]";
-connectAttr "R_leg_option_control_thumb_1.o" "AmandaRN.phl[383]";
-connectAttr "R_leg_option_control_thumb_2.o" "AmandaRN.phl[384]";
-connectAttr "R_leg_option_control_thumb_spread.o" "AmandaRN.phl[385]";
-connectAttr "R_leg_option_control_thumb_twist.o" "AmandaRN.phl[386]";
-connectAttr "R_leg_option_control_index_1.o" "AmandaRN.phl[387]";
-connectAttr "R_leg_option_control_index_2.o" "AmandaRN.phl[388]";
-connectAttr "R_leg_option_control_index_spread.o" "AmandaRN.phl[389]";
-connectAttr "R_leg_option_control_index_twist.o" "AmandaRN.phl[390]";
-connectAttr "R_leg_option_control_mid_1.o" "AmandaRN.phl[391]";
-connectAttr "R_leg_option_control_mid_2.o" "AmandaRN.phl[392]";
-connectAttr "R_leg_option_control_mid_spread.o" "AmandaRN.phl[393]";
-connectAttr "R_leg_option_control_mid_twist.o" "AmandaRN.phl[394]";
-connectAttr "R_leg_option_control_ring_1.o" "AmandaRN.phl[395]";
-connectAttr "R_leg_option_control_ring_2.o" "AmandaRN.phl[396]";
-connectAttr "R_leg_option_control_ring_spread.o" "AmandaRN.phl[397]";
-connectAttr "R_leg_option_control_ring_twist.o" "AmandaRN.phl[398]";
-connectAttr "R_leg_option_control_pinky_1.o" "AmandaRN.phl[399]";
-connectAttr "R_leg_option_control_pinky_2.o" "AmandaRN.phl[400]";
-connectAttr "R_leg_option_control_pinky_spread.o" "AmandaRN.phl[401]";
-connectAttr "R_leg_option_control_pinky_twist.o" "AmandaRN.phl[402]";
-connectAttr "L_leg_option_control_fingerAttribute.o" "AmandaRN.phl[403]";
-connectAttr "L_leg_option_control_scale1X.o" "AmandaRN.phl[404]";
-connectAttr "L_leg_option_control_scale1YZ.o" "AmandaRN.phl[405]";
-connectAttr "L_leg_option_control_scale2X.o" "AmandaRN.phl[406]";
-connectAttr "L_leg_option_control_scale2YZ.o" "AmandaRN.phl[407]";
-connectAttr "L_leg_option_control_ikfk.o" "AmandaRN.phl[408]";
-connectAttr "L_leg_option_control_thumb_1.o" "AmandaRN.phl[409]";
-connectAttr "L_leg_option_control_thumb_2.o" "AmandaRN.phl[410]";
-connectAttr "L_leg_option_control_thumb_spread.o" "AmandaRN.phl[411]";
-connectAttr "L_leg_option_control_thumb_twist.o" "AmandaRN.phl[412]";
-connectAttr "L_leg_option_control_index_1.o" "AmandaRN.phl[413]";
-connectAttr "L_leg_option_control_index_2.o" "AmandaRN.phl[414]";
-connectAttr "L_leg_option_control_index_spread.o" "AmandaRN.phl[415]";
-connectAttr "L_leg_option_control_index_twist.o" "AmandaRN.phl[416]";
-connectAttr "L_leg_option_control_mid_1.o" "AmandaRN.phl[417]";
-connectAttr "L_leg_option_control_mid_2.o" "AmandaRN.phl[418]";
-connectAttr "L_leg_option_control_mid_spread.o" "AmandaRN.phl[419]";
-connectAttr "L_leg_option_control_mid_twist.o" "AmandaRN.phl[420]";
-connectAttr "L_leg_option_control_ring_1.o" "AmandaRN.phl[421]";
-connectAttr "L_leg_option_control_ring_2.o" "AmandaRN.phl[422]";
-connectAttr "L_leg_option_control_ring_spread.o" "AmandaRN.phl[423]";
-connectAttr "L_leg_option_control_ring_twist.o" "AmandaRN.phl[424]";
-connectAttr "L_leg_option_control_pinky_1.o" "AmandaRN.phl[425]";
-connectAttr "L_leg_option_control_pinky_2.o" "AmandaRN.phl[426]";
-connectAttr "L_leg_option_control_pinky_spread.o" "AmandaRN.phl[427]";
-connectAttr "L_leg_option_control_pinky_twist.o" "AmandaRN.phl[428]";
-connectAttr "R_arm_option_control_curl.o" "AmandaRN.phl[429]";
-connectAttr "R_arm_option_control_spread.o" "AmandaRN.phl[430]";
-connectAttr "R_arm_option_control_scale3X.o" "AmandaRN.phl[431]";
-connectAttr "R_arm_option_control_scale3YZ.o" "AmandaRN.phl[432]";
-connectAttr "R_arm_option_control_scale1X.o" "AmandaRN.phl[433]";
-connectAttr "R_arm_option_control_scale1YZ.o" "AmandaRN.phl[434]";
-connectAttr "R_arm_option_control_scale2X.o" "AmandaRN.phl[435]";
-connectAttr "R_arm_option_control_scale2YZ.o" "AmandaRN.phl[436]";
-connectAttr "R_arm_option_control_ikfk.o" "AmandaRN.phl[437]";
-connectAttr "R_arm_option_control_index_1.o" "AmandaRN.phl[438]";
-connectAttr "R_arm_option_control_index_2.o" "AmandaRN.phl[439]";
-connectAttr "R_arm_option_control_index_3.o" "AmandaRN.phl[440]";
-connectAttr "R_arm_option_control_index_4.o" "AmandaRN.phl[441]";
-connectAttr "R_arm_option_control_index_spread.o" "AmandaRN.phl[442]";
-connectAttr "R_arm_option_control_index_twist.o" "AmandaRN.phl[443]";
-connectAttr "R_arm_option_control_mid_1.o" "AmandaRN.phl[444]";
-connectAttr "R_arm_option_control_mid_2.o" "AmandaRN.phl[445]";
-connectAttr "R_arm_option_control_mid_3.o" "AmandaRN.phl[446]";
-connectAttr "R_arm_option_control_mid_4.o" "AmandaRN.phl[447]";
-connectAttr "R_arm_option_control_mid_spread.o" "AmandaRN.phl[448]";
-connectAttr "R_arm_option_control_mid_twist.o" "AmandaRN.phl[449]";
-connectAttr "R_arm_option_control_ring_1.o" "AmandaRN.phl[450]";
-connectAttr "R_arm_option_control_ring_2.o" "AmandaRN.phl[451]";
-connectAttr "R_arm_option_control_ring_3.o" "AmandaRN.phl[452]";
-connectAttr "R_arm_option_control_ring_4.o" "AmandaRN.phl[453]";
-connectAttr "R_arm_option_control_ring_spread.o" "AmandaRN.phl[454]";
-connectAttr "R_arm_option_control_ring_twist.o" "AmandaRN.phl[455]";
-connectAttr "R_arm_option_control_pinky_1.o" "AmandaRN.phl[456]";
-connectAttr "R_arm_option_control_pinky_2.o" "AmandaRN.phl[457]";
-connectAttr "R_arm_option_control_pinky_3.o" "AmandaRN.phl[458]";
-connectAttr "R_arm_option_control_pinky_4.o" "AmandaRN.phl[459]";
-connectAttr "R_arm_option_control_pinky_spread.o" "AmandaRN.phl[460]";
-connectAttr "R_arm_option_control_pinky_twist.o" "AmandaRN.phl[461]";
-connectAttr "R_arm_option_control_thumb_1.o" "AmandaRN.phl[462]";
-connectAttr "R_arm_option_control_thumb_spread.o" "AmandaRN.phl[463]";
-connectAttr "R_arm_option_control_thumb_twist.o" "AmandaRN.phl[464]";
-connectAttr "R_arm_option_control_thumb_2.o" "AmandaRN.phl[465]";
-connectAttr "R_arm_option_control_thumb_3.o" "AmandaRN.phl[466]";
-connectAttr "L_arm_option_control_curl.o" "AmandaRN.phl[467]";
-connectAttr "L_arm_option_control_spread.o" "AmandaRN.phl[468]";
-connectAttr "L_arm_option_control_scale3X.o" "AmandaRN.phl[469]";
-connectAttr "L_arm_option_control_scale3YZ.o" "AmandaRN.phl[470]";
-connectAttr "L_arm_option_control_scale1X.o" "AmandaRN.phl[471]";
-connectAttr "L_arm_option_control_scale1YZ.o" "AmandaRN.phl[472]";
-connectAttr "L_arm_option_control_scale2X.o" "AmandaRN.phl[473]";
-connectAttr "L_arm_option_control_scale2YZ.o" "AmandaRN.phl[474]";
-connectAttr "L_arm_option_control_ikfk.o" "AmandaRN.phl[475]";
-connectAttr "L_arm_option_control_thumb_twist.o" "AmandaRN.phl[476]";
-connectAttr "L_arm_option_control_thumb_spread.o" "AmandaRN.phl[477]";
-connectAttr "L_arm_option_control_thumb_1.o" "AmandaRN.phl[478]";
-connectAttr "L_arm_option_control_index_1.o" "AmandaRN.phl[479]";
-connectAttr "L_arm_option_control_index_2.o" "AmandaRN.phl[480]";
-connectAttr "L_arm_option_control_thumb_2.o" "AmandaRN.phl[481]";
-connectAttr "L_arm_option_control_thumb_3.o" "AmandaRN.phl[482]";
-connectAttr "L_arm_option_control_index_spread.o" "AmandaRN.phl[483]";
-connectAttr "L_arm_option_control_index_twist.o" "AmandaRN.phl[484]";
-connectAttr "L_arm_option_control_index_3.o" "AmandaRN.phl[485]";
-connectAttr "L_arm_option_control_index_4.o" "AmandaRN.phl[486]";
-connectAttr "L_arm_option_control_mid_1.o" "AmandaRN.phl[487]";
-connectAttr "L_arm_option_control_ring_1.o" "AmandaRN.phl[488]";
-connectAttr "L_arm_option_control_pinky_1.o" "AmandaRN.phl[489]";
-connectAttr "L_arm_option_control_mid_2.o" "AmandaRN.phl[490]";
-connectAttr "L_arm_option_control_mid_3.o" "AmandaRN.phl[491]";
-connectAttr "L_arm_option_control_mid_4.o" "AmandaRN.phl[492]";
-connectAttr "L_arm_option_control_mid_spread.o" "AmandaRN.phl[493]";
-connectAttr "L_arm_option_control_mid_twist.o" "AmandaRN.phl[494]";
-connectAttr "L_arm_option_control_ring_2.o" "AmandaRN.phl[495]";
-connectAttr "L_arm_option_control_ring_3.o" "AmandaRN.phl[496]";
-connectAttr "L_arm_option_control_ring_4.o" "AmandaRN.phl[497]";
-connectAttr "L_arm_option_control_ring_spread.o" "AmandaRN.phl[498]";
-connectAttr "L_arm_option_control_ring_twist.o" "AmandaRN.phl[499]";
-connectAttr "L_arm_option_control_pinky_2.o" "AmandaRN.phl[500]";
-connectAttr "L_arm_option_control_pinky_3.o" "AmandaRN.phl[501]";
-connectAttr "L_arm_option_control_pinky_4.o" "AmandaRN.phl[502]";
-connectAttr "L_arm_option_control_pinky_spread.o" "AmandaRN.phl[503]";
-connectAttr "L_arm_option_control_pinky_twist.o" "AmandaRN.phl[504]";
-connectAttr "R_arm_ik_control_____.o" "AmandaRN.phl[505]";
-connectAttr "R_arm_ik_control_parent.o" "AmandaRN.phl[506]";
-connectAttr "R_arm_ik_control_stretch.o" "AmandaRN.phl[507]";
-connectAttr "R_arm_ik_control_squash.o" "AmandaRN.phl[508]";
-connectAttr "R_arm_ik_control_saveVolume.o" "AmandaRN.phl[509]";
-connectAttr "R_arm_ik_control_translateX.o" "AmandaRN.phl[510]";
-connectAttr "R_arm_ik_control_translateY.o" "AmandaRN.phl[511]";
-connectAttr "R_arm_ik_control_translateZ.o" "AmandaRN.phl[512]";
-connectAttr "R_arm_ik_control_rotateX.o" "AmandaRN.phl[513]";
-connectAttr "R_arm_ik_control_rotateY.o" "AmandaRN.phl[514]";
-connectAttr "R_arm_ik_control_rotateZ.o" "AmandaRN.phl[515]";
-connectAttr "R_arm_ik_polevector_control_parent.o" "AmandaRN.phl[516]";
-connectAttr "R_arm_ik_polevector_control_snap.o" "AmandaRN.phl[517]";
-connectAttr "R_arm_ik_polevector_control_squash.o" "AmandaRN.phl[518]";
-connectAttr "R_arm_ik_polevector_control_stretch.o" "AmandaRN.phl[519]";
-connectAttr "R_arm_ik_polevector_control_saveVolume.o" "AmandaRN.phl[520]";
-connectAttr "R_arm_ik_polevector_control_translateX.o" "AmandaRN.phl[521]";
-connectAttr "R_arm_ik_polevector_control_translateY.o" "AmandaRN.phl[522]";
-connectAttr "R_arm_ik_polevector_control_translateZ.o" "AmandaRN.phl[523]";
-connectAttr "R_arm_fk_1_control_parent.o" "AmandaRN.phl[524]";
-connectAttr "R_arm_fk_1_control_rotate_order.o" "AmandaRN.phl[525]";
-connectAttr "R_arm_fk_1_control_rotateZ.o" "AmandaRN.phl[526]";
-connectAttr "R_arm_fk_1_control_rotateX.o" "AmandaRN.phl[527]";
-connectAttr "R_arm_fk_1_control_rotateY.o" "AmandaRN.phl[528]";
-connectAttr "R_arm_fk_2_control_rotateZ.o" "AmandaRN.phl[529]";
-connectAttr "R_arm_fk_3_control_rotate_order.o" "AmandaRN.phl[530]";
-connectAttr "R_arm_fk_3_control_rotateX.o" "AmandaRN.phl[531]";
-connectAttr "R_arm_fk_3_control_rotateY.o" "AmandaRN.phl[532]";
-connectAttr "R_arm_fk_3_control_rotateZ.o" "AmandaRN.phl[533]";
-connectAttr "L_arm_ik_control_____.o" "AmandaRN.phl[534]";
-connectAttr "L_arm_ik_control_parent.o" "AmandaRN.phl[535]";
-connectAttr "L_arm_ik_control_stretch.o" "AmandaRN.phl[536]";
-connectAttr "L_arm_ik_control_squash.o" "AmandaRN.phl[537]";
-connectAttr "L_arm_ik_control_saveVolume.o" "AmandaRN.phl[538]";
-connectAttr "L_arm_ik_control_translateX.o" "AmandaRN.phl[539]";
-connectAttr "L_arm_ik_control_translateY.o" "AmandaRN.phl[540]";
-connectAttr "L_arm_ik_control_translateZ.o" "AmandaRN.phl[541]";
-connectAttr "L_arm_ik_control_rotateX.o" "AmandaRN.phl[542]";
-connectAttr "L_arm_ik_control_rotateY.o" "AmandaRN.phl[543]";
-connectAttr "L_arm_ik_control_rotateZ.o" "AmandaRN.phl[544]";
-connectAttr "L_arm_ik_polevector_control_parent.o" "AmandaRN.phl[545]";
-connectAttr "L_arm_ik_polevector_control_snap.o" "AmandaRN.phl[546]";
-connectAttr "L_arm_ik_polevector_control_squash.o" "AmandaRN.phl[547]";
-connectAttr "L_arm_ik_polevector_control_stretch.o" "AmandaRN.phl[548]";
-connectAttr "L_arm_ik_polevector_control_saveVolume.o" "AmandaRN.phl[549]";
-connectAttr "L_arm_ik_polevector_control_translateX.o" "AmandaRN.phl[550]";
-connectAttr "L_arm_ik_polevector_control_translateY.o" "AmandaRN.phl[551]";
-connectAttr "L_arm_ik_polevector_control_translateZ.o" "AmandaRN.phl[552]";
-connectAttr "L_arm_fk_1_control_parent.o" "AmandaRN.phl[553]";
-connectAttr "L_arm_fk_1_control_rotate_order.o" "AmandaRN.phl[554]";
-connectAttr "L_arm_fk_1_control_rotateX.o" "AmandaRN.phl[555]";
-connectAttr "L_arm_fk_1_control_rotateY.o" "AmandaRN.phl[556]";
-connectAttr "L_arm_fk_1_control_rotateZ.o" "AmandaRN.phl[557]";
-connectAttr "L_arm_fk_2_control_rotateZ.o" "AmandaRN.phl[558]";
-connectAttr "L_arm_fk_3_control_rotate_order.o" "AmandaRN.phl[559]";
-connectAttr "L_arm_fk_3_control_rotateX.o" "AmandaRN.phl[560]";
-connectAttr "L_arm_fk_3_control_rotateY.o" "AmandaRN.phl[561]";
-connectAttr "L_arm_fk_3_control_rotateZ.o" "AmandaRN.phl[562]";
-connectAttr "L_leg_ik_control_____.o" "AmandaRN.phl[563]";
-connectAttr "L_leg_ik_control_parent.o" "AmandaRN.phl[564]";
-connectAttr "L_leg_ik_control_stretch.o" "AmandaRN.phl[565]";
-connectAttr "L_leg_ik_control_squash.o" "AmandaRN.phl[566]";
-connectAttr "L_leg_ik_control_saveVolume.o" "AmandaRN.phl[567]";
-connectAttr "L_leg_ik_control_footRoll.o" "AmandaRN.phl[568]";
-connectAttr "L_leg_ik_control_side.o" "AmandaRN.phl[569]";
-connectAttr "L_leg_ik_control_footRollWeight.o" "AmandaRN.phl[570]";
-connectAttr "L_leg_ik_control_heelPivot.o" "AmandaRN.phl[571]";
-connectAttr "L_leg_ik_control_tipPivot.o" "AmandaRN.phl[572]";
-connectAttr "L_leg_ik_control_toesPivot.o" "AmandaRN.phl[573]";
-connectAttr "L_leg_ik_control_translateY.o" "AmandaRN.phl[574]";
-connectAttr "L_leg_ik_control_translateZ.o" "AmandaRN.phl[575]";
-connectAttr "L_leg_ik_control_translateX.o" "AmandaRN.phl[576]";
-connectAttr "L_leg_ik_control_rotateX.o" "AmandaRN.phl[577]";
-connectAttr "L_leg_ik_control_rotateY.o" "AmandaRN.phl[578]";
-connectAttr "L_leg_ik_control_rotateZ.o" "AmandaRN.phl[579]";
-connectAttr "L_leg_ik_polevector_control_parent.o" "AmandaRN.phl[580]";
-connectAttr "L_leg_ik_polevector_control_snap.o" "AmandaRN.phl[581]";
-connectAttr "L_leg_ik_polevector_control_squash.o" "AmandaRN.phl[582]";
-connectAttr "L_leg_ik_polevector_control_stretch.o" "AmandaRN.phl[583]";
-connectAttr "L_leg_ik_polevector_control_saveVolume.o" "AmandaRN.phl[584]";
-connectAttr "L_leg_ik_polevector_control_translateY.o" "AmandaRN.phl[585]";
-connectAttr "L_leg_ik_polevector_control_translateZ.o" "AmandaRN.phl[586]";
-connectAttr "L_leg_ik_polevector_control_translateX.o" "AmandaRN.phl[587]";
-connectAttr "L_leg_fk_1_control_parent.o" "AmandaRN.phl[588]";
-connectAttr "L_leg_fk_1_control_rotate_order.o" "AmandaRN.phl[589]";
-connectAttr "L_leg_fk_1_control_rotateX.o" "AmandaRN.phl[590]";
-connectAttr "L_leg_fk_1_control_rotateY.o" "AmandaRN.phl[591]";
-connectAttr "L_leg_fk_1_control_rotateZ.o" "AmandaRN.phl[592]";
-connectAttr "L_leg_fk_2_control_rotateZ.o" "AmandaRN.phl[593]";
-connectAttr "L_leg_fk_3_control_rotate_order.o" "AmandaRN.phl[594]";
-connectAttr "L_leg_fk_3_control_rotateX.o" "AmandaRN.phl[595]";
-connectAttr "L_leg_fk_3_control_rotateY.o" "AmandaRN.phl[596]";
-connectAttr "L_leg_fk_3_control_rotateZ.o" "AmandaRN.phl[597]";
-connectAttr "R_leg_ik_control_____.o" "AmandaRN.phl[598]";
-connectAttr "R_leg_ik_control_parent.o" "AmandaRN.phl[599]";
-connectAttr "R_leg_ik_control_stretch.o" "AmandaRN.phl[600]";
-connectAttr "R_leg_ik_control_squash.o" "AmandaRN.phl[601]";
-connectAttr "R_leg_ik_control_saveVolume.o" "AmandaRN.phl[602]";
-connectAttr "R_leg_ik_control_footRoll.o" "AmandaRN.phl[603]";
-connectAttr "R_leg_ik_control_side.o" "AmandaRN.phl[604]";
-connectAttr "R_leg_ik_control_footRollWeight.o" "AmandaRN.phl[605]";
-connectAttr "R_leg_ik_control_heelPivot.o" "AmandaRN.phl[606]";
-connectAttr "R_leg_ik_control_tipPivot.o" "AmandaRN.phl[607]";
-connectAttr "R_leg_ik_control_toesPivot.o" "AmandaRN.phl[608]";
-connectAttr "R_leg_ik_control_translateZ.o" "AmandaRN.phl[609]";
-connectAttr "R_leg_ik_control_translateX.o" "AmandaRN.phl[610]";
-connectAttr "R_leg_ik_control_translateY.o" "AmandaRN.phl[611]";
-connectAttr "R_leg_ik_control_rotateY.o" "AmandaRN.phl[612]";
-connectAttr "R_leg_ik_control_rotateX.o" "AmandaRN.phl[613]";
-connectAttr "R_leg_ik_control_rotateZ.o" "AmandaRN.phl[614]";
-connectAttr "R_leg_ik_polevector_control_parent.o" "AmandaRN.phl[615]";
-connectAttr "R_leg_ik_polevector_control_snap.o" "AmandaRN.phl[616]";
-connectAttr "R_leg_ik_polevector_control_squash.o" "AmandaRN.phl[617]";
-connectAttr "R_leg_ik_polevector_control_stretch.o" "AmandaRN.phl[618]";
-connectAttr "R_leg_ik_polevector_control_saveVolume.o" "AmandaRN.phl[619]";
-connectAttr "R_leg_ik_polevector_control_translateZ.o" "AmandaRN.phl[620]";
-connectAttr "R_leg_ik_polevector_control_translateX.o" "AmandaRN.phl[621]";
-connectAttr "R_leg_ik_polevector_control_translateY.o" "AmandaRN.phl[622]";
-connectAttr "R_leg_fk_1_control_parent.o" "AmandaRN.phl[623]";
-connectAttr "R_leg_fk_1_control_rotate_order.o" "AmandaRN.phl[624]";
-connectAttr "R_leg_fk_1_control_rotateX.o" "AmandaRN.phl[625]";
-connectAttr "R_leg_fk_1_control_rotateY.o" "AmandaRN.phl[626]";
-connectAttr "R_leg_fk_1_control_rotateZ.o" "AmandaRN.phl[627]";
-connectAttr "R_leg_fk_2_control_rotateZ.o" "AmandaRN.phl[628]";
-connectAttr "R_leg_fk_3_control_rotate_order.o" "AmandaRN.phl[629]";
-connectAttr "R_leg_fk_3_control_rotateX.o" "AmandaRN.phl[630]";
-connectAttr "R_leg_fk_3_control_rotateY.o" "AmandaRN.phl[631]";
-connectAttr "R_leg_fk_3_control_rotateZ.o" "AmandaRN.phl[632]";
-connectAttr "R_arm_1_stretchRig_1_control_scaleX.o" "AmandaRN.phl[633]";
-connectAttr "R_arm_1_stretchRig_1_control_scaleY.o" "AmandaRN.phl[634]";
-connectAttr "R_arm_1_stretchRig_1_control_scaleZ.o" "AmandaRN.phl[635]";
-connectAttr "R_arm_1_stretchRig_1_control_translateX.o" "AmandaRN.phl[636]";
-connectAttr "R_arm_1_stretchRig_1_control_translateY.o" "AmandaRN.phl[637]";
-connectAttr "R_arm_1_stretchRig_1_control_translateZ.o" "AmandaRN.phl[638]";
-connectAttr "R_arm_1_stretchRig_1_control_rotateX.o" "AmandaRN.phl[639]";
-connectAttr "R_arm_1_stretchRig_1_control_rotateY.o" "AmandaRN.phl[640]";
-connectAttr "R_arm_1_stretchRig_1_control_rotateZ.o" "AmandaRN.phl[641]";
-connectAttr "R_arm_1_stretchRig_2_control_scaleX.o" "AmandaRN.phl[642]";
-connectAttr "R_arm_1_stretchRig_2_control_scaleY.o" "AmandaRN.phl[643]";
-connectAttr "R_arm_1_stretchRig_2_control_scaleZ.o" "AmandaRN.phl[644]";
-connectAttr "R_arm_1_stretchRig_2_control_translateX.o" "AmandaRN.phl[645]";
-connectAttr "R_arm_1_stretchRig_2_control_translateY.o" "AmandaRN.phl[646]";
-connectAttr "R_arm_1_stretchRig_2_control_translateZ.o" "AmandaRN.phl[647]";
-connectAttr "R_arm_1_stretchRig_2_control_rotateX.o" "AmandaRN.phl[648]";
-connectAttr "R_arm_1_stretchRig_2_control_rotateY.o" "AmandaRN.phl[649]";
-connectAttr "R_arm_1_stretchRig_2_control_rotateZ.o" "AmandaRN.phl[650]";
-connectAttr "R_arm_2_stretchRig_1_control_scaleX.o" "AmandaRN.phl[651]";
-connectAttr "R_arm_2_stretchRig_1_control_scaleY.o" "AmandaRN.phl[652]";
-connectAttr "R_arm_2_stretchRig_1_control_scaleZ.o" "AmandaRN.phl[653]";
-connectAttr "R_arm_2_stretchRig_1_control_translateX.o" "AmandaRN.phl[654]";
-connectAttr "R_arm_2_stretchRig_1_control_translateY.o" "AmandaRN.phl[655]";
-connectAttr "R_arm_2_stretchRig_1_control_translateZ.o" "AmandaRN.phl[656]";
-connectAttr "R_arm_2_stretchRig_1_control_rotateX.o" "AmandaRN.phl[657]";
-connectAttr "R_arm_2_stretchRig_1_control_rotateY.o" "AmandaRN.phl[658]";
-connectAttr "R_arm_2_stretchRig_1_control_rotateZ.o" "AmandaRN.phl[659]";
-connectAttr "R_arm_2_stretchRig_2_control_scaleX.o" "AmandaRN.phl[660]";
-connectAttr "R_arm_2_stretchRig_2_control_scaleY.o" "AmandaRN.phl[661]";
-connectAttr "R_arm_2_stretchRig_2_control_scaleZ.o" "AmandaRN.phl[662]";
-connectAttr "R_arm_2_stretchRig_2_control_translateX.o" "AmandaRN.phl[663]";
-connectAttr "R_arm_2_stretchRig_2_control_translateY.o" "AmandaRN.phl[664]";
-connectAttr "R_arm_2_stretchRig_2_control_translateZ.o" "AmandaRN.phl[665]";
-connectAttr "R_arm_2_stretchRig_2_control_rotateX.o" "AmandaRN.phl[666]";
-connectAttr "R_arm_2_stretchRig_2_control_rotateY.o" "AmandaRN.phl[667]";
-connectAttr "R_arm_2_stretchRig_2_control_rotateZ.o" "AmandaRN.phl[668]";
-connectAttr "R_arm_2_stretchRig_3_control_translateX.o" "AmandaRN.phl[669]";
-connectAttr "R_arm_2_stretchRig_3_control_translateY.o" "AmandaRN.phl[670]";
-connectAttr "R_arm_2_stretchRig_3_control_translateZ.o" "AmandaRN.phl[671]";
-connectAttr "R_arm_2_stretchRig_3_control_rotateX.o" "AmandaRN.phl[672]";
-connectAttr "R_arm_2_stretchRig_3_control_rotateY.o" "AmandaRN.phl[673]";
-connectAttr "R_arm_2_stretchRig_3_control_rotateZ.o" "AmandaRN.phl[674]";
-connectAttr "R_arm_2_stretchRig_3_control_scaleX.o" "AmandaRN.phl[675]";
-connectAttr "R_arm_2_stretchRig_3_control_scaleY.o" "AmandaRN.phl[676]";
-connectAttr "R_arm_2_stretchRig_3_control_scaleZ.o" "AmandaRN.phl[677]";
-connectAttr "L_arm_1_stretchRig_1_control_scaleX.o" "AmandaRN.phl[678]";
-connectAttr "L_arm_1_stretchRig_1_control_scaleY.o" "AmandaRN.phl[679]";
-connectAttr "L_arm_1_stretchRig_1_control_scaleZ.o" "AmandaRN.phl[680]";
-connectAttr "L_arm_1_stretchRig_1_control_translateX.o" "AmandaRN.phl[681]";
-connectAttr "L_arm_1_stretchRig_1_control_translateY.o" "AmandaRN.phl[682]";
-connectAttr "L_arm_1_stretchRig_1_control_translateZ.o" "AmandaRN.phl[683]";
-connectAttr "L_arm_1_stretchRig_1_control_rotateX.o" "AmandaRN.phl[684]";
-connectAttr "L_arm_1_stretchRig_1_control_rotateY.o" "AmandaRN.phl[685]";
-connectAttr "L_arm_1_stretchRig_1_control_rotateZ.o" "AmandaRN.phl[686]";
-connectAttr "L_arm_1_stretchRig_2_control_scaleX.o" "AmandaRN.phl[687]";
-connectAttr "L_arm_1_stretchRig_2_control_scaleY.o" "AmandaRN.phl[688]";
-connectAttr "L_arm_1_stretchRig_2_control_scaleZ.o" "AmandaRN.phl[689]";
-connectAttr "L_arm_1_stretchRig_2_control_translateX.o" "AmandaRN.phl[690]";
-connectAttr "L_arm_1_stretchRig_2_control_translateY.o" "AmandaRN.phl[691]";
-connectAttr "L_arm_1_stretchRig_2_control_translateZ.o" "AmandaRN.phl[692]";
-connectAttr "L_arm_1_stretchRig_2_control_rotateX.o" "AmandaRN.phl[693]";
-connectAttr "L_arm_1_stretchRig_2_control_rotateY.o" "AmandaRN.phl[694]";
-connectAttr "L_arm_1_stretchRig_2_control_rotateZ.o" "AmandaRN.phl[695]";
-connectAttr "L_arm_2_stretchRig_1_control_scaleX.o" "AmandaRN.phl[696]";
-connectAttr "L_arm_2_stretchRig_1_control_scaleY.o" "AmandaRN.phl[697]";
-connectAttr "L_arm_2_stretchRig_1_control_scaleZ.o" "AmandaRN.phl[698]";
-connectAttr "L_arm_2_stretchRig_1_control_translateX.o" "AmandaRN.phl[699]";
-connectAttr "L_arm_2_stretchRig_1_control_translateY.o" "AmandaRN.phl[700]";
-connectAttr "L_arm_2_stretchRig_1_control_translateZ.o" "AmandaRN.phl[701]";
-connectAttr "L_arm_2_stretchRig_1_control_rotateX.o" "AmandaRN.phl[702]";
-connectAttr "L_arm_2_stretchRig_1_control_rotateY.o" "AmandaRN.phl[703]";
-connectAttr "L_arm_2_stretchRig_1_control_rotateZ.o" "AmandaRN.phl[704]";
-connectAttr "L_arm_2_stretchRig_2_control_scaleX.o" "AmandaRN.phl[705]";
-connectAttr "L_arm_2_stretchRig_2_control_scaleY.o" "AmandaRN.phl[706]";
-connectAttr "L_arm_2_stretchRig_2_control_scaleZ.o" "AmandaRN.phl[707]";
-connectAttr "L_arm_2_stretchRig_2_control_translateX.o" "AmandaRN.phl[708]";
-connectAttr "L_arm_2_stretchRig_2_control_translateY.o" "AmandaRN.phl[709]";
-connectAttr "L_arm_2_stretchRig_2_control_translateZ.o" "AmandaRN.phl[710]";
-connectAttr "L_arm_2_stretchRig_2_control_rotateX.o" "AmandaRN.phl[711]";
-connectAttr "L_arm_2_stretchRig_2_control_rotateY.o" "AmandaRN.phl[712]";
-connectAttr "L_arm_2_stretchRig_2_control_rotateZ.o" "AmandaRN.phl[713]";
-connectAttr "R_leg_1_stretchRig_1_control_scaleX.o" "AmandaRN.phl[714]";
-connectAttr "R_leg_1_stretchRig_1_control_scaleY.o" "AmandaRN.phl[715]";
-connectAttr "R_leg_1_stretchRig_1_control_scaleZ.o" "AmandaRN.phl[716]";
-connectAttr "R_leg_1_stretchRig_1_control_translateX.o" "AmandaRN.phl[717]";
-connectAttr "R_leg_1_stretchRig_1_control_translateY.o" "AmandaRN.phl[718]";
-connectAttr "R_leg_1_stretchRig_1_control_translateZ.o" "AmandaRN.phl[719]";
-connectAttr "R_leg_1_stretchRig_1_control_rotateX.o" "AmandaRN.phl[720]";
-connectAttr "R_leg_1_stretchRig_1_control_rotateY.o" "AmandaRN.phl[721]";
-connectAttr "R_leg_1_stretchRig_1_control_rotateZ.o" "AmandaRN.phl[722]";
-connectAttr "R_leg_1_stretchRig_2_control_scaleX.o" "AmandaRN.phl[723]";
-connectAttr "R_leg_1_stretchRig_2_control_scaleY.o" "AmandaRN.phl[724]";
-connectAttr "R_leg_1_stretchRig_2_control_scaleZ.o" "AmandaRN.phl[725]";
-connectAttr "R_leg_1_stretchRig_2_control_translateX.o" "AmandaRN.phl[726]";
-connectAttr "R_leg_1_stretchRig_2_control_translateY.o" "AmandaRN.phl[727]";
-connectAttr "R_leg_1_stretchRig_2_control_translateZ.o" "AmandaRN.phl[728]";
-connectAttr "R_leg_1_stretchRig_2_control_rotateX.o" "AmandaRN.phl[729]";
-connectAttr "R_leg_1_stretchRig_2_control_rotateY.o" "AmandaRN.phl[730]";
-connectAttr "R_leg_1_stretchRig_2_control_rotateZ.o" "AmandaRN.phl[731]";
-connectAttr "R_leg_2_stretchRig_1_control_scaleX.o" "AmandaRN.phl[732]";
-connectAttr "R_leg_2_stretchRig_1_control_scaleY.o" "AmandaRN.phl[733]";
-connectAttr "R_leg_2_stretchRig_1_control_scaleZ.o" "AmandaRN.phl[734]";
-connectAttr "R_leg_2_stretchRig_1_control_translateX.o" "AmandaRN.phl[735]";
-connectAttr "R_leg_2_stretchRig_1_control_translateY.o" "AmandaRN.phl[736]";
-connectAttr "R_leg_2_stretchRig_1_control_translateZ.o" "AmandaRN.phl[737]";
-connectAttr "R_leg_2_stretchRig_1_control_rotateX.o" "AmandaRN.phl[738]";
-connectAttr "R_leg_2_stretchRig_1_control_rotateY.o" "AmandaRN.phl[739]";
-connectAttr "R_leg_2_stretchRig_1_control_rotateZ.o" "AmandaRN.phl[740]";
-connectAttr "R_leg_2_stretchRig_2_control_scaleX.o" "AmandaRN.phl[741]";
-connectAttr "R_leg_2_stretchRig_2_control_scaleY.o" "AmandaRN.phl[742]";
-connectAttr "R_leg_2_stretchRig_2_control_scaleZ.o" "AmandaRN.phl[743]";
-connectAttr "R_leg_2_stretchRig_2_control_translateX.o" "AmandaRN.phl[744]";
-connectAttr "R_leg_2_stretchRig_2_control_translateY.o" "AmandaRN.phl[745]";
-connectAttr "R_leg_2_stretchRig_2_control_translateZ.o" "AmandaRN.phl[746]";
-connectAttr "R_leg_2_stretchRig_2_control_rotateX.o" "AmandaRN.phl[747]";
-connectAttr "R_leg_2_stretchRig_2_control_rotateY.o" "AmandaRN.phl[748]";
-connectAttr "R_leg_2_stretchRig_2_control_rotateZ.o" "AmandaRN.phl[749]";
-connectAttr "R_leg_2_stretchRig_3_control_translateX.o" "AmandaRN.phl[750]";
-connectAttr "R_leg_2_stretchRig_3_control_translateY.o" "AmandaRN.phl[751]";
-connectAttr "R_leg_2_stretchRig_3_control_translateZ.o" "AmandaRN.phl[752]";
-connectAttr "R_leg_2_stretchRig_3_control_rotateX.o" "AmandaRN.phl[753]";
-connectAttr "R_leg_2_stretchRig_3_control_rotateY.o" "AmandaRN.phl[754]";
-connectAttr "R_leg_2_stretchRig_3_control_rotateZ.o" "AmandaRN.phl[755]";
-connectAttr "R_leg_2_stretchRig_3_control_scaleX.o" "AmandaRN.phl[756]";
-connectAttr "R_leg_2_stretchRig_3_control_scaleY.o" "AmandaRN.phl[757]";
-connectAttr "R_leg_2_stretchRig_3_control_scaleZ.o" "AmandaRN.phl[758]";
-connectAttr "L_leg_1_stretchRig_1_control_scaleX.o" "AmandaRN.phl[759]";
-connectAttr "L_leg_1_stretchRig_1_control_scaleY.o" "AmandaRN.phl[760]";
-connectAttr "L_leg_1_stretchRig_1_control_scaleZ.o" "AmandaRN.phl[761]";
-connectAttr "L_leg_1_stretchRig_1_control_translateX.o" "AmandaRN.phl[762]";
-connectAttr "L_leg_1_stretchRig_1_control_translateY.o" "AmandaRN.phl[763]";
-connectAttr "L_leg_1_stretchRig_1_control_translateZ.o" "AmandaRN.phl[764]";
-connectAttr "L_leg_1_stretchRig_1_control_rotateX.o" "AmandaRN.phl[765]";
-connectAttr "L_leg_1_stretchRig_1_control_rotateY.o" "AmandaRN.phl[766]";
-connectAttr "L_leg_1_stretchRig_1_control_rotateZ.o" "AmandaRN.phl[767]";
-connectAttr "L_leg_1_stretchRig_2_control_scaleX.o" "AmandaRN.phl[768]";
-connectAttr "L_leg_1_stretchRig_2_control_scaleY.o" "AmandaRN.phl[769]";
-connectAttr "L_leg_1_stretchRig_2_control_scaleZ.o" "AmandaRN.phl[770]";
-connectAttr "L_leg_1_stretchRig_2_control_rotateX.o" "AmandaRN.phl[771]";
-connectAttr "L_leg_1_stretchRig_2_control_rotateY.o" "AmandaRN.phl[772]";
-connectAttr "L_leg_1_stretchRig_2_control_rotateZ.o" "AmandaRN.phl[773]";
-connectAttr "L_leg_1_stretchRig_2_control_translateX.o" "AmandaRN.phl[774]";
-connectAttr "L_leg_1_stretchRig_2_control_translateY.o" "AmandaRN.phl[775]";
-connectAttr "L_leg_1_stretchRig_2_control_translateZ.o" "AmandaRN.phl[776]";
-connectAttr "L_leg_2_stretchRig_1_control_scaleX.o" "AmandaRN.phl[777]";
-connectAttr "L_leg_2_stretchRig_1_control_scaleY.o" "AmandaRN.phl[778]";
-connectAttr "L_leg_2_stretchRig_1_control_scaleZ.o" "AmandaRN.phl[779]";
-connectAttr "L_leg_2_stretchRig_1_control_rotateX.o" "AmandaRN.phl[780]";
-connectAttr "L_leg_2_stretchRig_1_control_rotateY.o" "AmandaRN.phl[781]";
-connectAttr "L_leg_2_stretchRig_1_control_rotateZ.o" "AmandaRN.phl[782]";
-connectAttr "L_leg_2_stretchRig_1_control_translateX.o" "AmandaRN.phl[783]";
-connectAttr "L_leg_2_stretchRig_1_control_translateY.o" "AmandaRN.phl[784]";
-connectAttr "L_leg_2_stretchRig_1_control_translateZ.o" "AmandaRN.phl[785]";
-connectAttr "L_leg_2_stretchRig_2_control_scaleX.o" "AmandaRN.phl[786]";
-connectAttr "L_leg_2_stretchRig_2_control_scaleY.o" "AmandaRN.phl[787]";
-connectAttr "L_leg_2_stretchRig_2_control_scaleZ.o" "AmandaRN.phl[788]";
-connectAttr "L_leg_2_stretchRig_2_control_rotateX.o" "AmandaRN.phl[789]";
-connectAttr "L_leg_2_stretchRig_2_control_rotateY.o" "AmandaRN.phl[790]";
-connectAttr "L_leg_2_stretchRig_2_control_rotateZ.o" "AmandaRN.phl[791]";
-connectAttr "L_leg_2_stretchRig_2_control_translateX.o" "AmandaRN.phl[792]";
-connectAttr "L_leg_2_stretchRig_2_control_translateY.o" "AmandaRN.phl[793]";
-connectAttr "L_leg_2_stretchRig_2_control_translateZ.o" "AmandaRN.phl[794]";
-connectAttr "L_leg_2_stretchRig_3_control_rotateX.o" "AmandaRN.phl[795]";
-connectAttr "L_leg_2_stretchRig_3_control_rotateY.o" "AmandaRN.phl[796]";
-connectAttr "L_leg_2_stretchRig_3_control_rotateZ.o" "AmandaRN.phl[797]";
-connectAttr "L_leg_2_stretchRig_3_control_translateX.o" "AmandaRN.phl[798]";
-connectAttr "L_leg_2_stretchRig_3_control_translateY.o" "AmandaRN.phl[799]";
-connectAttr "L_leg_2_stretchRig_3_control_translateZ.o" "AmandaRN.phl[800]";
-connectAttr "L_leg_2_stretchRig_3_control_scaleX.o" "AmandaRN.phl[801]";
-connectAttr "L_leg_2_stretchRig_3_control_scaleY.o" "AmandaRN.phl[802]";
-connectAttr "L_leg_2_stretchRig_3_control_scaleZ.o" "AmandaRN.phl[803]";
+connectAttr "R_index_2_control_scaleX.o" "AmandaRN.phl[35]";
+connectAttr "R_index_2_control_scaleY.o" "AmandaRN.phl[36]";
+connectAttr "R_index_2_control_scaleZ.o" "AmandaRN.phl[37]";
+connectAttr "R_index_2_control_translateX.o" "AmandaRN.phl[38]";
+connectAttr "R_index_2_control_translateY.o" "AmandaRN.phl[39]";
+connectAttr "R_index_2_control_translateZ.o" "AmandaRN.phl[40]";
+connectAttr "R_index_2_control_rotateX.o" "AmandaRN.phl[41]";
+connectAttr "R_index_2_control_rotateY.o" "AmandaRN.phl[42]";
+connectAttr "R_index_2_control_rotateZ.o" "AmandaRN.phl[43]";
+connectAttr "R_index_3_control_translateX.o" "AmandaRN.phl[44]";
+connectAttr "R_index_3_control_translateY.o" "AmandaRN.phl[45]";
+connectAttr "R_index_3_control_translateZ.o" "AmandaRN.phl[46]";
+connectAttr "R_index_3_control_rotateX.o" "AmandaRN.phl[47]";
+connectAttr "R_index_3_control_rotateY.o" "AmandaRN.phl[48]";
+connectAttr "R_index_3_control_rotateZ.o" "AmandaRN.phl[49]";
+connectAttr "R_index_3_control_scaleX.o" "AmandaRN.phl[50]";
+connectAttr "R_index_3_control_scaleY.o" "AmandaRN.phl[51]";
+connectAttr "R_index_3_control_scaleZ.o" "AmandaRN.phl[52]";
+connectAttr "R_index_4_control_translateX.o" "AmandaRN.phl[53]";
+connectAttr "R_index_4_control_translateY.o" "AmandaRN.phl[54]";
+connectAttr "R_index_4_control_translateZ.o" "AmandaRN.phl[55]";
+connectAttr "R_index_4_control_rotateX.o" "AmandaRN.phl[56]";
+connectAttr "R_index_4_control_rotateY.o" "AmandaRN.phl[57]";
+connectAttr "R_index_4_control_rotateZ.o" "AmandaRN.phl[58]";
+connectAttr "R_index_4_control_scaleX.o" "AmandaRN.phl[59]";
+connectAttr "R_index_4_control_scaleY.o" "AmandaRN.phl[60]";
+connectAttr "R_index_4_control_scaleZ.o" "AmandaRN.phl[61]";
+connectAttr "R_mid_2_control_scaleX.o" "AmandaRN.phl[62]";
+connectAttr "R_mid_2_control_scaleY.o" "AmandaRN.phl[63]";
+connectAttr "R_mid_2_control_scaleZ.o" "AmandaRN.phl[64]";
+connectAttr "R_mid_2_control_translateX.o" "AmandaRN.phl[65]";
+connectAttr "R_mid_2_control_translateY.o" "AmandaRN.phl[66]";
+connectAttr "R_mid_2_control_translateZ.o" "AmandaRN.phl[67]";
+connectAttr "R_mid_2_control_rotateX.o" "AmandaRN.phl[68]";
+connectAttr "R_mid_2_control_rotateY.o" "AmandaRN.phl[69]";
+connectAttr "R_mid_2_control_rotateZ.o" "AmandaRN.phl[70]";
+connectAttr "R_mid_3_control_translateX.o" "AmandaRN.phl[71]";
+connectAttr "R_mid_3_control_translateY.o" "AmandaRN.phl[72]";
+connectAttr "R_mid_3_control_translateZ.o" "AmandaRN.phl[73]";
+connectAttr "R_mid_3_control_rotateX.o" "AmandaRN.phl[74]";
+connectAttr "R_mid_3_control_rotateY.o" "AmandaRN.phl[75]";
+connectAttr "R_mid_3_control_rotateZ.o" "AmandaRN.phl[76]";
+connectAttr "R_mid_3_control_scaleX.o" "AmandaRN.phl[77]";
+connectAttr "R_mid_3_control_scaleY.o" "AmandaRN.phl[78]";
+connectAttr "R_mid_3_control_scaleZ.o" "AmandaRN.phl[79]";
+connectAttr "R_mid_4_control_translateX.o" "AmandaRN.phl[80]";
+connectAttr "R_mid_4_control_translateY.o" "AmandaRN.phl[81]";
+connectAttr "R_mid_4_control_translateZ.o" "AmandaRN.phl[82]";
+connectAttr "R_mid_4_control_rotateX.o" "AmandaRN.phl[83]";
+connectAttr "R_mid_4_control_rotateY.o" "AmandaRN.phl[84]";
+connectAttr "R_mid_4_control_rotateZ.o" "AmandaRN.phl[85]";
+connectAttr "R_mid_4_control_scaleX.o" "AmandaRN.phl[86]";
+connectAttr "R_mid_4_control_scaleY.o" "AmandaRN.phl[87]";
+connectAttr "R_mid_4_control_scaleZ.o" "AmandaRN.phl[88]";
+connectAttr "R_ring_2_control_scaleX.o" "AmandaRN.phl[89]";
+connectAttr "R_ring_2_control_scaleY.o" "AmandaRN.phl[90]";
+connectAttr "R_ring_2_control_scaleZ.o" "AmandaRN.phl[91]";
+connectAttr "R_ring_2_control_translateX.o" "AmandaRN.phl[92]";
+connectAttr "R_ring_2_control_translateY.o" "AmandaRN.phl[93]";
+connectAttr "R_ring_2_control_translateZ.o" "AmandaRN.phl[94]";
+connectAttr "R_ring_2_control_rotateX.o" "AmandaRN.phl[95]";
+connectAttr "R_ring_2_control_rotateY.o" "AmandaRN.phl[96]";
+connectAttr "R_ring_2_control_rotateZ.o" "AmandaRN.phl[97]";
+connectAttr "R_ring_3_control_translateX.o" "AmandaRN.phl[98]";
+connectAttr "R_ring_3_control_translateY.o" "AmandaRN.phl[99]";
+connectAttr "R_ring_3_control_translateZ.o" "AmandaRN.phl[100]";
+connectAttr "R_ring_3_control_rotateX.o" "AmandaRN.phl[101]";
+connectAttr "R_ring_3_control_rotateY.o" "AmandaRN.phl[102]";
+connectAttr "R_ring_3_control_rotateZ.o" "AmandaRN.phl[103]";
+connectAttr "R_ring_3_control_scaleX.o" "AmandaRN.phl[104]";
+connectAttr "R_ring_3_control_scaleY.o" "AmandaRN.phl[105]";
+connectAttr "R_ring_3_control_scaleZ.o" "AmandaRN.phl[106]";
+connectAttr "R_ring_4_control_translateX.o" "AmandaRN.phl[107]";
+connectAttr "R_ring_4_control_translateY.o" "AmandaRN.phl[108]";
+connectAttr "R_ring_4_control_translateZ.o" "AmandaRN.phl[109]";
+connectAttr "R_ring_4_control_rotateX.o" "AmandaRN.phl[110]";
+connectAttr "R_ring_4_control_rotateY.o" "AmandaRN.phl[111]";
+connectAttr "R_ring_4_control_rotateZ.o" "AmandaRN.phl[112]";
+connectAttr "R_ring_4_control_scaleX.o" "AmandaRN.phl[113]";
+connectAttr "R_ring_4_control_scaleY.o" "AmandaRN.phl[114]";
+connectAttr "R_ring_4_control_scaleZ.o" "AmandaRN.phl[115]";
+connectAttr "R_pinky_2_control_scaleX.o" "AmandaRN.phl[116]";
+connectAttr "R_pinky_2_control_scaleY.o" "AmandaRN.phl[117]";
+connectAttr "R_pinky_2_control_scaleZ.o" "AmandaRN.phl[118]";
+connectAttr "R_pinky_2_control_translateX.o" "AmandaRN.phl[119]";
+connectAttr "R_pinky_2_control_translateY.o" "AmandaRN.phl[120]";
+connectAttr "R_pinky_2_control_translateZ.o" "AmandaRN.phl[121]";
+connectAttr "R_pinky_2_control_rotateX.o" "AmandaRN.phl[122]";
+connectAttr "R_pinky_2_control_rotateY.o" "AmandaRN.phl[123]";
+connectAttr "R_pinky_2_control_rotateZ.o" "AmandaRN.phl[124]";
+connectAttr "R_pinky_3_control_translateX.o" "AmandaRN.phl[125]";
+connectAttr "R_pinky_3_control_translateY.o" "AmandaRN.phl[126]";
+connectAttr "R_pinky_3_control_translateZ.o" "AmandaRN.phl[127]";
+connectAttr "R_pinky_3_control_rotateX.o" "AmandaRN.phl[128]";
+connectAttr "R_pinky_3_control_rotateY.o" "AmandaRN.phl[129]";
+connectAttr "R_pinky_3_control_rotateZ.o" "AmandaRN.phl[130]";
+connectAttr "R_pinky_3_control_scaleX.o" "AmandaRN.phl[131]";
+connectAttr "R_pinky_3_control_scaleY.o" "AmandaRN.phl[132]";
+connectAttr "R_pinky_3_control_scaleZ.o" "AmandaRN.phl[133]";
+connectAttr "R_pinky_4_control_translateX.o" "AmandaRN.phl[134]";
+connectAttr "R_pinky_4_control_translateY.o" "AmandaRN.phl[135]";
+connectAttr "R_pinky_4_control_translateZ.o" "AmandaRN.phl[136]";
+connectAttr "R_pinky_4_control_rotateX.o" "AmandaRN.phl[137]";
+connectAttr "R_pinky_4_control_rotateY.o" "AmandaRN.phl[138]";
+connectAttr "R_pinky_4_control_rotateZ.o" "AmandaRN.phl[139]";
+connectAttr "R_pinky_4_control_scaleX.o" "AmandaRN.phl[140]";
+connectAttr "R_pinky_4_control_scaleY.o" "AmandaRN.phl[141]";
+connectAttr "R_pinky_4_control_scaleZ.o" "AmandaRN.phl[142]";
+connectAttr "L_thumb_2_control_scaleX.o" "AmandaRN.phl[143]";
+connectAttr "L_thumb_2_control_scaleY.o" "AmandaRN.phl[144]";
+connectAttr "L_thumb_2_control_scaleZ.o" "AmandaRN.phl[145]";
+connectAttr "L_thumb_2_control_translateX.o" "AmandaRN.phl[146]";
+connectAttr "L_thumb_2_control_translateY.o" "AmandaRN.phl[147]";
+connectAttr "L_thumb_2_control_translateZ.o" "AmandaRN.phl[148]";
+connectAttr "L_thumb_2_control_rotateX.o" "AmandaRN.phl[149]";
+connectAttr "L_thumb_2_control_rotateY.o" "AmandaRN.phl[150]";
+connectAttr "L_thumb_2_control_rotateZ.o" "AmandaRN.phl[151]";
+connectAttr "L_thumb_3_control_translateX.o" "AmandaRN.phl[152]";
+connectAttr "L_thumb_3_control_translateY.o" "AmandaRN.phl[153]";
+connectAttr "L_thumb_3_control_translateZ.o" "AmandaRN.phl[154]";
+connectAttr "L_thumb_3_control_rotateX.o" "AmandaRN.phl[155]";
+connectAttr "L_thumb_3_control_rotateY.o" "AmandaRN.phl[156]";
+connectAttr "L_thumb_3_control_rotateZ.o" "AmandaRN.phl[157]";
+connectAttr "L_thumb_3_control_scaleX.o" "AmandaRN.phl[158]";
+connectAttr "L_thumb_3_control_scaleY.o" "AmandaRN.phl[159]";
+connectAttr "L_thumb_3_control_scaleZ.o" "AmandaRN.phl[160]";
+connectAttr "L_index_2_control_scaleX.o" "AmandaRN.phl[161]";
+connectAttr "L_index_2_control_scaleY.o" "AmandaRN.phl[162]";
+connectAttr "L_index_2_control_scaleZ.o" "AmandaRN.phl[163]";
+connectAttr "L_index_2_control_translateX.o" "AmandaRN.phl[164]";
+connectAttr "L_index_2_control_translateY.o" "AmandaRN.phl[165]";
+connectAttr "L_index_2_control_translateZ.o" "AmandaRN.phl[166]";
+connectAttr "L_index_2_control_rotateX.o" "AmandaRN.phl[167]";
+connectAttr "L_index_2_control_rotateY.o" "AmandaRN.phl[168]";
+connectAttr "L_index_2_control_rotateZ.o" "AmandaRN.phl[169]";
+connectAttr "L_index_3_control_translateX.o" "AmandaRN.phl[170]";
+connectAttr "L_index_3_control_translateY.o" "AmandaRN.phl[171]";
+connectAttr "L_index_3_control_translateZ.o" "AmandaRN.phl[172]";
+connectAttr "L_index_3_control_rotateX.o" "AmandaRN.phl[173]";
+connectAttr "L_index_3_control_rotateY.o" "AmandaRN.phl[174]";
+connectAttr "L_index_3_control_rotateZ.o" "AmandaRN.phl[175]";
+connectAttr "L_index_3_control_scaleX.o" "AmandaRN.phl[176]";
+connectAttr "L_index_3_control_scaleY.o" "AmandaRN.phl[177]";
+connectAttr "L_index_3_control_scaleZ.o" "AmandaRN.phl[178]";
+connectAttr "L_index_4_control_translateX.o" "AmandaRN.phl[179]";
+connectAttr "L_index_4_control_translateY.o" "AmandaRN.phl[180]";
+connectAttr "L_index_4_control_translateZ.o" "AmandaRN.phl[181]";
+connectAttr "L_index_4_control_rotateX.o" "AmandaRN.phl[182]";
+connectAttr "L_index_4_control_rotateY.o" "AmandaRN.phl[183]";
+connectAttr "L_index_4_control_rotateZ.o" "AmandaRN.phl[184]";
+connectAttr "L_index_4_control_scaleX.o" "AmandaRN.phl[185]";
+connectAttr "L_index_4_control_scaleY.o" "AmandaRN.phl[186]";
+connectAttr "L_index_4_control_scaleZ.o" "AmandaRN.phl[187]";
+connectAttr "L_mid_2_control_scaleX.o" "AmandaRN.phl[188]";
+connectAttr "L_mid_2_control_scaleY.o" "AmandaRN.phl[189]";
+connectAttr "L_mid_2_control_scaleZ.o" "AmandaRN.phl[190]";
+connectAttr "L_mid_2_control_translateX.o" "AmandaRN.phl[191]";
+connectAttr "L_mid_2_control_translateY.o" "AmandaRN.phl[192]";
+connectAttr "L_mid_2_control_translateZ.o" "AmandaRN.phl[193]";
+connectAttr "L_mid_2_control_rotateX.o" "AmandaRN.phl[194]";
+connectAttr "L_mid_2_control_rotateY.o" "AmandaRN.phl[195]";
+connectAttr "L_mid_2_control_rotateZ.o" "AmandaRN.phl[196]";
+connectAttr "L_mid_3_control_translateX.o" "AmandaRN.phl[197]";
+connectAttr "L_mid_3_control_translateY.o" "AmandaRN.phl[198]";
+connectAttr "L_mid_3_control_translateZ.o" "AmandaRN.phl[199]";
+connectAttr "L_mid_3_control_rotateX.o" "AmandaRN.phl[200]";
+connectAttr "L_mid_3_control_rotateY.o" "AmandaRN.phl[201]";
+connectAttr "L_mid_3_control_rotateZ.o" "AmandaRN.phl[202]";
+connectAttr "L_mid_3_control_scaleX.o" "AmandaRN.phl[203]";
+connectAttr "L_mid_3_control_scaleY.o" "AmandaRN.phl[204]";
+connectAttr "L_mid_3_control_scaleZ.o" "AmandaRN.phl[205]";
+connectAttr "L_mid_4_control_translateX.o" "AmandaRN.phl[206]";
+connectAttr "L_mid_4_control_translateY.o" "AmandaRN.phl[207]";
+connectAttr "L_mid_4_control_translateZ.o" "AmandaRN.phl[208]";
+connectAttr "L_mid_4_control_rotateX.o" "AmandaRN.phl[209]";
+connectAttr "L_mid_4_control_rotateY.o" "AmandaRN.phl[210]";
+connectAttr "L_mid_4_control_rotateZ.o" "AmandaRN.phl[211]";
+connectAttr "L_mid_4_control_scaleX.o" "AmandaRN.phl[212]";
+connectAttr "L_mid_4_control_scaleY.o" "AmandaRN.phl[213]";
+connectAttr "L_mid_4_control_scaleZ.o" "AmandaRN.phl[214]";
+connectAttr "L_ring_2_control_scaleX.o" "AmandaRN.phl[215]";
+connectAttr "L_ring_2_control_scaleY.o" "AmandaRN.phl[216]";
+connectAttr "L_ring_2_control_scaleZ.o" "AmandaRN.phl[217]";
+connectAttr "L_ring_2_control_translateX.o" "AmandaRN.phl[218]";
+connectAttr "L_ring_2_control_translateY.o" "AmandaRN.phl[219]";
+connectAttr "L_ring_2_control_translateZ.o" "AmandaRN.phl[220]";
+connectAttr "L_ring_2_control_rotateX.o" "AmandaRN.phl[221]";
+connectAttr "L_ring_2_control_rotateY.o" "AmandaRN.phl[222]";
+connectAttr "L_ring_2_control_rotateZ.o" "AmandaRN.phl[223]";
+connectAttr "L_ring_3_control_translateX.o" "AmandaRN.phl[224]";
+connectAttr "L_ring_3_control_translateY.o" "AmandaRN.phl[225]";
+connectAttr "L_ring_3_control_translateZ.o" "AmandaRN.phl[226]";
+connectAttr "L_ring_3_control_rotateX.o" "AmandaRN.phl[227]";
+connectAttr "L_ring_3_control_rotateY.o" "AmandaRN.phl[228]";
+connectAttr "L_ring_3_control_rotateZ.o" "AmandaRN.phl[229]";
+connectAttr "L_ring_3_control_scaleX.o" "AmandaRN.phl[230]";
+connectAttr "L_ring_3_control_scaleY.o" "AmandaRN.phl[231]";
+connectAttr "L_ring_3_control_scaleZ.o" "AmandaRN.phl[232]";
+connectAttr "L_ring_4_control_translateX.o" "AmandaRN.phl[233]";
+connectAttr "L_ring_4_control_translateY.o" "AmandaRN.phl[234]";
+connectAttr "L_ring_4_control_translateZ.o" "AmandaRN.phl[235]";
+connectAttr "L_ring_4_control_rotateX.o" "AmandaRN.phl[236]";
+connectAttr "L_ring_4_control_rotateY.o" "AmandaRN.phl[237]";
+connectAttr "L_ring_4_control_rotateZ.o" "AmandaRN.phl[238]";
+connectAttr "L_ring_4_control_scaleX.o" "AmandaRN.phl[239]";
+connectAttr "L_ring_4_control_scaleY.o" "AmandaRN.phl[240]";
+connectAttr "L_ring_4_control_scaleZ.o" "AmandaRN.phl[241]";
+connectAttr "L_pinky_2_control_scaleX.o" "AmandaRN.phl[242]";
+connectAttr "L_pinky_2_control_scaleY.o" "AmandaRN.phl[243]";
+connectAttr "L_pinky_2_control_scaleZ.o" "AmandaRN.phl[244]";
+connectAttr "L_pinky_2_control_translateX.o" "AmandaRN.phl[245]";
+connectAttr "L_pinky_2_control_translateY.o" "AmandaRN.phl[246]";
+connectAttr "L_pinky_2_control_translateZ.o" "AmandaRN.phl[247]";
+connectAttr "L_pinky_2_control_rotateX.o" "AmandaRN.phl[248]";
+connectAttr "L_pinky_2_control_rotateY.o" "AmandaRN.phl[249]";
+connectAttr "L_pinky_2_control_rotateZ.o" "AmandaRN.phl[250]";
+connectAttr "L_pinky_3_control_translateX.o" "AmandaRN.phl[251]";
+connectAttr "L_pinky_3_control_translateY.o" "AmandaRN.phl[252]";
+connectAttr "L_pinky_3_control_translateZ.o" "AmandaRN.phl[253]";
+connectAttr "L_pinky_3_control_rotateX.o" "AmandaRN.phl[254]";
+connectAttr "L_pinky_3_control_rotateY.o" "AmandaRN.phl[255]";
+connectAttr "L_pinky_3_control_rotateZ.o" "AmandaRN.phl[256]";
+connectAttr "L_pinky_3_control_scaleX.o" "AmandaRN.phl[257]";
+connectAttr "L_pinky_3_control_scaleY.o" "AmandaRN.phl[258]";
+connectAttr "L_pinky_3_control_scaleZ.o" "AmandaRN.phl[259]";
+connectAttr "L_pinky_4_control_translateX.o" "AmandaRN.phl[260]";
+connectAttr "L_pinky_4_control_translateY.o" "AmandaRN.phl[261]";
+connectAttr "L_pinky_4_control_translateZ.o" "AmandaRN.phl[262]";
+connectAttr "L_pinky_4_control_rotateX.o" "AmandaRN.phl[263]";
+connectAttr "L_pinky_4_control_rotateY.o" "AmandaRN.phl[264]";
+connectAttr "L_pinky_4_control_rotateZ.o" "AmandaRN.phl[265]";
+connectAttr "L_pinky_4_control_scaleX.o" "AmandaRN.phl[266]";
+connectAttr "L_pinky_4_control_scaleY.o" "AmandaRN.phl[267]";
+connectAttr "L_pinky_4_control_scaleZ.o" "AmandaRN.phl[268]";
+connectAttr "L_foot_1_control_translateX.o" "AmandaRN.phl[269]";
+connectAttr "L_foot_1_control_translateY.o" "AmandaRN.phl[270]";
+connectAttr "L_foot_1_control_translateZ.o" "AmandaRN.phl[271]";
+connectAttr "L_foot_1_control_rotateX.o" "AmandaRN.phl[272]";
+connectAttr "L_foot_1_control_rotateY.o" "AmandaRN.phl[273]";
+connectAttr "L_foot_1_control_rotateZ.o" "AmandaRN.phl[274]";
+connectAttr "L_foot_2_control_translateX.o" "AmandaRN.phl[275]";
+connectAttr "L_foot_2_control_translateY.o" "AmandaRN.phl[276]";
+connectAttr "L_foot_2_control_translateZ.o" "AmandaRN.phl[277]";
+connectAttr "L_foot_2_control_rotateX.o" "AmandaRN.phl[278]";
+connectAttr "L_foot_2_control_rotateY.o" "AmandaRN.phl[279]";
+connectAttr "L_foot_2_control_rotateZ.o" "AmandaRN.phl[280]";
+connectAttr "M_spine_ik_2_control_scaleX.o" "AmandaRN.phl[281]";
+connectAttr "M_spine_ik_2_control_scaleZ.o" "AmandaRN.phl[282]";
+connectAttr "M_spine_ik_2_control_translateX.o" "AmandaRN.phl[283]";
+connectAttr "M_spine_ik_2_control_translateY.o" "AmandaRN.phl[284]";
+connectAttr "M_spine_ik_2_control_translateZ.o" "AmandaRN.phl[285]";
+connectAttr "M_spine_ik_2_control_rotateX.o" "AmandaRN.phl[286]";
+connectAttr "M_spine_ik_2_control_rotateY.o" "AmandaRN.phl[287]";
+connectAttr "M_spine_ik_2_control_rotateZ.o" "AmandaRN.phl[288]";
+connectAttr "M_spine_ik_3_control_scaleX.o" "AmandaRN.phl[289]";
+connectAttr "M_spine_ik_3_control_scaleZ.o" "AmandaRN.phl[290]";
+connectAttr "M_spine_ik_3_control_translateX.o" "AmandaRN.phl[291]";
+connectAttr "M_spine_ik_3_control_translateY.o" "AmandaRN.phl[292]";
+connectAttr "M_spine_ik_3_control_translateZ.o" "AmandaRN.phl[293]";
+connectAttr "M_spine_ik_3_control_rotateX.o" "AmandaRN.phl[294]";
+connectAttr "M_spine_ik_3_control_rotateZ.o" "AmandaRN.phl[295]";
+connectAttr "M_spine_ik_3_control_rotateY.o" "AmandaRN.phl[296]";
+connectAttr "M_neck_control_translateX.o" "AmandaRN.phl[297]";
+connectAttr "M_neck_control_translateY.o" "AmandaRN.phl[298]";
+connectAttr "M_neck_control_translateZ.o" "AmandaRN.phl[299]";
+connectAttr "M_neck_control_rotateZ.o" "AmandaRN.phl[300]";
+connectAttr "M_neck_control_rotateX.o" "AmandaRN.phl[301]";
+connectAttr "M_neck_control_rotateY.o" "AmandaRN.phl[302]";
+connectAttr "M_neck_control_scaleX.o" "AmandaRN.phl[303]";
+connectAttr "M_neck_control_scaleY.o" "AmandaRN.phl[304]";
+connectAttr "M_neck_control_scaleZ.o" "AmandaRN.phl[305]";
+connectAttr "M_head_control_parent.o" "AmandaRN.phl[306]";
+connectAttr "M_head_control_translateX.o" "AmandaRN.phl[307]";
+connectAttr "M_head_control_translateY.o" "AmandaRN.phl[308]";
+connectAttr "M_head_control_translateZ.o" "AmandaRN.phl[309]";
+connectAttr "M_head_control_rotateX.o" "AmandaRN.phl[310]";
+connectAttr "M_head_control_rotateY.o" "AmandaRN.phl[311]";
+connectAttr "M_head_control_rotateZ.o" "AmandaRN.phl[312]";
+connectAttr "M_head_control_scaleX.o" "AmandaRN.phl[313]";
+connectAttr "M_head_control_scaleY.o" "AmandaRN.phl[314]";
+connectAttr "M_head_control_scaleZ.o" "AmandaRN.phl[315]";
+connectAttr "L_shoulder_control_rotateY.o" "AmandaRN.phl[316]";
+connectAttr "L_shoulder_control_rotateX.o" "AmandaRN.phl[317]";
+connectAttr "L_shoulder_control_rotateZ.o" "AmandaRN.phl[318]";
+connectAttr "L_shoulder_control_translateX.o" "AmandaRN.phl[319]";
+connectAttr "L_shoulder_control_translateY.o" "AmandaRN.phl[320]";
+connectAttr "L_shoulder_control_translateZ.o" "AmandaRN.phl[321]";
+connectAttr "R_shoulder_control_rotateX.o" "AmandaRN.phl[322]";
+connectAttr "R_shoulder_control_rotateY.o" "AmandaRN.phl[323]";
+connectAttr "R_shoulder_control_rotateZ.o" "AmandaRN.phl[324]";
+connectAttr "R_shoulder_control_translateX.o" "AmandaRN.phl[325]";
+connectAttr "R_shoulder_control_translateY.o" "AmandaRN.phl[326]";
+connectAttr "R_shoulder_control_translateZ.o" "AmandaRN.phl[327]";
+connectAttr "M_SOG_control_translateY.o" "AmandaRN.phl[328]";
+connectAttr "M_SOG_control_translateZ.o" "AmandaRN.phl[329]";
+connectAttr "M_SOG_control_translateX.o" "AmandaRN.phl[330]";
+connectAttr "M_SOG_control_rotateY.o" "AmandaRN.phl[331]";
+connectAttr "M_SOG_control_rotateX.o" "AmandaRN.phl[332]";
+connectAttr "M_SOG_control_rotateZ.o" "AmandaRN.phl[333]";
+connectAttr "M_SOG_control_saveVolume.o" "AmandaRN.phl[334]";
+connectAttr "M_spine_fk_1_control_rotateY.o" "AmandaRN.phl[335]";
+connectAttr "M_spine_fk_1_control_rotateX.o" "AmandaRN.phl[336]";
+connectAttr "M_spine_fk_1_control_rotateZ.o" "AmandaRN.phl[337]";
+connectAttr "M_spine_fk_1_control_translateX.o" "AmandaRN.phl[338]";
+connectAttr "M_spine_fk_1_control_translateY.o" "AmandaRN.phl[339]";
+connectAttr "M_spine_fk_1_control_translateZ.o" "AmandaRN.phl[340]";
+connectAttr "M_spine_fk_2_control_rotateY.o" "AmandaRN.phl[341]";
+connectAttr "M_spine_fk_2_control_rotateX.o" "AmandaRN.phl[342]";
+connectAttr "M_spine_fk_2_control_rotateZ.o" "AmandaRN.phl[343]";
+connectAttr "M_spine_fk_2_control_translateX.o" "AmandaRN.phl[344]";
+connectAttr "M_spine_fk_2_control_translateY.o" "AmandaRN.phl[345]";
+connectAttr "M_spine_fk_2_control_translateZ.o" "AmandaRN.phl[346]";
+connectAttr "M_spine_fk_3_control_rotateY.o" "AmandaRN.phl[347]";
+connectAttr "M_spine_fk_3_control_rotateX.o" "AmandaRN.phl[348]";
+connectAttr "M_spine_fk_3_control_rotateZ.o" "AmandaRN.phl[349]";
+connectAttr "M_spine_fk_3_control_translateX.o" "AmandaRN.phl[350]";
+connectAttr "M_spine_fk_3_control_translateY.o" "AmandaRN.phl[351]";
+connectAttr "M_spine_fk_3_control_translateZ.o" "AmandaRN.phl[352]";
+connectAttr "M_hip_control_rotateZ.o" "AmandaRN.phl[353]";
+connectAttr "M_hip_control_rotateX.o" "AmandaRN.phl[354]";
+connectAttr "M_hip_control_rotateY.o" "AmandaRN.phl[355]";
+connectAttr "M_hip_control_translateX.o" "AmandaRN.phl[356]";
+connectAttr "M_hip_control_translateY.o" "AmandaRN.phl[357]";
+connectAttr "M_hip_control_translateZ.o" "AmandaRN.phl[358]";
+connectAttr "R_leg_option_control_fingerAttribute.o" "AmandaRN.phl[359]";
+connectAttr "R_leg_option_control_scale1X.o" "AmandaRN.phl[360]";
+connectAttr "R_leg_option_control_scale1YZ.o" "AmandaRN.phl[361]";
+connectAttr "R_leg_option_control_scale2X.o" "AmandaRN.phl[362]";
+connectAttr "R_leg_option_control_scale2YZ.o" "AmandaRN.phl[363]";
+connectAttr "R_leg_option_control_ikfk.o" "AmandaRN.phl[364]";
+connectAttr "R_leg_option_control_thumb_1.o" "AmandaRN.phl[365]";
+connectAttr "R_leg_option_control_thumb_2.o" "AmandaRN.phl[366]";
+connectAttr "R_leg_option_control_thumb_spread.o" "AmandaRN.phl[367]";
+connectAttr "R_leg_option_control_thumb_twist.o" "AmandaRN.phl[368]";
+connectAttr "R_leg_option_control_index_1.o" "AmandaRN.phl[369]";
+connectAttr "R_leg_option_control_index_2.o" "AmandaRN.phl[370]";
+connectAttr "R_leg_option_control_index_spread.o" "AmandaRN.phl[371]";
+connectAttr "R_leg_option_control_index_twist.o" "AmandaRN.phl[372]";
+connectAttr "R_leg_option_control_mid_1.o" "AmandaRN.phl[373]";
+connectAttr "R_leg_option_control_mid_2.o" "AmandaRN.phl[374]";
+connectAttr "R_leg_option_control_mid_spread.o" "AmandaRN.phl[375]";
+connectAttr "R_leg_option_control_mid_twist.o" "AmandaRN.phl[376]";
+connectAttr "R_leg_option_control_ring_1.o" "AmandaRN.phl[377]";
+connectAttr "R_leg_option_control_ring_2.o" "AmandaRN.phl[378]";
+connectAttr "R_leg_option_control_ring_spread.o" "AmandaRN.phl[379]";
+connectAttr "R_leg_option_control_ring_twist.o" "AmandaRN.phl[380]";
+connectAttr "R_leg_option_control_pinky_1.o" "AmandaRN.phl[381]";
+connectAttr "R_leg_option_control_pinky_2.o" "AmandaRN.phl[382]";
+connectAttr "R_leg_option_control_pinky_spread.o" "AmandaRN.phl[383]";
+connectAttr "R_leg_option_control_pinky_twist.o" "AmandaRN.phl[384]";
+connectAttr "L_leg_option_control_fingerAttribute.o" "AmandaRN.phl[385]";
+connectAttr "L_leg_option_control_scale1X.o" "AmandaRN.phl[386]";
+connectAttr "L_leg_option_control_scale1YZ.o" "AmandaRN.phl[387]";
+connectAttr "L_leg_option_control_scale2X.o" "AmandaRN.phl[388]";
+connectAttr "L_leg_option_control_scale2YZ.o" "AmandaRN.phl[389]";
+connectAttr "L_leg_option_control_ikfk.o" "AmandaRN.phl[390]";
+connectAttr "L_leg_option_control_thumb_1.o" "AmandaRN.phl[391]";
+connectAttr "L_leg_option_control_thumb_2.o" "AmandaRN.phl[392]";
+connectAttr "L_leg_option_control_thumb_spread.o" "AmandaRN.phl[393]";
+connectAttr "L_leg_option_control_thumb_twist.o" "AmandaRN.phl[394]";
+connectAttr "L_leg_option_control_index_1.o" "AmandaRN.phl[395]";
+connectAttr "L_leg_option_control_index_2.o" "AmandaRN.phl[396]";
+connectAttr "L_leg_option_control_index_spread.o" "AmandaRN.phl[397]";
+connectAttr "L_leg_option_control_index_twist.o" "AmandaRN.phl[398]";
+connectAttr "L_leg_option_control_mid_1.o" "AmandaRN.phl[399]";
+connectAttr "L_leg_option_control_mid_2.o" "AmandaRN.phl[400]";
+connectAttr "L_leg_option_control_mid_spread.o" "AmandaRN.phl[401]";
+connectAttr "L_leg_option_control_mid_twist.o" "AmandaRN.phl[402]";
+connectAttr "L_leg_option_control_ring_1.o" "AmandaRN.phl[403]";
+connectAttr "L_leg_option_control_ring_2.o" "AmandaRN.phl[404]";
+connectAttr "L_leg_option_control_ring_spread.o" "AmandaRN.phl[405]";
+connectAttr "L_leg_option_control_ring_twist.o" "AmandaRN.phl[406]";
+connectAttr "L_leg_option_control_pinky_1.o" "AmandaRN.phl[407]";
+connectAttr "L_leg_option_control_pinky_2.o" "AmandaRN.phl[408]";
+connectAttr "L_leg_option_control_pinky_spread.o" "AmandaRN.phl[409]";
+connectAttr "L_leg_option_control_pinky_twist.o" "AmandaRN.phl[410]";
+connectAttr "R_arm_option_control_curl.o" "AmandaRN.phl[411]";
+connectAttr "R_arm_option_control_spread.o" "AmandaRN.phl[412]";
+connectAttr "R_arm_option_control_scale3X.o" "AmandaRN.phl[413]";
+connectAttr "R_arm_option_control_scale3YZ.o" "AmandaRN.phl[414]";
+connectAttr "R_arm_option_control_scale1X.o" "AmandaRN.phl[415]";
+connectAttr "R_arm_option_control_scale1YZ.o" "AmandaRN.phl[416]";
+connectAttr "R_arm_option_control_scale2X.o" "AmandaRN.phl[417]";
+connectAttr "R_arm_option_control_scale2YZ.o" "AmandaRN.phl[418]";
+connectAttr "R_arm_option_control_ikfk.o" "AmandaRN.phl[419]";
+connectAttr "R_arm_option_control_index_1.o" "AmandaRN.phl[420]";
+connectAttr "R_arm_option_control_index_2.o" "AmandaRN.phl[421]";
+connectAttr "R_arm_option_control_index_3.o" "AmandaRN.phl[422]";
+connectAttr "R_arm_option_control_index_4.o" "AmandaRN.phl[423]";
+connectAttr "R_arm_option_control_index_spread.o" "AmandaRN.phl[424]";
+connectAttr "R_arm_option_control_index_twist.o" "AmandaRN.phl[425]";
+connectAttr "R_arm_option_control_mid_1.o" "AmandaRN.phl[426]";
+connectAttr "R_arm_option_control_mid_2.o" "AmandaRN.phl[427]";
+connectAttr "R_arm_option_control_mid_3.o" "AmandaRN.phl[428]";
+connectAttr "R_arm_option_control_mid_4.o" "AmandaRN.phl[429]";
+connectAttr "R_arm_option_control_mid_spread.o" "AmandaRN.phl[430]";
+connectAttr "R_arm_option_control_mid_twist.o" "AmandaRN.phl[431]";
+connectAttr "R_arm_option_control_ring_1.o" "AmandaRN.phl[432]";
+connectAttr "R_arm_option_control_ring_2.o" "AmandaRN.phl[433]";
+connectAttr "R_arm_option_control_ring_3.o" "AmandaRN.phl[434]";
+connectAttr "R_arm_option_control_ring_4.o" "AmandaRN.phl[435]";
+connectAttr "R_arm_option_control_ring_spread.o" "AmandaRN.phl[436]";
+connectAttr "R_arm_option_control_ring_twist.o" "AmandaRN.phl[437]";
+connectAttr "R_arm_option_control_pinky_1.o" "AmandaRN.phl[438]";
+connectAttr "R_arm_option_control_pinky_2.o" "AmandaRN.phl[439]";
+connectAttr "R_arm_option_control_pinky_3.o" "AmandaRN.phl[440]";
+connectAttr "R_arm_option_control_pinky_4.o" "AmandaRN.phl[441]";
+connectAttr "R_arm_option_control_pinky_spread.o" "AmandaRN.phl[442]";
+connectAttr "R_arm_option_control_pinky_twist.o" "AmandaRN.phl[443]";
+connectAttr "R_arm_option_control_thumb_1.o" "AmandaRN.phl[444]";
+connectAttr "R_arm_option_control_thumb_spread.o" "AmandaRN.phl[445]";
+connectAttr "R_arm_option_control_thumb_twist.o" "AmandaRN.phl[446]";
+connectAttr "R_arm_option_control_thumb_2.o" "AmandaRN.phl[447]";
+connectAttr "R_arm_option_control_thumb_3.o" "AmandaRN.phl[448]";
+connectAttr "L_arm_option_control_curl.o" "AmandaRN.phl[449]";
+connectAttr "L_arm_option_control_spread.o" "AmandaRN.phl[450]";
+connectAttr "L_arm_option_control_scale3X.o" "AmandaRN.phl[451]";
+connectAttr "L_arm_option_control_scale3YZ.o" "AmandaRN.phl[452]";
+connectAttr "L_arm_option_control_scale1X.o" "AmandaRN.phl[453]";
+connectAttr "L_arm_option_control_scale1YZ.o" "AmandaRN.phl[454]";
+connectAttr "L_arm_option_control_scale2X.o" "AmandaRN.phl[455]";
+connectAttr "L_arm_option_control_scale2YZ.o" "AmandaRN.phl[456]";
+connectAttr "L_arm_option_control_ikfk.o" "AmandaRN.phl[457]";
+connectAttr "L_arm_option_control_thumb_twist.o" "AmandaRN.phl[458]";
+connectAttr "L_arm_option_control_thumb_spread.o" "AmandaRN.phl[459]";
+connectAttr "L_arm_option_control_thumb_1.o" "AmandaRN.phl[460]";
+connectAttr "L_arm_option_control_index_1.o" "AmandaRN.phl[461]";
+connectAttr "L_arm_option_control_index_2.o" "AmandaRN.phl[462]";
+connectAttr "L_arm_option_control_thumb_2.o" "AmandaRN.phl[463]";
+connectAttr "L_arm_option_control_thumb_3.o" "AmandaRN.phl[464]";
+connectAttr "L_arm_option_control_index_spread.o" "AmandaRN.phl[465]";
+connectAttr "L_arm_option_control_index_twist.o" "AmandaRN.phl[466]";
+connectAttr "L_arm_option_control_index_3.o" "AmandaRN.phl[467]";
+connectAttr "L_arm_option_control_index_4.o" "AmandaRN.phl[468]";
+connectAttr "L_arm_option_control_mid_1.o" "AmandaRN.phl[469]";
+connectAttr "L_arm_option_control_ring_1.o" "AmandaRN.phl[470]";
+connectAttr "L_arm_option_control_pinky_1.o" "AmandaRN.phl[471]";
+connectAttr "L_arm_option_control_mid_2.o" "AmandaRN.phl[472]";
+connectAttr "L_arm_option_control_mid_3.o" "AmandaRN.phl[473]";
+connectAttr "L_arm_option_control_mid_4.o" "AmandaRN.phl[474]";
+connectAttr "L_arm_option_control_mid_spread.o" "AmandaRN.phl[475]";
+connectAttr "L_arm_option_control_mid_twist.o" "AmandaRN.phl[476]";
+connectAttr "L_arm_option_control_ring_2.o" "AmandaRN.phl[477]";
+connectAttr "L_arm_option_control_ring_3.o" "AmandaRN.phl[478]";
+connectAttr "L_arm_option_control_ring_4.o" "AmandaRN.phl[479]";
+connectAttr "L_arm_option_control_ring_spread.o" "AmandaRN.phl[480]";
+connectAttr "L_arm_option_control_ring_twist.o" "AmandaRN.phl[481]";
+connectAttr "L_arm_option_control_pinky_2.o" "AmandaRN.phl[482]";
+connectAttr "L_arm_option_control_pinky_3.o" "AmandaRN.phl[483]";
+connectAttr "L_arm_option_control_pinky_4.o" "AmandaRN.phl[484]";
+connectAttr "L_arm_option_control_pinky_spread.o" "AmandaRN.phl[485]";
+connectAttr "L_arm_option_control_pinky_twist.o" "AmandaRN.phl[486]";
+connectAttr "R_arm_ik_control_____.o" "AmandaRN.phl[487]";
+connectAttr "R_arm_ik_control_parent.o" "AmandaRN.phl[488]";
+connectAttr "R_arm_ik_control_stretch.o" "AmandaRN.phl[489]";
+connectAttr "R_arm_ik_control_squash.o" "AmandaRN.phl[490]";
+connectAttr "R_arm_ik_control_saveVolume.o" "AmandaRN.phl[491]";
+connectAttr "R_arm_ik_control_translateX.o" "AmandaRN.phl[492]";
+connectAttr "R_arm_ik_control_translateY.o" "AmandaRN.phl[493]";
+connectAttr "R_arm_ik_control_translateZ.o" "AmandaRN.phl[494]";
+connectAttr "R_arm_ik_control_rotateX.o" "AmandaRN.phl[495]";
+connectAttr "R_arm_ik_control_rotateY.o" "AmandaRN.phl[496]";
+connectAttr "R_arm_ik_control_rotateZ.o" "AmandaRN.phl[497]";
+connectAttr "R_arm_ik_polevector_control_parent.o" "AmandaRN.phl[498]";
+connectAttr "R_arm_ik_polevector_control_snap.o" "AmandaRN.phl[499]";
+connectAttr "R_arm_ik_polevector_control_squash.o" "AmandaRN.phl[500]";
+connectAttr "R_arm_ik_polevector_control_stretch.o" "AmandaRN.phl[501]";
+connectAttr "R_arm_ik_polevector_control_saveVolume.o" "AmandaRN.phl[502]";
+connectAttr "R_arm_ik_polevector_control_translateX.o" "AmandaRN.phl[503]";
+connectAttr "R_arm_ik_polevector_control_translateY.o" "AmandaRN.phl[504]";
+connectAttr "R_arm_ik_polevector_control_translateZ.o" "AmandaRN.phl[505]";
+connectAttr "R_arm_fk_1_control_parent.o" "AmandaRN.phl[506]";
+connectAttr "R_arm_fk_1_control_rotate_order.o" "AmandaRN.phl[507]";
+connectAttr "R_arm_fk_1_control_rotateZ.o" "AmandaRN.phl[508]";
+connectAttr "R_arm_fk_1_control_rotateX.o" "AmandaRN.phl[509]";
+connectAttr "R_arm_fk_1_control_rotateY.o" "AmandaRN.phl[510]";
+connectAttr "R_arm_fk_2_control_rotateZ.o" "AmandaRN.phl[511]";
+connectAttr "R_arm_fk_3_control_rotate_order.o" "AmandaRN.phl[512]";
+connectAttr "R_arm_fk_3_control_rotateX.o" "AmandaRN.phl[513]";
+connectAttr "R_arm_fk_3_control_rotateY.o" "AmandaRN.phl[514]";
+connectAttr "R_arm_fk_3_control_rotateZ.o" "AmandaRN.phl[515]";
+connectAttr "L_arm_ik_control_____.o" "AmandaRN.phl[516]";
+connectAttr "L_arm_ik_control_parent.o" "AmandaRN.phl[517]";
+connectAttr "L_arm_ik_control_stretch.o" "AmandaRN.phl[518]";
+connectAttr "L_arm_ik_control_squash.o" "AmandaRN.phl[519]";
+connectAttr "L_arm_ik_control_saveVolume.o" "AmandaRN.phl[520]";
+connectAttr "L_arm_ik_control_translateX.o" "AmandaRN.phl[521]";
+connectAttr "L_arm_ik_control_translateY.o" "AmandaRN.phl[522]";
+connectAttr "L_arm_ik_control_translateZ.o" "AmandaRN.phl[523]";
+connectAttr "L_arm_ik_control_rotateX.o" "AmandaRN.phl[524]";
+connectAttr "L_arm_ik_control_rotateY.o" "AmandaRN.phl[525]";
+connectAttr "L_arm_ik_control_rotateZ.o" "AmandaRN.phl[526]";
+connectAttr "L_arm_ik_polevector_control_parent.o" "AmandaRN.phl[527]";
+connectAttr "L_arm_ik_polevector_control_snap.o" "AmandaRN.phl[528]";
+connectAttr "L_arm_ik_polevector_control_squash.o" "AmandaRN.phl[529]";
+connectAttr "L_arm_ik_polevector_control_stretch.o" "AmandaRN.phl[530]";
+connectAttr "L_arm_ik_polevector_control_saveVolume.o" "AmandaRN.phl[531]";
+connectAttr "L_arm_ik_polevector_control_translateX.o" "AmandaRN.phl[532]";
+connectAttr "L_arm_ik_polevector_control_translateY.o" "AmandaRN.phl[533]";
+connectAttr "L_arm_ik_polevector_control_translateZ.o" "AmandaRN.phl[534]";
+connectAttr "L_arm_fk_1_control_parent.o" "AmandaRN.phl[535]";
+connectAttr "L_arm_fk_1_control_rotate_order.o" "AmandaRN.phl[536]";
+connectAttr "L_arm_fk_1_control_rotateX.o" "AmandaRN.phl[537]";
+connectAttr "L_arm_fk_1_control_rotateY.o" "AmandaRN.phl[538]";
+connectAttr "L_arm_fk_1_control_rotateZ.o" "AmandaRN.phl[539]";
+connectAttr "L_arm_fk_2_control_rotateZ.o" "AmandaRN.phl[540]";
+connectAttr "L_arm_fk_3_control_rotate_order.o" "AmandaRN.phl[541]";
+connectAttr "L_arm_fk_3_control_rotateX.o" "AmandaRN.phl[542]";
+connectAttr "L_arm_fk_3_control_rotateY.o" "AmandaRN.phl[543]";
+connectAttr "L_arm_fk_3_control_rotateZ.o" "AmandaRN.phl[544]";
+connectAttr "L_leg_ik_control_____.o" "AmandaRN.phl[545]";
+connectAttr "L_leg_ik_control_parent.o" "AmandaRN.phl[546]";
+connectAttr "L_leg_ik_control_stretch.o" "AmandaRN.phl[547]";
+connectAttr "L_leg_ik_control_squash.o" "AmandaRN.phl[548]";
+connectAttr "L_leg_ik_control_saveVolume.o" "AmandaRN.phl[549]";
+connectAttr "L_leg_ik_control_footRoll.o" "AmandaRN.phl[550]";
+connectAttr "L_leg_ik_control_side.o" "AmandaRN.phl[551]";
+connectAttr "L_leg_ik_control_footRollWeight.o" "AmandaRN.phl[552]";
+connectAttr "L_leg_ik_control_heelPivot.o" "AmandaRN.phl[553]";
+connectAttr "L_leg_ik_control_tipPivot.o" "AmandaRN.phl[554]";
+connectAttr "L_leg_ik_control_toesPivot.o" "AmandaRN.phl[555]";
+connectAttr "L_leg_ik_control_translateY.o" "AmandaRN.phl[556]";
+connectAttr "L_leg_ik_control_translateZ.o" "AmandaRN.phl[557]";
+connectAttr "L_leg_ik_control_translateX.o" "AmandaRN.phl[558]";
+connectAttr "L_leg_ik_control_rotateX.o" "AmandaRN.phl[559]";
+connectAttr "L_leg_ik_control_rotateY.o" "AmandaRN.phl[560]";
+connectAttr "L_leg_ik_control_rotateZ.o" "AmandaRN.phl[561]";
+connectAttr "L_leg_ik_polevector_control_parent.o" "AmandaRN.phl[562]";
+connectAttr "L_leg_ik_polevector_control_snap.o" "AmandaRN.phl[563]";
+connectAttr "L_leg_ik_polevector_control_squash.o" "AmandaRN.phl[564]";
+connectAttr "L_leg_ik_polevector_control_stretch.o" "AmandaRN.phl[565]";
+connectAttr "L_leg_ik_polevector_control_saveVolume.o" "AmandaRN.phl[566]";
+connectAttr "L_leg_ik_polevector_control_translateY.o" "AmandaRN.phl[567]";
+connectAttr "L_leg_ik_polevector_control_translateZ.o" "AmandaRN.phl[568]";
+connectAttr "L_leg_ik_polevector_control_translateX.o" "AmandaRN.phl[569]";
+connectAttr "L_leg_fk_1_control_parent.o" "AmandaRN.phl[570]";
+connectAttr "L_leg_fk_1_control_rotate_order.o" "AmandaRN.phl[571]";
+connectAttr "L_leg_fk_1_control_rotateX.o" "AmandaRN.phl[572]";
+connectAttr "L_leg_fk_1_control_rotateY.o" "AmandaRN.phl[573]";
+connectAttr "L_leg_fk_1_control_rotateZ.o" "AmandaRN.phl[574]";
+connectAttr "L_leg_fk_2_control_rotateZ.o" "AmandaRN.phl[575]";
+connectAttr "L_leg_fk_3_control_rotate_order.o" "AmandaRN.phl[576]";
+connectAttr "L_leg_fk_3_control_rotateX.o" "AmandaRN.phl[577]";
+connectAttr "L_leg_fk_3_control_rotateY.o" "AmandaRN.phl[578]";
+connectAttr "L_leg_fk_3_control_rotateZ.o" "AmandaRN.phl[579]";
+connectAttr "R_leg_ik_control_____.o" "AmandaRN.phl[580]";
+connectAttr "R_leg_ik_control_parent.o" "AmandaRN.phl[581]";
+connectAttr "R_leg_ik_control_stretch.o" "AmandaRN.phl[582]";
+connectAttr "R_leg_ik_control_squash.o" "AmandaRN.phl[583]";
+connectAttr "R_leg_ik_control_saveVolume.o" "AmandaRN.phl[584]";
+connectAttr "R_leg_ik_control_footRoll.o" "AmandaRN.phl[585]";
+connectAttr "R_leg_ik_control_side.o" "AmandaRN.phl[586]";
+connectAttr "R_leg_ik_control_footRollWeight.o" "AmandaRN.phl[587]";
+connectAttr "R_leg_ik_control_heelPivot.o" "AmandaRN.phl[588]";
+connectAttr "R_leg_ik_control_tipPivot.o" "AmandaRN.phl[589]";
+connectAttr "R_leg_ik_control_toesPivot.o" "AmandaRN.phl[590]";
+connectAttr "R_leg_ik_control_translateZ.o" "AmandaRN.phl[591]";
+connectAttr "R_leg_ik_control_translateX.o" "AmandaRN.phl[592]";
+connectAttr "R_leg_ik_control_translateY.o" "AmandaRN.phl[593]";
+connectAttr "R_leg_ik_control_rotateY.o" "AmandaRN.phl[594]";
+connectAttr "R_leg_ik_control_rotateX.o" "AmandaRN.phl[595]";
+connectAttr "R_leg_ik_control_rotateZ.o" "AmandaRN.phl[596]";
+connectAttr "R_leg_ik_polevector_control_parent.o" "AmandaRN.phl[597]";
+connectAttr "R_leg_ik_polevector_control_snap.o" "AmandaRN.phl[598]";
+connectAttr "R_leg_ik_polevector_control_squash.o" "AmandaRN.phl[599]";
+connectAttr "R_leg_ik_polevector_control_stretch.o" "AmandaRN.phl[600]";
+connectAttr "R_leg_ik_polevector_control_saveVolume.o" "AmandaRN.phl[601]";
+connectAttr "R_leg_ik_polevector_control_translateZ.o" "AmandaRN.phl[602]";
+connectAttr "R_leg_ik_polevector_control_translateX.o" "AmandaRN.phl[603]";
+connectAttr "R_leg_ik_polevector_control_translateY.o" "AmandaRN.phl[604]";
+connectAttr "R_leg_fk_1_control_parent.o" "AmandaRN.phl[605]";
+connectAttr "R_leg_fk_1_control_rotate_order.o" "AmandaRN.phl[606]";
+connectAttr "R_leg_fk_1_control_rotateX.o" "AmandaRN.phl[607]";
+connectAttr "R_leg_fk_1_control_rotateY.o" "AmandaRN.phl[608]";
+connectAttr "R_leg_fk_1_control_rotateZ.o" "AmandaRN.phl[609]";
+connectAttr "R_leg_fk_2_control_rotateZ.o" "AmandaRN.phl[610]";
+connectAttr "R_leg_fk_3_control_rotate_order.o" "AmandaRN.phl[611]";
+connectAttr "R_leg_fk_3_control_rotateX.o" "AmandaRN.phl[612]";
+connectAttr "R_leg_fk_3_control_rotateY.o" "AmandaRN.phl[613]";
+connectAttr "R_leg_fk_3_control_rotateZ.o" "AmandaRN.phl[614]";
+connectAttr "R_arm_1_stretchRig_1_control_scaleX.o" "AmandaRN.phl[615]";
+connectAttr "R_arm_1_stretchRig_1_control_scaleY.o" "AmandaRN.phl[616]";
+connectAttr "R_arm_1_stretchRig_1_control_scaleZ.o" "AmandaRN.phl[617]";
+connectAttr "R_arm_1_stretchRig_1_control_translateX.o" "AmandaRN.phl[618]";
+connectAttr "R_arm_1_stretchRig_1_control_translateY.o" "AmandaRN.phl[619]";
+connectAttr "R_arm_1_stretchRig_1_control_translateZ.o" "AmandaRN.phl[620]";
+connectAttr "R_arm_1_stretchRig_1_control_rotateX.o" "AmandaRN.phl[621]";
+connectAttr "R_arm_1_stretchRig_1_control_rotateY.o" "AmandaRN.phl[622]";
+connectAttr "R_arm_1_stretchRig_1_control_rotateZ.o" "AmandaRN.phl[623]";
+connectAttr "R_arm_1_stretchRig_2_control_scaleX.o" "AmandaRN.phl[624]";
+connectAttr "R_arm_1_stretchRig_2_control_scaleY.o" "AmandaRN.phl[625]";
+connectAttr "R_arm_1_stretchRig_2_control_scaleZ.o" "AmandaRN.phl[626]";
+connectAttr "R_arm_1_stretchRig_2_control_translateX.o" "AmandaRN.phl[627]";
+connectAttr "R_arm_1_stretchRig_2_control_translateY.o" "AmandaRN.phl[628]";
+connectAttr "R_arm_1_stretchRig_2_control_translateZ.o" "AmandaRN.phl[629]";
+connectAttr "R_arm_1_stretchRig_2_control_rotateX.o" "AmandaRN.phl[630]";
+connectAttr "R_arm_1_stretchRig_2_control_rotateY.o" "AmandaRN.phl[631]";
+connectAttr "R_arm_1_stretchRig_2_control_rotateZ.o" "AmandaRN.phl[632]";
+connectAttr "R_arm_2_stretchRig_1_control_scaleX.o" "AmandaRN.phl[633]";
+connectAttr "R_arm_2_stretchRig_1_control_scaleY.o" "AmandaRN.phl[634]";
+connectAttr "R_arm_2_stretchRig_1_control_scaleZ.o" "AmandaRN.phl[635]";
+connectAttr "R_arm_2_stretchRig_1_control_translateX.o" "AmandaRN.phl[636]";
+connectAttr "R_arm_2_stretchRig_1_control_translateY.o" "AmandaRN.phl[637]";
+connectAttr "R_arm_2_stretchRig_1_control_translateZ.o" "AmandaRN.phl[638]";
+connectAttr "R_arm_2_stretchRig_1_control_rotateX.o" "AmandaRN.phl[639]";
+connectAttr "R_arm_2_stretchRig_1_control_rotateY.o" "AmandaRN.phl[640]";
+connectAttr "R_arm_2_stretchRig_1_control_rotateZ.o" "AmandaRN.phl[641]";
+connectAttr "R_arm_2_stretchRig_2_control_scaleX.o" "AmandaRN.phl[642]";
+connectAttr "R_arm_2_stretchRig_2_control_scaleY.o" "AmandaRN.phl[643]";
+connectAttr "R_arm_2_stretchRig_2_control_scaleZ.o" "AmandaRN.phl[644]";
+connectAttr "R_arm_2_stretchRig_2_control_translateX.o" "AmandaRN.phl[645]";
+connectAttr "R_arm_2_stretchRig_2_control_translateY.o" "AmandaRN.phl[646]";
+connectAttr "R_arm_2_stretchRig_2_control_translateZ.o" "AmandaRN.phl[647]";
+connectAttr "R_arm_2_stretchRig_2_control_rotateX.o" "AmandaRN.phl[648]";
+connectAttr "R_arm_2_stretchRig_2_control_rotateY.o" "AmandaRN.phl[649]";
+connectAttr "R_arm_2_stretchRig_2_control_rotateZ.o" "AmandaRN.phl[650]";
+connectAttr "R_arm_2_stretchRig_3_control_translateX.o" "AmandaRN.phl[651]";
+connectAttr "R_arm_2_stretchRig_3_control_translateY.o" "AmandaRN.phl[652]";
+connectAttr "R_arm_2_stretchRig_3_control_translateZ.o" "AmandaRN.phl[653]";
+connectAttr "R_arm_2_stretchRig_3_control_rotateX.o" "AmandaRN.phl[654]";
+connectAttr "R_arm_2_stretchRig_3_control_rotateY.o" "AmandaRN.phl[655]";
+connectAttr "R_arm_2_stretchRig_3_control_rotateZ.o" "AmandaRN.phl[656]";
+connectAttr "R_arm_2_stretchRig_3_control_scaleX.o" "AmandaRN.phl[657]";
+connectAttr "R_arm_2_stretchRig_3_control_scaleY.o" "AmandaRN.phl[658]";
+connectAttr "R_arm_2_stretchRig_3_control_scaleZ.o" "AmandaRN.phl[659]";
+connectAttr "L_arm_1_stretchRig_1_control_scaleX.o" "AmandaRN.phl[660]";
+connectAttr "L_arm_1_stretchRig_1_control_scaleY.o" "AmandaRN.phl[661]";
+connectAttr "L_arm_1_stretchRig_1_control_scaleZ.o" "AmandaRN.phl[662]";
+connectAttr "L_arm_1_stretchRig_1_control_translateX.o" "AmandaRN.phl[663]";
+connectAttr "L_arm_1_stretchRig_1_control_translateY.o" "AmandaRN.phl[664]";
+connectAttr "L_arm_1_stretchRig_1_control_translateZ.o" "AmandaRN.phl[665]";
+connectAttr "L_arm_1_stretchRig_1_control_rotateX.o" "AmandaRN.phl[666]";
+connectAttr "L_arm_1_stretchRig_1_control_rotateY.o" "AmandaRN.phl[667]";
+connectAttr "L_arm_1_stretchRig_1_control_rotateZ.o" "AmandaRN.phl[668]";
+connectAttr "L_arm_1_stretchRig_2_control_scaleX.o" "AmandaRN.phl[669]";
+connectAttr "L_arm_1_stretchRig_2_control_scaleY.o" "AmandaRN.phl[670]";
+connectAttr "L_arm_1_stretchRig_2_control_scaleZ.o" "AmandaRN.phl[671]";
+connectAttr "L_arm_1_stretchRig_2_control_translateX.o" "AmandaRN.phl[672]";
+connectAttr "L_arm_1_stretchRig_2_control_translateY.o" "AmandaRN.phl[673]";
+connectAttr "L_arm_1_stretchRig_2_control_translateZ.o" "AmandaRN.phl[674]";
+connectAttr "L_arm_1_stretchRig_2_control_rotateX.o" "AmandaRN.phl[675]";
+connectAttr "L_arm_1_stretchRig_2_control_rotateY.o" "AmandaRN.phl[676]";
+connectAttr "L_arm_1_stretchRig_2_control_rotateZ.o" "AmandaRN.phl[677]";
+connectAttr "L_arm_2_stretchRig_1_control_scaleX.o" "AmandaRN.phl[678]";
+connectAttr "L_arm_2_stretchRig_1_control_scaleY.o" "AmandaRN.phl[679]";
+connectAttr "L_arm_2_stretchRig_1_control_scaleZ.o" "AmandaRN.phl[680]";
+connectAttr "L_arm_2_stretchRig_1_control_translateX.o" "AmandaRN.phl[681]";
+connectAttr "L_arm_2_stretchRig_1_control_translateY.o" "AmandaRN.phl[682]";
+connectAttr "L_arm_2_stretchRig_1_control_translateZ.o" "AmandaRN.phl[683]";
+connectAttr "L_arm_2_stretchRig_1_control_rotateX.o" "AmandaRN.phl[684]";
+connectAttr "L_arm_2_stretchRig_1_control_rotateY.o" "AmandaRN.phl[685]";
+connectAttr "L_arm_2_stretchRig_1_control_rotateZ.o" "AmandaRN.phl[686]";
+connectAttr "L_arm_2_stretchRig_2_control_scaleX.o" "AmandaRN.phl[687]";
+connectAttr "L_arm_2_stretchRig_2_control_scaleY.o" "AmandaRN.phl[688]";
+connectAttr "L_arm_2_stretchRig_2_control_scaleZ.o" "AmandaRN.phl[689]";
+connectAttr "L_arm_2_stretchRig_2_control_translateX.o" "AmandaRN.phl[690]";
+connectAttr "L_arm_2_stretchRig_2_control_translateY.o" "AmandaRN.phl[691]";
+connectAttr "L_arm_2_stretchRig_2_control_translateZ.o" "AmandaRN.phl[692]";
+connectAttr "L_arm_2_stretchRig_2_control_rotateX.o" "AmandaRN.phl[693]";
+connectAttr "L_arm_2_stretchRig_2_control_rotateY.o" "AmandaRN.phl[694]";
+connectAttr "L_arm_2_stretchRig_2_control_rotateZ.o" "AmandaRN.phl[695]";
+connectAttr "R_leg_1_stretchRig_1_control_scaleX.o" "AmandaRN.phl[696]";
+connectAttr "R_leg_1_stretchRig_1_control_scaleY.o" "AmandaRN.phl[697]";
+connectAttr "R_leg_1_stretchRig_1_control_scaleZ.o" "AmandaRN.phl[698]";
+connectAttr "R_leg_1_stretchRig_1_control_translateX.o" "AmandaRN.phl[699]";
+connectAttr "R_leg_1_stretchRig_1_control_translateY.o" "AmandaRN.phl[700]";
+connectAttr "R_leg_1_stretchRig_1_control_translateZ.o" "AmandaRN.phl[701]";
+connectAttr "R_leg_1_stretchRig_1_control_rotateX.o" "AmandaRN.phl[702]";
+connectAttr "R_leg_1_stretchRig_1_control_rotateY.o" "AmandaRN.phl[703]";
+connectAttr "R_leg_1_stretchRig_1_control_rotateZ.o" "AmandaRN.phl[704]";
+connectAttr "R_leg_1_stretchRig_2_control_scaleX.o" "AmandaRN.phl[705]";
+connectAttr "R_leg_1_stretchRig_2_control_scaleY.o" "AmandaRN.phl[706]";
+connectAttr "R_leg_1_stretchRig_2_control_scaleZ.o" "AmandaRN.phl[707]";
+connectAttr "R_leg_1_stretchRig_2_control_translateX.o" "AmandaRN.phl[708]";
+connectAttr "R_leg_1_stretchRig_2_control_translateY.o" "AmandaRN.phl[709]";
+connectAttr "R_leg_1_stretchRig_2_control_translateZ.o" "AmandaRN.phl[710]";
+connectAttr "R_leg_1_stretchRig_2_control_rotateX.o" "AmandaRN.phl[711]";
+connectAttr "R_leg_1_stretchRig_2_control_rotateY.o" "AmandaRN.phl[712]";
+connectAttr "R_leg_1_stretchRig_2_control_rotateZ.o" "AmandaRN.phl[713]";
+connectAttr "R_leg_2_stretchRig_1_control_scaleX.o" "AmandaRN.phl[714]";
+connectAttr "R_leg_2_stretchRig_1_control_scaleY.o" "AmandaRN.phl[715]";
+connectAttr "R_leg_2_stretchRig_1_control_scaleZ.o" "AmandaRN.phl[716]";
+connectAttr "R_leg_2_stretchRig_1_control_translateX.o" "AmandaRN.phl[717]";
+connectAttr "R_leg_2_stretchRig_1_control_translateY.o" "AmandaRN.phl[718]";
+connectAttr "R_leg_2_stretchRig_1_control_translateZ.o" "AmandaRN.phl[719]";
+connectAttr "R_leg_2_stretchRig_1_control_rotateX.o" "AmandaRN.phl[720]";
+connectAttr "R_leg_2_stretchRig_1_control_rotateY.o" "AmandaRN.phl[721]";
+connectAttr "R_leg_2_stretchRig_1_control_rotateZ.o" "AmandaRN.phl[722]";
+connectAttr "R_leg_2_stretchRig_2_control_scaleX.o" "AmandaRN.phl[723]";
+connectAttr "R_leg_2_stretchRig_2_control_scaleY.o" "AmandaRN.phl[724]";
+connectAttr "R_leg_2_stretchRig_2_control_scaleZ.o" "AmandaRN.phl[725]";
+connectAttr "R_leg_2_stretchRig_2_control_translateX.o" "AmandaRN.phl[726]";
+connectAttr "R_leg_2_stretchRig_2_control_translateY.o" "AmandaRN.phl[727]";
+connectAttr "R_leg_2_stretchRig_2_control_translateZ.o" "AmandaRN.phl[728]";
+connectAttr "R_leg_2_stretchRig_2_control_rotateX.o" "AmandaRN.phl[729]";
+connectAttr "R_leg_2_stretchRig_2_control_rotateY.o" "AmandaRN.phl[730]";
+connectAttr "R_leg_2_stretchRig_2_control_rotateZ.o" "AmandaRN.phl[731]";
+connectAttr "R_leg_2_stretchRig_3_control_translateX.o" "AmandaRN.phl[732]";
+connectAttr "R_leg_2_stretchRig_3_control_translateY.o" "AmandaRN.phl[733]";
+connectAttr "R_leg_2_stretchRig_3_control_translateZ.o" "AmandaRN.phl[734]";
+connectAttr "R_leg_2_stretchRig_3_control_rotateX.o" "AmandaRN.phl[735]";
+connectAttr "R_leg_2_stretchRig_3_control_rotateY.o" "AmandaRN.phl[736]";
+connectAttr "R_leg_2_stretchRig_3_control_rotateZ.o" "AmandaRN.phl[737]";
+connectAttr "R_leg_2_stretchRig_3_control_scaleX.o" "AmandaRN.phl[738]";
+connectAttr "R_leg_2_stretchRig_3_control_scaleY.o" "AmandaRN.phl[739]";
+connectAttr "R_leg_2_stretchRig_3_control_scaleZ.o" "AmandaRN.phl[740]";
+connectAttr "L_leg_1_stretchRig_1_control_scaleX.o" "AmandaRN.phl[741]";
+connectAttr "L_leg_1_stretchRig_1_control_scaleY.o" "AmandaRN.phl[742]";
+connectAttr "L_leg_1_stretchRig_1_control_scaleZ.o" "AmandaRN.phl[743]";
+connectAttr "L_leg_1_stretchRig_1_control_translateX.o" "AmandaRN.phl[744]";
+connectAttr "L_leg_1_stretchRig_1_control_translateY.o" "AmandaRN.phl[745]";
+connectAttr "L_leg_1_stretchRig_1_control_translateZ.o" "AmandaRN.phl[746]";
+connectAttr "L_leg_1_stretchRig_1_control_rotateX.o" "AmandaRN.phl[747]";
+connectAttr "L_leg_1_stretchRig_1_control_rotateY.o" "AmandaRN.phl[748]";
+connectAttr "L_leg_1_stretchRig_1_control_rotateZ.o" "AmandaRN.phl[749]";
+connectAttr "L_leg_1_stretchRig_2_control_scaleX.o" "AmandaRN.phl[750]";
+connectAttr "L_leg_1_stretchRig_2_control_scaleY.o" "AmandaRN.phl[751]";
+connectAttr "L_leg_1_stretchRig_2_control_scaleZ.o" "AmandaRN.phl[752]";
+connectAttr "L_leg_1_stretchRig_2_control_rotateX.o" "AmandaRN.phl[753]";
+connectAttr "L_leg_1_stretchRig_2_control_rotateY.o" "AmandaRN.phl[754]";
+connectAttr "L_leg_1_stretchRig_2_control_rotateZ.o" "AmandaRN.phl[755]";
+connectAttr "L_leg_1_stretchRig_2_control_translateX.o" "AmandaRN.phl[756]";
+connectAttr "L_leg_1_stretchRig_2_control_translateY.o" "AmandaRN.phl[757]";
+connectAttr "L_leg_1_stretchRig_2_control_translateZ.o" "AmandaRN.phl[758]";
+connectAttr "L_leg_2_stretchRig_1_control_scaleX.o" "AmandaRN.phl[759]";
+connectAttr "L_leg_2_stretchRig_1_control_scaleY.o" "AmandaRN.phl[760]";
+connectAttr "L_leg_2_stretchRig_1_control_scaleZ.o" "AmandaRN.phl[761]";
+connectAttr "L_leg_2_stretchRig_1_control_rotateX.o" "AmandaRN.phl[762]";
+connectAttr "L_leg_2_stretchRig_1_control_rotateY.o" "AmandaRN.phl[763]";
+connectAttr "L_leg_2_stretchRig_1_control_rotateZ.o" "AmandaRN.phl[764]";
+connectAttr "L_leg_2_stretchRig_1_control_translateX.o" "AmandaRN.phl[765]";
+connectAttr "L_leg_2_stretchRig_1_control_translateY.o" "AmandaRN.phl[766]";
+connectAttr "L_leg_2_stretchRig_1_control_translateZ.o" "AmandaRN.phl[767]";
+connectAttr "L_leg_2_stretchRig_2_control_scaleX.o" "AmandaRN.phl[768]";
+connectAttr "L_leg_2_stretchRig_2_control_scaleY.o" "AmandaRN.phl[769]";
+connectAttr "L_leg_2_stretchRig_2_control_scaleZ.o" "AmandaRN.phl[770]";
+connectAttr "L_leg_2_stretchRig_2_control_rotateX.o" "AmandaRN.phl[771]";
+connectAttr "L_leg_2_stretchRig_2_control_rotateY.o" "AmandaRN.phl[772]";
+connectAttr "L_leg_2_stretchRig_2_control_rotateZ.o" "AmandaRN.phl[773]";
+connectAttr "L_leg_2_stretchRig_2_control_translateX.o" "AmandaRN.phl[774]";
+connectAttr "L_leg_2_stretchRig_2_control_translateY.o" "AmandaRN.phl[775]";
+connectAttr "L_leg_2_stretchRig_2_control_translateZ.o" "AmandaRN.phl[776]";
+connectAttr "L_leg_2_stretchRig_3_control_rotateX.o" "AmandaRN.phl[777]";
+connectAttr "L_leg_2_stretchRig_3_control_rotateY.o" "AmandaRN.phl[778]";
+connectAttr "L_leg_2_stretchRig_3_control_rotateZ.o" "AmandaRN.phl[779]";
+connectAttr "L_leg_2_stretchRig_3_control_translateX.o" "AmandaRN.phl[780]";
+connectAttr "L_leg_2_stretchRig_3_control_translateY.o" "AmandaRN.phl[781]";
+connectAttr "L_leg_2_stretchRig_3_control_translateZ.o" "AmandaRN.phl[782]";
+connectAttr "L_leg_2_stretchRig_3_control_scaleX.o" "AmandaRN.phl[783]";
+connectAttr "L_leg_2_stretchRig_3_control_scaleY.o" "AmandaRN.phl[784]";
+connectAttr "L_leg_2_stretchRig_3_control_scaleZ.o" "AmandaRN.phl[785]";
 connectAttr "BG.di" "Ground.do";
 connectAttr "polyPlane1.out" "GroundShape.i";
 connectAttr "BG.di" "sidewalk.do";
